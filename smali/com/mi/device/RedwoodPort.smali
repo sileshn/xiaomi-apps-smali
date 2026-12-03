@@ -103,6 +103,14 @@
     move-result-object v1
     const/16 v2, 0xa3
     invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    # Full-resolution mode uses the main sensor at 1x only.
+    const/high16 v1, 0x3f800000    # 1.0f
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move-result-object v1
+    filled-new-array {v1}, [Ljava/lang/Float;
+    move-result-object v1
+    const/16 v2, 0xaf
+    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
     return-object v0
 .end method
 
@@ -138,5 +146,13 @@
     .locals 1
     # Photo top-bar entry for the existing colour-style popup.
     const/4 v0, 0x1
+    return v0
+.end method
+
+.method public l9()Z
+    .locals 1
+    # Enable the legacy QCFA path only in the dedicated high-resolution mode.
+    invoke-static {}, Lu9/e;->q9()Z
+    move-result v0
     return v0
 .end method

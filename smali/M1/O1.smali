@@ -221,7 +221,11 @@
 
     if-ne v11, v15, :cond_2a
 
-    goto :goto_1
+    invoke-static {}, Lu9/e;->q9()Z
+
+    move-result v11
+
+    if-eqz v11, :goto_1
 
     :cond_2a
     invoke-static {v8}, LAv/O;->t(Landroid/util/Size;)F

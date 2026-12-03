@@ -3122,6 +3122,13 @@
 
     if-eqz p1, :cond_0
 
+    # Only the dedicated UltraPixel module may retain the remosaic output.
+    invoke-static {}, Lu9/e;->q9()Z
+
+    move-result v3
+
+    if-nez v3, :cond_0
+
     invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
 
     move-result v3
