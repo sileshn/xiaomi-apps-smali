@@ -92,19 +92,7 @@
 
 .method private addCheckUpgradePreference(Landroidx/preference/PreferenceCategory;)V
     .locals 0
-
-    sget-object p0, Llt/i;->a:Lio/reactivex/disposables/b;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
-
-    move-result-object p0
-
-    invoke-static {p0}, Llt/i;->c(Landroid/app/Application;)Lcom/xiaomi/camera/upgrade/preference/DrawablePreference;
-
-    move-result-object p0
-
-    invoke-virtual {p1, p0}, Landroidx/preference/PreferenceGroup;->h0(Landroidx/preference/Preference;)Z
-
+    # Stock updater cannot safely update the locally patched port.
     return-void
 .end method
 
