@@ -65,6 +65,10 @@
 
     iput v0, p0, Lv3/b;->b:I
 
+    invoke-static {v0}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v0}, Lcom/mi/device/RedwoodStyle;->captureTrace(Ljava/lang/String;)V
+
     iget v0, p1, Lv3/b$a;->c:I
 
     iput v0, p0, Lv3/b;->c:I

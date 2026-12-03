@@ -1725,6 +1725,9 @@
 
     move-result-object v3
 
+    invoke-static {v3}, Lcom/mi/device/RedwoodStyle;->ensureTop(Ljava/util/List;)Ljava/util/List;
+    move-result-object v3
+
     invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
 
     move-result v6

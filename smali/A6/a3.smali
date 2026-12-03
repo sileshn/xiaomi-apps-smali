@@ -4999,6 +4999,8 @@
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->refresh()V
+
     invoke-virtual {p0}, LA6/a3;->u8()Ljava/util/Optional;
 
     move-result-object p1

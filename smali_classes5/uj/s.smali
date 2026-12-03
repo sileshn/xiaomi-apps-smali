@@ -3174,6 +3174,32 @@
 
     const/4 v5, 0x0
 
+    # Legacy front portrait returns effect JPEG before the original JPEG.
+    # Wait for both and depth before handing the task to the XMP writer.
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v2
+    if-eqz v2, :redwood_ready_stock
+    const/4 v2, 0x5
+    if-ne v1, v2, :redwood_ready_stock
+    iget-object v6, p0, Luj/s;->b:Luj/a;
+    iget v6, v6, Luj/a;->g:I
+    const/16 v2, 0xab
+    if-ne v6, v2, :redwood_ready_stock
+    iget-object v6, p0, Luj/s;->a:Luj/B;
+    iget-object v6, v6, Luj/B;->i:Lxj/e;
+    if-eqz v6, :cond_0
+    iget-object v6, p0, Luj/s;->e:Lcom/xiaomi/camera/core/ExifData;
+    invoke-virtual {v6}, Lcom/xiaomi/camera/core/ExifData;->getDepthData()Lcom/xiaomi/camera/core/DepthData;
+    move-result-object v6
+    invoke-virtual {v6}, Lcom/xiaomi/camera/core/DepthData;->getPortraitRawData()Lxj/e;
+    move-result-object v2
+    if-eqz v2, :cond_0
+    invoke-virtual {v6}, Lcom/xiaomi/camera/core/DepthData;->getPortraitDepthData()Lxj/e;
+    move-result-object v6
+    if-eqz v6, :cond_0
+    goto/16 :goto_0
+    :redwood_ready_stock
+    const/4 v2, -0x7
     if-eq v1, v2, :cond_5
 
     const/4 v2, -0x6

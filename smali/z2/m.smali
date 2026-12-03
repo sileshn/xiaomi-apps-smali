@@ -845,7 +845,7 @@
 
     iget-object p0, p0, Lz2/m;->b:Lu9/e;
 
-    invoke-static {p0}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result p0
 
@@ -860,7 +860,7 @@
 
     iget-object p0, p0, Lz2/m;->b:Lu9/e;
 
-    invoke-static {p0}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result p0
 
@@ -890,7 +890,7 @@
 
     iget-object p0, p0, Lz2/m;->b:Lu9/e;
 
-    invoke-static {p0}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result p0
 
@@ -967,7 +967,7 @@
 
     iget-object p0, p0, Lz2/m;->b:Lu9/e;
 
-    invoke-static {p0}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result p0
 
@@ -982,7 +982,7 @@
 
     iget-object p0, p0, Lz2/m;->b:Lu9/e;
 
-    invoke-static {p0}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result p0
 
@@ -1051,6 +1051,10 @@
 
     iget v1, v1, Lcom/android/camera/data/data/z;->d:I
 
+    const-string v8, "RedwoodCvIntent"
+    invoke-static {v1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+    move-result-object v9
+    invoke-static {v8, v9}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     iput-object v4, v0, Lz2/m;->b:Lu9/e;
 
     const/4 v5, 0x2
@@ -1145,7 +1149,7 @@
 
     sget-object v9, Lh7/i;->a:Lh7/j;
 
-    invoke-static {v4}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {v4}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result v10
 
@@ -1443,7 +1447,7 @@
     if-ne v2, v1, :cond_d
 
     :cond_b
-    invoke-static {v4}, Lu9/f;->G2(Lu9/e;)Z
+    invoke-static {v4}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Lu9/e;)Z
 
     move-result v1
 

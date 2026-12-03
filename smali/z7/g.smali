@@ -534,7 +534,8 @@
     move-object v9, v6
 
     :cond_14
-    invoke-static {v9}, Ld9/e;->c(Landroid/hardware/camera2/CaptureResult;)Lbk/b;
+    iget-object v6, v12, Luj/B;->i:Lxj/e;
+    invoke-static {v9, v11, v6}, Lcom/mi/device/RedwoodCapture;->metadata(Landroid/hardware/camera2/CaptureResult;Lcom/xiaomi/camera/core/ExifData;Lxj/e;)Lbk/b;
 
     move-result-object v6
 

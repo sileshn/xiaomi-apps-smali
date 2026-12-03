@@ -2,6 +2,13 @@
 .super L䏖䏚䏘䎛䏘䏜䎛䏑䏐䏃䏜䏖䏐䎛䏖䏚䏘䏘䏚䏛䎛䏶䏚䏘䏘䏚䏛;
 .source "RedwoodPort.java"
 
+.method public U7()Z
+    .locals 1
+    const/4 v0, 0x1
+    return v0
+.end method
+
+
 .method public constructor <init>()V
     .locals 0
     invoke-direct {p0}, L䏖䏚䏘䎛䏘䏜䎛䏑䏐䏃䏜䏖䏐䎛䏖䏚䏘䏘䏚䏛䎛䏶䏚䏘䏘䏚䏛;-><init>()V
@@ -60,27 +67,9 @@
 .end method
 
 .method public Q1()Ljava/util/Map;
-    .locals 6
-    new-instance v0, Ljava/util/HashMap;
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-    new-instance v1, Landroid/util/SparseArray;
-    invoke-direct {v1}, Landroid/util/SparseArray;-><init>()V
-    # Group 0 is the actual ultra-wide lens, group 1 is the main lens.
-    const-string v2, "0.6"
-    filled-new-array {v2}, [Ljava/lang/String;
-    move-result-object v2
-    const/4 v3, 0x0
-    invoke-virtual {v1, v3, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-    const-string v2, "1.0"
-    const-string v3, "2.0"
-    filled-new-array {v2, v3}, [Ljava/lang/String;
-    move-result-object v2
-    const/4 v3, 0x1
-    invoke-virtual {v1, v3, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-    const/16 v2, 0xa3
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-    move-result-object v2
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+    # Redwood uses ratio buttons, not focal-length inner lens-cycle groups.
+    const/4 v0, 0x0
     return-object v0
 .end method
 
@@ -102,4 +91,39 @@
     const/16 v2, 0xa3
     invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
     return-object v0
+.end method
+
+.method public C5()Z
+    .locals 1
+    # Show the existing multi-ratio toggle instead of the single-lens UI.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public t4()Z
+    .locals 1
+    # Expose the built-in Leica colour-style selector.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public s4()Z
+    .locals 1
+    # Use the app effect pipeline for Leica colour-style processing.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public O1()I
+    .locals 1
+    # Legacy aux-camera switch support (main + ultra-wide + macro).
+    const/4 v0, 0x3
+    return v0
+.end method
+
+.method public J3()Z
+    .locals 1
+    # Photo top-bar entry for the existing colour-style popup.
+    const/4 v0, 0x1
+    return v0
 .end method

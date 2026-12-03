@@ -3138,6 +3138,8 @@
     invoke-interface {v0, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_4
+    invoke-static {v0}, Lcom/mi/device/RedwoodStyle;->hideMenuStyle(Ljava/util/List;)Ljava/util/List;
+    move-result-object v0
     return-object v0
 
     :cond_5
@@ -3162,6 +3164,8 @@
 
     check-cast p0, Ljava/util/List;
 
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->hideMenuStyle(Ljava/util/List;)Ljava/util/List;
+    move-result-object p0
     return-object p0
 
     :cond_6
@@ -3186,6 +3190,8 @@
 
     check-cast p0, Ljava/util/List;
 
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->hideMenuStyle(Ljava/util/List;)Ljava/util/List;
+    move-result-object p0
     return-object p0
 .end method
 

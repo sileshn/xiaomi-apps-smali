@@ -1188,6 +1188,7 @@
     goto/16 :goto_23
 
     :cond_23
+    if-eqz v19, :cond_24
     if-eqz v11, :cond_24
 
     invoke-interface {v11}, Lxj/e;->getSize()I
