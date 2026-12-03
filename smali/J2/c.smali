@@ -3686,6 +3686,36 @@
 
     :cond_6f
     :goto_12
+    # Redwood normal rear photo needs the real SAT device for the legacy HDR checker.
+    # Preserve front, ultra-wide/macro selections and every other module.
+    if-nez v0, :redwood_sat_selection_done
+    const/16 v2, 0xa3
+    if-ne v1, v2, :redwood_sat_selection_done
+    if-nez v6, :redwood_sat_selection_done
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v2
+    if-eqz v2, :redwood_sat_selection_done
+    invoke-static {}, LE6/f;->V()LE6/f;
+    move-result-object v2
+    invoke-virtual {v2}, LE6/f;->w()I
+    move-result v3
+    if-ltz v3, :redwood_sat_selection_done
+    invoke-virtual {v2, v3}, LE6/f;->Q(I)Lu9/e;
+    move-result-object v2
+    if-eqz v2, :redwood_sat_selection_done
+    invoke-virtual {v2}, Lu9/e;->J()Ljava/util/Set;
+    move-result-object v2
+    if-eqz v2, :redwood_sat_selection_done
+    const-string v4, "0"
+    invoke-interface {v2, v4}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+    move-result v4
+    if-eqz v4, :redwood_sat_selection_done
+    const-string v4, "3"
+    invoke-interface {v2, v4}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+    move-result v4
+    if-eqz v4, :redwood_sat_selection_done
+    move v6, v3
+    :redwood_sat_selection_done
     invoke-static {v0, v6, v1}, LJ2/c;->a(III)I
 
     move-result v6
