@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bqn">93.09dp</dimen>
+    <dimen name="c4b">138.91519dp</dimen>
+    <dimen name="c4d">160.73318dp</dimen>
+    <dimen name="cay">371.0dp</dimen>
+    <dimen name="co2">14.544983dp</dimen>
+    <dimen name="cpo">50.0dp</dimen>
+    <dimen name="dcc">13.47998sp</dimen>
+    <dimen name="dvf">40.0dp</dimen>
+    <dimen name="dx9">1.4499817dp</dimen>
+    <dimen name="e4y">11.635986dp</dimen>
+    <dimen name="e50">81.08179dp</dimen>
+    <dimen name="e51">12.363586dp</dimen>
+    <dimen name="ecj">12.0dp</dimen>
+    <dimen name="efo">36.0dp</dimen>
+    <dimen name="efw">18.139984dp</dimen>
+    <dimen name="egg">28.0dp</dimen>
+    <dimen name="egr">110.0dp</dimen>
+    <dimen name="egu">3.0dp</dimen>
+    <dimen name="egw">40.0dp</dimen>
+    <dimen name="egy">40.0dp</dimen>
+    <dimen name="eh0">13.0dp</dimen>
+    <dimen name="eh2">4.0dp</dimen>
+    <dimen name="eh3">4.0dp</dimen>
+    <dimen name="eh6">13.0dp</dimen>
+    <dimen name="eh8">72.72998dp</dimen>
+    <dimen name="eh9">10.0dp</dimen>
+    <dimen name="eha">110.0dp</dimen>
+    <dimen name="ehd">7.269989dp</dimen>
+    <dimen name="ehe">23.089996dp</dimen>
+</resources>

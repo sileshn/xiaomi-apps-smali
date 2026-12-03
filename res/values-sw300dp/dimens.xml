@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eba">16.0dp</dimen>
+    <dimen name="ebd">24.0dp</dimen>
+    <dimen name="ebe">20.0dp</dimen>
+    <dimen name="ebf">15.5dp</dimen>
+    <dimen name="ebh">260.0dp</dimen>
+    <dimen name="ebk">14.0sp</dimen>
+    <dimen name="ebl">0.0dp</dimen>
+    <dimen name="ebn">102.0dp</dimen>
+</resources>

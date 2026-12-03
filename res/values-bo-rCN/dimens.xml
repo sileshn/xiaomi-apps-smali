@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cwr">300.0dp</dimen>
+    <dimen name="cwt">300.0dp</dimen>
+    <dimen name="czb">80.0dp</dimen>
+    <dimen name="czc">94.0dp</dimen>
+    <dimen name="czg">8.0sp</dimen>
+    <dimen name="czj">8.0sp</dimen>
+    <dimen name="d9m">4.5dp</dimen>
+</resources>

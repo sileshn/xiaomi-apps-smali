@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="efo">13.0dp</dimen>
+    <dimen name="egg">66.0dp</dimen>
+    <dimen name="egr">88.0dp</dimen>
+    <dimen name="egu">3.0dp</dimen>
+    <dimen name="egy">32.399994dp</dimen>
+    <dimen name="eh0">10.5dp</dimen>
+    <dimen name="eh2">3.1999817dp</dimen>
+    <dimen name="eh6">10.5dp</dimen>
+    <dimen name="eh9">4.0dp</dimen>
+    <dimen name="eha">88.0dp</dimen>
+</resources>

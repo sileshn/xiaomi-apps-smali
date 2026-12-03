@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bk0">38.0dp</dimen>
+    <dimen name="bvc">156.29999dp</dimen>
+    <dimen name="c20">8.539978dp</dimen>
+    <dimen name="c21">37.0dp</dimen>
+    <dimen name="c25">35.0dp</dimen>
+    <dimen name="c8t">58.625dp</dimen>
+    <dimen name="cdq">114.0dp</dimen>
+    <dimen name="dm6">156.88dp</dimen>
+    <dimen name="dm8">5.0dp</dimen>
+    <dimen name="dnd">20.679993dp</dimen>
+    <dimen name="doc">49.149994dp</dimen>
+    <dimen name="doe">115.0dp</dimen>
+    <dimen name="doh">80.0dp</dimen>
+    <dimen name="e98">43.089996dp</dimen>
+    <dimen name="efw">22.619995dp</dimen>
+    <dimen name="egi">212.93dp</dimen>
+    <dimen name="egj">33.97998dp</dimen>
+    <dimen name="egk">82.22dp</dimen>
+    <dimen name="egm">19.339996sp</dimen>
+    <dimen name="egw">53.19998dp</dimen>
+    <dimen name="eh8">96.72998dp</dimen>
+    <dimen name="ehd">9.669983dp</dimen>
+    <dimen name="ehe">26.71997dp</dimen>
+    <dimen name="ekx">124.54999dp</dimen>
+    <dimen name="en0">214.54999dp</dimen>
+    <dimen name="en6">217.01999dp</dimen>
+    <dimen name="enb">14.5dp</dimen>
+    <dimen name="ene">196.23999dp</dimen>
+    <dimen name="enf">3.899994dp</dimen>
+    <dimen name="eng">435.20312dp</dimen>
+    <dimen name="enh">421.54688dp</dimen>
+    <dimen name="esx">27.46997dp</dimen>
+</resources>
