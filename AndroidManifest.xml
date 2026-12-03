@@ -378,6 +378,7 @@
         <uses-native-library android:name="libmiocr.so" android:required="false"/>
         <uses-native-library android:name="libcamera_ispinterface_jni.xiaomi.so" android:required="false"/>
         <uses-native-library android:name="libcamera_algoup_jni.xiaomi.so" android:required="false"/>
+        <uses-native-library android:name="libcamera_mianode_jni.xiaomi.so" android:required="false"/>
         <uses-native-library android:name="libcamera_imagecodec_jni.xiaomi.so" android:required="false"/>
         <uses-native-library android:name="libneuron_adapter_mgvi.so" android:required="false"/>
         <uses-native-library android:name="libneuron_adapter.so" android:required="false"/>
