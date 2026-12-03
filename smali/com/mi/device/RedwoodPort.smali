@@ -170,3 +170,11 @@
     const/4 v0, 0x2
     return v0
 .end method
+
+.method public a1()S
+    .locals 1
+    # Rear slow motion up to 960 fps; the base profile declares none.
+    sget-object v0, LԬԠԢաԢԦաԬԠԡԩԦԨԫԮԻԮաԜԣԠԸԂԠԻԦԠԡԊԡԺԢ;->e:LԬԠԢաԢԦաԬԠԡԩԦԨԫԮԻԮաԜԣԠԸԂԠԻԦԠԡԊԡԺԢ;
+    iget-short v0, v0, LԬԠԢաԢԦաԬԠԡԩԦԨԫԮԻԮաԜԣԠԸԂԠԻԦԠԡԊԡԺԢ;->a:S
+    return v0
+.end method
