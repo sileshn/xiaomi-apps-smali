@@ -3364,7 +3364,26 @@
 
     check-cast v9, Lz2/B;
 
+    # Preserve the photo HDR choice on normal timed-out Activity reentry only.
+    # Explicit reset paths and all other mode settings retain their stock reset.
+    const/4 v10, 0x0
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v11
+    if-eqz v11, :redwood_hdr_stock_reset
+    iget v11, v0, LD6/b;->b:I
+    const/4 v12, 0x4
+    if-ne v11, v12, :redwood_hdr_stock_reset
+    iget v11, v0, LD6/a;->a:I
+    const/16 v12, 0xa3
+    if-ne v11, v12, :redwood_hdr_stock_reset
+    invoke-virtual {v9, v12}, Lz2/B;->getComponentValue(I)Ljava/lang/String;
+    move-result-object v10
+    :redwood_hdr_stock_reset
     invoke-virtual {v9, v2}, Lz2/B;->x(Lzj/a;)V
+    if-eqz v10, :redwood_hdr_restore_done
+    const/16 v11, 0xa3
+    invoke-virtual {v9, v11, v10}, Lz2/B;->setComponentValue(ILjava/lang/String;)V
+    :redwood_hdr_restore_done
 
     invoke-virtual {v3, v8}, Lzj/b;->x(Ljava/lang/Class;)Ljava/lang/Object;
 
