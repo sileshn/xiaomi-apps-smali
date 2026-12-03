@@ -2974,7 +2974,7 @@
 .end method
 
 .method public final k(I)Ljava/util/List;
-    .locals 2
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)",
@@ -2998,67 +2998,155 @@
 
     if-eqz v1, :cond_0
 
-    iget-object p0, p0, Lv6/l;->E:Lv6/l$a;
+    iget-object v1, p0, Lv6/l;->E:Lv6/l$a;
 
-    iget-boolean p0, p0, Lv6/l$a;->f:Z
+    iget-boolean v1, v1, Lv6/l$a;->f:Z
 
-    if-eqz p0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget p0, v0, Lu9/e;->b:I
+    iget v1, v0, Lu9/e;->b:I
 
-    const/16 p1, 0x23
+    const/16 v2, 0x23
 
-    invoke-virtual {v0, p1, p0}, Lu9/e;->j0(II)Ljava/util/List;
+    invoke-virtual {v0, v2, v1}, Lu9/e;->j0(II)Ljava/util/List;
 
-    move-result-object p0
+    move-result-object v0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     if-eqz v0, :cond_1
 
-    sget-object p0, Lsa/i0;->M0:Lsa/p0;
+    sget-object v1, Lsa/i0;->M0:Lsa/p0;
 
-    invoke-virtual {p0}, Lsa/p0;->b()Ljava/lang/String;
+    invoke-virtual {v1}, Lsa/p0;->b()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v1
 
-    invoke-virtual {v0, p0}, Lu9/e;->S0(Ljava/lang/String;)Z
+    invoke-virtual {v0, v1}, Lu9/e;->S0(Ljava/lang/String;)Z
 
-    move-result p0
+    move-result v1
 
-    if-eqz p0, :cond_1
+    if-eqz v1, :cond_1
 
     invoke-virtual {v0}, Lu9/e;->g0()Ljava/util/List;
 
-    move-result-object p0
+    move-result-object v0
 
-    return-object p0
+    goto :goto_0
 
     :cond_1
-    iget p0, v0, Lu9/e;->b:I
+    iget v1, v0, Lu9/e;->b:I
 
-    invoke-virtual {v0, p1, p0}, Lu9/e;->j0(II)Ljava/util/List;
+    invoke-virtual {v0, p1, v1}, Lu9/e;->j0(II)Ljava/util/List;
 
-    move-result-object p0
+    move-result-object v0
 
-    return-object p0
+    goto :goto_0
 
     :cond_2
-    iget p0, v0, Lu9/e;->b:I
+    iget v1, v0, Lu9/e;->b:I
 
-    const/16 p1, 0x100
+    const/16 v2, 0x100
 
-    invoke-virtual {v0, p1, p0}, Lu9/e;->j0(II)Ljava/util/List;
+    invoke-virtual {v0, v2, v1}, Lu9/e;->j0(II)Ljava/util/List;
 
-    move-result-object p0
+    move-result-object v0
 
-    return-object p0
+    :goto_0
+    sget-object v1, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+
+    const-string v2, "redwood"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    return-object v0
+
+    :cond_3
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_1
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/util/Size;
+
+    invoke-static {v3}, Lu9/e;->p(Landroid/util/Size;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_5
+    goto :goto_1
+
+    :cond_4
+    return-object v1
 .end method
 
 .method public final l(Landroid/util/Size;)V
-    .locals 3
+    .locals 4
 
+    sget-object v3, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+
+    const-string v0, "redwood"
+
+    invoke-virtual {v3, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
+
+    move-result v3
+
+    const/16 v0, 0x2ee0
+
+    if-ne v3, v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/util/Size;->getHeight()I
+
+    move-result v3
+
+    const/16 v0, 0x2328
+
+    if-ne v3, v0, :cond_0
+
+    new-instance p1, Landroid/util/Size;
+
+    const/16 v3, 0xfa0
+
+    const/16 v0, 0xbb8
+
+    invoke-direct {p1, v3, v0}, Landroid/util/Size;-><init>(II)V
+
+    :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "putPictureSize pictureSize = "
@@ -6141,6 +6229,12 @@
     const-string v11, "LoadStreamSizeBase"
 
     if-eqz v9, :cond_6
+
+    invoke-static {v9}, Lu9/e;->p(Landroid/util/Size;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_6
 
     invoke-virtual {v0, v9}, Lv6/l;->l(Landroid/util/Size;)V
 
