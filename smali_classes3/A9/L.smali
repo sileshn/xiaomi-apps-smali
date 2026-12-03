@@ -97,7 +97,7 @@
 .end method
 
 .method public final G0()Ljava/util/ArrayList;
-    .locals 0
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -107,6 +107,15 @@
         }
     .end annotation
 
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v1, "redwood"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v0
+    if-eqz v0, :stock_filter_list
+    invoke-static {}, LZj/i0;->l()Ljava/util/ArrayList;
+    move-result-object p0
+    return-object p0
+    :stock_filter_list
     invoke-static {}, LZj/i0;->d()Ljava/util/ArrayList;
 
     move-result-object p0
