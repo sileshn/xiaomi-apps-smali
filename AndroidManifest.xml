@@ -86,6 +86,14 @@
     <uses-permission android:name="android.permission.START_TASKS_FROM_RECENTS"/>
     <queries>
         <intent>
+            <action android:name="android.provider.action.REVIEW"/>
+            <data android:mimeType="image/*" android:scheme="content"/>
+        </intent>
+        <intent>
+            <action android:name="android.provider.action.REVIEW"/>
+            <data android:mimeType="video/*" android:scheme="content"/>
+        </intent>
+        <intent>
             <action android:name="com.aios.osbot.action.EXTERNAL_AGENT"/>
         </intent>
         <intent>
