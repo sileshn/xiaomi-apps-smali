@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dgf">0.0dp</dimen>
+    <dimen name="dgh">22.0dp</dimen>
+    <dimen name="dgi">48.0dp</dimen>
+    <dimen name="dgm">48.0dp</dimen>
+    <dimen name="dgy">168.0dp</dimen>
+    <dimen name="dgz">0.0dp</dimen>
+</resources>

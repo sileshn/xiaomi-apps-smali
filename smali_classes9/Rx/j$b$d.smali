@@ -1,0 +1,149 @@
+.class public final LRx/j$b$d;
+.super LNw/o;
+.source "SourceFile"
+
+# interfaces
+.implements LMw/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LRx/j$b;-><init>(LRx/j;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LNw/o;",
+        "LMw/l<",
+        "LCx/f;",
+        "Ljava/util/Collection<",
+        "+",
+        "Ldx/P;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:LRx/j$b;
+
+
+# direct methods
+.method public constructor <init>(LRx/j$b;)V
+    .locals 0
+
+    iput-object p1, p0, LRx/j$b$d;->a:LRx/j$b;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, LNw/o;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    check-cast p1, LCx/f;
+
+    const-string v0, "it"
+
+    invoke-static {p1, v0}, LNw/m;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p0, p0, LRx/j$b$d;->a:LRx/j$b;
+
+    iget-object v1, p0, LRx/j$b;->b:Ljava/util/LinkedHashMap;
+
+    sget-object v2, Lxx/m;->L:Lxx/m$a;
+
+    const-string v3, "PARSER"
+
+    invoke-static {v2, v3}, LNw/m;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, [B
+
+    iget-object p0, p0, LRx/j$b;->i:LRx/j;
+
+    if-eqz v1, :cond_0
+
+    new-instance v3, Ljava/io/ByteArrayInputStream;
+
+    invoke-direct {v3, v1}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    new-instance v1, LRx/j$b$a;
+
+    invoke-direct {v1, v2, v3, p0}, LRx/j$b$a;-><init>(LDx/b;Ljava/io/ByteArrayInputStream;LRx/j;)V
+
+    invoke-static {v1}, Ley/k;->p(LMw/a;)Ley/h;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ley/p;->y(Ley/h;)Ljava/util/List;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_0
+    sget-object v1, Lyw/v;->a:Lyw/v;
+
+    :goto_0
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-interface {v1}, Ljava/util/Collection;->size()I
+
+    move-result v3
+
+    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lxx/m;
+
+    iget-object v4, p0, LRx/j;->b:LPx/n;
+
+    iget-object v4, v4, LPx/n;->i:LPx/x;
+
+    invoke-static {v3, v0}, LNw/m;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v4, v3}, LPx/x;->f(Lxx/m;)LRx/l;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {p0, p1, v2}, LRx/j;->k(LCx/f;Ljava/util/ArrayList;)V
+
+    invoke-static {v2}, LA9/l;->f(Ljava/util/ArrayList;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method

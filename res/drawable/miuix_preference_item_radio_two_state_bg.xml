@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/miuix_appcompat_transparent" />
+    <size android:height="@dimen/da0" />
+    <padding android:left="?ar0" android:top="@dimen/d_2" android:right="?aqz" android:bottom="@dimen/d9z" />
+    <corners android:radius="@dimen/d_3" />
+</shape>

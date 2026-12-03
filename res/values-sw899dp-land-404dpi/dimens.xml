@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="c1v">318.0dp</dimen>
+    <dimen name="c1w">-4.0dp</dimen>
+    <dimen name="c22">188.25dp</dimen>
+    <dimen name="dle">-12.0dp</dimen>
+    <dimen name="dnl">4.0dp</dimen>
+    <dimen name="dyh">682.8125dp</dimen>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ca9">0.0dp</dimen>
+    <dimen name="e0s">9.0dp</dimen>
+    <dimen name="e0u">160.0dp</dimen>
+    <dimen name="e0v">30.0dp</dimen>
+    <dimen name="e0x">30.0dp</dimen>
+    <dimen name="e0y">70.0dp</dimen>
+    <dimen name="e17">16.0dp</dimen>
+</resources>

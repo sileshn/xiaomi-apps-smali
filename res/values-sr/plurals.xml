@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="flv">
+        <item quantity="one">Фокусирано. %d лице је откривено</item>
+        <item quantity="few">Фокусирано. %d лица су откривена</item>
+        <item quantity="other">Фокусирано. %d лица је откривено</item>
+    </plurals>
+    <plurals name="flw">
+        <item quantity="one">%d брза слика</item>
+        <item quantity="few">%d брзе слике</item>
+        <item quantity="other">%d брзих слика</item>
+    </plurals>
+    <plurals name="flx">
+        <item quantity="one">Интервал: %d секунда</item>
+        <item quantity="few">Интервал: %d секунде</item>
+        <item quantity="other">Интервал: %d секунди</item>
+    </plurals>
+    <plurals name="fly">
+        <item quantity="one">Трајање: %d минут</item>
+        <item quantity="few">Трајање: %d минута</item>
+        <item quantity="other">Трајање: %d минута</item>
+    </plurals>
+    <plurals name="flz">
+        <item quantity="one">Брзина: %dX</item>
+        <item quantity="few">Брзина: %dX</item>
+        <item quantity="other">Брзина: %dX</item>
+    </plurals>
+    <plurals name="fm0">
+        <item quantity="one">Трајање: %d секунда</item>
+        <item quantity="few">Трајање: %d секунде</item>
+        <item quantity="other">Трајање: %d секунди</item>
+    </plurals>
+    <plurals name="fm1">
+        <item quantity="one">Унели сте %d карактер.</item>
+        <item quantity="few">Унели сте %d карактера.</item>
+        <item quantity="other">Унели сте %d карактера.</item>
+    </plurals>
+    <plurals name="fm2">
+        <item quantity="one">Унесите до %d карактер.</item>
+        <item quantity="few">Унесите до %d карактера.</item>
+        <item quantity="other">Унесите до %d карактера.</item>
+    </plurals>
+    <plurals name="fm3">
+        <item quantity="one">%dс</item>
+        <item quantity="few">%dс</item>
+        <item quantity="other">%dс</item>
+    </plurals>
+    <plurals name="fm4">
+        <item quantity="one">Можете да повежете до %d камеру на исту мрежу</item>
+        <item quantity="few">Можете да повежете до %d камере на исту мрежу</item>
+        <item quantity="other">Можете да повежете до %d камера на исту мрежу</item>
+    </plurals>
+    <plurals name="fm5">
+        <item quantity="one">Можете повезати до %d монитор на исту мрежу</item>
+        <item quantity="few">Можете повезати до %d монитора на исту мрежу</item>
+        <item quantity="other">Можете повезати до %d монитора на исту мрежу</item>
+    </plurals>
+    <plurals name="fm6">
+        <item quantity="one">Одједном се може креирати до %d клон.</item>
+        <item quantity="few">Одједном се може креирати до %d клона.</item>
+        <item quantity="other">Одједном се може креирати до %d клонова.</item>
+    </plurals>
+    <plurals name="fm7">
+        <item quantity="one"><Data>Не може се повезати с камером.&lt;br>Апликација ће бити затворена за &lt;font color=#FFCE16>&lt;b>%1$d сек&lt;/b>&lt;/font>. Након тога, сачекајте минут-два и покушајте опет.</Data></item>
+        <item quantity="few"><Data>Не може се повезати с камером.&lt;br>Апликација ће бити затворена за &lt;font color=#FFCE16>&lt;b>%1$d сек&lt;/b>&lt;/font>. Након тога, сачекајте минут-два и покушајте опет.</Data></item>
+        <item quantity="other"><Data>Не може се повезати с камером.&lt;br>Апликација ће бити затворена за &lt;font color=#FFCE16>&lt;b>%1$d сек&lt;/b>&lt;/font>. Након тога, сачекајте минут-два и покушајте опет.</Data></item>
+    </plurals>
+    <plurals name="fm8">
+        <item quantity="one"><Data>Уређај је сада прегрејан.&lt;br>Апликација ће бити затворена за &lt;font color=#FFCE16>&lt;b>%1$d сек&lt;/b>&lt;/font>. Тренутни прогрес је аутоматски сачуван.</Data></item>
+        <item quantity="few"><Data>Уређај је сада прегрејан.&lt;br>Апликација ће бити затворена за &lt;font color=#FFCE16>&lt;b>%1$d сек&lt;/b>&lt;/font>. Тренутни прогрес је аутоматски сачуван.</Data></item>
+        <item quantity="other"><Data>Уређај је сада прегрејан.&lt;br>Апликација ће бити затворена за &lt;font color=#FFCE16>&lt;b>%1$d сек&lt;/b>&lt;/font>. Тренутни прогрес је аутоматски сачуван.</Data></item>
+    </plurals>
+    <plurals name="fm9">
+        <item quantity="one"><Data>Верзија Kамере коју користите није компатибилна са моделом вашег уређаја.&lt;br>Апликација ће се затворити за &lt;font color=#FFCE16>&lt;b>%1$d секунду&lt;/b>&lt;/font>. Деинсталирајте ажурирања камере и покушајте поново.</Data></item>
+        <item quantity="few"><Data>Верзија Kамере коју користите није компатибилна са моделом вашег уређаја.&lt;br>Апликација ће се затворити за &lt;font color=#FFCE16>&lt;b>%1$d секунде&lt;/b>&lt;/font>. Деинсталирајте ажурирања камере и покушајте поново.</Data></item>
+        <item quantity="other"><Data>Верзија Kамере коју користите није компатибилна са моделом вашег уређаја.&lt;br>Апликација ће се затворити за &lt;font color=#FFCE16>&lt;b>%1$d секунди&lt;/b>&lt;/font>. Деинсталирајте ажурирања камере и покушајте поново.</Data></item>
+    </plurals>
+    <plurals name="fm_">
+        <item quantity="one">%1$d минут</item>
+        <item quantity="few">%1$d минута</item>
+        <item quantity="other">%1$d минута</item>
+    </plurals>
+    <plurals name="fma">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="few">%1$d секунде</item>
+        <item quantity="other">%1$d секунди</item>
+    </plurals>
+    <plurals name="fmb">
+        <item quantity="one">Тајмер је укључен (%1$d секунду). Фотографије ће бити пренете на овај уређај.</item>
+        <item quantity="few">Тајмер је укључен (%1$d секунде). Фотографије ће бити пренете на овај уређај.</item>
+        <item quantity="other">Тајмер је укључен (%1$d секунди). Фотографије ће бити пренете на овај уређај.</item>
+    </plurals>
+    <plurals name="fmc">
+        <item quantity="one">Обрисати %1$d нацрт?</item>
+        <item quantity="few">Обрисати %1$d нацрта?</item>
+        <item quantity="other">Обрисати %1$d нацрта?</item>
+    </plurals>
+    <plurals name="fmd">
+        <item quantity="one">Додај до %d пресет</item>
+        <item quantity="few">Додај до %d пресета</item>
+        <item quantity="other">Додај до %d пресета</item>
+    </plurals>
+    <plurals name="fme">
+        <item quantity="one">Обрисати %d пресет сада?</item>
+        <item quantity="few">Обрисати %d пресета сада?</item>
+        <item quantity="other">Обрисати %d пресета сада?</item>
+    </plurals>
+    <plurals name="fmf">
+        <item quantity="one">Обрисан је %d пресет</item>
+        <item quantity="few">Обрисана су %d пресета</item>
+        <item quantity="other">Обрисано је %d пресета</item>
+    </plurals>
+    <plurals name="fmg">
+        <item quantity="one">Увезен је %d пресет</item>
+        <item quantity="few">Увезена су %d пресета</item>
+        <item quantity="other">Увезено је %d пресета</item>
+    </plurals>
+    <plurals name="fmh">
+        <item quantity="one">%d ново обавештење</item>
+        <item quantity="few">%d нова обавештења</item>
+        <item quantity="other">%d нових обавештења</item>
+    </plurals>
+    <plurals name="fmi">
+        <item quantity="one">%dс</item>
+        <item quantity="few">%dс</item>
+        <item quantity="other">%dс</item>
+    </plurals>
+    <plurals name="fmj">
+        <item quantity="one">%1$s min.</item>
+        <item quantity="few">%1$s min.</item>
+        <item quantity="other">%1$s min.</item>
+    </plurals>
+    <plurals name="fmk">
+        <item quantity="one">Снимање тренутка уживо, до %d секунду</item>
+        <item quantity="few">Снимање тренутка уживо, до %d секунде</item>
+        <item quantity="other">Снимање тренутка уживо, до %d секунди</item>
+    </plurals>
+    <plurals name="fml">
+        <item quantity="one">Снимај %d секунду</item>
+        <item quantity="few">Снимај %d секунде</item>
+        <item quantity="other">Снимај %d секунди</item>
+    </plurals>
+    <plurals name="fmm">
+        <item quantity="one">Withdraw (%d)</item>
+        <item quantity="few">Withdraw (%d)</item>
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="fmn">
+        <item quantity="one">Можете креирати залеђене видео снимке само с %d објектом.</item>
+        <item quantity="few">Можете креирати залеђене видео снимке само с %d објекта.</item>
+        <item quantity="other">Можете креирати залеђене видео снимке само с %d објеката.</item>
+    </plurals>
+    <plurals name="fmo">
+        <item quantity="one">%1$s фотографија</item>
+        <item quantity="few">%1$s фотографије</item>
+        <item quantity="other">%1$s фотографија</item>
+    </plurals>
+    <plurals name="fmp">
+        <item quantity="one">Увезен је %d пресет</item>
+        <item quantity="few">Увезена су %d пресета</item>
+        <item quantity="other">Увезено је %d пресета</item>
+    </plurals>
+</resources>

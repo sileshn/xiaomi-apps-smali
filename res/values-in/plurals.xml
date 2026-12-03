@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="flv">
+        <item quantity="other">Fokus. %d muka terdeteksi</item>
+    </plurals>
+    <plurals name="flw">
+        <item quantity="other">%d foto dalam foto beruntun</item>
+    </plurals>
+    <plurals name="flx">
+        <item quantity="other">Interval: %d detik</item>
+    </plurals>
+    <plurals name="fly">
+        <item quantity="other">Durasi: %d menit</item>
+    </plurals>
+    <plurals name="flz">
+        <item quantity="other">Kecepatan: %dX</item>
+    </plurals>
+    <plurals name="fm0">
+        <item quantity="other">Durasi: %d detik</item>
+    </plurals>
+    <plurals name="fm1">
+        <item quantity="other">%d karakter dimasukkan.</item>
+    </plurals>
+    <plurals name="fm2">
+        <item quantity="other">Masukkan maksimal %d karakter.</item>
+    </plurals>
+    <plurals name="fm3">
+        <item quantity="other">%dd</item>
+    </plurals>
+    <plurals name="fm4">
+        <item quantity="other">Maksimal menghubungkan %d kamera ke jaringan yang sama</item>
+    </plurals>
+    <plurals name="fm5">
+        <item quantity="other">Maksimal menghubungkan %d monitor ke jaringan yang sama</item>
+    </plurals>
+    <plurals name="fm6">
+        <item quantity="other">Maksimal bisa buat %d kloning dalam satu kali proses.</item>
+    </plurals>
+    <plurals name="fm7">
+        <item quantity="other"><Data>Tidak dapat terhubung ke kamera.&lt;br>Apl ini akan ditutup setelah &lt;font color=#FFCE16>&lt;b>%1$d dtk&lt;/b>&lt;/font>. Setelahnya, tunggu sebentar dan coba lagi.</Data></item>
+    </plurals>
+    <plurals name="fm8">
+        <item quantity="other"><Data>Perangkat ini terlalu panas sekarang.&lt;br>Apl akan ditutup setelah &lt;font color=#FFCE16>&lt;b>%1$d dtk&lt;/b>&lt;/font>. Perkembangan saat ini akan otomatis disimpan.</Data></item>
+    </plurals>
+    <plurals name="fm9">
+        <item quantity="other"><Data>Versi Kamera yang Anda gunakan tidak kompatibel dengan model perangkat Anda.&lt;br>Apl ini akan ditutup setelah &lt;font color=#FFCE16>&lt;b>%1$d dtk&lt;/b>&lt;/font> lagi. Uninstal pembaruan Kamera dan coba lagi</Data></item>
+    </plurals>
+    <plurals name="fm_">
+        <item quantity="other">%1$d mnt</item>
+    </plurals>
+    <plurals name="fma">
+        <item quantity="other">%1$d dtk</item>
+    </plurals>
+    <plurals name="fmb">
+        <item quantity="other">Timer dihidupkan (%1$d dtk). Foto akan ditransfer ke perangkat ini.</item>
+    </plurals>
+    <plurals name="fmc">
+        <item quantity="other">Hapus %1$d draf?</item>
+    </plurals>
+    <plurals name="fmd">
+        <item quantity="other">Maksimal %d preset</item>
+    </plurals>
+    <plurals name="fme">
+        <item quantity="other">Hapus %d preset?</item>
+    </plurals>
+    <plurals name="fmf">
+        <item quantity="other">Preset %d terhapus</item>
+    </plurals>
+    <plurals name="fmg">
+        <item quantity="other">%d preset terimpor</item>
+    </plurals>
+    <plurals name="fmh">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="fmi">
+        <item quantity="other">%dd</item>
+    </plurals>
+    <plurals name="fmj">
+        <item quantity="other">%1$s mnt</item>
+    </plurals>
+    <plurals name="fmk">
+        <item quantity="other">Mengabadikan momen, maksimal %d dtk</item>
+    </plurals>
+    <plurals name="fml">
+        <item quantity="other">Rekam %d detik</item>
+    </plurals>
+    <plurals name="fmm">
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="fmn">
+        <item quantity="other">Anda dapat merekam video dengan efek pembekuan waktu maksimal %d subjek.</item>
+    </plurals>
+    <plurals name="fmo">
+        <item quantity="other">%1$s foto</item>
+    </plurals>
+    <plurals name="fmp">
+        <item quantity="other">%d preset terimpor</item>
+    </plurals>
+</resources>

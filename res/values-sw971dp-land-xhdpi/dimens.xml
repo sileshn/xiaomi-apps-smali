@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bol">0.0dp</dimen>
+    <dimen name="bom">0.0dp</dimen>
+    <dimen name="bz6">6.0dp</dimen>
+    <dimen name="bza">419.0dp</dimen>
+    <dimen name="dlh">79.0dp</dimen>
+    <dimen name="dlu">35.0dp</dimen>
+    <dimen name="dmx">83.0dp</dimen>
+</resources>

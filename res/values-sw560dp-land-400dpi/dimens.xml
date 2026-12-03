@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bjx">38.0dp</dimen>
+    <dimen name="bv9">156.29999dp</dimen>
+    <dimen name="c8p">58.625dp</dimen>
+    <dimen name="cdn">114.0dp</dimen>
+    <dimen name="dlm">5.0dp</dimen>
+    <dimen name="dms">20.679993dp</dimen>
+    <dimen name="dnt">115.0dp</dimen>
+    <dimen name="dnw">80.0dp</dimen>
+    <dimen name="ef8">22.619995dp</dimen>
+    <dimen name="efu">212.93dp</dimen>
+    <dimen name="efv">33.97998dp</dimen>
+    <dimen name="efw">82.22dp</dimen>
+    <dimen name="efy">19.339996sp</dimen>
+    <dimen name="eg8">53.19998dp</dimen>
+    <dimen name="egj">96.72998dp</dimen>
+    <dimen name="egp">9.669983dp</dimen>
+    <dimen name="egq">26.71997dp</dimen>
+    <dimen name="ek8">124.54999dp</dimen>
+    <dimen name="ema">214.54999dp</dimen>
+    <dimen name="emg">217.01999dp</dimen>
+    <dimen name="emm">14.5dp</dimen>
+    <dimen name="emp">196.23999dp</dimen>
+    <dimen name="emq">3.899994dp</dimen>
+    <dimen name="emr">435.20312dp</dimen>
+    <dimen name="ems">421.54688dp</dimen>
+    <dimen name="es8">27.46997dp</dimen>
+</resources>

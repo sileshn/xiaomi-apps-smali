@@ -1,0 +1,86 @@
+.class public final LMm/g;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LBi/h;
+
+
+# annotations
+.annotation build Lcom/miui/camerainfra/router/annotation/RouterService;
+    interfaces = {
+        LBi/h;
+    }
+    key = {
+        "/zebra/feature_provider"
+    }
+    singleton = true
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lerror/NonExistentClass;",
+            ">;"
+        }
+    .end annotation
+
+    sget-object p0, Lyw/v;->a:Lyw/v;
+
+    return-object p0
+.end method
+
+.method public final b(Lhy/E;LBi/a;)LCi/e;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lhy/E;",
+            "LBi/a;",
+            ")",
+            "LCi/e<",
+            "+",
+            "LCi/f;",
+            "+",
+            "LCi/d;",
+            "+",
+            "LCi/c;",
+            ">;"
+        }
+    .end annotation
+
+    const-string p0, "hostScope"
+
+    invoke-static {p1, p0}, LNw/m;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p0, LMm/a;
+
+    invoke-direct {p0, p1, p2}, LMm/a;-><init>(Lhy/E;LBi/a;)V
+
+    return-object p0
+.end method
+
+.method public final c(LBi/a;)LBi/d;
+    .locals 0
+
+    invoke-super {p0, p1}, LBi/h;->c(LBi/a;)LBi/d;
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

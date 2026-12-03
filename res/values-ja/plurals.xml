@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="flv">
+        <item quantity="other">フォーカスしました。%d個の顔を認識しました。</item>
+    </plurals>
+    <plurals name="flw">
+        <item quantity="other">撮影枚数%d枚</item>
+    </plurals>
+    <plurals name="flx">
+        <item quantity="other">時間間隔%d秒</item>
+    </plurals>
+    <plurals name="fly">
+        <item quantity="other">時間: %d 分</item>
+    </plurals>
+    <plurals name="flz">
+        <item quantity="other">速度: %d 倍</item>
+    </plurals>
+    <plurals name="fm0">
+        <item quantity="other">時間：%d秒</item>
+    </plurals>
+    <plurals name="fm1">
+        <item quantity="other">%d 文字を入力しました。</item>
+    </plurals>
+    <plurals name="fm2">
+        <item quantity="other">最大 %d 文字まで入力してください。</item>
+    </plurals>
+    <plurals name="fm3">
+        <item quantity="other">%d秒</item>
+    </plurals>
+    <plurals name="fm4">
+        <item quantity="other">最大%d台のカメラを同じネットワークに接続できます</item>
+    </plurals>
+    <plurals name="fm5">
+        <item quantity="other">最大%d台のモニターを同じネットワークに接続できます</item>
+    </plurals>
+    <plurals name="fm6">
+        <item quantity="other">一度に最大で%d体のクローンを作成できます。</item>
+    </plurals>
+    <plurals name="fm7">
+        <item quantity="other"><Data>カメラに接続できません。&lt;br>このアプリは&lt;font color=#FFCE16>&lt;b>%1$d秒&lt;/b>&lt;/font>後に終了します。その後、数分待ってからもう一度お試しください。</Data></item>
+    </plurals>
+    <plurals name="fm8">
+        <item quantity="other"><Data>現在、デバイスの温度が高すぎます。&lt;br>このアプリは&lt;font color=#FFCE16>&lt;b>%1$d秒&lt;/b>&lt;/font>後に終了します。現在の進捗状況は自動的に保存されました。</Data></item>
+    </plurals>
+    <plurals name="fm9">
+        <item quantity="other"><Data>使用しているカメラのバージョンはデバイスのモデルと互換性がありません。&lt;br>アプリは&lt;font color=#FFCE16>&lt;b>%1$d 秒&lt;/b>&lt;/font>後に終了します。カメラのアップデートをアンインストールして、もう一度お試しください。</Data></item>
+    </plurals>
+    <plurals name="fm_">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="fma">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <plurals name="fmb">
+        <item quantity="other">タイマーをオンにしました (%1$d秒)。写真はこのデバイスに転送されます。</item>
+    </plurals>
+    <plurals name="fmc">
+        <item quantity="other">%1$d件の下書きを削除しますか？</item>
+    </plurals>
+    <plurals name="fmd">
+        <item quantity="other">最大 %d 個のプリセットを追加します</item>
+    </plurals>
+    <plurals name="fme">
+        <item quantity="other">今すぐ%d個のプリセットを削除しますか？</item>
+    </plurals>
+    <plurals name="fmf">
+        <item quantity="other">%d個のプリセットを削除しました</item>
+    </plurals>
+    <plurals name="fmg">
+        <item quantity="other">%d個のプリセットをインポートしました</item>
+    </plurals>
+    <plurals name="fmh">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="fmi">
+        <item quantity="other">%d秒</item>
+    </plurals>
+    <plurals name="fmj">
+        <item quantity="other">%1$s分</item>
+    </plurals>
+    <plurals name="fmk">
+        <item quantity="other">ライブモーメントを撮影中 (最長 %d 秒)</item>
+    </plurals>
+    <plurals name="fml">
+        <item quantity="other">%d秒録画</item>
+    </plurals>
+    <plurals name="fmm">
+        <item quantity="other">(%d) 引く</item>
+    </plurals>
+    <plurals name="fmn">
+        <item quantity="other">%d個までの被写体でタイムフリーズビデオを撮影することができます。</item>
+    </plurals>
+    <plurals name="fmo">
+        <item quantity="other">%1$s枚</item>
+    </plurals>
+    <plurals name="fmp">
+        <item quantity="other">%d 個のプリセットをインポートしました</item>
+    </plurals>
+</resources>

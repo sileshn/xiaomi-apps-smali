@@ -1,0 +1,457 @@
+.class final Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;
+.super LDw/h;
+.source "SourceFile"
+
+# interfaces
+.implements LMw/p;
+
+
+# annotations
+.annotation runtime LDw/e;
+    c = "com.xiaomi.camera.agent.functions.AgentToolFunctions$getHdrOptions$2"
+    f = "AgentToolFunctions.kt"
+    l = {}
+    m = "invokeSuspend"
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/xiaomi/camera/agent/functions/AgentToolFunctions;->getHdrOptions(Lr/c;LBw/e;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LDw/h;",
+        "LMw/p<",
+        "Lhy/E;",
+        "LBw/e<",
+        "-",
+        "Lcom/xiaomi/camera/agent/data/HdrOptionsResult;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\u0010\u0000\u001a\u00020\u0001*\u00020\u0002H\n"
+    }
+    d2 = {
+        "<anonymous>",
+        "Lcom/xiaomi/camera/agent/data/HdrOptionsResult;",
+        "Lkotlinx/coroutines/CoroutineScope;"
+    }
+    k = 0x3
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic $appFunctionContext:Lr/c;
+
+.field label:I
+
+
+# direct methods
+.method public constructor <init>(Lr/c;LBw/e;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lr/c;",
+            "LBw/e<",
+            "-",
+            "Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->$appFunctionContext:Lr/c;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, LDw/h;-><init>(ILBw/e;)V
+
+    return-void
+.end method
+
+.method private static final invokeSuspend$lambda$0(Lz2/B;)Ljava/util/List;
+    .locals 0
+
+    invoke-virtual {p0}, Lz2/B;->getItems()Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static final invokeSuspend$lambda$1(LMw/l;Ljava/lang/Object;)Ljava/util/List;
+    .locals 0
+
+    invoke-interface {p0, p1}, LMw/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method public static synthetic m(Lz2/B;)Ljava/util/List;
+    .locals 0
+
+    invoke-static {p0}, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->invokeSuspend$lambda$0(Lz2/B;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic n(Lcom/xiaomi/camera/agent/functions/e;Ljava/lang/Object;)Ljava/util/List;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->invokeSuspend$lambda$1(LMw/l;Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;LBw/e;)LBw/e;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "LBw/e<",
+            "*>;)",
+            "LBw/e<",
+            "Lxw/z;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;
+
+    iget-object p0, p0, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->$appFunctionContext:Lr/c;
+
+    invoke-direct {p1, p0, p2}, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;-><init>(Lr/c;LBw/e;)V
+
+    return-object p1
+.end method
+
+.method public final invoke(Lhy/E;LBw/e;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lhy/E;",
+            "LBw/e<",
+            "-",
+            "Lcom/xiaomi/camera/agent/data/HdrOptionsResult;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->create(Ljava/lang/Object;LBw/e;)LBw/e;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;
+
+    sget-object p1, Lxw/z;->a:Lxw/z;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 2
+    check-cast p1, Lhy/E;
+
+    check-cast p2, LBw/e;
+
+    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->invoke(Lhy/E;LBw/e;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 11
+
+    const-string v0, "AgentToolFunctions"
+
+    sget-object v1, LCw/a;->a:LCw/a;
+
+    iget v1, p0, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->label:I
+
+    if-nez v1, :cond_7
+
+    invoke-static {p1}, Lxw/l;->b(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Lcom/xiaomi/camera/agent/functions/AgentToolFunctions$getHdrOptions$2;->$appFunctionContext:Lr/c;
+
+    invoke-interface {p0}, Lr/c;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    sget-object p1, Lmi/a;->a:Ljava/util/LinkedHashSet;
+
+    invoke-static {p0}, LNw/m;->e(Ljava/lang/Object;)V
+
+    invoke-static {p0}, Lmi/a;->b(Landroid/content/Context;)Z
+
+    move-result p1
+
+    sget-object v1, Lyw/v;->a:Lyw/v;
+
+    const/4 v2, 0x0
+
+    if-nez p1, :cond_0
+
+    new-instance p0, Lcom/xiaomi/camera/agent/data/HdrOptionsResult;
+
+    const-string p1, "\u8bbf\u95ee\u6743\u9650\u9a8c\u8bc1\u5931\u8d25"
+
+    invoke-direct {p0, v2, p1, v1, v2}, Lcom/xiaomi/camera/agent/data/HdrOptionsResult;-><init>(ZLjava/lang/String;Ljava/util/List;Z)V
+
+    return-object p0
+
+    :cond_0
+    :try_start_0
+    invoke-static {}, Lo2/a;->a()Lz2/l1;
+
+    move-result-object p1
+
+    const-class v3, Lz2/B;
+
+    invoke-virtual {p1, v3}, Lzj/b;->u(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p1
+
+    invoke-static {}, Lo2/a;->g()LC2/D0;
+
+    move-result-object v3
+
+    iget v4, v3, LC2/D0;->u:I
+
+    invoke-virtual {v3, v4}, LC2/D0;->D(I)I
+
+    move-result v3
+
+    new-instance v4, Lcom/xiaomi/camera/agent/functions/e;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    new-instance v5, Lcom/xiaomi/camera/agent/functions/f;
+
+    invoke-direct {v5, v4}, Lcom/xiaomi/camera/agent/functions/f;-><init>(Lcom/xiaomi/camera/agent/functions/e;)V
+
+    invoke-virtual {p1, v5}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object p1
+
+    const/4 v4, 0x0
+
+    invoke-virtual {p1, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/List;
+
+    const/4 v4, 0x1
+
+    if-eqz p1, :cond_2
+
+    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    move v5, v2
+
+    goto :goto_1
+
+    :catch_0
+    move-exception p0
+
+    goto/16 :goto_4
+
+    :cond_2
+    :goto_0
+    move v5, v4
+
+    :goto_1
+    if-nez v5, :cond_5
+
+    new-instance v6, Ljava/util/ArrayList;
+
+    const/16 v7, 0xa
+
+    invoke-static {p1, v7}, Lyw/m;->K(Ljava/lang/Iterable;I)I
+
+    move-result v7
+
+    invoke-direct {v6, v7}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_2
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_6
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Lcom/android/camera/data/data/d;
+
+    iget-object v8, v7, Lcom/android/camera/data/data/d;->o:Ljava/lang/String;
+
+    if-nez v8, :cond_4
+
+    iget v8, v7, Lcom/android/camera/data/data/d;->l:I
+
+    if-lez v8, :cond_3
+
+    invoke-virtual {p0, v8}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    goto :goto_3
+
+    :cond_3
+    iget-object v8, v7, Lcom/android/camera/data/data/d;->r:Ljava/lang/String;
+
+    :cond_4
+    :goto_3
+    new-instance v9, Lcom/xiaomi/camera/agent/data/HdrOption;
+
+    iget-object v7, v7, Lcom/android/camera/data/data/d;->r:Ljava/lang/String;
+
+    const-string v10, "mValue"
+
+    invoke-static {v7, v10}, LNw/m;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {v8}, LNw/m;->e(Ljava/lang/Object;)V
+
+    invoke-direct {v9, v7, v8}, Lcom/xiaomi/camera/agent/data/HdrOption;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v6, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_2
+
+    :cond_5
+    move-object v6, v1
+
+    :cond_6
+    xor-int/lit8 p0, v5, 0x1
+
+    invoke-interface {v6}, Ljava/util/List;->size()I
+
+    move-result p1
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v7, "getHdrOptions: mode="
+
+    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, ", supported="
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v3, ", count="
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array v3, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, p1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p1, Lcom/xiaomi/camera/agent/data/HdrOptionsResult;
+
+    const-string v3, "\u67e5\u8be2\u6210\u529f"
+
+    invoke-direct {p1, v4, v3, v6, p0}, Lcom/xiaomi/camera/agent/data/HdrOptionsResult;-><init>(ZLjava/lang/String;Ljava/util/List;Z)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p1
+
+    :goto_4
+    const-string p1, "getHdrOptions failed"
+
+    invoke-static {v0, p1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    new-instance p1, Lcom/xiaomi/camera/agent/data/HdrOptionsResult;
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "\u67e5\u8be2\u5931\u8d25: "
+
+    invoke-static {v0, p0}, LQ4/n;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {p1, v2, p0, v1, v2}, Lcom/xiaomi/camera/agent/data/HdrOptionsResult;-><init>(ZLjava/lang/String;Ljava/util/List;Z)V
+
+    return-object p1
+
+    :cond_7
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:color="?tb" android:alpha="@dimen/dia" />
+    <item android:state_focused="true" android:color="?tb" android:alpha="@dimen/di9" android:state_hovered="true" />
+    <item android:state_focused="true" android:color="?tb" android:alpha="@dimen/di9" />
+    <item android:color="?tb" android:alpha="@dimen/di_" android:state_hovered="true" />
+    <item android:color="?tb" android:alpha="@dimen/di8" />
+</selector>

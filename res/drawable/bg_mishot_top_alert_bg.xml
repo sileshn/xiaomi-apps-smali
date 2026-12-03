@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/bko" />
+    <padding android:left="@dimen/bks" android:top="@dimen/bks" android:right="@dimen/bks" android:bottom="@dimen/bks" />
+    <stroke android:width="@dimen/bks" android:color="@color/audio_map_stroke_mm" />
+    <solid android:color="@color/audio_map_background_mm" />
+</shape>

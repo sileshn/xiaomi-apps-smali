@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.NormalRoundView android:layout_gravity="center|bottom" android:focusable="false" android:layout_width="@dimen/bhr" android:layout_height="@dimen/bhq" android:layout_marginBottom="@dimen/bhw" app:asx="@dimen/bhu">
+        <ImageView android:id="@id/ai_pose_guide_ref_item_image" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+    </com.android.camera.ui.NormalRoundView>
+</FrameLayout>

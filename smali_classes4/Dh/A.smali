@@ -1,0 +1,33 @@
+.class public final LDh/A;
+.super LDh/l;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LDh/l<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:LDh/A$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LDh/A$a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LDh/A;->a:LDh/A$a;
+
+    return-void
+.end method

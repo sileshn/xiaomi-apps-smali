@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/e46" app:ab7="parent">
+        <micamx.compat.ui.widget.seekbar.IndicatorTickedSeekBar android:layout_gravity="center" android:id="@id/bokeh_slider" android:layout_width="match_parent" android:layout_height="match_parent" app:baz="@color/zoom_slider_normal_color" app:bb0="@dimen/e9o" app:bb1="@dimen/e4h" app:bb2="true" app:bb4="@color/tint_color_yellow_depth2" app:bb6="@dimen/bo6" app:bb8="@dimen/bo9" app:bb_="@dimen/e9q" app:bbb="0" app:bbc="move_tick" app:bbn="false" app:bbp="true" app:bbr="true" app:bbs="@dimen/e9v" app:bbt="@color/zoom_slider_normal_color" app:bbu="@dimen/bo2" app:bbv="@dimen/e9v" app:bbw="1.0" app:bbx="@dimen/boc" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

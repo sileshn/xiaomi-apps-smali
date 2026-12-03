@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/add_entrance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/coi"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ugc_add_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/cod">
+        <ImageView android:id="@id/ugc_ic_add" android:layout_width="@dimen/coe" android:layout_height="@dimen/coe" android:src="@drawable/ic_pro_ugc_add" />
+        <TextView android:textSize="@dimen/coj" android:textColor="@color/white" android:id="@id/ugc_ic_add_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gzb" android:layout_marginStart="@dimen/cos" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ugc_import_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cod" android:paddingHorizontal="@dimen/cod">
+        <ImageView android:id="@id/ugc_ic_import" android:layout_width="@dimen/coe" android:layout_height="@dimen/coe" android:src="@drawable/ic_pro_ugc_import" />
+        <TextView android:textSize="@dimen/coj" android:textColor="@color/white" android:id="@id/ugc_ic_import_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gz3" android:layout_marginStart="@dimen/cos" />
+    </LinearLayout>
+</LinearLayout>

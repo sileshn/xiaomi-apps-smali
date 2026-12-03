@@ -1,0 +1,99 @@
+.class public final LXt/a;
+.super Lh7/f;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lh7/f<",
+        "Lcom/xiaomi/microfilm/collage/CollageItem;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lh7/f;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(Lorg/json/JSONObject;)Lorg/json/JSONArray;
+    .locals 0
+
+    const-string p0, "data"
+
+    invoke-virtual {p1, p0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final e(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    invoke-static {}, Lo2/a;->h()LB2/j;
+
+    move-result-object p0
+
+    const-string v0, ""
+
+    invoke-virtual {p0, p1, v0}, Lzj/a;->m(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final f(Lorg/json/JSONObject;)V
+    .locals 1
+
+    const-string v0, "version"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lh7/f;->a:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final g(Lorg/json/JSONObject;I)Lcom/android/camera/resource/BaseResourceItem;
+    .locals 0
+
+    new-instance p0, Lcom/xiaomi/microfilm/collage/CollageItem;
+
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/collage/CollageItem;-><init>()V
+
+    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/microfilm/collage/CollageItem;->parseSummaryData(Lorg/json/JSONObject;I)V
+
+    return-object p0
+.end method
+
+.method public final h(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lh7/f;->c:Z
+
+    invoke-static {}, Lo2/a;->h()LB2/j;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lzj/a;->g()Lzj/a;
+
+    invoke-virtual {p0, p1, p2}, Lzj/a;->r(Ljava/lang/String;Ljava/lang/String;)Lzj/a;
+
+    invoke-virtual {p0}, Lzj/a;->c()V
+
+    return-void
+.end method

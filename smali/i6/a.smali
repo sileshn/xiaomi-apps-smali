@@ -1,0 +1,20 @@
+.class public final Li6/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements La7/F;
+
+
+# virtual methods
+.method public final registerProtocol()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final unRegisterProtocol()V
+    .locals 0
+
+    return-void
+.end method

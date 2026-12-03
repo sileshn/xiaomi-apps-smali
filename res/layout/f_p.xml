@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:id="@id/style_item_data_layout" android:layout_width="@dimen/dl3" android:layout_height="@dimen/dl2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.NormalRoundView android:layout_gravity="center" android:id="@id/workspace_item_bg_container" android:focusable="false" android:clipChildren="false" android:layout_width="@dimen/e8f" android:layout_height="@dimen/e8d" app:asx="@dimen/eu3">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/dpo" android:paddingEnd="4.0dp">
+            <LinearLayout android:orientation="horizontal" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="@dimen/dpp">
+                <com.android.camera.ui.ScrollTextview android:textSize="@dimen/e8g" android:textColor="@color/white_alpha_80" android:ellipsize="marquee" android:id="@id/style_item_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:marqueeRepeatLimit="marquee_forever" android:textDirection="locale" android:layout_marginEnd="5.0dp" />
+                <ImageView android:id="@id/style_item_name_space" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_style_menu" android:contentDescription="@null" android:layout_marginEnd="4.0dp" />
+            </LinearLayout>
+            <com.android.camera2.compat.theme.custom.mm.manually.view.NoTouchRecyclerView android:id="@id/manual_item_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+    </com.android.camera.ui.NormalRoundView>
+    <FrameLayout android:id="@id/style_item_indicator_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/style_item_selected_indicator" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/workspace_default_item_bg_select" android:layout_centerInParent="true" android:contentDescription="@null" android:rotation="0.0" />
+    </FrameLayout>
+</FrameLayout>
