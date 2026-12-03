@@ -1033,6 +1033,8 @@
     const/4 v10, 0x0
 
     :goto_13
+    invoke-static {v0}, Lcom/mi/device/RedwoodSpecialPhoto;->tracePortraitPayloads(Lcom/xiaomi/camera/core/DepthData;)V
+
     invoke-virtual {v0}, Lcom/xiaomi/camera/core/DepthData;->getPortraitDepthData()Lxj/e;
 
     move-result-object v11

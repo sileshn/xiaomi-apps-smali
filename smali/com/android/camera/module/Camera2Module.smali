@@ -34733,6 +34733,18 @@
     :cond_f
     iget v0, v1, Lcom/android/camera/module/t;->mModuleIndex:I
 
+    invoke-virtual {v1}, Lcom/android/camera/module/Camera2Module;->getAiSceneEnabled()Z
+
+    move-result v9
+
+    invoke-static {v0, v9}, Lcom/mi/device/RedwoodSpecialPhoto;->recordAiComposition(IZ)Z
+
+    move-result v0
+
+    if-nez v0, :redwood_record_real_composition
+
+    iget v0, v1, Lcom/android/camera/module/t;->mModuleIndex:I
+
     if-ne v0, v10, :cond_12
 
     invoke-static {}, Lcom/android/camera/data/data/i;->r0()Z
@@ -34754,6 +34766,7 @@
 
     if-eqz v0, :cond_12
 
+    :redwood_record_real_composition
     .line 132
     iget-object v0, v1, Lcom/android/camera/module/Camera2Module;->mAiSceneMgr:Lv6/a;
 
@@ -34771,6 +34784,20 @@
     invoke-static {v9}, Lu9/f;->d(Lu9/e;)Landroid/graphics/Rect;
 
     move-result-object v9
+
+    if-eqz v9, :cond_12
+
+    invoke-virtual {v9}, Landroid/graphics/Rect;->width()I
+
+    move-result v11
+
+    if-lez v11, :cond_12
+
+    invoke-virtual {v9}, Landroid/graphics/Rect;->height()I
+
+    move-result v11
+
+    if-lez v11, :cond_12
 
     iget-object v11, v1, Lcom/android/camera/module/t;->mAppStateMgr:Lt6/b;
 
