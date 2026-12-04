@@ -317,6 +317,11 @@
     invoke-virtual {v1, p3, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 
     :goto_1
+    # FLAG_ACTIVITY_NEW_TASK
+    const p3, 0x10000000
+
+    invoke-virtual {v1, p3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
     invoke-virtual {v0}, LZf/c;->a()Z
 
     move-result p3
