@@ -2469,6 +2469,21 @@
 
     if-eqz v7, :cond_7
 
+    # redwood: drop the filter tab in video modes
+    move-object/from16 v1, p1
+
+    iget v1, v1, Lcom/android/camera/data/data/z;->a:I
+
+    iget-object v2, v0, Lcom/android/camera/data/data/c;->mItems:Ljava/util/List;
+
+    iget-object v3, v0, LD2/z0;->c:Ljava/lang/String;
+
+    invoke-static {v2, v1, v3}, Lcom/mi/device/RedwoodVideoFilter;->prune(Ljava/util/List;ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    iput-object v3, v0, LD2/z0;->c:Ljava/lang/String;
+
     new-array v0, v5, [Ljava/lang/Object;
 
     const-string v1, "ComponentRunningShine"
@@ -5585,6 +5600,21 @@
 
     :cond_a7
     :goto_3f
+    # redwood: drop the filter tab in video modes
+    move-object/from16 v1, p1
+
+    iget v1, v1, Lcom/android/camera/data/data/z;->a:I
+
+    iget-object v2, v0, Lcom/android/camera/data/data/c;->mItems:Ljava/util/List;
+
+    iget-object v3, v0, LD2/z0;->c:Ljava/lang/String;
+
+    invoke-static {v2, v1, v3}, Lcom/mi/device/RedwoodVideoFilter;->prune(Ljava/util/List;ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    iput-object v3, v0, LD2/z0;->c:Ljava/lang/String;
+
     iget-object v1, v0, LD2/z0;->c:Ljava/lang/String;
 
     if-nez v1, :cond_a8
