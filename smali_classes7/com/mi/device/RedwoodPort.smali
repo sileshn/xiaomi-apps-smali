@@ -185,3 +185,10 @@
     const/4 v0, 0x1
     return v0
 .end method
+
+.method public d7()Z
+    .locals 1
+    # List night mode; the base profile only enables it for newer families.
+    const/4 v0, 0x1
+    return v0
+.end method
