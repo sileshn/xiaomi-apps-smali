@@ -20841,13 +20841,33 @@
 
     :cond_2
     :goto_1
-    iget-object p0, p0, Lu9/e;->s5:Ljava/lang/Float;
+    iget-object v1, p0, Lu9/e;->s5:Ljava/lang/Float;
 
-    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
 
-    move-result p0
+    move-result v1
 
-    return p0
+    const/4 v2, 0x0
+
+    cmpl-float v2, v1, v2
+
+    if-gtz v2, :cond_redwood_focal
+
+    # redwood: no 35 mm equivalent from the HAL, work it out from the sensor
+    iget-object v1, p0, Lu9/e;->d:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-static {v1}, Lcom/mi/device/RedwoodFocal;->b(Landroid/hardware/camera2/CameraCharacteristics;)F
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lu9/e;->s5:Ljava/lang/Float;
+
+    :cond_redwood_focal
+    return v1
 
     :cond_3
     return v0
