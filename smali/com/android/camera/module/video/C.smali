@@ -3812,9 +3812,8 @@
 
     if-nez v3, :cond_23
 
-    const/16 v3, 0xac
-
-    if-ne v3, v1, :cond_22
+    # redwood: encode slow motion at the profile frame rate
+    goto :cond_22
 
     sget-object v3, LZf/c$b;->a:LZf/c;
 
