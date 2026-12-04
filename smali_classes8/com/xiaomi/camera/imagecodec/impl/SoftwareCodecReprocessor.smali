@@ -436,19 +436,13 @@
 
     invoke-virtual {v9, v12, v3, v8}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
-    new-instance v11, Landroid/graphics/YuvImage;
+    iget-object v4, v1, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->mCurrentProcessingData:Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
-    invoke-virtual {v5}, Landroid/media/Image;->getWidth()I
+    move-object/from16 v10, v16
 
-    move-result v14
+    invoke-static {v4, v12, v10, v3, v5}, Lcom/mi/device/RedwoodYuv;->create(Lcom/xiaomi/camera/imagecodec/ReprocessData;[B[IILandroid/media/Image;)Landroid/graphics/YuvImage;
 
-    invoke-virtual {v5}, Landroid/media/Image;->getHeight()I
-
-    move-result v15
-
-    const/16 v13, 0x11
-
-    invoke-direct/range {v11 .. v16}, Landroid/graphics/YuvImage;-><init>([BIII[I)V
+    move-result-object v11
 
     new-instance v3, Ljava/io/ByteArrayOutputStream;
 
@@ -457,11 +451,11 @@
     :try_start_1
     new-instance v4, Landroid/graphics/Rect;
 
-    invoke-virtual {v5}, Landroid/media/Image;->getWidth()I
+    invoke-virtual {v11}, Landroid/graphics/YuvImage;->getWidth()I
 
     move-result v8
 
-    invoke-virtual {v5}, Landroid/media/Image;->getHeight()I
+    invoke-virtual {v11}, Landroid/graphics/YuvImage;->getHeight()I
 
     move-result v9
 
