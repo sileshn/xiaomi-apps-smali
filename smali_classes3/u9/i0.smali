@@ -4850,6 +4850,11 @@
 
     iget p1, p2, Lu9/f0;->W1:I
 
+    # redwood: the HAL numbers its video filters differently
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->halId(I)I
+
+    move-result p1
+
     const/4 p2, -0x1
 
     if-eq p1, p2, :cond_1
