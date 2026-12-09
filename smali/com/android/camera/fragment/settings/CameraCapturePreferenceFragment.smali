@@ -1058,41 +1058,8 @@
 .end method
 
 .method public addProPhotoPreference()V
-    .locals 4
-
-    const-string v0, "key_category_pro_photo_setting"
-
-    const/4 v1, -0x1
-
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/settings/b;->addCategory(Ljava/lang/String;I)Landroidx/preference/PreferenceCategory;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/b;->mPreferenceGroup:Landroidx/preference/PreferenceScreen;
-
-    invoke-virtual {v1, v0}, Landroidx/preference/PreferenceGroup;->j0(Landroidx/preference/Preference;)Z
-
-    sget-boolean v1, LTe/b;->k:Z
-
-    sget-object v1, LTe/b$b;->a:LTe/b;
-
-    iget-object v1, v1, LTe/b;->e:L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣;
-
-    invoke-virtual {v1}, L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣;->Q8()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    const v1, 0x7f1410e3
-
-    const-string v2, "pref_pro_params_of_capture_key"
-
-    const v3, 0x7f1410e2
-
-    invoke-virtual {p0, v0, v2, v3, v1}, Lcom/android/camera/fragment/settings/b;->addPreference(Landroidx/preference/PreferenceGroup;Ljava/lang/String;II)V
-
-    :cond_0
+    .locals 0
+    # redwood has no supported child in ProParamOfCaptureFragment.
     return-void
 .end method
 
