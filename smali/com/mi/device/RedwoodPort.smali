@@ -156,3 +156,17 @@
     move-result v0
     return v0
 .end method
+
+.method public t2()Z
+    .locals 1
+    # Skip sizes above the limit when picking the Ultra HD binning size.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public A7()I
+    .locals 1
+    # SOFTWARE_CODEC: the HAL exposes no virtual camera for reprocessing.
+    const/4 v0, 0x2
+    return v0
+.end method
