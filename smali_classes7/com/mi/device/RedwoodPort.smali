@@ -192,3 +192,11 @@
     const/4 v0, 0x1
     return v0
 .end method
+
+.method public D1()L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣$a;
+    .locals 1
+    # Adjustable blur on both cameras, like the Redmi Note Pro family.  Without
+    # it no f-number reaches the HAL and its preview blur fails on every frame.
+    sget-object v0, L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣$a;->c:L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣$a;
+    return-object v0
+.end method
