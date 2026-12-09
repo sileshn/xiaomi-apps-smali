@@ -3735,6 +3735,10 @@
 
     :cond_6f
     :goto_13
+    # Redwood normal rear photo needs the real SAT device for the legacy HDR checker.
+    # The register can hold mixed types here, so only pass it to a helper.
+    invoke-static {v0, v12, v1}, Lcom/mi/device/RedwoodStyle;->satOverride(III)I
+    move-result v12
     invoke-static {v0, v12, v1}, LC2/c;->a(III)I
 
     move-result v12

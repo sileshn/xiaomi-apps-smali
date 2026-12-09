@@ -308,3 +308,38 @@
     :unchanged
     return-object p0
 .end method
+
+.method public static satOverride(III)I
+    .locals 4
+    # Redwood normal rear photo needs the real SAT device for the legacy HDR checker.
+    # Preserve front, ultra-wide/macro selections and every other module.
+    if-nez p0, :done
+    const/16 v0, 0xa3
+    if-ne p2, v0, :done
+    if-nez p1, :done
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v0
+    if-eqz v0, :done
+    invoke-static {}, Lx6/f;->V()Lx6/f;
+    move-result-object v0
+    invoke-virtual {v0}, Lx6/f;->w()I
+    move-result v1
+    if-ltz v1, :done
+    invoke-virtual {v0, v1}, Lx6/f;->Q(I)Ln9/f;
+    move-result-object v0
+    if-eqz v0, :done
+    invoke-virtual {v0}, Ln9/f;->H()Ljava/util/Set;
+    move-result-object v0
+    if-eqz v0, :done
+    const-string v2, "0"
+    invoke-interface {v0, v2}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+    move-result v2
+    if-eqz v2, :done
+    const-string v2, "3"
+    invoke-interface {v0, v2}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+    move-result v2
+    if-eqz v2, :done
+    return v1
+    :done
+    return p1
+.end method
