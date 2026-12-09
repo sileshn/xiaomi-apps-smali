@@ -88,11 +88,16 @@
 
     new-instance v1, Landroid/content/Intent;
 
-    const-string v3, "com.xiaomi.scanner.receiver.senderbarcodescanner"
+    # The broadcast ran in BarCodeScannerReceiver, a manifest receiver with no
+    # visible activity, so the BarCodeScannerActivity start it issues is denied
+    # as a background activity launch (BAL_BLOCK) on PixelOS 17. QRResultActivity
+    # is exported, consumes the same "result" extra and re-derives
+    # its code type itself, so foreground Camera can start it directly.
+    const-string v3, "miui.intent.action.receiverResultBarcodeScanner"
 
     invoke-direct {v1, v3}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    const v3, 0x10000020
+    const v3, 0x10008000
 
     invoke-virtual {v1, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
@@ -102,7 +107,7 @@
 
     new-instance v4, Landroid/content/ComponentName;
 
-    const-string v5, "com.xiaomi.scanner.module.code.app.BarCodeScannerReceiver"
+    const-string v5, "com.xiaomi.scanner.module.code.app.QRResultActivity"
 
     invoke-direct {v4, v3, v5}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -116,11 +121,11 @@
 
     const-string v2, "MiScannerHelper"
 
-    const-string v3, "gotoScanner sendBroadcast"
+    const-string v3, "gotoScanner startActivity QRResultActivity"
 
     invoke-static {v2, v3, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, v1}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;)V
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
 
     invoke-virtual {v0}, LAh/g;->n()Lai/f;
 
