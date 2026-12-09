@@ -78,7 +78,7 @@
 
     invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v0}, Ln9/g;->C4(Ln9/f;)Z
+    invoke-static {v0}, Lcom/mi/device/RedwoodVideoFilter;->photoOnly(Ln9/f;)Z
 
     move-result v0
 

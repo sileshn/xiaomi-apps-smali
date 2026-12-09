@@ -140,6 +140,17 @@
 
 
 # virtual methods
+.method public getComponentValue(I)Ljava/lang/String;
+    .locals 0
+
+    # redwood: ignore a filter saved by an earlier build
+    invoke-virtual {p0, p1}, Lw2/b0;->getDefaultValue(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public final O(Ljava/lang/Object;)V
     .locals 2
 
@@ -192,6 +203,9 @@
             ">;>;>;)V"
         }
     .end annotation
+
+    # redwood: no video filters
+    return-void
 
     invoke-static {}, Lh2/a;->g()Lv2/T;
 
@@ -315,6 +329,9 @@
 
 .method public final f(I)V
     .locals 3
+
+    # redwood: no video filters
+    return-void
 
     sget-boolean v0, LTe/b;->k:Z
 
@@ -554,6 +571,11 @@
 .method public final isSupportMode(I)Z
     .locals 0
 
+    # redwood: the HAL aborts when recording with a video filter
+    const/4 p0, 0x0
+
+    return p0
+
     const/16 p0, 0xa2
 
     if-eq p1, p0, :cond_0
@@ -594,6 +616,11 @@
 
 .method public final isSwitchOn(I)Z
     .locals 0
+
+    # redwood: the HAL aborts when recording with a video filter
+    const/4 p0, 0x0
+
+    return p0
 
     invoke-virtual {p0, p1}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
