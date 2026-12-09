@@ -1271,6 +1271,11 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    # redwood: no night YUV reprocess in the HAL, use half algo up super night
+    const/4 p0, 0x1
+
+    return p0
+
     :cond_2
     :goto_0
     return v2
