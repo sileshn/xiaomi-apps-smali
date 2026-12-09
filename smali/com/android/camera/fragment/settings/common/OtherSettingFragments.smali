@@ -135,20 +135,8 @@
 .end method
 
 .method private addCheckUpgradePreference(Landroidx/preference/PreferenceCategory;)V
-    .locals 0
-
-    sget-object p0, LSr/n;->a:Lio/reactivex/disposables/c;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
-
-    move-result-object p0
-
-    invoke-static {p0}, LSr/n;->c(Landroid/app/Application;)Lcom/xiaomi/camera/upgrade/preference/DrawablePreference;
-
-    move-result-object p0
-
-    invoke-virtual {p1, p0}, Landroidx/preference/PreferenceGroup;->j0(Landroidx/preference/Preference;)Z
-
+    .locals 1
+    # Stock camera APK updates cannot replace this device-specific port.
     return-void
 .end method
 
