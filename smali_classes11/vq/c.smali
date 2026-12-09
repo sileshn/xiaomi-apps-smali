@@ -982,6 +982,59 @@
     throw p0
 .end method
 
+# True when the encoder captures faster than it plays back. Its output timestamps
+# then run ahead of the clock that the stop time is taken from.
+.method public final isSlowedDown()Z
+    .locals 4
+
+    iget-object v0, p0, Lvq/c;->d:Landroid/media/MediaFormat;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    const-string v2, "capture-rate"
+
+    invoke-virtual {v0, v2}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    const-string v3, "frame-rate"
+
+    invoke-virtual {v0, v3}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {v0, v2}, Landroid/media/MediaFormat;->getNumber(Ljava/lang/String;)Ljava/lang/Number;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Number;->floatValue()F
+
+    move-result v2
+
+    invoke-virtual {v0, v3}, Landroid/media/MediaFormat;->getNumber(Ljava/lang/String;)Ljava/lang/Number;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
+
+    move-result v0
+
+    cmpl-float v0, v2, v0
+
+    if-lez v0, :cond_0
+
+    const/4 v1, 0x1
+
+    :cond_0
+    return v1
+.end method
+
 .method public m(JJ)V
     .locals 11
 
@@ -1205,8 +1258,15 @@
 
     cmp-long v6, v6, v8
 
-    if-gez v6, :cond_5
+    if-ltz v6, :cond_redwood_pts_ok
 
+    invoke-virtual {p0}, Lvq/c;->isSlowedDown()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_5
+
+    :cond_redwood_pts_ok
     cmp-long v6, p3, v3
 
     if-lez v6, :cond_3
