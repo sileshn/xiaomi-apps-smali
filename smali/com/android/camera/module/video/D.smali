@@ -3797,8 +3797,18 @@
 
     if-nez v3, :cond_23
 
-    # redwood: encode slow motion at the profile frame rate
-    goto :cond_22
+    # redwood: 120/240 fps clips are encoded at the profile frame rate. The
+    # interpolated modes need the stock path, as their temporary clip is
+    # limited to two seconds at the capture rate.
+    invoke-virtual {v6}, Lcom/android/camera/module/video/J;->isInterpolatedSlowMotion()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_22
+
+    const/16 v3, 0xac
+
+    if-ne v3, v1, :cond_22
 
     sget-object v3, LTe/b$b;->a:LTe/b;
 
