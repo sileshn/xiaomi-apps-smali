@@ -11062,6 +11062,23 @@
 
     invoke-static {p0}, Lyd/z;->e(Landroid/animation/ValueAnimator;)V
 
+    # Separate UW camera switch rebuilds the fragment during an animated step.
+    # Complete the original toggle target in one step when crossing below 1x.
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v0
+    if-eqz v0, :redwood_zoom_duration_done
+    iget v0, v4, Lcom/android/camera/fragment/g;->mCurrentMode:I
+    const/16 v1, 0xa3
+    if-ne v0, v1, :redwood_zoom_duration_done
+    const/high16 v0, 0x3f800000
+    cmpg-float v1, p1, v0
+    if-gez v1, :redwood_zoom_duration_done
+    iget v1, v4, LI4/W;->l:F
+    cmpl-float v1, v1, v0
+    if-ltz v1, :redwood_zoom_duration_done
+    const-wide/16 v0, 0x0
+    invoke-virtual {p0, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    :redwood_zoom_duration_done
     iget-object p0, v4, LI4/W;->n:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
