@@ -1607,6 +1607,35 @@
 
     aget v10, v7, v8
 
+    # redwood: the HAL rejects the first preview request on the SAT cameras
+    # (roles 60, 62, 100 and 101), so do not offer them to the app.
+    const/16 v11, 0x3c
+
+    if-eq v10, v11, :redwood_sat_role
+
+    const/16 v11, 0x3e
+
+    if-eq v10, v11, :redwood_sat_role
+
+    const/16 v11, 0x64
+
+    if-eq v10, v11, :redwood_sat_role
+
+    const/16 v11, 0x65
+
+    if-ne v10, v11, :redwood_role_done
+
+    :redwood_sat_role
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+
+    move-result v11
+
+    if-eqz v11, :redwood_role_done
+
+    const/4 v10, -0x1
+
+    :redwood_role_done
+
     iget-object v11, p0, Lx6/e;->h:Landroid/util/SparseIntArray;
 
     invoke-virtual {v11, v10, v5}, Landroid/util/SparseIntArray;->put(II)V
