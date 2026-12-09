@@ -178,3 +178,10 @@
     iget-short v0, v0, L킞킒킐탓킐킔탓킞킒킓킛킔킚킙킜킉킜탓킮킑킒킊킰킒킉킔킒킓킸킓킈킐;->a:S
     return v0
 .end method
+
+.method public j7()Z
+    .locals 1
+    # 4K (and 8K where the sensor reports it) in the video quality list.
+    const/4 v0, 0x1
+    return v0
+.end method
