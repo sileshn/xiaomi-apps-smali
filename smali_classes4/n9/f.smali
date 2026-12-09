@@ -8463,7 +8463,7 @@
 
     move-result-object v7
 
-    const-string v8, "OutputTargetModeListByFormat"
+    const-string v8, "OutputTargetModeListByFormat2"
 
     filled-new-array {v8, v4, v5, v6, v7}, [Ljava/lang/Object;
 
@@ -8526,7 +8526,8 @@
     return-object p2
 
     :cond_1
-    invoke-virtual {p0, p1}, Landroid/hardware/camera2/params/StreamConfigurationMap;->getOutputSizes(I)[Landroid/util/Size;
+    # redwood: 4000x3000 runs at 15 fps, so Android lists it as high resolution
+    invoke-static {p0, p1}, Lcom/mi/device/RedwoodSizes;->outputs(Landroid/hardware/camera2/params/StreamConfigurationMap;I)[Landroid/util/Size;
 
     move-result-object p0
 
