@@ -800,7 +800,9 @@
 
     iget-boolean v7, v3, Lsq/o;->x:Z
 
-    if-eqz v7, :cond_1e
+    # redwood: MediaMuxer needs start codes, do not ask the encoder for
+    # length prefixed NAL units.
+    goto :cond_1e
 
     iget v7, v3, Lsq/o;->l:I
 
