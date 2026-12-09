@@ -39,7 +39,7 @@
 
 # direct methods
 .method public static A()Z
-    .locals 2
+    .locals 3
 
     sget-object v0, LL2/h;->e:Ljava/lang/Boolean;
 
@@ -51,18 +51,16 @@
 
     move-result-object v0
 
-    const-string v1, "force_fsg_nav_bar"
-
-    :try_start_0
-    invoke-static {v0, v1}, Landroid/provider/MiuiSettings$Global;->getBoolean(Landroid/content/ContentResolver;Ljava/lang/String;)Z
-
+    # SystemUI writes Settings.Secure.NAVIGATION_MODE on PixelOS.
+    const-string v1, "navigation_mode"
+    const/4 v2, 0x0
+    invoke-static {v0, v1, v2}, Landroid/provider/Settings$Secure;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
     move-result v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
+    const/4 v1, 0x2
+    if-ne v0, v1, :three_button_navigation
+    const/4 v0, 0x1
     goto :goto_0
-
-    :catchall_0
+    :three_button_navigation
     const/4 v0, 0x0
 
     :goto_0
