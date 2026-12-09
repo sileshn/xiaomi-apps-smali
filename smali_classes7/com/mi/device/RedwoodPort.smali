@@ -2,7 +2,7 @@
 .super L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣;
 .source "RedwoodPort.java"
 
-.method public U7()Z
+.method public V7()Z
     .locals 1
     const/4 v0, 0x1
     return v0
@@ -15,7 +15,7 @@
     return-void
 .end method
 
-.method public c1()Ljava/lang/String;
+.method public d1()Ljava/lang/String;
     .locals 1
 
     # UltraPixel descriptor consumed by Zf.c.n(): "<resolution index>:<W>x<H>".
@@ -114,42 +114,42 @@
     return-object v0
 .end method
 
-.method public C5()Z
+.method public D5()Z
     .locals 1
     # Show the existing multi-ratio toggle instead of the single-lens UI.
     const/4 v0, 0x1
     return v0
 .end method
 
-.method public t4()Z
+.method public u4()Z
     .locals 1
     # Expose the built-in Leica colour-style selector.
     const/4 v0, 0x1
     return v0
 .end method
 
-.method public s4()Z
+.method public t4()Z
     .locals 1
     # Use the app effect pipeline for Leica colour-style processing.
     const/4 v0, 0x1
     return v0
 .end method
 
-.method public O1()I
+.method public P1()I
     .locals 1
     # Legacy aux-camera switch support (main + ultra-wide + macro).
     const/4 v0, 0x3
     return v0
 .end method
 
-.method public J3()Z
+.method public K3()Z
     .locals 1
     # Photo top-bar entry for the existing colour-style popup.
     const/4 v0, 0x1
     return v0
 .end method
 
-.method public l9()Z
+.method public m9()Z
     .locals 1
     # Enable the legacy QCFA path only in the dedicated high-resolution mode.
     invoke-static {}, Ln9/f;->q9()Z
@@ -157,7 +157,7 @@
     return v0
 .end method
 
-.method public t2()Z
+.method public u2()Z
     .locals 1
     # Skip sizes above the limit when picking the Ultra HD binning size.
     const/4 v0, 0x1
@@ -171,7 +171,7 @@
     return v0
 .end method
 
-.method public a1()S
+.method public b1()S
     .locals 1
     # Rear slow motion up to 960 fps; the base profile declares none.
     sget-object v0, L킞킒킐탓킐킔탓킞킒킓킛킔킚킙킜킉킜탓킮킑킒킊킰킒킉킔킒킓킸킓킈킐;->e:L킞킒킐탓킐킔탓킞킒킓킛킔킚킙킜킉킜탓킮킑킒킊킰킒킉킔킒킓킸킓킈킐;
