@@ -238,6 +238,10 @@
         }
     .end annotation
 
+    invoke-static/range {p1 .. p1}, Lcom/mi/device/RedwoodFilters;->merge(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p1
+    check-cast p1, Lcom/xiaomi/camera/cloudfilter/entity/CloudFilterData;
+
     move-object/from16 v0, p0
 
     new-instance v1, Ljava/util/ArrayList;

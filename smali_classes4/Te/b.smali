@@ -5410,6 +5410,19 @@
 .method public final x()[Ljava/lang/String;
     .locals 10
 
+    # Saved watermark and template UI share the same redwood brand/model.
+    sget-object v7, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v8, "redwood"
+    invoke-virtual {v7, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v7
+    if-eqz v7, :redwood_stock_watermark_names
+    const-string v7, "POCO"
+    const-string v8, "X5 Pro 5G"
+    filled-new-array {v7, v8}, [Ljava/lang/String;
+    move-result-object v7
+    return-object v7
+    :redwood_stock_watermark_names
+
     const/4 v0, 0x2
 
     const/4 v1, 0x1

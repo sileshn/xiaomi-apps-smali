@@ -1775,6 +1775,29 @@
     invoke-static {p0, v4}, LK5/c;->e(Lc5/k$a;Ljava/util/ArrayList;)V
 
     :cond_11
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+
+    move-result p0
+
+    if-eqz p0, :redwood_style_top_done
+
+    invoke-static {}, Lh2/a;->g()Lv2/T;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lv2/T;->M()Z
+
+    move-result p0
+
+    if-eqz p0, :redwood_style_top_done
+
+    invoke-static {}, Laa/Y4;->f()Lc5/k$a;
+
+    move-result-object p0
+
+    invoke-static {p0, v4}, LK5/c;->e(Lc5/k$a;Ljava/util/ArrayList;)V
+
+    :redwood_style_top_done
     return-object v4
 .end method
 

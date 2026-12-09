@@ -82,3 +82,24 @@
 
     return-void
 .end method
+
+.method public final c()Ljava/util/ArrayList;
+    .locals 3
+    invoke-super {p0}, Lz3/c;->c()Ljava/util/ArrayList;
+    move-result-object v0
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v1
+    if-eqz v1, :done
+    invoke-static {}, Lh2/a;->g()Lv2/T;
+    move-result-object v1
+    invoke-virtual {v1}, Lv2/T;->M()Z
+    move-result v1
+    if-eqz v1, :done
+    invoke-static {}, Laa/Y4;->f()Lc5/k$a;
+    move-result-object v1
+    new-instance v2, Lc5/k;
+    invoke-direct {v2, v1}, Lc5/k;-><init>(Lc5/k$a;)V
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :done
+    return-object v0
+.end method

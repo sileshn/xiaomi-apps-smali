@@ -1227,6 +1227,7 @@
     goto/16 :goto_25
 
     :cond_24
+    if-eqz v19, :cond_25
     if-eqz v11, :cond_25
 
     invoke-interface {v11}, Lgi/e;->getSize()I
