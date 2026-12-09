@@ -15158,6 +15158,22 @@
 
     .line 6
     :cond_0
+    iget v3, v0, Ln9/a;->a:I
+
+    invoke-static {}, Lx6/f;->V()Lx6/f;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Lx6/f;->B()I
+
+    move-result v4
+
+    if-ne v3, v4, :cond_redwood_rear
+
+    # redwood: front EIS stalls on touch focus, keep it off
+    return v2
+
+    :cond_redwood_rear
     iget-object v3, p0, Lcom/android/camera/module/VideoBase;->mUserRecordSetting:Lcom/android/camera/module/video/J;
 
     iget p0, p0, Lcom/android/camera/module/t;->mModuleIndex:I
