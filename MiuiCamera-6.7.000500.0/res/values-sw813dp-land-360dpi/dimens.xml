@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bmw">0.0dp</dimen>
+    <dimen name="boo">21.73999dp</dimen>
+    <dimen name="bop">25.0dp</dimen>
+    <dimen name="c26">176.94998dp</dimen>
+    <dimen name="cvv">150.0dp</dimen>
+    <dimen name="cw4">33.25dp</dimen>
+    <dimen name="dcc">15.409973sp</dimen>
+    <dimen name="dm1">143.06dp</dimen>
+    <dimen name="dm3">80.19998dp</dimen>
+    <dimen name="dmg">100.0dp</dimen>
+    <dimen name="do6">-0.59000003dp</dimen>
+    <dimen name="dob">170.0dp</dimen>
+    <dimen name="dz3">641.84375dp</dimen>
+</resources>

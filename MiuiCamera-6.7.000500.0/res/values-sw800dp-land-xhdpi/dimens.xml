@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bjs">20.0dp</dimen>
+    <dimen name="bk0">100.0dp</dimen>
+    <dimen name="boo">58.899994dp</dimen>
+    <dimen name="bop">29.449982dp</dimen>
+    <dimen name="bze">360.0dp</dimen>
+    <dimen name="dcf">68.0dp</dimen>
+    <dimen name="dfx">7.4539795dp</dimen>
+    <dimen name="dfy">4.909973dp</dimen>
+    <dimen name="dfz">1.8199768dp</dimen>
+    <dimen name="dlw">60.0dp</dimen>
+    <dimen name="dlx">20.0dp</dimen>
+    <dimen name="dly">40.0dp</dimen>
+    <dimen name="dlz">80.0dp</dimen>
+    <dimen name="dm1">182.32dp</dimen>
+    <dimen name="dm3">20.199982dp</dimen>
+    <dimen name="doh">0.0dp</dimen>
+    <dimen name="dz3">720.0dp</dimen>
+</resources>
