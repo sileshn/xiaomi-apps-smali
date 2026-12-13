@@ -2505,13 +2505,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/soundrecorder/RecordPreviewActivity;->e0(Landroid/os/Bundle;)V
 
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v3
-
-    const/high16 v4, 0x4000000
-
-    invoke-virtual {v3, v4}, Landroid/view/Window;->addFlags(I)V
+    # Translucent status bar is not set, the theme sets the status bar color
 
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
