@@ -711,7 +711,7 @@
 
     invoke-virtual {v0, v2}, Landroidx/preference/Preference;->F(I)V
 
-    invoke-virtual {p1, v0}, Landroidx/preference/PreferenceGroup;->M(Landroidx/preference/Preference;)Z
+    # Cloud sync is disabled, so do not list "Delete synced recordings"
 
     new-instance v0, Landroidx/preference/Preference;
 
