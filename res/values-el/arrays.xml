@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alphabet_table">
+        <item>Α</item>
+        <item>Β</item>
+        <item>Γ</item>
+        <item>Δ</item>
+        <item>Ε</item>
+        <item>Ζ</item>
+        <item>Η</item>
+        <item>Θ</item>
+        <item>Ι</item>
+        <item>Κ</item>
+        <item>Λ</item>
+        <item>Μ</item>
+        <item>Ν</item>
+        <item>Ξ</item>
+        <item>Ο</item>
+        <item>Π</item>
+        <item>Ρ</item>
+        <item>Σ</item>
+        <item>Τ</item>
+        <item>Υ</item>
+        <item>Φ</item>
+        <item>Χ</item>
+        <item>Ψ</item>
+        <item>Ω</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="alphabet_table_with_starred">
+        <item>!</item>
+        <item>Α</item>
+        <item>Β</item>
+        <item>Γ</item>
+        <item>Δ</item>
+        <item>Ε</item>
+        <item>Ζ</item>
+        <item>Η</item>
+        <item>Θ</item>
+        <item>Ι</item>
+        <item>Κ</item>
+        <item>Λ</item>
+        <item>Μ</item>
+        <item>Ν</item>
+        <item>Ξ</item>
+        <item>Ο</item>
+        <item>Π</item>
+        <item>Ρ</item>
+        <item>Σ</item>
+        <item>Τ</item>
+        <item>Υ</item>
+        <item>Φ</item>
+        <item>Χ</item>
+        <item>Ψ</item>
+        <item>Ω</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="global_recognize_language_array">
+        <item>Αζερμπαϊτζανικά</item>
+        <item>Μαλαϊκά</item>
+        <item>Τσέχικα</item>
+        <item>Γερμανικά</item>
+        <item>Αγγλικά</item>
+        <item>Ισπανικά</item>
+        <item>Γαλλικά</item>
+        <item>Ινδονησιακά</item>
+        <item>Ιταλικά</item>
+        <item>Ουγγρικά</item>
+        <item>Ολλανδικά</item>
+        <item>Ουζμπεκικά</item>
+        <item>Πολωνικά</item>
+        <item>Πορτογαλικά</item>
+        <item>Ρουμανικά</item>
+        <item>Σλοβακικά</item>
+        <item>Βιετναμέζικα</item>
+        <item>Τούρκικα</item>
+        <item>Ελληνικά</item>
+        <item>Καζακικά</item>
+        <item>Ρώσικα</item>
+        <item>Αραβικά</item>
+        <item>Χίντι</item>
+        <item>Ταϊλανδέζικα</item>
+        <item>Βιρμανικά</item>
+        <item>Κορεάτικα</item>
+        <item>Ιαπωνικά</item>
+        <item>Απλοποιημένα Κινέζικα</item>
+        <item>Παραδοσιακά Κινέζικα (Περιοχή Ταΐβάν)</item>
+        <item>Παραδοσιακά Κινέζικα (Hong Kong SAR)</item>
+        <item>Φιλιππινέζικα</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Αζερμπαϊτζανικά</item>
+        <item>Μαλαϊκά</item>
+        <item>Τσέχικα</item>
+        <item>Γερμανικά</item>
+        <item>Αγγλικά</item>
+        <item>Ισπανικά</item>
+        <item>Γαλλικά</item>
+        <item>Ινδονησιακά</item>
+        <item>Ιταλικά</item>
+        <item>Ολλανδικά</item>
+        <item>Ουζμπεκικά</item>
+        <item>Πολωνικά</item>
+        <item>Πορτογαλικά</item>
+        <item>Ρουμανικά</item>
+        <item>Σλοβακικά</item>
+        <item>Βιετναμέζικα</item>
+        <item>Τούρκικα</item>
+        <item>Ελληνικά</item>
+        <item>Καζακικά</item>
+        <item>Ρώσικα</item>
+        <item>Αραβικά</item>
+        <item>Χίντι</item>
+        <item>Ταϊλανδέζικα</item>
+        <item>Βιρμανικά</item>
+        <item>Κορεάτικα</item>
+        <item>Ιαπωνικά</item>
+        <item>Κινεζικά (Μανδαρινικά)</item>
+        <item>Κινεζικά (Καντονέζικα)</item>
+        <item>Φιλιππινέζικα</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Μουσική</item>
+        <item>Φωνή</item>
+        <item>Συνέντευξη</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Μουσική</item>
+        <item>Φωνή</item>
+        <item>Συνέντευξη</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Άρρεν</item>
+        <item>Θήλυ</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Κινέζικα</item>
+        <item>Αγγλικά</item>
+        <item>Γερμανικά</item>
+        <item>Ρώσικα</item>
+        <item>Γαλλικά</item>
+        <item>Κορεάτικα</item>
+        <item>Πορτογαλικά</item>
+        <item>Ιαπωνικά</item>
+        <item>Ισπανικά</item>
+        <item>Ιταλικά</item>
+        <item>Χίντι</item>
+        <item>Ινδονησιακά</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Υψηλή</item>
+        <item>Κανονική</item>
+        <item>Χαμηλή</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Μουσική</item>
+        <item>Φωνή</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Κοινοποίηση ήχου</item>
+        <item>Κοινοποίηση κειμένου</item>
+    </string-array>
+</resources>

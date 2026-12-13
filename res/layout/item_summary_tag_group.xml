@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.soundrecorder.view.FlowLayout android:id="@id/summary_tag_group_container" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/summary_component_padding_horizontal" android:paddingEnd="@dimen/summary_component_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

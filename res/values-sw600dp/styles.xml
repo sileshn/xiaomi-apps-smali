@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SoundRecorderTheme" parent="@style/BaseTheme.NoTitle">
+        <item name="android:windowBackground">@drawable/shape_window_bg</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    </style>
+    <style name="SoundRecorderTheme.Settings" parent="@style/Theme.DayNight.FloatingWindow">
+        <item name="android:navigationBarColor">@color/navigation_bar_bg</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">default</item>
+        <item name="actionBarBackground">@android:color/transparent</item>
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="preferenceTheme">@style/Theme.PreferenceOverlay.Floating.DayNight</item>
+        <item name="windowActionBarOverlay">true</item>
+    </style>
+    <style name="Widget.Design.TabLayout" parent="@style/Base.Widget.Design.TabLayout">
+        <item name="tabGravity">center</item>
+        <item name="tabMode">fixed</item>
+    </style>
+</resources>

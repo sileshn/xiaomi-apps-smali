@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Ադրբեջաներեն</item>
+        <item>Մալայերեն</item>
+        <item>Չեխերեն</item>
+        <item>Գերմաներեն</item>
+        <item>Անգլերեն</item>
+        <item>Իսպաներեն</item>
+        <item>Ֆրանսերեն</item>
+        <item>Ինդոնեզերեն</item>
+        <item>Իտալերեն</item>
+        <item>Հունգարերեն</item>
+        <item>Հոլանդերեն</item>
+        <item>Ուզբեկերեն</item>
+        <item>Լեհերեն</item>
+        <item>Պորտուգալերեն</item>
+        <item>Ռումիներեն</item>
+        <item>Սլովակերեն</item>
+        <item>Վիետնամերեն</item>
+        <item>Թուրքերեն</item>
+        <item>Հունարեն</item>
+        <item>Ղազախերեն</item>
+        <item>Ռուսերեն</item>
+        <item>Արաբերեն</item>
+        <item>Հինդի</item>
+        <item>Թայլանդերեն</item>
+        <item>Բիրմայերեն</item>
+        <item>Կորեերեն</item>
+        <item>Ճապոներեն</item>
+        <item>Պարզեցված չինարեն</item>
+        <item>Ավանդական չինարեն ( Թայվանի Շրջան)</item>
+        <item>Ավանդական չինարեն ( Հոնգ Կոնգ SAR)</item>
+        <item>Ֆիլիպիներեն</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Ադրբեջաներեն</item>
+        <item>Մալայերեն</item>
+        <item>Չեխերեն</item>
+        <item>Գերմաներեն</item>
+        <item>Անգլերեն</item>
+        <item>Իսպաներեն</item>
+        <item>Ֆրանսերեն</item>
+        <item>Ինդոնեզերեն</item>
+        <item>Իտալերեն</item>
+        <item>Հոլանդերեն</item>
+        <item>Ուզբեկերեն</item>
+        <item>Լեհերեն</item>
+        <item>Պորտուգալերեն</item>
+        <item>Ռումիներեն</item>
+        <item>Սլովակերեն</item>
+        <item>Վիետնամերեն</item>
+        <item>Թուրքերեն</item>
+        <item>Հունարեն</item>
+        <item>Ղազախերեն</item>
+        <item>Ռուսերեն</item>
+        <item>Արաբերեն</item>
+        <item>Հինդի</item>
+        <item>Թայլանդերեն</item>
+        <item>Բիրմայերեն</item>
+        <item>Կորեերեն</item>
+        <item>Ճապոներեն</item>
+        <item>Չինարեն (Մանդարին)</item>
+        <item>Չինարեն (Կանտոներեն)</item>
+        <item>Ֆիլիպիներեն</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Երաժշտություն</item>
+        <item>Ձայն</item>
+        <item>Հարցազրույց</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Երաժշտություն</item>
+        <item>Ձայն</item>
+        <item>Հարցազրույց</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Արական</item>
+        <item>Իգական</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Չինարեն</item>
+        <item>Անգլերեն</item>
+        <item>Գերմաներեն</item>
+        <item>Ռուսերեն</item>
+        <item>Ֆրանսերեն</item>
+        <item>Կորեերեն</item>
+        <item>Պորտուգալերեն</item>
+        <item>Ճապոներեն</item>
+        <item>Իսպաներեն</item>
+        <item>Իտալերեն</item>
+        <item>Հինդի</item>
+        <item>Ինդոնեզերեն</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Բարձր</item>
+        <item>Ստանդարտ</item>
+        <item>Ցածր</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Երաժշտություն</item>
+        <item>Ձայն</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Կիսել աուդիո</item>
+        <item>Կիսվեք տեքստով</item>
+    </string-array>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="flagSpaceRatio">0.0</dimen>
+    <dimen name="operateButtonSpaceRatio">0.0771</dimen>
+    <dimen name="playback_bottom_layout_height">98.0dp</dimen>
+    <dimen name="playback_middle_line_height">120.0dp</dimen>
+    <dimen name="recorder_main_width">86.0dp</dimen>
+    <dimen name="sound_recorder_bottom_button_width">50.0dp</dimen>
+    <dimen name="sound_wave_view_height">160.0dp</dimen>
+    <dimen name="spectrumSpaceRatio">0.0242</dimen>
+    <dimen name="timeSpaceRatioNormal">0.196</dimen>
+    <dimen name="txt_timer_size">50.0dp</dimen>
+</resources>

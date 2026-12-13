@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/function_description_color" android:layout_gravity="center_horizontal" android:id="@id/function_method_step_number_text" android:layout_width="20.0sp" android:layout_height="match_parent" android:fontFamily="sans-serif" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/function_description_color" android:layout_gravity="fill_vertical" android:id="@id/function_method_step_text" android:layout_width="match_parent" android:layout_height="match_parent" android:fontFamily="sans-serif" android:lineHeight="18.559998sp" />
+</LinearLayout>

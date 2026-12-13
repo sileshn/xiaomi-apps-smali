@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/summary_tab_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/summary_content_wrapper" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="11.0sp" android:textColor="@color/operate_btn_color_disable" android:gravity="center" android:id="@id/summary_information_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="4.0dp" android:text="@string/summary_information_tip_below" android:paddingHorizontal="28.0dp" />
+        <miuix.springback.view.SpringBackLayout android:id="@id/summary_spring_back_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <com.android.soundrecorder.view.recyclerview.header.HeaderRecyclerView android:id="@id/summary_recycler_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.android.soundrecorder.summary.SummaryRendererView android:id="@id/summary_renderer_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </miuix.springback.view.SpringBackLayout>
+    </LinearLayout>
+    <miuix.cardview.HyperCardView android:id="@id/summary_cv_outline" android:focusable="true" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="@dimen/outline_margin_top" android:shadowColor="@color/summary_shadow_color_light" android:shadowDx="@dimen/summary_shadow_dx" android:shadowDy="@dimen/summary_shadow_dy" android:shadowRadius="@dimen/summary_shadow_radius" android:contentDescription="@string/outline_summary_title" android:importantForAccessibility="yes" android:layout_marginStart="@dimen/miuix_appcompat_message_view_margin_start" app:cardCornerRadius="20.0dp" app:miuix_shadowDispersion="0.13" style="@style/HyperCardView.DayNight">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:importantForAccessibility="noHideDescendants" android:paddingHorizontal="10.0dp">
+            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_summary" android:scaleType="fitXY" android:importantForAccessibility="no" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/summary_header" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/summary_outline_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="160.0dp" android:minWidth="42.0dp" android:text="@string/outline_summary_title" android:singleLine="true" android:fontFamily="sans-serif-medium" android:textDirection="locale" android:layout_marginStart="2.0dp" />
+            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/down_arrow" android:importantForAccessibility="no" android:layout_marginStart="10.0dp" />
+        </LinearLayout>
+    </miuix.cardview.HyperCardView>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/summary_tip_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_width="wrap_content" android:layout_height="@dimen/summary_tip_image_height" android:src="@drawable/ic_summary_tip" android:adjustViewBounds="true" android:importantForAccessibility="no" />
+        <TextView android:textSize="@dimen/summary_tip_text_size" android:textColor="@color/playback_page_btn_text" android:gravity="center" android:id="@id/summary_tip_text" android:layout_width="wrap_content" android:layout_height="@dimen/summary_tip_text_height" android:layout_marginTop="@dimen/summary_tip_image_text_gap" android:text="@string/recognize_tip_summary_page_default" android:includeFontPadding="false" />
+        <Button android:textColor="@color/eighty_percent_black_color" android:id="@id/summary_tip_btn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/summary_tip_btn_height" android:layout_marginTop="@dimen/summary_tip_text_btn_gap" android:minWidth="96.0dp" android:text="@string/action_retry" />
+    </LinearLayout>
+</FrameLayout>

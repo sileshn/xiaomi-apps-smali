@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="8.0dp" android:width="30.0dp" android:viewportWidth="30.0" android:viewportHeight="8.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group android:name="_R_G">
+        <group android:name="_R_G_L_2_G" android:scaleX="1.0" android:scaleY="1.0" android:translateX="4.0" android:translateY="4.0">
+            <path android:name="_R_G_L_2_G_D_0_P_0" android:fillColor="@drawable/$no_text_in_speaking__1" android:pathData=" M0 -3 C1.66,-3 3,-1.66 3,0 C3,1.66 1.66,3 0,3 C-1.66,3 -3,1.66 -3,0 C-3,-1.66 -1.66,-3 0,-3c " android:fillAlpha="0.3" android:fillType="nonZero" />
+        </group>
+        <group android:name="_R_G_L_1_G" android:scaleX="1.0" android:scaleY="1.0" android:translateX="15.0" android:translateY="4.0">
+            <path android:name="_R_G_L_1_G_D_0_P_0" android:fillColor="@drawable/$no_text_in_speaking__2" android:pathData=" M0 -3 C1.66,-3 3,-1.66 3,0 C3,1.66 1.66,3 0,3 C-1.66,3 -3,1.66 -3,0 C-3,-1.66 -1.66,-3 0,-3c " android:fillAlpha="0.3" android:fillType="nonZero" />
+        </group>
+        <group android:name="_R_G_L_0_G" android:scaleX="1.0" android:scaleY="1.0" android:translateX="26.0" android:translateY="4.0">
+            <path android:name="_R_G_L_0_G_D_0_P_0" android:fillColor="@drawable/$no_text_in_speaking__3" android:pathData=" M0 -3 C1.66,-3 3,-1.66 3,0 C3,1.66 1.66,3 0,3 C-1.66,3 -3,1.66 -3,0 C-3,-1.66 -1.66,-3 0,-3c " android:fillAlpha="0.3" android:fillType="nonZero" />
+        </group>
+    </group>
+    <group android:name="time_group" />
+</vector>

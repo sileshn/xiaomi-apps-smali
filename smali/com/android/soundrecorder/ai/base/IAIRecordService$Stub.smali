@@ -1,0 +1,529 @@
+.class public abstract Lcom/android/soundrecorder/ai/base/IAIRecordService$Stub;
+.super Landroid/os/Binder;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/android/soundrecorder/ai/base/IAIRecordService;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/soundrecorder/ai/base/IAIRecordService;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "Stub"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/soundrecorder/ai/base/IAIRecordService$Stub$Proxy;
+    }
+.end annotation
+
+
+# static fields
+.field static final TRANSACTION_getCurrentAmplitude:I = 0xb
+
+.field static final TRANSACTION_getCurrentCallerPackageName:I = 0x9
+
+.field static final TRANSACTION_getCurrentFileSha1:I = 0x17
+
+.field static final TRANSACTION_getCurrentRecordDuration:I = 0x15
+
+.field static final TRANSACTION_getCurrentRecordFilePath:I = 0x16
+
+.field static final TRANSACTION_getMaxAmplitude:I = 0xa
+
+.field static final TRANSACTION_getRecognizeLanguage:I = 0x12
+
+.field static final TRANSACTION_getRecordId:I = 0x1b
+
+.field static final TRANSACTION_getState:I = 0x8
+
+.field static final TRANSACTION_initAIRecognizeEngine:I = 0xf
+
+.field static final TRANSACTION_isAIAbilityEnable:I = 0xe
+
+.field static final TRANSACTION_isAIRecognizeAgreeCTA:I = 0x13
+
+.field static final TRANSACTION_isInRealTimeAsr:I = 0x1a
+
+.field static final TRANSACTION_pauseRecording:I = 0x5
+
+.field static final TRANSACTION_registerClient:I = 0x1
+
+.field static final TRANSACTION_registerRecognizeCallback:I = 0x18
+
+.field static final TRANSACTION_registerRecorderCallback:I = 0xc
+
+.field static final TRANSACTION_releaseAIRecognizeEngine:I = 0x10
+
+.field static final TRANSACTION_reset:I = 0x7
+
+.field static final TRANSACTION_resumeRecording:I = 0x6
+
+.field static final TRANSACTION_setRecordConfig:I = 0x2
+
+.field static final TRANSACTION_startAIRecognize:I = 0x11
+
+.field static final TRANSACTION_startRecording:I = 0x3
+
+.field static final TRANSACTION_stopAIRecognize:I = 0x14
+
+.field static final TRANSACTION_stopRecording:I = 0x4
+
+.field static final TRANSACTION_unregisterRecognizeCallback:I = 0x19
+
+.field static final TRANSACTION_unregisterRecorderCallback:I = 0xd
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+
+    const-string v0, "com.android.soundrecorder.ai.base.IAIRecordService"
+
+    invoke-virtual {p0, p0, v0}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static asInterface(Landroid/os/IBinder;)Lcom/android/soundrecorder/ai/base/IAIRecordService;
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_0
+    const-string v0, "com.android.soundrecorder.ai.base.IAIRecordService"
+
+    invoke-interface {p0, v0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    instance-of v1, v0, Lcom/android/soundrecorder/ai/base/IAIRecordService;
+
+    if-eqz v1, :cond_1
+
+    check-cast v0, Lcom/android/soundrecorder/ai/base/IAIRecordService;
+
+    return-object v0
+
+    :cond_1
+    new-instance v0, Lcom/android/soundrecorder/ai/base/IAIRecordService$Stub$Proxy;
+
+    invoke-direct {v0, p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService$Stub$Proxy;-><init>(Landroid/os/IBinder;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public asBinder()Landroid/os/IBinder;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    const-string v0, "com.android.soundrecorder.ai.base.IAIRecordService"
+
+    const/4 v1, 0x1
+
+    if-lt p1, v1, :cond_0
+
+    const v2, 0xffffff
+
+    if-gt p1, v2, :cond_0
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    :cond_0
+    const v2, 0x5f4e5446
+
+    if-eq p1, v2, :cond_1
+
+    packed-switch p1, :pswitch_data_0
+
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    move-result p0
+
+    return p0
+
+    :pswitch_0
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getRecordId()J
+
+    move-result-wide p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0, p1}, Landroid/os/Parcel;->writeLong(J)V
+
+    goto/16 :goto_0
+
+    :pswitch_1
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->isInRealTimeAsr()Z
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto/16 :goto_0
+
+    :pswitch_2
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/android/soundrecorder/ai/base/IAIRecognizeCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/android/soundrecorder/ai/base/IAIRecognizeCallback;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->unregisterRecognizeCallback(Ljava/lang/String;Lcom/android/soundrecorder/ai/base/IAIRecognizeCallback;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto/16 :goto_0
+
+    :pswitch_3
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/android/soundrecorder/ai/base/IAIRecognizeCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/android/soundrecorder/ai/base/IAIRecognizeCallback;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->registerRecognizeCallback(Ljava/lang/String;Lcom/android/soundrecorder/ai/base/IAIRecognizeCallback;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto/16 :goto_0
+
+    :pswitch_4
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getCurrentFileSha1()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_5
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getCurrentRecordFilePath()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_6
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getCurrentRecordDuration()J
+
+    move-result-wide p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0, p1}, Landroid/os/Parcel;->writeLong(J)V
+
+    goto/16 :goto_0
+
+    :pswitch_7
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->stopAIRecognize()Z
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto/16 :goto_0
+
+    :pswitch_8
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->isAIRecognizeAgreeCTA()Z
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto/16 :goto_0
+
+    :pswitch_9
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getRecognizeLanguage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_a
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->startAIRecognize(Ljava/lang/String;)Z
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto/16 :goto_0
+
+    :pswitch_b
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->releaseAIRecognizeEngine()V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto/16 :goto_0
+
+    :pswitch_c
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->initAIRecognizeEngine(Ljava/lang/String;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto/16 :goto_0
+
+    :pswitch_d
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->isAIAbilityEnable()Z
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto/16 :goto_0
+
+    :pswitch_e
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/android/soundrecorder/ai/base/IAIRecorderServiceCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/android/soundrecorder/ai/base/IAIRecorderServiceCallback;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->unregisterRecorderCallback(Ljava/lang/String;Lcom/android/soundrecorder/ai/base/IAIRecorderServiceCallback;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto/16 :goto_0
+
+    :pswitch_f
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/android/soundrecorder/ai/base/IAIRecorderServiceCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/android/soundrecorder/ai/base/IAIRecorderServiceCallback;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->registerRecorderCallback(Ljava/lang/String;Lcom/android/soundrecorder/ai/base/IAIRecorderServiceCallback;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto/16 :goto_0
+
+    :pswitch_10
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getCurrentAmplitude()I
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto :goto_0
+
+    :pswitch_11
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getMaxAmplitude()I
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto :goto_0
+
+    :pswitch_12
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getCurrentCallerPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :pswitch_13
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->getState()I
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto :goto_0
+
+    :pswitch_14
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->reset()V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto :goto_0
+
+    :pswitch_15
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->resumeRecording()V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto :goto_0
+
+    :pswitch_16
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->pauseRecording()V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto :goto_0
+
+    :pswitch_17
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->stopRecording()V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto :goto_0
+
+    :pswitch_18
+    invoke-interface {p0}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->startRecording()I
+
+    move-result p0
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    goto :goto_0
+
+    :pswitch_19
+    sget-object p1, Lcom/android/soundrecorder/ai/base/config/RecordConfig;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-static {p2, p1}, Lcom/android/soundrecorder/ai/base/IAIRecordService$_Parcel;->access$000(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/android/soundrecorder/ai/base/config/RecordConfig;
+
+    invoke-interface {p0, p1}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->setRecordConfig(Lcom/android/soundrecorder/ai/base/config/RecordConfig;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto :goto_0
+
+    :pswitch_1a
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/android/soundrecorder/ai/base/IAIRecorderClientStub$Stub;->asInterface(Landroid/os/IBinder;)Lcom/android/soundrecorder/ai/base/IAIRecorderClientStub;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lcom/android/soundrecorder/ai/base/IAIRecordService;->registerClient(Lcom/android/soundrecorder/ai/base/IAIRecorderClientStub;)V
+
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    :goto_0
+    return v1
+
+    :cond_1
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    return v1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

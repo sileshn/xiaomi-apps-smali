@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="other">選取%d條</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="other">確定從雲端刪除這%d條錄音？</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="other">確定刪除這%d條錄音？</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="other">%d條錄音</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="other">已選擇%d項</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="other">儲存空間不足(小於%d分鐘)</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="other">支援恢復%d天內刪除的錄音</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="other">%d個錄音下載完成</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="other">以下%d條錄音檔案由於未知原因恢復失敗</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="other">搜尋%d條錄音</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="other">搜尋%d條應用程式錄音</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="other">搜尋%d條通話錄音</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="other">搜尋%d條FM錄音</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="other">搜尋%d條錄音機錄音</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="other">找到%d條錄音檔案</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="other">%d天後刪除</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="other">所選這%d條錄音將被刪除，無法恢復，確定要刪除嗎？</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="other">%d條錄音等待網絡同步到小米雲</item>
+    </plurals>
+</resources>

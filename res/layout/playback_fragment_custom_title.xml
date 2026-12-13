@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/action_buttons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/btn_translate" android:padding="6.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_unable_translate" android:contentDescription="@string/talkback_traslation" android:layout_marginStart="8.0dp" />
+        <ImageView android:id="@id/btn_ask_ai" android:padding="6.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/btn_ask_ai" android:contentDescription="@string/more_ai_unit_ask_xiao_ai" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/custom_root" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/action_buttons" />
+</RelativeLayout>

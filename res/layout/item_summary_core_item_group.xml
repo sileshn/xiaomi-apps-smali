@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout android:id="@id/summary_core_item_group_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="2" android:useDefaultMargins="false" android:paddingStart="@dimen/summary_component_padding_horizontal" android:paddingEnd="@dimen/summary_component_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

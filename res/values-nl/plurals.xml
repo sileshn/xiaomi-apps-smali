@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="one">Verwijderen %d opname uit de cloud?</item>
+        <item quantity="other">Verwijderen %d opnames uit de cloud?</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="one">Verwijderen %d opname?</item>
+        <item quantity="other">Verwijderen %d opnames?</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Binnen 1 uur</item>
+        <item quantity="other">Binnen 1 uur</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">In een half uur</item>
+        <item quantity="other">In een half uur</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Onmiddellijk</item>
+        <item quantity="other">Onmiddellijk</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">in 1 minuut</item>
+        <item quantity="other">in %d minuten</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d item geselecteerd</item>
+        <item quantity="other">%d items geselecteerd</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="one">Weinig opslagruimte (minder dan %d minuut)</item>
+        <item quantity="other">Weinig opslagruimte (minder dan %d minuten)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minuut geleden</item>
+        <item quantity="other">%d minuten geleden</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="one">Verwijderde opnames kunnen binnen %d dag worden hersteld</item>
+        <item quantity="other">Verwijderde opnames kunnen binnen %d dagen worden hersteld</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="one">%d opname gedownload</item>
+        <item quantity="other">%d opnames gedownload</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="one">Kon %d item niet herstellen vanwege een onbekende fout.</item>
+        <item quantity="other">Kon %d items niet herstellen vanwege een onbekende fout.</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="one">%d opname</item>
+        <item quantity="other">%d opnames</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="one">%d opname</item>
+        <item quantity="other">%d opnames</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="one">%d gespreksopname</item>
+        <item quantity="other">%d gespreksopnames</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="one">%d radio-opname</item>
+        <item quantity="other">%d radio-opnames</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="one">%d audio-opname</item>
+        <item quantity="other">%d audio-opnames</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="one">%d opname gevonden</item>
+        <item quantity="other">%d opnames gevonden</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="one">%d dag over</item>
+        <item quantity="other">%d dagen over</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="one">%d geselecteerde opname definitief verwijderen?</item>
+        <item quantity="other">%d geselecteerde opnames definitief verwijderen?</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="one">%d niet gesynchroniseerd</item>
+        <item quantity="other">%d niet gesynchroniseerd</item>
+    </plurals>
+</resources>

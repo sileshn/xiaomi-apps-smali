@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content" android:background="@color/transparent" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:miuix="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="yes" miuix:headerView="@id/search_view" miuix:maskBackground="@color/transparent" miuix:rangeOffset="0.0px" miuix:scrollableView="@id/view_pager" miuix:stickyView="@id/sticky_view" miuix:triggerView="@id/id_micloud_state_view">
+        <include android:id="@id/id_micloud_state_view" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/miuix_appcompat_micloud_state_view" />
+        <miuix.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+        <include android:id="@id/search_view" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/miuix_appcompat_search_stub" />
+        <LinearLayout android:orientation="vertical" android:id="@id/sticky_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <miuix.miuixbasewidget.widget.FilterSortView2 android:id="@id/record_tabs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/playback_tabs_margin_start_or_end" android:layout_marginEnd="@dimen/playback_tabs_margin_start_or_end" miuix:layoutConfig="compact">
+                <view android:id="@id/tab_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_all" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+                <view android:id="@id/tab_record" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_record" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+                <view android:id="@id/tab_call" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_call" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+                <view android:id="@id/tab_apps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_apps" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+            </miuix.miuixbasewidget.widget.FilterSortView2>
+            <TextView android:textSize="14.0sp" android:textColor="@color/grey_level1" android:gravity="start" android:layout_gravity="start" android:id="@id/search_result_count" android:background="@color/preview_activity_list_content_bg" android:paddingTop="20.0dp" android:paddingBottom="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAlignment="viewStart" android:paddingStart="@dimen/record_list_item_margin" android:paddingEnd="@dimen/record_list_item_margin" />
+        </LinearLayout>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <com.android.soundrecorder.view.TouchTransparentFrameLayout android:id="@id/cover_layout" android:layout_width="match_parent" android:layout_height="wrap_content" miuix:layout_constraintBottom_toBottomOf="parent">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/bottom_btn_record" android:layout_width="match_parent" android:layout_height="@dimen/record_button_layout_height">
+            <com.android.soundrecorder.view.RecorderImageButton android:id="@id/btn_preview_record" android:background="@drawable/recorder_btn_ring" android:layout_width="@dimen/recorder_btn_width" android:layout_height="@dimen/recorder_btn_height" android:src="@drawable/icon_recorder_btn" android:scaleType="fitCenter" android:layout_centerInParent="true" android:contentDescription="@string/text_btn_recording" />
+        </LinearLayout>
+    </com.android.soundrecorder.view.TouchTransparentFrameLayout>
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/state_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" miuix:layout_constraintBottom_toBottomOf="parent" miuix:layout_constraintEnd_toEndOf="parent" miuix:layout_constraintStart_toStartOf="parent" miuix:layout_constraintTop_toTopOf="parent">
+        <miuix.androidbasewidget.widget.ProgressBar android:layout_gravity="center_horizontal" android:id="@id/miui_progressbar_loading_asr_result" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/loading" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

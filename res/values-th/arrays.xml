@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>ภาษาอาเซอร์ไบจัน</item>
+        <item>ภาษามลายู</item>
+        <item>ภาษาเช็ค</item>
+        <item>ภาษาเยอรมัน</item>
+        <item>ภาษาอังกฤษ</item>
+        <item>ภาษาสเปน</item>
+        <item>ภาษาฝรั่งเศส</item>
+        <item>ภาษาอินโดนีเซีย</item>
+        <item>ภาษาอิตาลี</item>
+        <item>ภาษาฮังการี</item>
+        <item>ภาษาดัตช์</item>
+        <item>ภาษาอุซเบก</item>
+        <item>ภาษาโปแลนด์</item>
+        <item>ภาษาโปรตุเกส</item>
+        <item>ภาษาโรมาเนีย</item>
+        <item>ภาษาสโลวะเกีย</item>
+        <item>ภาษาเวียดนาม</item>
+        <item>ภาษาตุรกี</item>
+        <item>ภาษากรีก</item>
+        <item>ภาษาคาซัค</item>
+        <item>ภาษารัสเซีย</item>
+        <item>ภาษาอาราบิค</item>
+        <item>ภาษาฮินดู</item>
+        <item>ภาษาไทย</item>
+        <item>ภาษาพม่า</item>
+        <item>ภาษาเกาหลี</item>
+        <item>ภาษาญี่ปุ่น</item>
+        <item>จีนตัวย่อ</item>
+        <item>จีนดั้งเดิม (ภูมิภาคไต้หวัน)</item>
+        <item>จีนดั้งเดิม (เขตบริหารพิเศษฮ่องกง)</item>
+        <item>ภาษาฟิลิปปินส์</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>ภาษาอาเซอร์ไบจัน</item>
+        <item>ภาษามลายู</item>
+        <item>ภาษาเช็ค</item>
+        <item>ภาษาเยอรมัน</item>
+        <item>ภาษาอังกฤษ</item>
+        <item>ภาษาสเปน</item>
+        <item>ภาษาฝรั่งเศส</item>
+        <item>ภาษาอินโดนีเซีย</item>
+        <item>ภาษาอิตาลี</item>
+        <item>ภาษาดัตช์</item>
+        <item>ภาษาอุซเบก</item>
+        <item>ภาษาโปแลนด์</item>
+        <item>ภาษาโปรตุเกส</item>
+        <item>ภาษาโรมาเนีย</item>
+        <item>ภาษาสโลวะเกีย</item>
+        <item>ภาษาเวียดนาม</item>
+        <item>ภาษาตุรกี</item>
+        <item>ภาษากรีก</item>
+        <item>ภาษาคาซัค</item>
+        <item>ภาษารัสเซีย</item>
+        <item>ภาษาอาราบิค</item>
+        <item>ภาษาฮินดู</item>
+        <item>ภาษาไทย</item>
+        <item>ภาษาพม่า</item>
+        <item>ภาษาเกาหลี</item>
+        <item>ภาษาญี่ปุ่น</item>
+        <item>ภาษาจีน (แมนดาริน)</item>
+        <item>ภาษาจีน (กวางตุ้ง)</item>
+        <item>ภาษาฟิลิปปินส์</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>เพลง</item>
+        <item>เสียงพูด</item>
+        <item>บทสัมภาษณ์</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>ดนตรี</item>
+        <item>เสียงพูด</item>
+        <item>บทสัมภาษณ์</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>ชาย</item>
+        <item>หญิง</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>ภาษาจีน</item>
+        <item>ภาษาอังกฤษ</item>
+        <item>ภาษาเยอรมัน</item>
+        <item>ภาษารัสเซีย</item>
+        <item>ภาษาฝรั่งเศส</item>
+        <item>ภาษาเกาหลี</item>
+        <item>ภาษาโปรตุเกส</item>
+        <item>ภาษาญี่ปุ่น</item>
+        <item>ภาษาสเปน</item>
+        <item>ภาษาอิตาลี</item>
+        <item>ภาษาฮินดู</item>
+        <item>ภาษาอินโดนีเซีย</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>สูง</item>
+        <item>มาตรฐาน</item>
+        <item>ต่ำ</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>เพลง</item>
+        <item>เสียง</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>แชร์เสียง</item>
+        <item>แชร์ข้อความ</item>
+    </string-array>
+</resources>

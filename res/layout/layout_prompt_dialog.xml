@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textStyle="normal" android:textColor="@color/ic_summary" android:id="@id/tv_radio_prompt_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" />
+        <TextView android:textStyle="normal" android:textColor="@color/summary_sensitive" android:id="@id/tv_radio_prompt_agreement" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:fontFamily="sans-serif" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" />
+    </LinearLayout>
+</ScrollView>

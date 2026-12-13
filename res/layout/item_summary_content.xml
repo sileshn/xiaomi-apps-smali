@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/summary_component_padding_horizontal" android:paddingEnd="@dimen/summary_component_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/summary_content_text_color2" android:id="@id/summary_content_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:textIsSelectable="true" />
+</LinearLayout>

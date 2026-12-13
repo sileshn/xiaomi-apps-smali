@@ -1,0 +1,1705 @@
+.class public Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/xiaomi/opensdk/pdc/SyncServerAdapter;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+    }
+.end annotation
+
+
+# static fields
+.field private static final TAG:Ljava/lang/String; = "OpenPdcSyncServerAdapter"
+
+
+# instance fields
+.field private final mAppId:Ljava/lang/String;
+
+.field private final mClientId:Ljava/lang/String;
+
+.field private final mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+.field private final mSpaceId:Ljava/lang/String;
+
+.field private final mToken:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    iput-object p2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    iput-object p3, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    iput-object p5, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method private getCreateBodyJson(Lcom/xiaomi/opensdk/pdc/CreateOperation;)Lg6/b;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    :try_start_0
+    new-instance p0, Lg6/b;
+
+    invoke-direct {p0}, Lg6/b;-><init>()V
+
+    const-string v0, "type"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getType()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "id"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getId()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->v(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "uniqueKey"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getUniqueKey()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->v(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "parentId"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getParentId()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->v(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "contentJson"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getContentJson()Lg6/b;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getAssetList()Lg6/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getAssetList()Lg6/a;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lg6/a;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "assetList"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/CreateOperation;->getAssetList()Lg6/a;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    :goto_0
+    const-string p1, "status"
+
+    const-string v0, "normal"
+
+    invoke-virtual {p0, v0, p1}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p1, Lg6/b;
+
+    invoke-direct {p1}, Lg6/b;-><init>()V
+
+    const-string v0, "record"
+
+    invoke-virtual {p1, p0, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p1
+
+    :goto_1
+    const-string p1, "OpenPdcSyncServerAdapter"
+
+    const-string v0, "getCreateRecordJson error"
+
+    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p0, Lcom/xiaomi/opensdk/pdc/SyncException;
+
+    invoke-direct {p0, v0}, Lcom/xiaomi/opensdk/pdc/SyncException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method private getCreateRequestPath()Ljava/lang/String;
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {p0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v1, "/mic/open/pdc/apps/"
+
+    const-string v2, "/spaces/"
+
+    const-string v3, "/records"
+
+    invoke-static {v1, v0, v2, p0, v3}, LB/c;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private getDeleteRequestPath(Lcom/xiaomi/opensdk/pdc/DeleteOperation;)Ljava/lang/String;
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {p0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/DeleteOperation;->getId()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v1, "/mic/open/pdc/apps/"
+
+    const-string v2, "/spaces/"
+
+    const-string v3, "/records/"
+
+    invoke-static {v1, v0, v2, p0, v3}, Lw1/d;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private getFullHost()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "https://"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    if-nez p0, :cond_0
+
+    const-string p0, "micpdc.openapi.xiaomi.net"
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;->getHost()Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private getUpdateBodyJson(Lcom/xiaomi/opensdk/pdc/UpdateOperation;)Lg6/b;
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    :try_start_0
+    new-instance p0, Lg6/b;
+
+    invoke-direct {p0}, Lg6/b;-><init>()V
+
+    const-string v0, "type"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getType()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "id"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getId()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->v(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "uniqueKey"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getUniqueKey()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->v(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "parentId"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getParentId()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->v(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "contentJson"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getContentJson()Lg6/b;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getAssetList()Lg6/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getAssetList()Lg6/a;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lg6/a;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "assetList"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getAssetList()Lg6/a;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    :goto_0
+    const-string v0, "status"
+
+    const-string v1, "normal"
+
+    invoke-virtual {p0, v1, v0}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Lg6/b;
+
+    invoke-direct {v0}, Lg6/b;-><init>()V
+
+    const-string v1, "eTag"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getETag()J
+
+    move-result-wide v2
+
+    invoke-virtual {v0, v2, v3, v1}, Lg6/b;->s(JLjava/lang/String;)V
+
+    const-string p1, "record"
+
+    invoke-virtual {v0, p0, p1}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :goto_1
+    const-string p1, "OpenPdcSyncServerAdapter"
+
+    const-string v0, "getUpdateBodyJson error"
+
+    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p0, Lcom/xiaomi/opensdk/pdc/SyncException;
+
+    invoke-direct {p0, v0}, Lcom/xiaomi/opensdk/pdc/SyncException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method private getUpdateRequestPath(Lcom/xiaomi/opensdk/pdc/UpdateOperation;)Ljava/lang/String;
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {p0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/UpdateOperation;->getId()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v1, "/mic/open/pdc/apps/"
+
+    const-string v2, "/spaces/"
+
+    const-string v3, "/records/"
+
+    invoke-static {v1, v0, v2, p0, v3}, Lw1/d;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public batchUpload(Lcom/xiaomi/opensdk/pdc/BatchUploadOperation;)Lcom/xiaomi/opensdk/pdc/BatchUploadOperation$Result;
+    .locals 9
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v8, Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
+
+    move-result p0
+
+    invoke-direct {v8, p0}, Ljava/util/ArrayList;-><init>(I)V
+
+    const/4 p0, 0x0
+
+    :goto_0
+    invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v0
+
+    if-ge p0, v0, :cond_0
+
+    invoke-virtual {p1, p0}, Ljava/util/AbstractList;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/xiaomi/opensdk/pdc/UploadOperation;
+
+    invoke-interface {v0}, Lcom/xiaomi/opensdk/pdc/SyncOperation;->execute()Lcom/xiaomi/opensdk/pdc/SyncOperation$Result;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+
+    invoke-virtual {v8, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 p0, p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p0, Lcom/xiaomi/opensdk/pdc/BatchUploadOperation$Result;
+
+    sget-object v3, Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;->OK:Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;
+
+    const-wide/16 v5, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v4, 0x0
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v8}, Lcom/xiaomi/opensdk/pdc/BatchUploadOperation$Result;-><init>(ZLjava/lang/String;Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;IJLjava/lang/String;Ljava/util/ArrayList;)V
+
+    return-object p0
+.end method
+
+.method public commitAsset(Ljava/lang/String;Lcom/xiaomi/opensdk/file/model/CommitParameter;)Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+    .locals 11
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+        }
+    .end annotation
+
+    const-string v0, "OpenPdcSyncServerAdapter"
+
+    new-instance v4, Ljava/util/HashMap;
+
+    invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
+
+    const-string v1, "clientId"
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v4, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v1, "token"
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v4, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "/mic/open/pdc/apps/%s/spaces/%s/records/assets/commit"
+
+    invoke-static {v1, v2, v3}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v2}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    iget-object v3, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v3}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    filled-new-array {v2, v3}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    :try_start_0
+    new-instance v1, Lg6/b;
+
+    invoke-direct {v1}, Lg6/b;-><init>()V
+
+    const-string v3, "storage"
+
+    invoke-virtual {p2}, Lcom/xiaomi/opensdk/file/model/CommitParameter;->toJsonObject()Lg6/b;
+
+    move-result-object p2
+
+    invoke-virtual {v1, p2, v3}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p2, "type"
+
+    invoke-virtual {v1, p1, p2}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const-string v3, "POST"
+
+    invoke-virtual {v1}, Lg6/b;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    const/4 v5, 0x0
+
+    move-object v1, p0
+
+    invoke-static/range {v1 .. v6}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+
+    iget-boolean v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->isSuccess:Z
+
+    iget-object v3, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->description:Ljava/lang/String;
+
+    iget-object v4, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->errorType:Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;
+
+    iget v9, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->code:I
+
+    iget-wide v6, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->retryTime:J
+
+    iget-object v8, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->result:Ljava/lang/String;
+
+    iget-object v10, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->data:Lg6/b;
+
+    move-object v1, p1
+
+    move v5, v9
+
+    invoke-direct/range {v1 .. v10}, Lcom/xiaomi/opensdk/pdc/asset/AssetResult;-><init>(ZLjava/lang/String;Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;IJLjava/lang/String;ILg6/b;)V
+    :try_end_0
+    .catch Lcom/xiaomi/opensdk/pdc/SyncException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p1
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_0
+
+    :catch_1
+    move-exception p0
+
+    goto :goto_1
+
+    :goto_0
+    const-string p1, "JSONException in requestUploadAsset"
+
+    invoke-static {v0, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+
+    const-string p2, "JSONException in getAssetRequsetUploadBodyJson"
+
+    invoke-direct {p1, p2, p0}, Lcom/xiaomi/opensdk/pdc/asset/AssetException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+
+    :goto_1
+    const-string p1, "commitAsset SyncException"
+
+    invoke-static {v0, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+
+    const-string p2, "SyncException in commitAsset"
+
+    invoke-direct {p1, p2, p0}, Lcom/xiaomi/opensdk/pdc/asset/AssetException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public create(Lcom/xiaomi/opensdk/pdc/CreateOperation;)Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getCreateRequestPath()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    invoke-direct {p0, p1}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getCreateBodyJson(Lcom/xiaomi/opensdk/pdc/CreateOperation;)Lg6/b;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lg6/b;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v2, "POST"
+
+    const/4 v4, 0x0
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseUploadResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public delete(Lcom/xiaomi/opensdk/pdc/DeleteOperation;)Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/DeleteOperation;->getETag()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "eTag"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "type"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/DeleteOperation;->getType()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, p1}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getDeleteRequestPath(Lcom/xiaomi/opensdk/pdc/DeleteOperation;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const-string v2, "DELETE"
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseUploadResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public download(Lcom/xiaomi/opensdk/pdc/DownloadOperation;)Lcom/xiaomi/opensdk/pdc/DownloadOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/DownloadOperation;->getSyncToken()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "syncToken"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/DownloadOperation;->getSyncToken()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v3, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_0
+    const/16 p1, 0xc8
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "limit"
+
+    invoke-virtual {v3, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "/mic/open/pdc/apps/%s/spaces/%s/records"
+
+    invoke-static {p1, v0, v1}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    filled-new-array {v0, v1}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const-string v2, "GET"
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseDownloadResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/DownloadOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public fetchChildren(Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation;)Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation;->getParentType()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "type"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation;->getCursor()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "cursor"
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation;->getCursor()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_0
+    const/16 v0, 0xc8
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "limit"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "/mic/open/pdc/apps/%s/spaces/%s/records/%s/children"
+
+    invoke-static {v0, v1, v2}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v2}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation;->getParentId()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    filled-new-array {v1, v2, p1}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const-string v2, "GET"
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseFetchChildrenResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/FetchChildrenOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public fetchRecord(Lcom/xiaomi/opensdk/pdc/FetchRecordOperation;)Lcom/xiaomi/opensdk/pdc/FetchRecordOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "/mic/open/pdc/apps/%s/spaces/%s/records/%s"
+
+    invoke-static {v0, v1, v2}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v2}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchRecordOperation;->getId()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    filled-new-array {v1, v2, p1}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const-string v2, "GET"
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseFetchRecordResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/FetchRecordOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public fetchRecordsByIndex(Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation;)Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation;->getIndexName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "indexName"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation;->getBeginKey()Lg6/b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lg6/b;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "beginKey"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation;->getEndKey()Lg6/b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lg6/b;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "endKey"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation;->isReverse()Z
+
+    move-result p1
+
+    invoke-static {p1}, Ljava/lang/Boolean;->toString(Z)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "isReverse"
+
+    invoke-virtual {v3, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const/16 p1, 0xc8
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "limit"
+
+    invoke-virtual {v3, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "/mic/open/pdc/apps/%s/spaces/%s/records/index"
+
+    invoke-static {p1, v0, v1}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    filled-new-array {v0, v1}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const-string v2, "GET"
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseFetchRecordsByIndexResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/FetchRecordsByIndexOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getAppId()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getAssetUrl(Ljava/lang/String;Lcom/xiaomi/opensdk/pdc/asset/AssetEntity;)Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+    .locals 7
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+        }
+    .end annotation
+
+    new-instance p0, Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+
+    sget-object v2, Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;->UNRETRIABLE_ERROR:Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;
+
+    const/4 v4, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const-string v1, "\u65b9\u6cd5\u672a\u5b9e\u73b0"
+
+    const/4 v3, -0x1
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v6}, Lcom/xiaomi/opensdk/pdc/asset/AssetException;-><init>(Ljava/lang/String;Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;IZJ)V
+
+    throw p0
+.end method
+
+.method public getCreateJson(Lcom/xiaomi/opensdk/pdc/CreateOperation;)Lg6/b;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/lang/NoSuchMethodError;
+
+    const-string p1, "OpenPDC doesn\'t support batch operations"
+
+    invoke-direct {p0, p1}, Ljava/lang/NoSuchMethodError;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public getDeleteJson(Lcom/xiaomi/opensdk/pdc/DeleteOperation;)Lg6/b;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/lang/NoSuchMethodError;
+
+    const-string p1, "OpenPDC doesn\'t support batch operations"
+
+    invoke-direct {p0, p1}, Ljava/lang/NoSuchMethodError;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public getSpaceId()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getUpdateJson(Lcom/xiaomi/opensdk/pdc/UpdateOperation;)Lg6/b;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/lang/NoSuchMethodError;
+
+    const-string p1, "OpenPDC doesn\'t support batch operations"
+
+    invoke-direct {p0, p1}, Ljava/lang/NoSuchMethodError;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public requestDownload(Ljava/lang/String;Lcom/xiaomi/opensdk/pdc/asset/AssetEntity;)Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+    .locals 10
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object v0, p2, Lcom/xiaomi/opensdk/pdc/asset/AssetEntity;->type:Ljava/lang/String;
+
+    const-string v1, "type"
+
+    invoke-virtual {v3, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "id"
+
+    invoke-virtual {v3, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "/mic/open/pdc/apps/%s/spaces/%s/records/assets/%s"
+
+    invoke-static {p1, v0, v1}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v1}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object p2, p2, Lcom/xiaomi/opensdk/pdc/asset/AssetEntity;->assetID:Ljava/lang/String;
+
+    invoke-static {p2}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    filled-new-array {v0, v1, p2}, [Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-static {p1, p2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :try_start_0
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const-string v2, "GET"
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+
+    iget-boolean v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->isSuccess:Z
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->description:Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->errorType:Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;
+
+    iget v8, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->code:I
+
+    iget-wide v5, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->retryTime:J
+
+    iget-object v7, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->result:Ljava/lang/String;
+
+    iget-object v9, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->data:Lg6/b;
+
+    move-object v0, p1
+
+    move v4, v8
+
+    invoke-direct/range {v0 .. v9}, Lcom/xiaomi/opensdk/pdc/asset/AssetResult;-><init>(ZLjava/lang/String;Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;IJLjava/lang/String;ILg6/b;)V
+    :try_end_0
+    .catch Lcom/xiaomi/opensdk/pdc/SyncException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p1
+
+    :catch_0
+    move-exception p0
+
+    const-string p1, "OpenPdcSyncServerAdapter"
+
+    const-string p2, "requestDownload SyncException"
+
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+
+    const-string p2, "SyncException in requestDownload"
+
+    invoke-direct {p1, p2, p0}, Lcom/xiaomi/opensdk/pdc/asset/AssetException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public requestUploadAsset(Ljava/lang/String;Lcom/xiaomi/opensdk/file/model/RequestUploadParameter;)Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+    .locals 11
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+        }
+    .end annotation
+
+    const-string v0, "OpenPdcSyncServerAdapter"
+
+    new-instance v4, Ljava/util/HashMap;
+
+    invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
+
+    const-string v1, "clientId"
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v4, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v1, "token"
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v4, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "/mic/open/pdc/apps/%s/spaces/%s/records/assets/upload"
+
+    invoke-static {v1, v2, v3}, Lcom/xiaomi/accounts/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mAppId:Ljava/lang/String;
+
+    invoke-static {v2}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    iget-object v3, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mSpaceId:Ljava/lang/String;
+
+    invoke-static {v3}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    filled-new-array {v2, v3}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    :try_start_0
+    new-instance v1, Lg6/b;
+
+    invoke-direct {v1}, Lg6/b;-><init>()V
+
+    const-string v3, "storage"
+
+    invoke-virtual {p2}, Lcom/xiaomi/opensdk/file/model/RequestUploadParameter;->toJsonObject()Lg6/b;
+
+    move-result-object p2
+
+    invoke-virtual {v1, p2, v3}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p2, "type"
+
+    invoke-virtual {v1, p1, p2}, Lg6/b;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    const-string v3, "POST"
+
+    invoke-virtual {v1}, Lg6/b;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    const/4 v5, 0x0
+
+    move-object v1, p0
+
+    invoke-static/range {v1 .. v6}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetResult;
+
+    iget-boolean v2, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->isSuccess:Z
+
+    iget-object v3, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->description:Ljava/lang/String;
+
+    iget-object v4, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->errorType:Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;
+
+    iget v9, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->code:I
+
+    iget-wide v6, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->retryTime:J
+
+    iget-object v8, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->result:Ljava/lang/String;
+
+    iget-object v10, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;->data:Lg6/b;
+
+    move-object v1, p1
+
+    move v5, v9
+
+    invoke-direct/range {v1 .. v10}, Lcom/xiaomi/opensdk/pdc/asset/AssetResult;-><init>(ZLjava/lang/String;Lcom/xiaomi/opensdk/pdc/Constants$ErrorType;IJLjava/lang/String;ILg6/b;)V
+    :try_end_0
+    .catch Lcom/xiaomi/opensdk/pdc/SyncException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p1
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_0
+
+    :catch_1
+    move-exception p0
+
+    goto :goto_1
+
+    :goto_0
+    const-string p1, "JSONException in requestUploadAsset"
+
+    invoke-static {v0, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+
+    const-string p2, "JSONException in getAssetRequsetUploadBodyJson"
+
+    invoke-direct {p1, p2, p0}, Lcom/xiaomi/opensdk/pdc/asset/AssetException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+
+    :goto_1
+    const-string p1, "requestUploadAsset SyncException"
+
+    invoke-static {v0, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    new-instance p1, Lcom/xiaomi/opensdk/pdc/asset/AssetException;
+
+    const-string p2, "SyncException in requestUploadAsset"
+
+    invoke-direct {p1, p2, p0}, Lcom/xiaomi/opensdk/pdc/asset/AssetException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public update(Lcom/xiaomi/opensdk/pdc/UpdateOperation;)Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/xiaomi/opensdk/pdc/SyncException;
+        }
+    .end annotation
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    const-string v0, "clientId"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mClientId:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "token"
+
+    iget-object v1, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mToken:Ljava/lang/String;
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-direct {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getFullHost()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, p1}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getUpdateRequestPath(Lcom/xiaomi/opensdk/pdc/UpdateOperation;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v0, p0, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->mEnvironment:Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;
+
+    invoke-direct {p0, p1}, Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter;->getUpdateBodyJson(Lcom/xiaomi/opensdk/pdc/UpdateOperation;)Lg6/b;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lg6/b;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v2, "PUT"
+
+    const/4 v4, 0x0
+
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/opensdk/pdc/OpenPdcRequest;->request(Lcom/xiaomi/opensdk/pdc/OpenPdcSyncServerAdapter$Environment;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;)Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/opensdk/pdc/OpenPdcUtils;->parseUploadResult(Lcom/xiaomi/opensdk/pdc/OpenPdcRequest$SyncOperationResult;)Lcom/xiaomi/opensdk/pdc/UploadOperation$Result;
+
+    move-result-object p0
+
+    return-object p0
+.end method

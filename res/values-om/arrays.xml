@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Afaan Azerbaajaanii</item>
+        <item>Afaan Maaleyii</item>
+        <item>Afaan Cheekii</item>
+        <item>Afaan Jarmanii</item>
+        <item>Afaan Ingilizii</item>
+        <item>Afaan Ispeenishii</item>
+        <item>Afaan Faransaayii</item>
+        <item>Afaan Indooneezhiyaa</item>
+        <item>Afaan Xaaliyaanii</item>
+        <item>Afaan Haangaarii</item>
+        <item>Afaan Dachii</item>
+        <item>Uzbeekii</item>
+        <item>Afaan Poolaandi</item>
+        <item>Afaan Poortugaal</item>
+        <item>Afaan Roomaaniyaa</item>
+        <item>Afaan Isloovaakiyaa</item>
+        <item>Afaan Veetnaam</item>
+        <item>Afaan Turkii</item>
+        <item>Afaan Giriikii</item>
+        <item>Afaan Kaazaak</item>
+        <item>Afaan Raashiyaa</item>
+        <item>Afaan Arabaa</item>
+        <item>Afaan Hindii</item>
+        <item>Afaan Taayilaandi</item>
+        <item>Burmesii</item>
+        <item>Afaan Kooriyaa</item>
+        <item>Afaan Jappaanii</item>
+        <item>Chaayinaa salphaa</item>
+        <item>Chaayinaa Aadaa (Naannoo Taayiwaan)</item>
+        <item>Chaayinaa Aadaa (Hong Kong SAR)</item>
+        <item>Filipinoo</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Afaan Azerbaajaanii</item>
+        <item>Afaan Maaleyii</item>
+        <item>Afaan Cheekii</item>
+        <item>Afaan Jarmanii</item>
+        <item>Afaan Ingilizii</item>
+        <item>Afaan Ispeenishii</item>
+        <item>Afaan Faransaayii</item>
+        <item>Afaan Indooneezhiyaa</item>
+        <item>Afaan Xaaliyaanii</item>
+        <item>Afaan Dachii</item>
+        <item>Uzbeekii</item>
+        <item>Afaan Poolaandi</item>
+        <item>Afaan Poortugaal</item>
+        <item>Afaan Roomaaniyaa</item>
+        <item>Afaan Isloovaakiyaa</item>
+        <item>Afaan Veetnaam</item>
+        <item>Afaan Turkii</item>
+        <item>Afaan Giriikii</item>
+        <item>Afaan Kaazaak</item>
+        <item>Afaan Raashiyaa</item>
+        <item>Afaan Arabaa</item>
+        <item>Afaan Hindii</item>
+        <item>Afaan Taayilaandi</item>
+        <item>Burmesii</item>
+        <item>Afaan Kooriyaa</item>
+        <item>Afaan Jappaanii</item>
+        <item>Chaayinaa (Mandarin)</item>
+        <item>Chaayinaa (Kaantooniis)</item>
+        <item>Filipinoo</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Muuziqaa</item>
+        <item>Sagalee</item>
+        <item>Gaaffii fi deebii</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Muuziqaa</item>
+        <item>Sagalee</item>
+        <item>Gaaffii fi deebii</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Dhiira</item>
+        <item>Dhalaa</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Afaan Chaayinaa</item>
+        <item>Afaan Ingilizii</item>
+        <item>Afaan Jarmanii</item>
+        <item>Afaan Raashiyaa</item>
+        <item>Afaan Faransaayii</item>
+        <item>Afaan Kooriyaa</item>
+        <item>Afaan Poortugaal</item>
+        <item>Afaan Jappaanii</item>
+        <item>Afaan Ispeenishii</item>
+        <item>Afaan Xaaliyaanii</item>
+        <item>Afaan Hindii</item>
+        <item>Afaan Indooneezhiyaa</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Ol’aanaa</item>
+        <item>Standardii</item>
+        <item>Gadaanaa</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Muuziqaa</item>
+        <item>Sagalee</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Sagalee qoodi</item>
+        <item>Barruu qooduu</item>
+    </string-array>
+</resources>

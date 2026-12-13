@@ -1,0 +1,268 @@
+.class public Lcom/xiaomi/ai/api/intent/domain/AlarmItems;
+.super Lcom/xiaomi/ai/api/intent/IntentionEntity;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/xiaomi/ai/api/intent/domain/AlarmItems$selected;,
+        Lcom/xiaomi/ai/api/intent/domain/AlarmItems$origin;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T::",
+        "Lcom/xiaomi/ai/api/intent/EntityType;",
+        ">",
+        "Lcom/xiaomi/ai/api/intent/IntentionEntity<",
+        "TT;",
+        "Lcom/xiaomi/ai/api/intent/general;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+    .annotation runtime Lcom/xiaomi/ai/api/common/Required;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+.field private value:Lcom/xiaomi/ai/api/intent/Slot;
+    .annotation runtime Lcom/xiaomi/ai/api/common/Required;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/xiaomi/ai/api/intent/Slot<",
+            "LB2/s;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/xiaomi/ai/api/intent/IntentionEntity;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/xiaomi/ai/api/intent/EntityType;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 2
+    invoke-direct {p0}, Lcom/xiaomi/ai/api/intent/IntentionEntity;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/xiaomi/ai/api/intent/EntityType;Lcom/xiaomi/ai/api/intent/Slot;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Lcom/xiaomi/ai/api/intent/Slot<",
+            "LB2/s;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 4
+    invoke-direct {p0}, Lcom/xiaomi/ai/api/intent/IntentionEntity;-><init>()V
+
+    .line 5
+    iput-object p1, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+
+    .line 6
+    iput-object p2, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->value:Lcom/xiaomi/ai/api/intent/Slot;
+
+    return-void
+.end method
+
+.method public static read(Lcom/fasterxml/jackson/databind/i;Lcom/xiaomi/common/Optional;)Lcom/xiaomi/ai/api/intent/domain/AlarmItems;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/fasterxml/jackson/databind/i;",
+            "Lcom/xiaomi/common/Optional<",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lcom/xiaomi/ai/api/intent/domain/AlarmItems;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/reflect/InvocationTargetException;,
+            Ljava/lang/NoSuchMethodException;,
+            Ljava/lang/IllegalAccessException;,
+            Lcom/fasterxml/jackson/core/JsonProcessingException;
+        }
+    .end annotation
+
+    new-instance v0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;
+
+    const-string v1, "AlarmItems"
+
+    invoke-static {p0, v1, p1}, Lcom/xiaomi/ai/api/intent/IntentUtils;->readEntityType(Lcom/fasterxml/jackson/databind/i;Ljava/lang/String;Lcom/xiaomi/common/Optional;)Lcom/xiaomi/ai/api/intent/EntityType;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;-><init>(Lcom/xiaomi/ai/api/intent/EntityType;)V
+
+    const-string p1, "value"
+
+    invoke-virtual {p0, p1}, Lcom/fasterxml/jackson/databind/i;->t(Ljava/lang/String;)Lcom/fasterxml/jackson/databind/i;
+
+    move-result-object p0
+
+    const-class p1, Lcom/fasterxml/jackson/databind/i;
+
+    invoke-static {p0, p1}, Lcom/xiaomi/ai/api/intent/IntentUtils;->readSlot(Lcom/fasterxml/jackson/databind/i;Ljava/lang/Class;)Lcom/xiaomi/ai/api/intent/Slot;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->setValue(Lcom/xiaomi/ai/api/intent/Slot;)Lcom/xiaomi/ai/api/intent/domain/AlarmItems;
+
+    return-object v0
+.end method
+
+.method public static write(Lcom/xiaomi/ai/api/intent/domain/AlarmItems;)Lcom/fasterxml/jackson/databind/i;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/reflect/InvocationTargetException;,
+            Ljava/lang/NoSuchMethodException;,
+            Ljava/lang/IllegalAccessException;
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+
+    invoke-static {v0}, Lcom/xiaomi/ai/api/intent/IntentUtils;->writeEntityType(Lcom/xiaomi/ai/api/intent/EntityType;)Lcom/fasterxml/jackson/databind/i;
+
+    move-result-object v0
+
+    check-cast v0, LB2/s;
+
+    iget-object p0, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->value:Lcom/xiaomi/ai/api/intent/Slot;
+
+    invoke-static {p0}, Lcom/xiaomi/ai/api/intent/IntentUtils;->writeSlot(Lcom/xiaomi/ai/api/intent/Slot;)LB2/s;
+
+    move-result-object p0
+
+    const-string v1, "value"
+
+    invoke-virtual {v0, p0, v1}, LB2/s;->H(Lcom/fasterxml/jackson/databind/i;Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public __1()Lcom/xiaomi/ai/api/intent/EntityType;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+
+    return-object p0
+.end method
+
+.method public getEntityType()Lcom/xiaomi/ai/api/intent/EntityType;
+    .locals 0
+    .annotation runtime Lcom/xiaomi/ai/api/common/Required;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+
+    return-object p0
+.end method
+
+.method public getValue()Lcom/xiaomi/ai/api/intent/Slot;
+    .locals 0
+    .annotation runtime Lcom/xiaomi/ai/api/common/Required;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/xiaomi/ai/api/intent/Slot<",
+            "LB2/s;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->value:Lcom/xiaomi/ai/api/intent/Slot;
+
+    return-object p0
+.end method
+
+.method public setEntityType(Lcom/xiaomi/ai/api/intent/EntityType;)Lcom/xiaomi/ai/api/intent/domain/AlarmItems;
+    .locals 0
+    .annotation runtime Lcom/xiaomi/ai/api/common/Required;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)",
+            "Lcom/xiaomi/ai/api/intent/domain/AlarmItems;"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->entity_type:Lcom/xiaomi/ai/api/intent/EntityType;
+
+    return-object p0
+.end method
+
+.method public setValue(Lcom/xiaomi/ai/api/intent/Slot;)Lcom/xiaomi/ai/api/intent/domain/AlarmItems;
+    .locals 0
+    .annotation runtime Lcom/xiaomi/ai/api/common/Required;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/xiaomi/ai/api/intent/Slot<",
+            "LB2/s;",
+            ">;)",
+            "Lcom/xiaomi/ai/api/intent/domain/AlarmItems;"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/xiaomi/ai/api/intent/domain/AlarmItems;->value:Lcom/xiaomi/ai/api/intent/Slot;
+
+    return-object p0
+.end method

@@ -1,0 +1,192 @@
+{
+  "type": "urn:aiot-spec-v3:com.mi.phones:device:phones:0:1.0",
+  "description": "",
+  "protocol-version": "3.0",
+  "class": "MiPhone",
+  "dynamic": 0,
+  "ddfid": 7143426,
+  "modules": {
+    "iid": 1,
+    "type": "urn:aiot-spec-v3:com.mi.phones:module:[com.android.soundrecorder]:0:1.0",
+    "description": "start recording",
+    "name": "com.android.soundrecorder",
+    "services": {
+      "iid": 1,
+      "type": "urn:aiot-spec-v3:com.mi.phones:service:[com.android.soundrecorder/soundrecorder]:0:1.0",
+      "description": "recording service",
+      "name": "soundrecorder",
+      "actions": [
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/soundrecording]:0:1.0",
+          "description": "开始/暂停/继续/停止录音",
+          "in": [
+            {
+              "name":"extra_record_type_from_aiaction",
+              "value": "录音操作类型",
+              "description": "录音操作类型",
+              "format": "int32",
+              "valueList": [
+                {"value": 0, "description": "开始录音"},
+                {"value": 1, "description": "暂停录音"},
+                {"value": 2, "description": "继续录音"},
+                {"value": 3, "description": "结束录音"}
+              ]
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "format": "uint32",
+              "value-list": [
+                {"value": 0, "description": "执行成功"},
+                {"value": -1, "description": "执行失败"},
+                {"value": -101, "description": "当前没有在正在进行的录音"},
+                {"value": -102, "description": "录音已经暂停"},
+                {"value": -103, "description": "执行时依赖CTA授权"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/soundsearch]:0:1.0",
+          "description": "搜索xx录音",
+          "in": [
+            {
+              "name":"keywords",
+              "description": "搜索key",
+              "format": "string"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {"value": 0, "description": "执行成功"},
+                {"value": -1, "description": "执行失败"},
+                {"value": -103, "description": "执行时依赖CTA授权"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/soundplay]:0:1.0",
+          "description": "开始/暂停/继续播放",
+          "in": [
+            {
+              "name":"extra_play_type_from_aiaction",
+              "value": "播放操作类型",
+              "description": "播放操作类型",
+              "format": "int32",
+              "valueList": [
+                {"value": 0, "description": "开始播放"},
+                {"value": 1, "description": "暂停播放"},
+                {"value": 2, "description": "继续播放"}
+              ]
+            },{
+              "name": "extra_play_position_from_aiaction",
+              "description": "播放录音第xx条录音",
+              "format": "int32"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "format": "uint32",
+              "value-list": [
+                {"value": 0, "description": "执行成功"},
+                {"value": -1, "description": "执行失败"},
+                {"value": -103, "description": "执行时依赖CTA授权"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/sounddelete]:0:1.0",
+          "description": "预删除第xx条录音",
+          "in": [
+            {
+              "name":"extra_delete_position_from_aiaction",
+              "description": "删除第xx条录音",
+              "format": "int32"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {"value": 0, "description": "执行成功"},
+                {"value":-1, "description": "录音不存在，执行失败"},
+                {"value":-2, "description": "录音本地不存在，执行失败"},
+                {"value": -103, "description": "执行时依赖CTA授权"}
+              ]
+            },
+            {
+              "name": "record_file_id",
+              "description": "录音密文",
+              "format": "string"
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/sounddeleteverified]:0:1.0",
+          "description": "确认删除",
+          "in": [
+            {
+              "name": "record_file_id",
+              "description": "录音密文",
+              "format": "string"
+            },
+            {
+              "name": "is_delete_cloud",
+              "value": "是否删除云端",
+              "description": "是否删除云端",
+              "format": "boolean",
+              "value-list": [
+                {"value": false, "description": "不删除云端"},
+                {"value": true, "description": "删除云端"}
+              ]
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "format": "uint32",
+              "value-list": [
+                {"value":  0, "description": "执行成功"},
+                {"value": -1, "description": "录音未上传云端，执行失败"},
+                {"value": -2, "description": "录音不存在，执行失败"},
+                {"value": -3, "description": "删除录音执行超时"},
+                {"value": -103, "description": "执行时依赖CTA授权"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/openrecordpreviewactivity]:0:1.0",
+          "description": "打开录音机首页",
+          "in": [],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "format": "uint32",
+              "value-list": [
+                {"value":  0, "description": "执行成功"},
+                {"value": -1, "description": "执行失败"},
+                {"value": -10, "description": "已经是打开状态啦"},
+                {"value": -103, "description": "CTA未授权"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

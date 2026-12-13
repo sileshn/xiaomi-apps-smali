@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/miuix_appcompat_dialog_button_panel_horizontal_margin" android:paddingEnd="@dimen/miuix_appcompat_dialog_button_panel_horizontal_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@color/listview_fragment_title_color" android:id="@id/failed_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="以下3条录音文件由于未知原因恢复失败：" />
+    <com.android.soundrecorder.view.BaseRecyclerView android:id="@id/failed_list" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

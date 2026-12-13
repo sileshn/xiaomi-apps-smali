@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Azerbaijani</item>
+        <item>Malay</item>
+        <item>Czech</item>
+        <item>Jamusanci</item>
+        <item>Turanci</item>
+        <item>Espanya</item>
+        <item>Faransanci</item>
+        <item>Indonesiya</item>
+        <item>Italiyanci</item>
+        <item>Hungarian</item>
+        <item>Dutch</item>
+        <item>Uzbek</item>
+        <item>Folish</item>
+        <item>Portuguese</item>
+        <item>Romanian</item>
+        <item>Slovak</item>
+        <item>Vietnamese</item>
+        <item>Turkish</item>
+        <item>Greek</item>
+        <item>Kazakh</item>
+        <item>Rashanci</item>
+        <item>Larabci</item>
+        <item>Hindi</item>
+        <item>Thai</item>
+        <item>Burmese</item>
+        <item>Koriyanci</item>
+        <item>Jafananci</item>
+        <item>Sinanci mai sauki</item>
+        <item>Sinanci na gargajiya (yankin Taiwan)</item>
+        <item>Sinanci na gargajiya (Hong Kong SAR)</item>
+        <item>Filipino</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Azerbaijani</item>
+        <item>Malay</item>
+        <item>Czech</item>
+        <item>Jamusanci</item>
+        <item>Turanci</item>
+        <item>Espanya</item>
+        <item>Faransanci</item>
+        <item>Indonesiya</item>
+        <item>Italiyanci</item>
+        <item>Dutch</item>
+        <item>Uzbek</item>
+        <item>Polish</item>
+        <item>Portuguese</item>
+        <item>Romanian</item>
+        <item>Slovak</item>
+        <item>Vietnamese</item>
+        <item>Turkish</item>
+        <item>Greek</item>
+        <item>Kazakh</item>
+        <item>Rashanci</item>
+        <item>Larabci</item>
+        <item>Hindi</item>
+        <item>Thai</item>
+        <item>Burmese</item>
+        <item>Koriyanci</item>
+        <item>Jafananci</item>
+        <item>Sinanci (Mandarin)</item>
+        <item>Sinanci (Kantonese)</item>
+        <item>Filipino</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Kiɗa</item>
+        <item>Murya</item>
+        <item>Intabiyu</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Kiɗa</item>
+        <item>Murya</item>
+        <item>Intabiyu</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Namiji</item>
+        <item>Mace</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Sinanci</item>
+        <item>Turanci</item>
+        <item>Jamusanci</item>
+        <item>Rashanci</item>
+        <item>Faransanci</item>
+        <item>Koriyanci</item>
+        <item>Portuguese</item>
+        <item>Jafananci</item>
+        <item>Espanya</item>
+        <item>Italiyanci</item>
+        <item>Hindi</item>
+        <item>Indonesiya</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Mafi kyau</item>
+        <item>Daidai</item>
+        <item>Mara kyau</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Kiɗa</item>
+        <item>Murya</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Raba odiyo</item>
+        <item>Raba rubutu</item>
+    </string-array>
+</resources>

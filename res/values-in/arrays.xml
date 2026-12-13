@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Azerbaijan</item>
+        <item>Melayu</item>
+        <item>Ceko</item>
+        <item>Jerman</item>
+        <item>Inggris</item>
+        <item>Spanyol</item>
+        <item>Prancis</item>
+        <item>Indonesia</item>
+        <item>Italia</item>
+        <item>Hungaria</item>
+        <item>Belanda</item>
+        <item>Uzbek</item>
+        <item>Polandia</item>
+        <item>Portugis</item>
+        <item>Rumania</item>
+        <item>Slovakia</item>
+        <item>Vietnam</item>
+        <item>Turki</item>
+        <item>Yunani</item>
+        <item>Kazakh</item>
+        <item>Rusia</item>
+        <item>Arab</item>
+        <item>Hindi</item>
+        <item>Thai</item>
+        <item>Burma</item>
+        <item>Korea</item>
+        <item>Jepang</item>
+        <item>Mandarin sederhana</item>
+        <item>Mandarin Tradisional (Daerah Taiwan)</item>
+        <item>Mandarin Tradisional (Hong Kong SAR)</item>
+        <item>Filipino</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Azerbaijan</item>
+        <item>Melayu</item>
+        <item>Ceko</item>
+        <item>Jerman</item>
+        <item>Inggris</item>
+        <item>Spanyol</item>
+        <item>Prancis</item>
+        <item>Indonesia</item>
+        <item>Italia</item>
+        <item>Belanda</item>
+        <item>Uzbek</item>
+        <item>Polandia</item>
+        <item>Portugis</item>
+        <item>Rumania</item>
+        <item>Slovakia</item>
+        <item>Vietnam</item>
+        <item>Turki</item>
+        <item>Yunani</item>
+        <item>Kazakh</item>
+        <item>Rusia</item>
+        <item>Arab</item>
+        <item>Hindi</item>
+        <item>Thai</item>
+        <item>Burma</item>
+        <item>Korea</item>
+        <item>Jepang</item>
+        <item>Bahasa Mandarin</item>
+        <item>Bahasa Kanton</item>
+        <item>Filipino</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Musik</item>
+        <item>Suara</item>
+        <item>Wawancara</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Musik</item>
+        <item>Suara</item>
+        <item>Wawancara</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Pria</item>
+        <item>Wanita</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Mandarin</item>
+        <item>Inggris</item>
+        <item>Jerman</item>
+        <item>Rusia</item>
+        <item>Prancis</item>
+        <item>Korea</item>
+        <item>Portugis</item>
+        <item>Jepang</item>
+        <item>Spanyol</item>
+        <item>Italia</item>
+        <item>Hindi</item>
+        <item>Indonesia</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Tinggi</item>
+        <item>Standar</item>
+        <item>Rendah</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Musik</item>
+        <item>Suara</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Berbagi audio</item>
+        <item>Berbagi teks</item>
+    </string-array>
+</resources>

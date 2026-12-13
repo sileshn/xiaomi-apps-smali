@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="com.android.soundrecorder" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission. READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_SYNC_STATS"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACTION_HEADSET_PLUG"/>
+    <uses-permission android:name="com.xiaomi.permission.CLOUD_MANAGER"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="com.xiaomi.permission.SYNC_TAG_DATA"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.STATUS_BAR_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.MANAGE_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.xiaomi.permission.AUTH_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.PERM_USE_INFO"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.SYSTEM_PERMISSION_DECLARE"/>
+    <uses-permission android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="com.android.soundrecorder.NOTIFY_SAVE_COMPLETE"/>
+    <uses-permission android:name="com.xiaomi.market.sdk.UPDATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.miui.cloudserive.permission.USE_KEYCHAIN"/>
+    <uses-permission android:name="com.xiaomi.aicr.permission.NLS_CAPABILITY_PROVIDER"/>
+    <uses-permission android:name="miui.permission.ACCESS_AUDIOMONITOR"/>
+    <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"/>
+    <uses-permission android:name="com.xiaomi.mihomemanager.permission.receiveBroadcast"/>
+    <uses-permission android:name="com.miui.huanji.receivebroadcast"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="com.android.soundrecorder.SOUNDRECORDER_STATE"/>
+    <uses-permission android:name="com.aios.osbot.permission.BIND_APP_TOOL"/>
+    <uses-permission android:name="com.miui.voiceassist.UPLOAD_DOCUMENT"/>
+    <uses-permission android:name="com.miui.notes.permission.ACCESS_NOTE"/>
+    <queries>
+        <package android:name="com.miui.notes"/>
+        <package android:name="com.xiaomi.aiservice"/>
+        <package android:name="de.robv.android.xposed.installer"/>
+        <package android:name="com.saurik.substrate"/>
+        <package android:name="com.xiaomi.account"/>
+        <package android:name="com.xiaomi.controlscreen.account"/>
+        <package android:name="com.tencent.mm"/>
+        <package android:name="com.tencent.mobileqq"/>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.sina.weibo"/>
+        <package android:name="com.xiaomi.smarthome"/>
+        <package android:name="com.miui.greenguard"/>
+        <package android:name="com.mi.health"/>
+        <package android:name="com.android.mms"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.camera.action.CROP"/>
+        </intent>
+    </queries>
+    <permission android:name="com.android.soundrecorder.NOTIFY_SAVE_COMPLETE" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.android.soundrecorder.SOUNDRECORDER_STATE" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="miui.permission.ACCESS_RECORDS" android:protectionLevel="normal"/>
+    <permission android:name="miui.permission.RECORD_AUDIO" android:protectionLevel="signatureOrSystem"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="com.aios.osbot.action.MESSENGER"/>
+        </intent>
+        <package android:name="com.android.incallui"/>
+        <package android:name="com.android.phone"/>
+    </queries>
+    <uses-permission android:name="android.permission.CAPTURE_AUDIO_OUTPUT"/>
+    <uses-permission android:name="android.permission.CAPTURE_VOICE_COMMUNICATION_OUTPUT"/>
+    <uses-permission android:name="android.permission.CALL_AUDIO_INTERCEPTION"/>
+    <permission android:name="com.android.soundrecorder.ai.airecorder.permission.AI_CAPABILITY" android:protectionLevel="normal"/>
+    <uses-permission android:name="com.android.soundrecorder.ai.airecorder.permission.AI_CAPABILITY"/>
+    <uses-permission android:name="miui.permission.ACCESS_RECORDS"/>
+    <uses-permission android:name="com.xiaomi.aiservice.permission.AI_ABILITY"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <permission android:name="com.android.soundrecorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.soundrecorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.miui.bugreport.permission.DUMP_CACHED_LOG"/>
+    <uses-permission android:name="com.miui.mishare.PERMISSION.ALL"/>
+    <uses-permission android:name="com.xiaomi.ai.android.rpcserver.SPEECH_SERVER"/>
+    <application android:allowBackup="true" android:allowClearUserData="false" android:allowClearUserDataOnFailedRestore="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:backupAgent="com.android.soundrecorder.backup.SoundRecorderBackupAgent" android:dataExtractionRules="@xml/backup_rules" android:extractNativeLibs="true" android:hasFragileUserData="true" android:icon="@drawable/ic_launcher_soundrecorder" android:label="@string/app_name" android:name="com.android.soundrecorder.SoundRecorderApplication" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:resizeableActivity="true" android:supportsRtl="true">
+        <meta-data android:name="ai_app_code" android:value="61MW/INbFIc5NqnxOZuhbiPhRSd9FYERx1EqzE3OZwcXmO2+bXVVh83F+1qTGfKcoemR/nBPofcu5F00prkazw+B0JIiNUxzldtOLdpvc45jNxI/ZxD1zNl2da0KHj6YcVtYBdvQJWlmzLNGDNRwXFvIEF+ytnJc25yyFWQz7Tg"/>
+        <uses-library android:name="micloud-sdk" android:required="true"/>
+        <uses-library android:name="org.apache.http.legacy"/>
+        <uses-library android:name="com.miui.core" android:required="false"/>
+        <uses-library android:name="com.miui.system" android:required="false"/>
+        <meta-data android:name="com.xiaomi.xms.APP_ID" android:value="@string/xms_app_id"/>
+        <meta-data android:name="com.xiaomi.xms.BUILD_TYPE_DEBUG" android:value="false"/>
+        <meta-data android:name="com.miui.bugreport.LOG_DIR" android:resource="@xml/log_paths"/>
+        <meta-data android:name="maxFileMbSize" android:value="200"/>
+        <meta-data android:name="maxBackup" android:value="19"/>
+        <meta-data android:name="app_description_title" android:resource="@string/uninstall_warning_title"/>
+        <meta-data android:name="app_description_content" android:resource="@string/uninstall_warning_content"/>
+        <meta-data android:name="global_app_hide_enable" android:value="true"/>
+        <meta-data android:name="app_remove_icon_description_title" android:resource="@string/remove_icon_description_title"/>
+        <meta-data android:name="app_remove_icon_description_content" android:resource="@string/remove_icon_description_content"/>
+        <meta-data android:name="app_uninstall_description_title" android:resource="@string/uninstall_warning_title"/>
+        <meta-data android:name="app_uninstall_description_content" android:resource="@string/uninstall_warning_content"/>
+        <meta-data android:name="android.max_aspect" android:value="2.2"/>
+        <meta-data android:name="privacy_revoke_tips" android:value="@string/dialog_privacy_revoke_tips"/>
+        <meta-data android:name="required_permissions" android:value="@string/required_permissions"/>
+        <meta-data android:name="miui.screenOrientation" android:value="1.unspecified,2.portrait,3.unspecified"/>
+        <meta-data android:name="miui.dynamic_dpi_relaunch" android:value="false"/>
+        <meta-data android:name="miui.focusNotificationVersion" android:value="1"/>
+        <meta-data android:name="ai_recognize_version" android:value="1"/>
+        <meta-data android:name="miui.supportAppContinuity" android:value="true"/>
+        <meta-data android:name="is_support_aisearch" android:value="true"/>
+        <meta-data android:name="com.hyperos.AI_ACTION_DESCRIPTION" android:resource="@raw/aiaction_ddf_data"/>
+        <meta-data android:name="supportRuntimePermission" android:value="true"/>
+        <meta-data android:name="miui_keyguard_shortcuts" android:resource="@xml/keyguard_shortcuts"/>
+        <property android:name="miui.continuity.policy" android:value="5"/>
+        <activity android:exported="true" android:name="com.android.soundrecorder.view.SampleActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.android.soundrecorder.StartActivity" android:screenOrientation="behind" android:theme="@style/BaseTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.tap_share"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="audio/*"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.android.soundrecorder.AiOpenRecordPreviewActivity" android:targetActivity="com.android.soundrecorder.StartActivity">
+            <meta-data android:name="com.hyperos.AI_ACTION_PROPERTY" android:resource="@xml/aiaction_data_startactivity"/>
+            <intent-filter>
+                <action android:name="hyperos.action.AIACTION_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.android.soundrecorder.SoundRecorder" android:screenOrientation="behind" android:theme="@style/SoundRecorderTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="audio/amr"/>
+                <data android:mimeType="audio/3gpp"/>
+                <data android:mimeType="audio/mpeg"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.provider.MediaStore.RECORD_SOUND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="callrec"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="rec"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.DIRECT_RECORD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="mi.quicksearch.intent.action.RETRIEVE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="miui.supportFlipFullScreen" android:value="1"/>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.android.soundrecorder.AiRecordActivity" android:targetActivity="com.android.soundrecorder.SoundRecorder">
+            <meta-data android:name="com.hyperos.AI_ACTION_PROPERTY" android:resource="@xml/aiaction_data_soundrecorderactivity"/>
+            <intent-filter>
+                <action android:name="hyperos.action.AIACTION_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboard|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTask" android:name="com.android.soundrecorder.RecordPreviewActivity" android:screenOrientation="behind" android:theme="@style/PreviewActivityTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.RINGTONE_PICKER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.soundrecorder.action.View"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.globalsearch.soundrecorder"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="com.android.soundrecorder" android:path="/main" android:scheme="soundrecorder"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="com.android.soundrecorder" android:pathPattern="/cta" android:scheme="micloud"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="callrec"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="fmrec"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="cloudrec"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="nlp_search" android:scheme="recorder"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.osbot_card"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <property android:name="miui.continuity.policy" android:value="4"/>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.android.soundrecorder.AiSearchOrPlayActivity" android:targetActivity="com.android.soundrecorder.RecordPreviewActivity">
+            <meta-data android:name="com.hyperos.AI_ACTION_PROPERTY" android:resource="@xml/aiaction_data_recordpreviewactivity"/>
+            <intent-filter>
+                <action android:name="hyperos.action.AIACTION_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboard|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.android.soundrecorder.SoundPlaybackActivity" android:screenOrientation="behind" android:theme="@style/PlaybackActivityTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboard|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.android.soundrecorder.SoundPlaybackActivityProxy" android:screenOrientation="behind" android:theme="@style/ComponentTheme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="miui.intent.action.recorder.play"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="miui.dynamic_dpi_relaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.android.soundrecorder.SoundRecorderSettings" android:screenOrientation="behind" android:theme="@style/SoundRecorderTheme.Settings">
+            <intent-filter android:priority="110">
+                <action android:name="miui.intent.action.APP_SETTINGS"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="functionindex" android:resource="@xml/functionindex"/>
+            <meta-data android:name="miui.dynamic_dpi_relaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/settings_ai_recorder_title" android:launchMode="singleTop" android:name="com.android.soundrecorder.AiSettingsActivity" android:screenOrientation="behind" android:theme="@style/SoundRecorderTheme.Settings" android:windowSoftInputMode="adjustPan">
+            <intent-filter android:priority="110">
+                <action android:name="miui.intent.action.APP_SETTINGS"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTop" android:name="com.android.soundrecorder.PrivacySettingsActivity" android:screenOrientation="behind" android:theme="@style/SoundRecorderTheme.Settings" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.android.soundrecorder.CTAPermissionActivity" android:screenOrientation="behind" android:theme="@style/ComponentTheme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.android.soundrecorder.action.REQUEST_CTA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.android.soundrecorder.PermissionDescActivity" android:screenOrientation="behind" android:theme="@style/SoundRecorderTheme.Settings" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/clear_records" android:launchMode="singleTop" android:name="com.android.soundrecorder.clearrecords.ClearRecordsActivity" android:screenOrientation="behind" android:theme="@style/ClearRecordsActivityTheme"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/recent_delete" android:launchMode="singleTop" android:name="com.android.soundrecorder.trashbox.TrashBoxActivity" android:screenOrientation="behind" android:theme="@style/TrashBoxTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustResize"/>
+        <service android:exported="true" android:foregroundServiceType="mediaPlayback|microphone" android:name="com.android.soundrecorder.RecorderService" android:permission="miui.permission.RECORD_AUDIO" android:process=":remote">
+            <intent-filter>
+                <action android:name="miui.intent.action.recorderservice.BIND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="dataSync|microphone" android:name="com.android.soundrecorder.newrecognize.service.AsrService" android:process=":remote"/>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.android.soundrecorder.download.DownloadService" android:process=":remote"/>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.android.soundrecorder.SpeechRecognitionService" android:process=":remote"/>
+        <service android:exported="true" android:foregroundServiceType="dataSync" android:name="com.android.soundrecorder.sync.RecorderSyncService" android:process=":sync">
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter"/>
+            </intent-filter>
+            <meta-data android:name="android.content.SyncAdapter" android:resource="@xml/syncadapter_records"/>
+        </service>
+        <service android:exported="true" android:name="com.android.soundrecorder.backup.SoundRecorderBackupService" android:permission="com.xiaomi.permission.CLOUD_MANAGER">
+            <intent-filter>
+                <action android:name="miui.action.CLOUD_BACKUP_SETTINGS"/>
+                <action android:name="miui.action.CLOUD_RESTORE_SETTINGS"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.android.soundrecorder.trashbox.ClearExpiredRecordsService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="true" android:name="com.android.soundrecorder.SoundRecorderToolService" android:permission="com.aios.osbot.permission.BIND_APP_TOOL">
+            <intent-filter>
+                <action android:name="com.aios.osbot.action.APP_TOOL_PROVIDER"/>
+            </intent-filter>
+            <meta-data android:name="app_tools_summary" android:value="录音控制, 播放录音, 删除录音, 获取转录内容, 搜索录音"/>
+        </service>
+        <provider android:authorities="records" android:exported="true" android:multiprocess="false" android:name="com.android.soundrecorder.database.RecorderProvider" android:permission="miui.permission.ACCESS_RECORDS"/>
+        <provider android:authorities="com.android.soundrecorder.cloudbackup" android:exported="true" android:name="com.android.soundrecorder.backup.CloudBackupProvider" android:permission="com.xiaomi.permission.CLOUD_MANAGER"/>
+        <provider android:authorities="com.android.soundrecorder.provider" android:enabled="true" android:exported="false" android:name="com.android.soundrecorder.provider.SpProvider"/>
+        <provider android:authorities="com.android.soundrecorder.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.android.soundrecorder.database.RecorderFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="com.android.soundrecorder.cloudservices" android:exported="true" android:name="com.android.soundrecorder.CTAProvider"/>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.receiver.NotificationCancelReceiver">
+            <intent-filter>
+                <action android:name="com.android.soundrecorder.action.CANCEL_NOTIFICATION"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.receiver.MiShowReceiver">
+            <intent-filter>
+                <action android:name="com.xiaomi.mihomemanager.resetAppDataOrSetting"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.receiver.AccountsChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.accounts.LOGIN_ACCOUNTS_PRE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.receiver.RecordingRequestReceiver" android:permission="miui.permission.RECORD_AUDIO">
+            <intent-filter>
+                <action android:name="com.android.soundrecorder.RECORDING_REQUEST"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.soundrecorder.RECORDING_STOP"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.PrivacyReceiver">
+            <intent-filter>
+                <action android:name="com.xiaomi.action.MICLOUD_PRIVACY_DENIED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.LanguageReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.android.soundrecorder.settingprovider.RecSettingProvider" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.android.soundrecorder.settingprovider.RecSettingProvider">
+            <intent-filter>
+                <action android:name="miui.intent.action.SETTINGS_SEARCH_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <provider android:authorities="com.android.soundrecorder.ai.widget.provider" android:exported="true" android:name="com.android.soundrecorder.AiSettingsSupportProvider"/>
+        <receiver android:exported="true" android:name="com.android.soundrecorder.receiver.RecordingStateReceiver">
+            <intent-filter>
+                <action android:name="com.android.soundrecorder.ai.airecorder.action.STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <property android:name="android.view.PROPERTY_MIUI_SMOOTH_CORNER_ENABLED" android:value="true"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="com.android.soundrecorder.RecorderActivityProxy" android:screenOrientation="behind" android:taskAffinity="com.android.recorder.ai" android:theme="@style/ComponentTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <property android:name="miui.continuity.policy" android:value="4"/>
+            <intent-filter>
+                <action android:name="miui.intent.action.recorder.record"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="miui.supportFlipFullScreen" android:value="1"/>
+        </activity>
+        <activity android:exported="true" android:name="com.android.soundrecorder.SettingsFunctionActivity" android:screenOrientation="portrait" android:theme="@style/SettingsFunctionActivityTheme">
+            <intent-filter>
+                <action android:name="com.android.settings.action.AI_ENHANCED_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="com.android.settings.ai.enhanced.category" android:value="com.android.settings.category.ai.sound"/>
+            <meta-data android:name="com.android.settings.ai.enhanced.key" android:value="ai_sound_recognition"/>
+            <meta-data android:name="com.android.settings.ai.enhanced.title" android:resource="@string/settings_ai_recorder_title"/>
+            <meta-data android:name="com.android.settings.ai.enhanced.summary" android:resource="@string/settings_ai_recorder_summary"/>
+            <meta-data android:name="com.android.settings.ai.authority" android:value="com.android.soundrecorder.ai.widget.provider"/>
+        </activity>
+        <service android:enabled="true" android:exported="true" android:foregroundServiceType="microphone" android:name="com.android.soundrecorder.ai.airecorder.AIRecordService" android:process=":remote"/>
+        <provider android:authorities="com.android.soundrecorder.airecordprovider" android:enabled="true" android:exported="true" android:name="com.android.soundrecorder.ai.airecorder.provider.AIRecordProvider"/>
+        <uses-library android:name="libcdsprpc.so" android:required="false"/>
+        <meta-data android:name="ai_sdk_code" android:value="102"/>
+        <meta-data android:name="ai_sdk_name" android:value="1.0.2-b168044-251027-SNAPSHOT01"/>
+        <meta-data android:name="navigator" android:value="1.0"/>
+        <meta-data android:name="os_private_label" android:value="PRIVATE_OS040"/>
+        <meta-data android:name="market_sdk_version" android:value="3.2.26"/>
+        <meta-data android:name="miuixpreference" android:value="3.1"/>
+        <meta-data android:name="appcompat" android:value="3.1"/>
+        <meta-data android:name="miuixbasewidget" android:value="1.0"/>
+        <meta-data android:name="viewpager2" android:value="2.0"/>
+        <meta-data android:name="viewpager" android:value="2.0"/>
+        <meta-data android:name="bottomsheet" android:value="3.0"/>
+        <meta-data android:name="popupwidget" android:value="1.0"/>
+        <meta-data android:name="bottomnavigation" android:value="3.1"/>
+        <meta-data android:name="transition" android:value="1.0"/>
+        <meta-data android:name="navigation" android:value="1.0"/>
+        <service android:exported="false" android:name="com.xiaomi.passport.accountmanager.OwnAppXiaomiAccountAuthenticatorService">
+            <intent-filter>
+                <action android:name="com.xiaomi.accounts.AccountAuthenticator"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.xiaomi.account.service.AppAccountExchangeService" android:permission="com.xiaomi.permission.CLOUD_MANAGER">
+            <intent-filter>
+                <action android:name="com.xiaomi.account.action.BIND_ACCOUNT_EXCHANGE_SERVICE_V2"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.xiaomi.passport.ui.internal.PickCountryCodeActivity" android:theme="@style/PassportTheme.NoActionBar"/>
+        <activity android:exported="false" android:label="" android:name="com.xiaomi.passport.ui.page.UserAvatarUpdateActivity" android:screenOrientation="portrait" android:theme="@style/PassportTheme.Transparent"/>
+        <provider android:authorities="com.android.soundrecorder.passport.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.xiaomi.passport.ui.settings.provider.PassportFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/passport_provider_file_paths"/>
+        </provider>
+        <activity android:exported="true" android:name="com.xiaomi.passport.ui.sns.WXEntryActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.xiaomi.passport.ui.internal.ConfirmCredentialActivity" android:theme="@style/PassportTheme.NoActionBar" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.xiaomi.account.action.XIAOMI_ACCOUNT_QUICK_LOGIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.xiaomi.passport.ui.page.AccountLoginActivity" android:screenOrientation="behind" android:theme="@style/PassportTheme.NoActionBar" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:exported="false" android:label="@string/passport_account_user_details" android:name="com.xiaomi.passport.ui.page.UserInfoActivity" android:theme="@style/PassportTheme.NoActionBar"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.xiaomi.passport.ui.internal.PassportJsbWebViewActivity" android:theme="@style/PassportTheme.NoActionBar"/>
+        <meta-data android:name="androidbasewidget" android:value="1.0"/>
+        <meta-data android:name="miuixstretchablewidget" android:value="1.0"/>
+        <meta-data android:name="pickerwidget" android:value="1.0"/>
+        <meta-data android:name="flexible" android:value="1.0"/>
+        <meta-data android:name="slidingwidget" android:value="1.0"/>
+        <meta-data android:name="topnavigation" android:value="1.0"/>
+        <meta-data android:name="tablayout" android:value="1.0"/>
+        <meta-data android:name="recyclerview" android:value="2.0"/>
+        <meta-data android:name="springback" android:value="3.1"/>
+        <meta-data android:name="nestedheader" android:value="3.1"/>
+        <meta-data android:name="nest" android:value="2.0"/>
+        <provider android:authorities="com.android.soundrecorder.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="haptic" android:value="1.0"/>
+        <meta-data android:name="micloudview" android:value="1.0"/>
+        <meta-data android:name="textutilities" android:value="2.0"/>
+        <meta-data android:name="recyclerview_card" android:value="1.0"/>
+        <meta-data android:name="cardview" android:value="1.0"/>
+        <meta-data android:name="graphics" android:value="2.0"/>
+        <meta-data android:name="smooth" android:value="1.0"/>
+        <meta-data android:name="core" android:value="2.0"/>
+        <meta-data android:name="theme" android:value="1.0"/>
+        <meta-data android:name="recyclerview_animator" android:value="2.0"/>
+        <meta-data android:name="spring" android:value="1.0"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="dynamicoverscroller" android:value="2.0"/>
+        <meta-data android:name="folme" android:value="2.0"/>
+        <provider android:authorities="com.android.soundrecorder.AndroidAopContentProvider" android:exported="false" android:initOrder="100" android:multiprocess="true" android:name="com.flyjingfish.android_aop_core.AndroidAopContentProvider"/>
+        <meta-data android:name="com.miui.bugreport.DEFAULT_LOG_DIR" android:resource="@xml/default_log_paths"/>
+        <provider android:authorities="com.android.soundrecorder.provider.bugreport" android:exported="true" android:name="com.miui.bugreport.logprovider.DumpLogProvider" android:permission="com.miui.bugreport.permission.DUMP_CACHED_LOG">
+            <intent-filter>
+                <action android:name="com.miui.bugreport.intent.ACTION_DUMP_CACHED_LOG"/>
+            </intent-filter>
+        </provider>
+        <meta-data android:name="animation" android:value="1.0"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="log" android:value="1.0"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <meta-data android:name="devicebaseinfo" android:value="1.0"/>
+        <receiver android:exported="true" android:name="miui.settings.commonlib.ApplicationReceiverStub">
+            <intent-filter>
+                <action android:name="miui.intent.action.RESTART_APP_STUB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

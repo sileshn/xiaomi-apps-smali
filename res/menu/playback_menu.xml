@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/action_rename" android:id="@id/menu_item_rename" android:title="@string/rename" />
+        <item android:icon="@drawable/action_refresh" android:id="@id/menu_item_rerecognize" android:title="@string/playback_menu_rerecognize" />
+        <item android:icon="@drawable/action_copy" android:id="@id/menu_item_copy_text" android:title="@string/playback_menu_copy_text" />
+        <item android:icon="@drawable/flag_list_icon" android:id="@id/menu_item_mark_list" android:title="@string/flag_list" />
+        <item android:icon="@drawable/action_hide_speaker" android:id="@id/menu_item_hide_speaker" android:title="@string/playback_menu_hide_speaker" />
+        <item android:icon="@drawable/action_show_speaker" android:id="@id/menu_item_show_speaker" android:title="@string/playback_menu_show_speaker" />
+        <item android:icon="@drawable/action_download" android:id="@id/menu_item_notes" android:title="@string/playback_menu_to_note" />
+        <item android:icon="@drawable/action_share" android:id="@id/menu_item_share" android:title="@string/playback_menu_share" />
+        <item android:icon="@drawable/action_delete" android:id="@id/menu_item_delete" android:title="@string/playback_delete_records" />
+    </group>
+</menu>

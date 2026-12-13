@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.soundrecorder.view.CustomScrollView android:id="@id/playback_custom_scroll_view" android:visibility="visible" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/sound_linear" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/playback_time_text_size_big" android:textColor="@color/sound_wave_playing_time_text_color" android:gravity="center" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="@dimen/playback_time_height_big" android:includeFontPadding="false" android:fontFeatureSettings="tnum" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/quality_and_scene" android:layout_width="wrap_content" android:layout_height="@dimen/playback_quality_row_height_big" android:paddingStart="@dimen/ai_recognize_quality_and_scene_padding_start" android:paddingEnd="@dimen/ai_recognize_quality_and_scene_padding_end">
+            <TextView android:textSize="@dimen/playback_quality_text_size_big" android:textColor="@color/recording_quality_flag_color" android:gravity="center" android:id="@id/recording_quality_flag" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/playback_quality_text_size_big" android:textColor="@color/recording_quality_flag_color" android:gravity="center" android:id="@id/recording_scene" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="@dimen/recording_scene_drawablePadding" android:drawableStart="@drawable/divider" android:layout_marginStart="@dimen/recording_scene_marginStart" />
+        </LinearLayout>
+        <Space android:layout_width="match_parent" android:layout_height="@dimen/playback_wave_text_gap" />
+        <FrameLayout android:id="@id/sound_wave_container" android:layout_width="match_parent" android:layout_height="@dimen/playback_wave_height_big">
+            <com.android.soundrecorder.view.SoundWaveView android:id="@id/sound_wave_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="yes" />
+        </FrameLayout>
+    </LinearLayout>
+</com.android.soundrecorder.view.CustomScrollView>

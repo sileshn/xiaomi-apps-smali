@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>အဇာဘိုင်ဂျန်</item>
+        <item>မလေး</item>
+        <item>ချက်</item>
+        <item>ဂျာမန်</item>
+        <item>အင်္ဂလိပ်</item>
+        <item>စပိန်</item>
+        <item>ပြင်သစ်</item>
+        <item>အင်ဒိုနီးရှား</item>
+        <item>အီတလီ</item>
+        <item>ဟန်ဂေရီ</item>
+        <item>ဒတ်(ချ်)</item>
+        <item>ဥဇဘက်</item>
+        <item>ပိုလန်</item>
+        <item>ပေါ်တူဂီ</item>
+        <item>ရိုမေးနီးယား</item>
+        <item>ဆလိုဗက်</item>
+        <item>ဗီယာနမ်</item>
+        <item>တူရကီ</item>
+        <item>ဂရိ</item>
+        <item>ကာဇက်</item>
+        <item>ရုရှ</item>
+        <item>အာရပ်</item>
+        <item>ဟိန္ဒူ</item>
+        <item>ထိုင်း</item>
+        <item>ဗမာ</item>
+        <item>ကိုးရီးယား</item>
+        <item>ဂျပန်</item>
+        <item>တရုတ်စာအသစ်</item>
+        <item>ရိုးရာတရုတ် (ထိုင်ဝမ်ဒေသ)</item>
+        <item>ရိုးရာတရုတ် (ဟောင်ကောင် SAR)</item>
+        <item>ဖိလစ်ပိုင်</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>အဇာဘိုင်ဂျန်</item>
+        <item>မလေး</item>
+        <item>ချက်</item>
+        <item>ဂျာမန်</item>
+        <item>အင်္ဂလိပ်</item>
+        <item>စပိန်</item>
+        <item>ပြင်သစ်</item>
+        <item>အင်ဒိုနီးရှား</item>
+        <item>အီတလီ</item>
+        <item>ဒတ်(ချ်)</item>
+        <item>ဥဇဘက်</item>
+        <item>ပိုလန်</item>
+        <item>ပေါ်တူဂီ</item>
+        <item>ရိုမေးနီးယား</item>
+        <item>ဆလိုဗက်</item>
+        <item>ဗီယာနမ်</item>
+        <item>တူရကီ</item>
+        <item>ဂရိ</item>
+        <item>ကာဇက်</item>
+        <item>ရုရှ</item>
+        <item>အာရပ်</item>
+        <item>ဟိန္ဒူ</item>
+        <item>ထိုင်း</item>
+        <item>ဗမာ</item>
+        <item>ကိုးရီးယား</item>
+        <item>ဂျပန်</item>
+        <item>တရုတ် (မန်ဒရင်း)</item>
+        <item>တရုတ် (ကန်တုံ)</item>
+        <item>ဖိလစ်ပိုင်</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>တေးဂီတ</item>
+        <item>အသံ</item>
+        <item>အင်တာဗျူး</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>တေးဂီတ</item>
+        <item>အသံ</item>
+        <item>အင်တာဗျူး</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>ကျား</item>
+        <item>မ</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>တရုတ်</item>
+        <item>အင်္ဂလိပ်</item>
+        <item>ဂျာမန်</item>
+        <item>ရုရှ</item>
+        <item>ပြင်သစ်</item>
+        <item>ကိုးရီးယား</item>
+        <item>ပေါ်တူဂီ</item>
+        <item>ဂျပန်</item>
+        <item>စပိန်</item>
+        <item>အီတလီ</item>
+        <item>ဟိန္ဒူ</item>
+        <item>အင်ဒိုနီးရှား</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>မြင့်သော</item>
+        <item>ပုံမှန်</item>
+        <item>နိမ့်</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>တေးဂီတ</item>
+        <item>အသံ</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>အသံမျှဝေရန်</item>
+        <item>စာသားမျှဝေရန်</item>
+    </string-array>
+</resources>

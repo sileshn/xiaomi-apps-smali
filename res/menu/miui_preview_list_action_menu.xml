@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/action_rename" android:id="@id/menu_rename" android:title="@string/rename" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/action_download" android:id="@id/menu_download" android:title="@string/download" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/action_send" android:id="@id/menu_send" android:title="@string/send" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/action_save_as" android:id="@id/menu_save_as" android:title="@string/save_as" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/action_delete" android:id="@id/menu_delete" android:title="@string/delete" app:showAsAction="ifRoom" />
+</menu>

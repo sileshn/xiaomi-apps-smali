@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="one">%d položka</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položky</item>
+        <item quantity="other">%d položek</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="one">Smazat %d nahrávku z cloudu?</item>
+        <item quantity="few">Smazat %d nahrávky z cloudu?</item>
+        <item quantity="many">Smazat %d nahrávky z cloudu?</item>
+        <item quantity="other">Smazat %d nahrávek z cloudu?</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="one">Smazat %d nahrávku?</item>
+        <item quantity="few">Smazat %d nahrávky?</item>
+        <item quantity="many">Smazat %d nahrávky?</item>
+        <item quantity="other">Smazat %d nahrávek?</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Za hodinu</item>
+        <item quantity="few">Za hodinu</item>
+        <item quantity="many">Za hodinu</item>
+        <item quantity="other">Za hodinu</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Za půl hodiny</item>
+        <item quantity="few">Za půl hodiny</item>
+        <item quantity="many">Za půl hodiny</item>
+        <item quantity="other">Za půl hodiny</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Okamžitě</item>
+        <item quantity="few">Okamžitě</item>
+        <item quantity="many">Okamžitě</item>
+        <item quantity="other">Okamžitě</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">Za 1 minutu</item>
+        <item quantity="few">Za %d minuty</item>
+        <item quantity="many">Za %d minuty</item>
+        <item quantity="other">Za %d minut</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="one">%d položka</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položky</item>
+        <item quantity="other">%d položek</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Vybrána %d položka</item>
+        <item quantity="few">Vybrány %d položky</item>
+        <item quantity="many">Vybráno %d položky</item>
+        <item quantity="other">Vybráno %d položek</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="one">Málo místa na úložišti (zbývá méně než %d minuta)</item>
+        <item quantity="few">Málo místa na úložišti (zbývají méně než %d minuty)</item>
+        <item quantity="many">Málo místa na úložišti (zbývá méně než %d minuty)</item>
+        <item quantity="other">Málo místa na úložišti (zbývá méně než %d minut)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Před minutou</item>
+        <item quantity="few">Před %d minutami</item>
+        <item quantity="many">Před %d minutou</item>
+        <item quantity="other">Před %d minutami</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="one">Smazané nahrávky lze obnovit do %d dne</item>
+        <item quantity="few">Smazané nahrávky lze obnovit do %d dní</item>
+        <item quantity="many">Smazané nahrávky lze obnovit do %d dní</item>
+        <item quantity="other">Smazané nahrávky lze obnovit do %d dní</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="one">Stažena %d nahrávka</item>
+        <item quantity="few">Staženy %d nahrávky</item>
+        <item quantity="many">Staženo %d nahrávky</item>
+        <item quantity="other">Staženo %d nahrávek</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="one">Obnovení %d položky se nezdařilo kvůli neznámé chybě.</item>
+        <item quantity="few">Obnovení %d položek se nezdařilo kvůli neznámé chybě.</item>
+        <item quantity="many">Obnovení %d položky se nezdařilo kvůli neznámé chybě.</item>
+        <item quantity="other">Obnovení %d položek se nezdařilo kvůli neznámé chybě.</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="one">%d nahrávka</item>
+        <item quantity="few">%d nahrávek</item>
+        <item quantity="many">%d nahrávky</item>
+        <item quantity="other">%d nahrávky</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="one">%d nahrávka</item>
+        <item quantity="few">%d nahrávky</item>
+        <item quantity="many">%d nahrávek</item>
+        <item quantity="other">%d nahrávek</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="one">%d nahrávka hovoru</item>
+        <item quantity="few">%d nahrávky hovorů</item>
+        <item quantity="many">%d nahrávky hovorů</item>
+        <item quantity="other">%d nahrávek hovorů</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="one">%d rádiová nahrávka</item>
+        <item quantity="few">%d rádiové nahrávky</item>
+        <item quantity="many">%d rádiové nahrávky</item>
+        <item quantity="other">%d rádiových nahrávek</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="one">%d zvuková nahrávka</item>
+        <item quantity="few">%d zvukové nahrávky</item>
+        <item quantity="many">%d zvukové nahrávky</item>
+        <item quantity="other">%d zvukových nahrávek</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="one">Nalezena %d nahrávka</item>
+        <item quantity="few">Nalezeny %d nahrávky</item>
+        <item quantity="many">Nalezeno %d nahrávky</item>
+        <item quantity="other">Nalezeno %d nahrávek</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="one">Zbývá %d den</item>
+        <item quantity="few">Zbývají %d dny</item>
+        <item quantity="many">Zbývá %d dne</item>
+        <item quantity="other">Zbývá %d dní</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="one">Trvale odstranit %d vybranou nahrávku?</item>
+        <item quantity="few">Trvale odstranit %d vybrané nahrávky?</item>
+        <item quantity="many">Trvale odstranit %d vybrané nahrávky?</item>
+        <item quantity="other">Trvale odstranit %d vybraných nahrávek?</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="one">%d nesynchr. nahrávka</item>
+        <item quantity="few">%d nesynchr. nahrávky</item>
+        <item quantity="many">%d nesynchr. nahrávky</item>
+        <item quantity="other">%d nesynchr. nahrávek</item>
+    </plurals>
+</resources>

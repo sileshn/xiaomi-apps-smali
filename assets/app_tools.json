@@ -1,0 +1,48 @@
+[
+  {
+    "name": "manage_recording",
+    "description": "管理录音机的音频录制：开始、停止、暂停、继续、查询录音状态。当用户说\"开始录音\"、\"停止录音\"、\"暂停录音\"、\"继续录音\"、\"在录音吗\"时调用。仅适用于录音机 app 的音频录制控制，不适用于音频编辑、音频播放、屏幕录制等场景。与 screenrecorder 类工具的区别：本工具专用于麦克风音频录制，screenrecorder 用于屏幕画面录制，两者互不替代。",
+    "method": "manageRecording",
+    "class": "com.android.soundrecorder.SoundRecorderToolService",
+    "paramCount": 2,
+    "params": [
+      {"name": "action", "type": "string", "description": "操作类型：start=开始录音，stop=停止并保存，pause=暂停，resume=继续，get_status=查询状态。stop 会保存文件并结束录音；pause 仅暂停，可通过 resume 继续。", "required": true, "index": 0},
+      {"name": "record_format", "type": "string", "description": "录音格式，仅 action=start 时有效。wav=高质量录音，mp3=高采样率录音，不传则使用录音机默认设置。", "required": false, "index": 1}
+    ]
+  },
+  {
+    "name": "play_audio_file",
+    "description": "播放指定的录音文件，打开录音机播放界面。当用户说\"播放这个录音\"、\"听一下这个文件\"时调用。支持 mp3/wav/aac/amr/ogg/flac 等格式。仅用于播放已有的音频文件，不用于录音控制（使用 manage_recording）、音频编辑或屏幕录制。可通过 db_id（优先）或 file_path 定位文件。成功时返回正在播放的文件名。",
+    "method": "playAudioFile",
+    "class": "com.android.soundrecorder.SoundRecorderToolService",
+    "paramCount": 2,
+    "params": [
+      {"name": "db_id", "type": "integer", "description": "录音的数据库 ID，由 manage_recording stop 返回。优先使用此参数定位录音，查不到再用 file_path。", "required": false, "index": 0},
+      {"name": "file_path", "type": "string", "description": "音频文件的绝对路径，例如 /storage/emulated/0/MIUI/sound_recorder/xxx.mp3。db_id 和 file_path 至少传一个。", "required": false, "index": 1}
+    ]
+  },
+  {
+    "name": "get_transcription",
+    "description": "获取录音机录音文件的转录文字内容。当用户说\"这个录音讲了什么\"、\"帮我整理下刚才的会议\"、\"录音摘要\"、\"总结一下这个录音\"、\"语音转文字\"时调用。仅适用于录音机 app 录制的音频文件，不适用于图片、视频、文档或其他非录音机文件。如果已有转录结果则直接返回完整文字内容（含说话人标注），AI 可基于返回内容回答用户的后续追问；如果尚未转录则自动发起转录，完成后会自动通知。",
+    "method": "getTranscription",
+    "class": "com.android.soundrecorder.SoundRecorderToolService",
+    "paramCount": 2,
+    "params": [
+      {"name": "db_id", "type": "integer", "description": "录音的数据库 ID，优先使用。由 manage_recording stop 或其他工具返回。", "required": false, "index": 0},
+      {"name": "file_name", "type": "string", "description": "录音文件名，精确匹配。db_id 和 file_name 至少传一个。", "required": false, "index": 1}
+    ]
+  },
+  {
+    "name": "search_recordings",
+    "description": "搜索录音机中的录音文件，按关键词匹配录音名称和备注。当用户说\"搜索录音\"、\"找一下之前的会议录音\"、\"有没有叫xxx的录音\"时调用。支持按录音类型筛选（普通录音、通话录音等）。不传 keyword 则返回全部录音列表（按创建时间倒序，最近的在前）。仅搜索录音机 app 内的录音，不搜索相册、文件管理器中的音频文件。与 get_transcription 的区别：本工具按文件名/备注搜索录音列表，get_transcription 获取单个录音的转录文字内容。返回匹配的录音列表，含文件名、时长、创建时间、数据库ID等信息。结果分页返回：返回体含 total(命中总数)、count(本页条数)、offset(本页起始)、has_more(是否还有更多)、next_offset(下一页起始)。默认只返回第一页，不要自动翻页拉取全部；仅当用户明确要求更多时，用 offset 取下一页；结果过多时应引导用户用关键词或类型缩小范围。",
+    "method": "searchRecordings",
+    "class": "com.android.soundrecorder.SoundRecorderToolService",
+    "paramCount": 4,
+    "params": [
+      {"name": "keyword", "type": "string", "description": "搜索关键词，匹配录音名称和备注。不传或空字符串返回全部录音列表。", "required": false, "index": 0},
+      {"name": "record_type", "type": "string", "description": "录音类型筛选：all=全部（默认）、sound=普通录音、call=通话录音、fm=FM录音、app=应用录音。不传默认 all。", "required": false, "index": 1},
+      {"name": "offset", "type": "integer", "description": "分页游标，从0开始。首次调用传0或不传；需要下一页时传上一次返回的 next_offset。", "required": false, "index": 2},
+      {"name": "limit", "type": "integer", "description": "本页期望返回条数，默认200，最大200。实际条数以返回的 count 为准。", "required": false, "index": 3}
+    ]
+  }
+]
