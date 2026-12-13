@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="25.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" android:text="@string/permissions_use" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/seperate_line_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/permissions_need" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/camera_string" android:layout_marginStart="3.0dp" />
+        <TextView android:textSize="13.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/camera_use" android:layout_marginStart="3.0dp" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/storage_string" android:layout_marginStart="3.0dp" />
+        <TextView android:textSize="13.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/storage_permissions_use" android:layout_marginStart="3.0dp" />
+    </LinearLayout>
+    <Button android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_done" android:background="@drawable/circle_button" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginBottom="30.0dp" android:text="@string/got_it" android:layout_marginEnd="25.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

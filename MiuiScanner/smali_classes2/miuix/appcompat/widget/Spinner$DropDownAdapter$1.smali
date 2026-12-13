@@ -1,0 +1,99 @@
+.class Lmiuix/appcompat/widget/Spinner$DropDownAdapter$1;
+.super Landroid/view/View$AccessibilityDelegate;
+.source "Spinner.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lmiuix/appcompat/widget/Spinner$DropDownAdapter;->setAccessibilityDelegate(Landroid/view/View;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lmiuix/appcompat/widget/Spinner$DropDownAdapter;
+
+
+# direct methods
+.method constructor <init>(Lmiuix/appcompat/widget/Spinner$DropDownAdapter;)V
+    .locals 0
+
+    .line 948
+    iput-object p1, p0, Lmiuix/appcompat/widget/Spinner$DropDownAdapter$1;->this$0:Lmiuix/appcompat/widget/Spinner$DropDownAdapter;
+
+    invoke-direct {p0}, Landroid/view/View$AccessibilityDelegate;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .locals 2
+
+    .line 951
+    invoke-super {p0, p1, p2}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    const v0, 0x1020014
+
+    .line 952
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Lmiuix/androidbasewidget/widget/CheckedTextView;
+
+    .line 953
+    const-class v0, Landroid/widget/Checkable;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
+
+    const/4 v0, 0x1
+
+    .line 954
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCheckable(Z)V
+
+    if-eqz p1, :cond_1
+
+    .line 956
+    invoke-virtual {p1}, Lmiuix/androidbasewidget/widget/CheckedTextView;->isChecked()Z
+
+    move-result v1
+
+    invoke-virtual {p2, v1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setChecked(Z)V
+
+    .line 957
+    invoke-virtual {p1}, Lmiuix/androidbasewidget/widget/CheckedTextView;->isChecked()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x0
+
+    .line 958
+    invoke-virtual {p2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
+
+    .line 959
+    sget-object p1, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_CLICK:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    invoke-virtual {p2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->removeAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)Z
+
+    goto :goto_0
+
+    .line 961
+    :cond_0
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
