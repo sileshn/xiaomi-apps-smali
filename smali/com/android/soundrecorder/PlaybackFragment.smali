@@ -1503,7 +1503,7 @@
     goto :goto_0
 
     :cond_1
-    sget-object v0, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     const-string v1, "lhasa"
 
@@ -10149,7 +10149,7 @@
     goto :goto_0
 
     :cond_0
-    sget-object v0, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     const-string v1, "lhasa"
 

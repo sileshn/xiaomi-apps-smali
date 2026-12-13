@@ -4909,7 +4909,7 @@
 
     move-result v0
 
-    sget-object v3, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    sget-object v3, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     invoke-virtual {v3, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -4963,7 +4963,7 @@
     goto :goto_0
 
     :cond_2
-    sget-object v0, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
