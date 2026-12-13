@@ -14,6 +14,11 @@ a directory shows every change made to the stock app.
 | `MiuiCamera-6.7.000500.0` | `com.android.camera` | 6.7.000500.0 | [vendor_xiaomi_redwood-miuicamera](https://github.com/sileshn/vendor_xiaomi_redwood-miuicamera) |
 | `MiuiScanner` | `com.xiaomi.scanner` | 13.2204.30 | [vendor_xiaomi_redwood_xiaomiapps](https://github.com/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
 | `MiuiSoundRecorder` | `com.android.soundrecorder` | 8.1.6-056aff0d5 | [vendor_xiaomi_redwood_xiaomiapps](https://github.com/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `MIMediaEditorGlobal` | `com.miui.mediaeditor` | 2.10.43.0.4-global | not yet in a vendor repo |
+| `MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | not yet in a vendor repo |
+| `MIUIGalleryGlobal-dada` | `com.miui.gallery` | 4.3.1.16-global (dada) | not yet in a vendor repo |
+| `HyperGalleryPluginGlobal` | `com.hyper.gallery.plugin` | 5.4.2.6-global | stock decode only |
+| `MIUIGalleryGlobal` | `com.miui.gallery` | 5.4.2.23-0920-global | stock resources only, see below |
 
 Stock APK checksums, so a decode can be checked against a dump:
 
@@ -22,6 +27,25 @@ Stock APK checksums, so a decode can be checked against a dump:
 | MiuiCamera 6.7.000280.0 | sha256 `d4596e396ee12315fc664476daec5b246551d697a126fc100ba20ce27714c446` |
 | MiuiScanner | sha1 `e2f1d2cd0e5d70eb62c80f0db07cbdb7b1715929` |
 | MiuiSoundRecorder | sha1 `65617569da31f38a4f7582c28c28dacba3c67b20` |
+| MIMediaEditorGlobal | sha1 `e0b008690f99bf1adc4f1bd827065f00cf50ffc1` |
+| MiuiExtraPhoto | sha1 `0ed23543a692fe16a5cf3ea3e05f18a70bd492d4` |
+| MIUIGalleryGlobal-dada | sha1 `2d727b3bb24caa9ba763247a15c6b5e1815092fb` |
+
+## Notes on the Gallery set
+
+- The Gallery comes from the dada dump (OS3.0.305.0.WOCEUXM) and the other
+  three from nezha (OS4.0.0.10.XPAMIXM). The dada Gallery is decoded with the
+  dada `miuisystem.apk` (sha1 `a0ac9c308b7d1b7357d749cdcd2699c57990db30`, package
+  18), the nezha apps with `miuisystem-h4.apk`.
+- The nezha Gallery 5.4.2.23 (`MIUIGalleryGlobal`) cannot be ported: its
+  manifest sets `hasCode="false"` and the dump has no dex or oat for it, so
+  the directory holds only resources.
+- `HyperGalleryPluginGlobal` is the plugin that goes with that Gallery and is
+  kept as a stock decode only.
+- The MediaEditor and ExtraPhoto patches are the renoir ones minus four that
+  only make sense on renoir: the Mi 11 Lite 5G watermark identifiers
+  (MediaEditor 0004 and 0005) and the renoir refocus libraries (ExtraPhoto
+  0007 and 0008).
 
 ## Rules
 
