@@ -64,7 +64,24 @@
 .end method
 
 .method public static a()Z
-    .locals 2
+    .locals 3
+
+    # Skip the supplementary MIUI notice only when its activity is absent.
+    # Recording still requires the existing CTA and Android runtime grants.
+    sget-object v0, Lcom/android/soundrecorder/SoundRecorderApplication;->i:Landroid/content/Context;
+    if-eqz v0, :check_notice_displayed
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    move-result-object v0
+    new-instance v1, Landroid/content/Intent;
+    const-string v2, "miui.intent.action.APP_PERMISSION_USE"
+    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/content/Intent;->resolveActivity(Landroid/content/pm/PackageManager;)Landroid/content/ComponentName;
+    move-result-object v0
+    if-nez v0, :check_notice_displayed
+    const/4 v0, 0x1
+    return v0
+
+    :check_notice_displayed
 
     invoke-static {}, LI1/o;->b()Z
 
