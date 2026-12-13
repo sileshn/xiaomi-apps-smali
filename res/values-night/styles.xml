@@ -3,6 +3,8 @@
     <style name="AlertDialog.Theme.DayNight" parent="@style/AlertDialog.Theme.Dark" />
     <style name="AlertDialog.Theme.DayNight.Danger" parent="@style/AlertDialog.Theme.Dark.Danger" />
     <style name="BaseTheme" parent="@style/Theme.DayNight">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarTitleEnableEllipsis">true</item>
         <item name="arrowRightFillColor">@color/miuix_appcompat_arrow_right_fill_color_dark</item>
@@ -62,6 +64,8 @@
     <style name="Miuix.GuidePopupText.DayNight" parent="@style/Miuix.GuidePopupText.Dark" />
     <style name="MiuixCardView.DayNight" parent="@style/MiuixCardView.Dark" />
     <style name="PlaybackActivityTheme" parent="@style/Theme.DayNight">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:textSelectHandleLeft">@drawable/miuix_appcompat_text_select_handle_left_dark</item>
         <item name="android:textSelectHandleRight">@drawable/miuix_appcompat_text_select_handle_right_dark</item>
         <item name="android:textSelectHandle">@drawable/miuix_appcompat_text_select_handle_middle_dark</item>
@@ -73,6 +77,8 @@
         <item name="windowActionBar">false</item>
     </style>
     <style name="PreviewActivityTheme" parent="@style/Theme.DayNight.Navigator">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:textSelectHandleLeft">@drawable/miuix_appcompat_text_select_handle_left_dark</item>
         <item name="android:textSelectHandleRight">@drawable/miuix_appcompat_text_select_handle_right_dark</item>
         <item name="android:textSelectHandle">@drawable/miuix_appcompat_text_select_handle_middle_dark</item>
@@ -155,6 +161,8 @@
     <style name="ThemeOverlay.AppCompat.DayNight" parent="@style/ThemeOverlay.AppCompat.Dark" />
     <style name="ThemeOverlay.Material3.DynamicColors.DayNight" parent="@style/ThemeOverlay.Material3.DynamicColors.Dark" />
     <style name="TrashBoxTheme" parent="@style/Theme.DayNight.FloatingWindow">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarTitleEnableEllipsis">true</item>
         <item name="windowActionBar">false</item>

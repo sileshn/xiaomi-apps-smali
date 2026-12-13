@@ -3236,6 +3236,8 @@
         <item name="switchPreferenceStyle">@style/Preference.SwitchPreference.Material</item>
     </style>
     <style name="BaseTheme" parent="@style/Theme.DayNight">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:fastScrollThumbDrawable">@drawable/fast_scroll_thumb</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarTitleEnableEllipsis">true</item>
@@ -3333,6 +3335,8 @@
         <item name="checkwidget_touchAnimEnable">?radioButtonDrawableTouchAnimEnable</item>
     </style>
     <style name="ClearRecordsActivityTheme" parent="@style/Theme.DayNight.FloatingWindow">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarBackground">@android:color/transparent</item>
         <item name="actionBarButtonMaterial">true</item>
@@ -4590,6 +4594,8 @@
     <style name="Platform.V25.AppCompat" parent="@android:style/Theme.Material.NoActionBar" />
     <style name="Platform.V25.AppCompat.Light" parent="@android:style/Theme.Material.Light.NoActionBar" />
     <style name="PlaybackActivityTheme" parent="@style/Theme.DayNight">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:textSelectHandleLeft">@drawable/miuix_appcompat_text_select_handle_left_light</item>
         <item name="android:textSelectHandleRight">@drawable/miuix_appcompat_text_select_handle_right_light</item>
         <item name="android:textSelectHandle">@drawable/miuix_appcompat_text_select_handle_middle_light</item>
@@ -4785,6 +4791,8 @@
     <style name="PreferenceThemeOverlay.v14" parent="@style/PreferenceThemeOverlay" />
     <style name="PreferenceThemeOverlay.v14.Material" parent="@style/PreferenceThemeOverlay.v14" />
     <style name="PreviewActivityTheme" parent="@style/Theme.DayNight.Navigator">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:textSelectHandleLeft">@drawable/miuix_appcompat_text_select_handle_left_light</item>
         <item name="android:textSelectHandleRight">@drawable/miuix_appcompat_text_select_handle_right_light</item>
         <item name="android:textSelectHandle">@drawable/miuix_appcompat_text_select_handle_middle_light</item>
@@ -4978,6 +4986,8 @@
         <item name="textAllCaps">false</item>
     </style>
     <style name="SettingsFunctionActivityTheme" parent="@style/Theme.DayNight">
+        <item name="android:statusBarColor">@color/preview_activity_list_content_bg</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowBackground">@color/preview_activity_list_content_bg</item>
         <item name="android:navigationBarColor">@color/system_default_bg_color</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
@@ -5105,6 +5115,8 @@
         <item name="android:background">@drawable/shape_action_mode_bg</item>
     </style>
     <style name="SoundRecorderTheme" parent="@style/BaseTheme.NoTitle">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowBackground">@drawable/shape_window_bg</item>
         <item name="android:navigationBarColor">@color/navigation_bar_bg</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
@@ -5113,6 +5125,8 @@
         <item name="menuBlurOptions">overflowMenu|contextMenu|spinner</item>
     </style>
     <style name="SoundRecorderTheme.Settings" parent="@style/Theme.DayNight.FloatingWindow">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarBackground">@android:color/transparent</item>
         <item name="actionBarButtonMaterial">true</item>
@@ -7889,6 +7903,8 @@
         <item name="windowExtraPaddingHorizontalEnable">true</item>
     </style>
     <style name="TrashBoxTheme" parent="@style/Theme.DayNight.FloatingWindow">
+        <item name="android:statusBarColor">@color/system_default_bg_color</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarTitleEnableEllipsis">true</item>
         <item name="windowActionBar">false</item>
