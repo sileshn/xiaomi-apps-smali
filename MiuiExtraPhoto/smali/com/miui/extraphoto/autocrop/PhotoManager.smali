@@ -675,11 +675,11 @@
 
     const/4 v4, -0x1
 
-    if-eq v3, v4, :cond_0
+    if-lez v3, :cond_0
 
     iget v2, v2, Lcom/miui/extraphoto/autocrop/PhotoMetaData;->height:I
 
-    if-ne v2, v4, :cond_1
+    if-gtz v2, :cond_1
 
     .line 312
     :cond_0
@@ -727,10 +727,14 @@
 
     iget v3, v2, Lcom/miui/extraphoto/autocrop/PhotoMetaData;->width:I
 
+    if-lez v3, :renoir_invalid_dimensions
+
     iput v3, p0, Lcom/miui/extraphoto/autocrop/PhotoManager;->mOriginWidth:I
 
     .line 322
     iget v4, v2, Lcom/miui/extraphoto/autocrop/PhotoMetaData;->height:I
+
+    if-lez v4, :renoir_invalid_dimensions
 
     iput v4, p0, Lcom/miui/extraphoto/autocrop/PhotoManager;->mOriginHeight:I
 
@@ -811,6 +815,11 @@
 
     .line 339
     throw p0
+    :renoir_invalid_dimensions
+    new-instance v0, Ljava/io/IOException;
+    const-string v1, "Unable to decode positive image dimensions"
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+    throw v0
 .end method
 
 
