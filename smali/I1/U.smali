@@ -2361,9 +2361,7 @@
 
     const-string v3, "delete_sound_effect"
 
-    invoke-static {v2, v3, v1}, Landroid/provider/MiuiSettings$System;->getBoolean(Landroid/content/ContentResolver;Ljava/lang/String;Z)Z
-
-    move-result v1
+    # PixelOS has no MiuiSettings$System; keep the default chosen above.
 
     if-eqz v1, :cond_1
 
