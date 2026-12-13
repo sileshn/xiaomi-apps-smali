@@ -37,13 +37,15 @@
 
     const-class v5, Ljava/lang/String;
 
-    const-class v6, Lmiui/util/HapticFeedbackUtil;
+    const/4 v6, 0x0
 
     const/4 v7, 0x1
 
     if-lt v3, v7, :cond_0
 
     :try_start_0
+    const-class v6, Lmiui/util/HapticFeedbackUtil;
+
     invoke-static {}, Lmiui/util/HapticFeedbackUtil;->isSupportLinearMotorVibrate()Z
 
     move-result v3
