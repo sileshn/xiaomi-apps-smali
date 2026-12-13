@@ -319,9 +319,8 @@
     if-ge v4, v7, :cond_2
 
     :try_start_0
-    invoke-static {v0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
-
-    move-result-object v7
+    # PixelOS has no Xiaomi account provider; behave as "no account in system".
+    const/4 v7, 0x0
 
     if-nez v7, :cond_1
 
