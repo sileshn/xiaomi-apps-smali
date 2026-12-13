@@ -252,20 +252,10 @@
 .method public final isMTKDevice()Z
     .locals 1
 
-    .line 123
-    const-string/jumbo p0, "vendor"
+    # renoir uses Qualcomm SM7350.
+    const/4 v0, 0x0
 
-    invoke-static {p0}, Lmiui/util/FeatureParser;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v0, "mediatek"
-
-    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    return p0
+    return v0
 .end method
 
 .method public onBindBackgroundService()V
