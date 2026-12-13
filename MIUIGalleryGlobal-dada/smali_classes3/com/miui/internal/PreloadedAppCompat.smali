@@ -52,8 +52,9 @@
 
     move-result p0
     :try_end_0
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
+    # PixelOS does not provide miui.content.pm.PreloadedAppPolicy (and this
+    # feature is unused by the gallery); treat the policy as absent.
+    .catchall {:try_start_0 .. :try_end_0} :catch_1
 
     return p0
 
