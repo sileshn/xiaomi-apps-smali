@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/linear_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="@dimen/featured_subpage_icon_size" android:layout_height="@dimen/featured_subpage_icon_size" android:src="@drawable/icon_gallery_pinned_logo" />
+    <TextView android:textSize="@dimen/featured_empty_title_size" android:textColor="@color/featured_empty_title_color" android:layout_gravity="center" android:id="@id/big_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.439972dp" android:text="@string/empty_title_no_common" android:contentDescription="@string/empty_title_no_common" />
+    <TextView android:textSize="@dimen/featured_empty_des_size" android:textColor="@color/featured_empty_sub_title_color" android:layout_gravity="center" android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/empty_description_no_common" android:contentDescription="@string/empty_description_no_common" />
+</LinearLayout>

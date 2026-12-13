@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header_layout_journey" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/ll_journey_card_list_container" app:stickyView="@id/fsv_journey_card_time">
+        <LinearLayout android:id="@id/ll_journey_card_list_container" android:paddingTop="4.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <miuix.springback.view.SpringBackLayout android:id="@id/spring_back_layout_journey_card" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/rv_journey_card">
+                <miuix.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:id="@id/rv_journey_card" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false" />
+            </miuix.springback.view.SpringBackLayout>
+        </LinearLayout>
+        <com.miui.gallery.biz.journey.ui.list.JourneyYearFilterView android:layout_gravity="center_horizontal" android:id="@id/fsv_journey_card_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="25.449982dp" android:layout_marginEnd="25.449982dp" />
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_journey_empty_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_width="@dimen/featured_subpage_icon_size" android:layout_height="@dimen/featured_subpage_icon_size" android:src="@drawable/featured_journey_empty_icon" />
+        <TextView android:textSize="@dimen/featured_empty_title_size" android:textColor="@color/featured_empty_title_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.439972dp" android:text="@string/featured_journey_empty_title" />
+        <TextView android:textSize="@dimen/featured_empty_des_size" android:textColor="@color/featured_empty_sub_title_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/featured_journey_pets_empty_des" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

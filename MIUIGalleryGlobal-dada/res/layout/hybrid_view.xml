@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.miui.gallery.hybrid.pulltorefresh.PullToRefreshWebView android:id="@id/hybrid_view" android:layout_width="match_parent" android:layout_height="match_parent" ptr:ptrMaximumPullScroll="333.0dp"
+      xmlns:ptr="http://schemas.android.com/apk/res-auto" />
+    <ScrollView android:id="@id/loading_scroll_view" android:fitsSystemWindows="true" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="28.0dp">
+        <com.miui.gallery.hybrid.HybridLoadingProgressView android:gravity="center" android:id="@id/loading_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ScrollView>
+</FrameLayout>

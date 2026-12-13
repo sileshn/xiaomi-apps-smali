@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="@dimen/galleryplus_dp_5" />
+            <gradient android:startColor="@color/galleryplus_c_white_60" android:endColor="@color/galleryplus_c_white_60" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="@dimen/galleryplus_dp_5" />
+                <gradient android:startColor="@color/galleryplus_white_no_night" android:endColor="@color/galleryplus_white_no_night" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

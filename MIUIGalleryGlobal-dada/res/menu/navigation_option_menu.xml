@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/action_recently_deleted" android:title="@string/recently_deleted" />
+        <item android:id="@id/action_cleaner" android:title="@string/home_menu_cleaner" />
+        <item android:id="@id/action_setting" android:title="@string/gallery_setting" android:contentDescription="@string/gallery_setting" />
+    </group>
+</menu>

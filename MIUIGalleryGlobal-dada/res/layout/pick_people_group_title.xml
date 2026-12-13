@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="14.0sp" android:textColor="@color/pick_tab_text_color" android:gravity="start" android:id="@id/people_and_group_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="mipro-medium" android:textAlignment="viewStart" android:paddingStart="16.0dp" android:paddingVertical="8.0dp" android:textFontWeight="380"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

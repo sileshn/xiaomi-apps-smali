@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="assistant_header_count">7</integer>
+    <integer name="assistant_page_model">1</integer>
+    <integer name="cleaner_image_column">8</integer>
+    <integer name="share_page_lite_device_page_columns">10</integer>
+</resources>

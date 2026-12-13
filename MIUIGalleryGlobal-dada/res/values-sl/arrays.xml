@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>Poseben dan</item>
+        <item>Nepozabni dan</item>
+        <item>Živahni trenutki</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>Okusno leto</item>
+        <item>Trije hodi. Štirje letni časi.</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>Živijo, svet!</item>
+        <item>Na cesti</item>
+        <item>Kalejdoskop mest</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>Jesenski sijaj</item>
+        <item>Sijoča jesen</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>Fant</item>
+        <item>Dekle</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>Var. kopija slik</item>
+        <item>Sinhronizacija fotografij s pomnilnikom v oblaku</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>Noč za spomine</item>
+        <item>Nova stran</item>
+        <item>Ognjemet</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>Srečno novo leto!</item>
+        <item>Zora novega leta</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>Leto opice</item>
+        <item>Leto petelina</item>
+        <item>Leto psa</item>
+        <item>Leto prašiča</item>
+        <item>Leto podgane</item>
+        <item>Leto vola</item>
+        <item>Leto tigra</item>
+        <item>Leto zajca</item>
+        <item>Leto zmaja</item>
+        <item>Leto kače</item>
+        <item>Leto konja</item>
+        <item>Leto koze</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>Mestne krajine</item>
+        <item>Ulice in kotički</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>Nežni lističi</item>
+        <item>V polnem razcvetu</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>V divjino</item>
+        <item>Divji in svobodni</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>Naša srečanja</item>
+        <item>V družbi prijateljev</item>
+        <item>Že dolgo se nismo videli</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>Vaši najljubši predmeti</item>
+        <item>Sorodne duše</item>
+        <item>Svetli trenutki življenja</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>Zaposleni z odraščanjem</item>
+        <item>Ljubši in ljubši</item>
+        <item>Mali raziskovalec</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>Dnevnik fitnesa</item>
+        <item>Vedno močnejši</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>Dober tek!</item>
+        <item>Še en košček?</item>
+        <item>Dober tek!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>Nasmejte se in mahajte!</item>
+        <item>Čas za igro</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>Narava</item>
+        <item>Sledi v snegu</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>Neustavljivi</item>
+        <item>Ostati v formi</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>Veliki dan</item>
+        <item>Do oltarja!</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>Čas za igro</item>
+        <item>Otroški vikend</item>
+        <item>Ta mali</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>Moji vikendi</item>
+        <item>Deli življenja</item>
+        <item>Spomini vikenda</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>Novi in stari prijatelji</item>
+        <item>Lanska druženja</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>Premakni</item>
+        <item>Kopiraj</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>januar</item>
+        <item>februar</item>
+        <item>marec</item>
+        <item>april</item>
+        <item>maj</item>
+        <item>junij</item>
+        <item>julij</item>
+        <item>avgust</item>
+        <item>september</item>
+        <item>oktober</item>
+        <item>november</item>
+        <item>december</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>Odrasel/la si!</item>
+        <item>Spet si zrasel/la!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>Moj osebni meni</item>
+        <item>Okusni spomini</item>
+        <item>Drugo porcijo, prosim!</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>Najlepši razgledi na svetu</item>
+        <item>Nadaljujte z vzpenjanjem</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>Oče</item>
+        <item>Mati</item>
+        <item>Dedek po očetovi strani</item>
+        <item>Babica po očetovi strani</item>
+        <item>Dedek po mamini strani</item>
+        <item>Babica po mamini strani</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>Skupaj</item>
+        <item>Dobri časi</item>
+        <item>V sozvočju</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Moški</item>
+        <item>Ženska</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>Kamor nas ponese pot</item>
+        <item>Poti, ki jih je lepo deliti</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>Vedra pomlad</item>
+        <item>Radostno poletje</item>
+        <item>Vesela jesen</item>
+        <item>Vesela zima</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>Spomladanski obroki</item>
+        <item>Poletne dobrote</item>
+        <item>Jesenske pojedine</item>
+        <item>Zimsko pripravljanje na spanje</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>Skupaj</item>
+        <item>Veze in vezi</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>Jaz</item>
+        <item>Otrok</item>
+        <item>Družina</item>
+        <item>Sodelavci</item>
+        <item>Sošolci</item>
+        <item>Prijatelji</item>
+        <item>Neuvrščen</item>
+    </string-array>
+    <string-array name="season">
+        <item>Pomlad</item>
+        <item>Poletje</item>
+        <item>Jesen</item>
+        <item>Zima</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>Oče</item>
+        <item>Mama</item>
+        <item>Dedek po očetovi strani</item>
+        <item>Babica po očetovi strani</item>
+        <item>Dedek po mamini strani</item>
+        <item>Babica po mamini strani</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>Premik naprej</item>
+        <item>Polni energije</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>Cvetovi pomladi</item>
+        <item>Pomlad je v zraku</item>
+        <item>Pozdravljena pomlad!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>Malo poletja</item>
+        <item>Kjer se poletje nikoli ne konča</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>Zlate ure</item>
+        <item>Zlati žarki</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>Tako hitro rastejo</item>
+        <item>Fotografije otrokov</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>Zimski dnevi</item>
+        <item>Zimska pravljica</item>
+    </string-array>
+</resources>

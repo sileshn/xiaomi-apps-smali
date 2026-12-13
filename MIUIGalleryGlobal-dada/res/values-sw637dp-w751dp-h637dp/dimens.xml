@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="people_face_size_wigth">112.0dp</dimen>
+    <dimen name="tab_or_assistant_place_holder_height">81.78dp</dimen>
+</resources>

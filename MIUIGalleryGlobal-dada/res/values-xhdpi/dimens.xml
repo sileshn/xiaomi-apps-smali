@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="filter_category_header_item_padding">15.0dp</dimen>
+</resources>

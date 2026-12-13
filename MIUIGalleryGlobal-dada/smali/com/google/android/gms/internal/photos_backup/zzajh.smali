@@ -1,0 +1,26 @@
+.class public final Lcom/google/android/gms/internal/photos_backup/zzajh;
+.super Ljava/lang/Object;
+.source "com.google.android.libraries.photos:photos-backup@@1.1.3"
+
+
+# instance fields
+.field public final zza:Ljava/lang/Boolean;
+
+.field public final zzb:Ljava/lang/Long;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Boolean;Ljava/lang/Long;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/photos_backup/zzajh;->zza:Ljava/lang/Boolean;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/photos_backup/zzajh;->zzb:Ljava/lang/Long;
+
+    return-void
+.end method

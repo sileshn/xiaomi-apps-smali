@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/pin_to_collection" android:visible="true" android:title="@string/operation_force_common" android:contentDescription="@string/operation_force_common" />
+    </group>
+</menu>

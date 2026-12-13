@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.gallery.widget.EmptyPage android:id="@android:id/empty" android:layout_width="match_parent" android:layout_height="match_parent" app:emptyIcon="@drawable/ic_pic_empty_photos" app:emptyTitle="@string/empty_title_no_photos" app:showActionButton="false"
+  xmlns:app="http://schemas.android.com/apk/res/com.miui.gallery" xmlns:android="http://schemas.android.com/apk/res/android" />

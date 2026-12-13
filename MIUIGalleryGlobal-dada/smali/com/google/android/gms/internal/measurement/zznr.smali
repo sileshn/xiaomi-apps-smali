@@ -1,0 +1,33 @@
+.class public final Lcom/google/android/gms/internal/measurement/zznr;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-measurement-base@@22.5.0"
+
+
+# static fields
+.field public static final zza:Lcom/google/android/gms/internal/measurement/zznq;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/google/android/gms/internal/measurement/zznt;->zzb:Lcom/google/android/gms/internal/measurement/zznt;
+
+    new-instance v0, Lcom/google/android/gms/internal/measurement/zznq;
+
+    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/zznq;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/internal/measurement/zznr;->zza:Lcom/google/android/gms/internal/measurement/zznq;
+
+    return-void
+.end method
+
+.method public static zza()Lcom/google/android/gms/internal/measurement/zznq;
+    .locals 1
+
+    .line 0
+    sget-object v0, Lcom/google/android/gms/internal/measurement/zznr;->zza:Lcom/google/android/gms/internal/measurement/zznq;
+
+    return-object v0
+.end method

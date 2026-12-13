@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/galleryplus_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:id="@id/v_input" style="@style/galleryplus_comm_dialog_input" />
+    <EditText android:id="@id/v_pwd" android:visibility="gone" android:layout_marginTop="@dimen/galleryplus_dp_13" style="@style/galleryplus_comm_dialog_input" />
+</LinearLayout>

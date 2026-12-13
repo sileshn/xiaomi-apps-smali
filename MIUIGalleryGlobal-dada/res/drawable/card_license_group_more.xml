@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="41.0dp" android:width="40.0dp" android:viewportWidth="40.0" android:viewportHeight="41.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/card_license_more_icon" android:pathData="M20,19.414a1.286,1.286 0,1 0,-0 2.571a1.286,1.286 0,1 0,-0 -2.571z" android:fillAlpha="0.4" />
+    <path android:fillColor="@color/card_license_more_icon" android:pathData="M20,26.014a1.286,1.286 0,1 0,-0 2.571a1.286,1.286 0,1 0,-0 -2.571z" android:fillAlpha="0.4" />
+    <path android:fillColor="@color/card_license_more_icon" android:pathData="M20,12.814a1.286,1.286 0,1 0,-0 2.571a1.286,1.286 0,1 0,-0 -2.571z" android:fillAlpha="0.4" />
+</vector>

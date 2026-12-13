@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>Siku maalum</item>
+        <item>Siku ya kukumbuka</item>
+        <item>Nyakati za kusisimua</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>Mwaka wa kupendeza</item>
+        <item>Kozi tatu. Misimu minne.</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>Helo dunia!</item>
+        <item>Barabarani</item>
+        <item>Kaleidoskopu ya maeneo</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>Utukufu wa majira ya pukutiko</item>
+        <item>Mwanga wa majira ya mwanguko wa majani</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>Mvulana</item>
+        <item>Msichana</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>Hifadhi nakala za picha</item>
+        <item>Sawazisha picha na wingu</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>Usiku wa kukumbukwa</item>
+        <item>Ukurasa mpya</item>
+        <item>Fataki</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>Heri ya Mwaka Mpya!</item>
+        <item>Mapambazuko ya mwaka mpya</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>Mwaka wa Nyani</item>
+        <item>Mwaka wa Jogoo</item>
+        <item>Mwaka wa Mbwa</item>
+        <item>Mwaka wa Nguruwe</item>
+        <item>Mwaka wa Panya</item>
+        <item>"Mwaka wa Ng'ombe"</item>
+        <item>Mwaka wa Chui milia</item>
+        <item>Mwaka wa Sungura</item>
+        <item>Mwaka wa Joka</item>
+        <item>Mwaka wa Nyoka</item>
+        <item>Mwaka wa Farasi</item>
+        <item>Mwaka wa Mbuzi</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>Mandhari ya jiji</item>
+        <item>Mitaa na kona</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>Petali mepesi</item>
+        <item>Yaliyochanua kabisa</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>Porini</item>
+        <item>Uhuru</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>Mikutano yetu</item>
+        <item>Tukiwa na marafiki</item>
+        <item>Muda mrefu hatujaonana</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>Masomo yako uyapendao</item>
+        <item>Roho zenye kufanana</item>
+        <item>Nyakati zenye kupendeza maishani</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>Kujishughulisha kukua</item>
+        <item>Mrembo na mrembo</item>
+        <item>Mvumbuzi mdogo</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>Daftari la mazoezi</item>
+        <item>Nguvu na nguvu zaidi</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>Furahia mlo!</item>
+        <item>Uma tena?</item>
+        <item>Furahia chakula chako!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>Tabasamu na upunge mkono!</item>
+        <item>Wakati wa kucheza</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>Ulimwengu wa nje</item>
+        <item>Nyayo katika theluji</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>Isiyoweza kusimamishwa</item>
+        <item>Kudumisha afya</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>Siku kubwa</item>
+        <item>Kuolewa!</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>Wakati wa kucheza</item>
+        <item>Wikendi ya watoto</item>
+        <item>Mtoto</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>Wikendi zangu</item>
+        <item>Vijisehemu vya maisha</item>
+        <item>Kumbukumbu za wikendi</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>Marafiki wapya na marafiki wa zamani</item>
+        <item>Mikusanyiko ya mwaka jana</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>Sogeza</item>
+        <item>Nakili</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Machi</item>
+        <item>Aprili</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Julai</item>
+        <item>Agosti</item>
+        <item>Septemba</item>
+        <item>Oktoba</item>
+        <item>Novemba</item>
+        <item>Desemba</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>Umekua!</item>
+        <item>Umekua tena!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>Menyu yangu ya kibinafsi</item>
+        <item>Kumbukumbu zenye kupendeza</item>
+        <item>Niongeze chakula, tafadhali!</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>Mitazamo bora duniani</item>
+        <item>Endelea kupanda</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>Baba</item>
+        <item>Mama</item>
+        <item>Babu wa upande wa baba</item>
+        <item>Nyanya wa upande wa baba</item>
+        <item>Babu wa upande wa mama</item>
+        <item>Nyanya wa upande wa mama</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>Pamoja</item>
+        <item>Nyakati njema</item>
+        <item>Kwa pamoja</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Mwanaume</item>
+        <item>Mwanamke</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>Kule barabara itatupeleka</item>
+        <item>Safari zilizoshirikiwa vizuri</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>Majira ya kuchipua yenye furaha</item>
+        <item>Majira ya joto yenye furaha</item>
+        <item>Majira ya kupuputika kwa majani yenye furaha</item>
+        <item>Majira ya baridi kali yenye furaha</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>Vyakula vya majira ya kuchipua</item>
+        <item>Vitafunio vya majira ya joto</item>
+        <item>Sherehe za majira ya kupuputika kwa majani</item>
+        <item>Mavazi ya majira ya baridi kali</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>Pamoja</item>
+        <item>Mahusiano yanayowaleta watu pamoja</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>Mimi</item>
+        <item>Mtoto</item>
+        <item>Familia</item>
+        <item>Wenza</item>
+        <item>Wanafunzi wenzangu</item>
+        <item>Marafiki</item>
+        <item>Zilizotenganishwa</item>
+    </string-array>
+    <string-array name="season">
+        <item>Masika</item>
+        <item>Kiangazi</item>
+        <item>Vuli</item>
+        <item>Msimu wa baridi</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>Baba</item>
+        <item>Mama</item>
+        <item>Babu wa upande wa baba</item>
+        <item>Nyanya wa upande wa baba</item>
+        <item>Babu wa upande wa mama</item>
+        <item>Nyanya wa upande wa mama</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>Kusonga mbele</item>
+        <item>Yenye nishati kubwa</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>Maua ya masika</item>
+        <item>Majira ya masika yapo hewani</item>
+        <item>Habari masika!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>Majira kidogo ya joto</item>
+        <item>Ambapo majira ya joto hayaishi</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>Wakati mzuri wa kupiga picha</item>
+        <item>Miale ya dhahabu</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>Wao hukua haraka sana</item>
+        <item>Picha za watoto</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>Siku za majira ya baridi</item>
+        <item>Nchi ya maajabu ya majira ya baridi</item>
+    </string-array>
+</resources>

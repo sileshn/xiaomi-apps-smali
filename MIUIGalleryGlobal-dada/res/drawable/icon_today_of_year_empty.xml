@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="26.0dp" android:width="26.0dp" android:viewportWidth="26.0" android:viewportHeight="26.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/miuix_default_color_on_surface_quaternary_light" android:pathData="M23 13C23 18.5228 18.5228 23 13 23C7.47715 23 3 18.5228 3 13C3 7.47715 7.47715 3 13 3C18.5228 3 23 7.47715 23 13ZM11.7305 7.98242C11.7305 7.43014 12.1782 6.98242 12.7305 6.98242C13.2828 6.98242 13.7305 7.43014 13.7305 7.98242V12.9838L17.8534 12.9843C18.4241 12.9843 18.8867 13.447 18.8866 14.0176C18.8865 14.5883 18.4239 15.0509 17.8532 15.0508L12.8574 15.0503C12.6474 15.0503 12.452 14.9876 12.2889 14.8799C11.9581 14.7169 11.7305 14.3762 11.7305 13.9824V7.98242Z" android:fillType="evenOdd" />
+</vector>

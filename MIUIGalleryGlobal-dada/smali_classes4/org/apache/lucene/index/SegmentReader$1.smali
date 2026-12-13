@@ -1,0 +1,74 @@
+.class Lorg/apache/lucene/index/SegmentReader$1;
+.super Lorg/apache/lucene/util/CloseableThreadLocal;
+.source "SegmentReader.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/apache/lucene/index/SegmentReader;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lorg/apache/lucene/util/CloseableThreadLocal<",
+        "Ljava/util/Map<",
+        "Ljava/lang/String;",
+        "Ljava/lang/Object;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lorg/apache/lucene/index/SegmentReader;
+
+
+# direct methods
+.method public constructor <init>(Lorg/apache/lucene/index/SegmentReader;)V
+    .locals 0
+
+    .line 61
+    iput-object p1, p0, Lorg/apache/lucene/index/SegmentReader$1;->this$0:Lorg/apache/lucene/index/SegmentReader;
+
+    invoke-direct {p0}, Lorg/apache/lucene/util/CloseableThreadLocal;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic initialValue()Ljava/lang/Object;
+    .locals 0
+
+    .line 61
+    invoke-virtual {p0}, Lorg/apache/lucene/index/SegmentReader$1;->initialValue()Ljava/util/Map;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public initialValue()Ljava/util/Map;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    .line 64
+    new-instance p0, Ljava/util/HashMap;
+
+    invoke-direct {p0}, Ljava/util/HashMap;-><init>()V
+
+    return-object p0
+.end method

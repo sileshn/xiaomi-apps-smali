@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:id="@id/album_common_main" android:focusableInTouchMode="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="@dimen/featured_common_item_pad_height" app:cardBackgroundColor="@color/featured_card_bg" app:cardCornerRadius="@dimen/featured_card_radius" app:miuix_blurRadius="@dimen/featured_card_blur_radius" style="@style/GalleryTheme.HyperCardView.NotSupportedShadow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/album_layout" android:padding="@dimen/featured_album_padding" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/album_covers" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:contentDescription="@null" layout="@layout/featured_photo_album_child_pic_pad_item" />
+        <TextView android:textStyle="normal" android:gravity="start" android:id="@id/album_common_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:paddingStart="@dimen/featured_photo_album_child_pad_item_text_padding_start" style="@style/Gallery.Widget.AlbumText.GridTitle" />
+        <TextView android:ellipsize="end" android:id="@id/album_common_sub_title" android:paddingBottom="@dimen/featured_photo_album_child_pad_item_text_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/featured_photo_album_child_pad_item_text_padding_start" style="@style/Gallery.Widget.AlbumText.GridSubTitle" />
+    </LinearLayout>
+</miuix.cardview.HyperCardView>

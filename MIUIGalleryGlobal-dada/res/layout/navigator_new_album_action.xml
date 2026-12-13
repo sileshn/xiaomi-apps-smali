@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:foreground="?navigatorItemForeground" android:minHeight="?navigatorItemMinHeight" android:paddingStart="@dimen/miuix_navigator_item_padding_start" android:paddingEnd="@dimen/miuix_navigator_item_padding_end" android:layout_marginVertical="@dimen/miuix_navigator_item_margin_vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@android:id/icon" android:layout_width="@dimen/miuix_navigator_item_icon_width" android:layout_height="@dimen/miuix_navigator_item_icon_height" android:src="@drawable/nav_addto_btn" android:layout_marginEnd="@dimen/miuix_navigator_item_widget_margin_start" />
+    <TextView android:textColor="@color/miuix_appcompat_highlight_normal_light" android:id="@android:id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/miuix_navigator_item_widget_margin_start" android:paddingVertical="@dimen/miuix_navigator_item_title_padding_vertical" style="@style/Miuix.Navigator.TextAppearance" />
+</LinearLayout>

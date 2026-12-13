@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="143.0dp" android:width="877.0dp" android:viewportWidth="877.0" android:viewportHeight="143.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$icon_home_action_bar_mask__0" android:pathData="M0,0h877v143h-877z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+</vector>

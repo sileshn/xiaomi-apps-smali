@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">ከ 1 ሰአት በፊት</item>
+        <item quantity="other">ከ 1 ሰአት በፊት</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">ከ %d ሰዓት በፊት</item>
+        <item quantity="other">ከ %d ሰዓታት በፊት</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Half an hour ago</item>
+        <item quantity="other">Half an hour ago</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">በ %d ሰዓት ውስጥ</item>
+        <item quantity="other">በ %d ሰዓታት ውስጥ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">In half an hour</item>
+        <item quantity="other">In half an hour</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Immediately</item>
+        <item quantity="other">Immediately</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">በ %d ደቂቃ ውስጥ</item>
+        <item quantity="other">በ %d ደቂቃዎች ውስጥ</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Just now</item>
+        <item quantity="other">Just now</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">ከ %d ደቂቃ በፊት</item>
+        <item quantity="other">ከ %d ደቂቃዎች በፊት</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">ይህ ንጥል ወደ የግል አልበም ይታከል?</item>
+        <item quantity="other">እነዚህ ንጥሎች ወደ የግል አልበም ይታከሉ?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">%d የክላውድ ፎቶ ታክሏል፣ ለማየት \"የአከባቢ አልበሞችን ብቻ ማሳያ\" የሚለውን ያጥፉ።</item>
+        <item quantity="other">%d የክላውድ ፎቶዎች ታክለዋል፣ ለማየት \"የአከባቢ አልበሞችን ብቻ ማሳያ\" የሚለውን ያጥፉ።</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">" %2$d ንጥል ወደ አልበም ማከል አይቻልም። %1$s።"</item>
+        <item quantity="other">" %2$d ንጥሎች ወደ አልበም ማከል አይቻልም። %1$s።"</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d ንጥል ወደ የግል አልበም ሊታከል አይችልም። %1$s።</item>
+        <item quantity="other">%2$d ንጥሎች ወደ የግል አልበም ሊታከሉ አይችሉም። %1$s።</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d ቀን</item>
+        <item quantity="other">%d ቀናት</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d ወር</item>
+        <item quantity="other">%d ወራት</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d ዓመት</item>
+        <item quantity="other">%d ዓመታት</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">%1d ሰው ከእርስዎ ፊት አለ</item>
+        <item quantity="other">%1d ሰዎች ከእርስዎ ፊት አሉ</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">የመጠበቂያ ጊዜ፦ %s ሰዓት</item>
+        <item quantity="other">የመጠበቂያ ጊዜ፦ %s ሰዓታት</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">የመጠበቂያ ጊዜ፦ %s ደቂቃ</item>
+        <item quantity="other">የመጠበቂያ ጊዜ፦ %s ደቂቃዎች</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">በመፍጠር ላይ… | የመጠበቂያ ጊዜ፦ %d ሰከንድ</item>
+        <item quantity="other">በመፍጠር ላይ… | የመጠበቂያ ጊዜ፦ %d ሰከንዶች</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">በመፍጠር ላይ… | %d ሰው ከእርስዎ ፊት አለ</item>
+        <item quantity="other">በመፍጠር ላይ… | %d ሰዎች ከእርስዎ ፊት አሉ</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">የመጠበቂያ ጊዜ፦ %d ደቂቃ</item>
+        <item quantity="other">የመጠበቂያ ጊዜ፦ %d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">በመፍጠር ላይ… | %d ሰከንድ ይቀራል</item>
+        <item quantity="other">በመፍጠር ላይ… | %d ሰከንዶች ይቀራሉ</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">%s ሰዓት</item>
+        <item quantity="other">%s ሰዓታት</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">አንድ ሰው እስከ %d AI ምስል መፍጠር ይችላል።</item>
+        <item quantity="other">አንድ ሰው እስከ %d AI ምስሎች መፍጠር ይችላል።</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">%d ደቂቃ</item>
+        <item quantity="other">%d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">%1$d-%2$d ፎቶ ወይም ቪዲዮ ይምረጡ (%3$d ተመርጧል)</item>
+        <item quantity="other">%1$d-%2$d ፎቶዎች ወይም ቪዲዮዎች ይምረጡ (%3$d ተመርጧል)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">ጠቅላላ የቪዲዮ ቆይታ %d ሰከንድን ሊበልጥ አይችልም</item>
+        <item quantity="other">ጠቅላላ የቪዲዮ ቆይታ %d ሰከንዶችን ሊበልጥ አይችልም</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">ፎቶዎችን በመምረጥ ላይ (%d ሰከንድ ይቀራል)…</item>
+        <item quantity="other">ፎቶዎችን በመምረጥ ላይ (%d ሰከንዶች ይቀራሉ)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">ለ%d ሰው ተጋርቷል</item>
+        <item quantity="other">ለ%d ሰዎች ተጋርቷል</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">%d ፎቶ</item>
+        <item quantity="other">%d ፎቶዎች</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">%1$d ንጥል | %2$s</item>
+        <item quantity="other">%1$d ንጥሎች | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(%d ንጥል)</item>
+        <item quantity="other">(%d ንጥሎች)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">%d አልበም</item>
+        <item quantity="other">%d አልበሞች</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">%s ሰው ይህን አልበም ማየት ይችላል</item>
+        <item quantity="other">%s ሰዎች ይህን አልበም ማየት ይችላሉ</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">%2$d አልበም %1$sን ጨምሮ</item>
+        <item quantity="other">%2$d አልበሞች %1$sን ጨምሮ</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">%1$d ንጥል</item>
+        <item quantity="other">%1$d ንጥሎች</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">%d ትዝታ</item>
+        <item quantity="other">%d ትዝታዎች</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">የ%2$s %1$d ፎቶ ይታከላል</item>
+        <item quantity="other">የ%2$s %1$d ፎቶዎች ይታከላሉ</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">የ%2$s %1$d ፎቶ ይታከላል</item>
+        <item quantity="other">የ%2$s %1$d ፎቶዎች ይታከላሉ</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">ምትኬ ማቀመጥን በ%d ሰዓት ውስጥ ከቆመበት ቀጥል</item>
+        <item quantity="other">ምትኬ ማስቀመጥን በ%d ሰዓታት ውስጥ ከቆመበት ቀጥል</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">%d ንጥል በምትኬ ለመቀመጥ በጣም ትልቅ ነው</item>
+        <item quantity="other">%d ንጥሎች በምትኬ ለመቀመጥ በጣም ትልቅ ናቸው</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">በ%d ደቂቃ ውስጥ ከቆመበት ይቀጥላል</item>
+        <item quantity="other">በ%d ደቂቃዎች ውስጥ ከቆመበት ይቀጥላል</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">ፎቶዎችን፣ ቪዲዮዎችን፣ ስልክ ቁጥሮችን፣ ማስታወሻዎችን እና ሌሎች ንጥሎችን ከክላውድ ጋር ማዋሃድን ለ%d ደቂቃ ለአፍታ ያቁሙ።</item>
+        <item quantity="other">ፎቶዎችን፣ ቪዲዮዎችን፣ ስልክ ቁጥሮችን፣ ማስታወሻዎችን እና ሌሎች ንጥሎችን ከክላውድ ጋር ማዋሃድን ለ%d ደቂቃዎች ለአፍታ ያቁሙ።</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">%1$d ፎቶ ወይም ቪዲዮ | %2$s</item>
+        <item quantity="other">%1$d ፎቶዎች እና ቪዲዮዎች | %2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">%1$d ፎቶ ወይም ቪዲዮ</item>
+        <item quantity="other">%1$d ፎቶዎች እና ቪዲዮዎች</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">%d ፎቶ</item>
+        <item quantity="other">%d ፎቶዎች</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">እርስዎ ያልመረጡት %d ፎቶ ይሰረዝ?</item>
+        <item quantity="other">እርስዎ ያልመረጧቸው %d ፎቶዎች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">%d ፎቶ ሰርዝ</item>
+        <item quantity="other">%d ፎቶዎች ሰርዝ</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">%d የተመረጠ ፎቶ አቆይ</item>
+        <item quantity="other">%d የተመረጡ ፎቶዎች አቆይ</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%d ፎቶ</item>
+        <item quantity="other">%d ፎቶዎች</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d ቪዲዮ</item>
+        <item quantity="other">%d ቪዲዮዎች</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">በቂ የክላውድ ማከማቻ ባለመኖሩ ምክንያት %d ንጥልን ማዋሃድ አልተቻለም</item>
+        <item quantity="other">በቂ የክላውድ ማከማቻ ባለመኖሩ ምክንያት %d ንጥሎችን ማዋሃድ አልተቻለም</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">ኮላጆች በ%1$d–%2$d ንጥልን ሊይዙ ይችላሉ</item>
+        <item quantity="other">ኮላጆች %1$d–%2$d ንጥሎችን ሊይዙ ይችላሉ</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">እስከ %d ፎቶ ይምረጡ</item>
+        <item quantity="other">እስከ %d ፎቶዎች ይምረጡ</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d ንጥል ተመርጧል</item>
+        <item quantity="other">%d ንጥሎች ተመርጠዋል</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">%d ፈጣን ተከታታይ ፎቶ ይሰርዙ?</item>
+        <item quantity="other">%d ፈጣን ተከታታይ ፎቶዎች ይሰርዙ?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">%d ፈጣን ተከታታይ ፎቶ ይሰርዙ?</item>
+        <item quantity="other">%d ፈጣን ተከታታይ ፎቶዎች ይሰርዙ?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">(%d ሰ) ሰርዝ</item>
+        <item quantity="other">(%d ሰ) ሰርዝ</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">%d ንጥል ተሰርዟል።</item>
+        <item quantity="other">%d ንጥሎች ተሰርዘዋል።</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">የተመረጠውን %d ንጥል ይሰርዙ? እነሱን መልሰው ለማግኘት ወይም በቋሚነት ለመሰረዝ ወደ \"በቅርብ ጊዜ የተሰረዙ ንጥሎች\" መሄድ ይችላሉ።</item>
+        <item quantity="other">የተመረጡትን %d ንጥሎች ይሰርዙ? እነሱን መልሰው ለማግኘት ወይም በቋሚነት ለመሰረዝ ወደ \"በቅርብ ጊዜ የተሰረዙ ንጥሎች\" መሄድ ይችላሉ።</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">%d ንጥልን ከሁሉም መሣሪያዎች እና ከXiaomi ክላውድ ይሰርዙ?</item>
+        <item quantity="other">%d ንጥሎችን ከሁሉም መሣሪያዎች እና ከXiaomi ክላውድ ይሰርዙ?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">%d ንጥል ይሰረዙ?</item>
+        <item quantity="other">%d ንጥሎች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">%d ንጥል ይሰረዙ?</item>
+        <item quantity="other">%d ንጥሎች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">%d ፈጣን ተከታታይ ፎቶ ከመሣሪያዎ ይሰረዝ?</item>
+        <item quantity="other">%d ፈጣን ተከታታይ ፎቶዎች ከመሣሪያዎ ይሰረዙ?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">%1$d ፋይልን ማውረድ አልተቻለም</item>
+        <item quantity="other">%1$d ፋይሎችን ማውረድ አልተቻለም</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">%1$d ፋይል በመጠባበቅ ላይ ነው። በማውረድ ላይ፦ %2$d/%3$d</item>
+        <item quantity="other">%1$d ፋይሎች በመጠባበቅ ላይ ናቸው። በማውረድ ላይ፦ %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">%1$d ፋይልን ማውረድ አልተቻለም፣ የአውታረ መረብ ግንኙነትን ይፈትሹ እና እንደገና ይሞክሩ።</item>
+        <item quantity="other">%1$d ፋይሎችን ማውረድ አልተቻለም፣ የአውታረ መረብ ግንኙነትን ይፈትሹ እና እንደገና ይሞክሩ።</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">ንጥሎችን ከክላውዱ መጫን (%2$d/%1$d)</item>
+        <item quantity="other">ንጥሎችን ከክላውዱ መጫን (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">ማስቀመጥ አይቻልም። %d ይህ ስም ያለው ፋይል ቀድሞውኑ አለ።</item>
+        <item quantity="other">ማስቀመጥ አይቻልም። %d ይህ ስም ያላቸው ፋይሎች ቀድሞውኑ አሉ።</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">ጠቅላላ %d ፎቶ</item>
+        <item quantity="other">ጠቅላላ %d ፎቶዎች</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">ፎቶን በማከናወን ላይ…</item>
+        <item quantity="other">ፎቶዎችን በማከናወን ላይ…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">ሊታይ ያልቻለ %1$d ፎቶ ተዘሏል።</item>
+        <item quantity="other">ሊታዩ የማይችሉ %1$d ፎቶዎች ተዘለዋል።</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">በቂ የክላውድ ማከማቻ ባለመኖሩ ምክንያት %d ንጥልን በምትኬ ማስቀመጥ አልተቻለም</item>
+        <item quantity="other">በቂ የክላውድ ማከማቻ ባለመኖሩ ምክንያት %d ንጥሎችን በምትኬ ማስቀመጥ አልተቻለም</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">%d ንጥል በምትኬ አልተቀመጠም</item>
+        <item quantity="other">%d ንጥሎች በምትኬ አልተቀመጡም</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">የሞባይል ዳታን በመጠቀም %d ንጥልን በምትኬ በማስቀመጥ ላይ…</item>
+        <item quantity="other">የሞባይል ዳታን በመጠቀም %d ንጥሎችን በምትኬ በማስቀመጥ ላይ…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">%d ንጥልን በምትኬ በማስቀመጥ ላይ…</item>
+        <item quantity="other">%d ንጥሎችን በምትኬ በማስቀመጥ ላይ…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">ከግማሽ ሰአት በፊት</item>
+        <item quantity="other">ከግማሽ ሰአት በፊት</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">እስከ %d ንጥል (ፈጣን ተከታታይ ፎቶዎችን ጨምሮ) መጎተት ይችላሉ</item>
+        <item quantity="other">እስከ %d ንጥሎች (ፈጣን ተከታታይ ፎቶዎችን ጨምሮ) መጎተት ይችላሉ</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">እስከ %d ንጥል መጎተት ይችላሉ</item>
+        <item quantity="other">እስከ %d ንጥሎች መጎተት ይችላሉ</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">%d ሰዓት</item>
+        <item quantity="other">%d ሰዓታት</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">በ 1 ሰአት ውስጥ</item>
+        <item quantity="other">በ 1 ሰአት ውስጥ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">በግማሽ ሰአት ውስጥ</item>
+        <item quantity="other">በግማሽ ሰአት ውስጥ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">ወዲያውኑ</item>
+        <item quantity="other">ወዲያውኑ</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">በ 1 ደቂቃ ውስጥ</item>
+        <item quantity="other">በ %d ደቂቃ ውስጥ</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">አሁን</item>
+        <item quantity="other">አሁን</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d ደቂቃ</item>
+        <item quantity="other">%d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">%d ደቂቃ</item>
+        <item quantity="other">%d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">%d ሰከንድ</item>
+        <item quantity="other">%d ሰከንዶች</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d ንጥል ተመርጧል</item>
+        <item quantity="other">%d ንጥሎች ተመርጠዋል</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">ከ 1 ደቂቃ በፊት</item>
+        <item quantity="other">ከ %d ደቂቃ በፊት</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d ንጥል ለመዋሃድ እየጠበቀ ነው</item>
+        <item quantity="other">%1$d ንጥሎች ለመዋሃድ እየጠበቁ ነው</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">%1$d ፎቶ</item>
+        <item quantity="other">%1$d ፎቶዎች</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$d ፎቶ ለመዋሃድ እየጠበቀ ነው</item>
+        <item quantity="other">%1$d ፎቶዎች ለመዋሃድ እየጠበቁ ነው</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">%1$d ፎቶን በማዋሃድ ላይ…</item>
+        <item quantity="other">%1$d ፎቶዎችን በማዋሃድ ላይ…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">%1$d ንጥልን በማዋሃድ ላይ…</item>
+        <item quantity="other">%1$d ንጥሎችን በማዋሃድ ላይ…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">%1$d ቪዲዮን በማዋሃድ ላይ…</item>
+        <item quantity="other">%1$d ቪዲዮዎችን በማዋሃድ ላይ…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d ቪዲዮ</item>
+        <item quantity="other">%1$d ቪዲዮዎች</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$d ቪዲዮ ለመዋሃድ እየጠበቀ ነው</item>
+        <item quantity="other">%1$d ቪዲዮዎች ለመዋሃድ እየጠበቁ ነው</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s እና %2$d ሌላ ሰው</item>
+        <item quantity="other">%1$s እና %2$d ሌሎች ሰዎች</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d ፎቶ</item>
+        <item quantity="other">%d ፎቶዎች</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">ጠቅላላ %1$d ንጥል</item>
+        <item quantity="other">ጠቅላላ %1$d ንጥሎች</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">%d ንጥል</item>
+        <item quantity="other">%d ንጥሎች</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">%d ፎቶ ይምረጡ</item>
+        <item quantity="other">%d ፎቶዎች ይምረጡ</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">%d ቀን</item>
+        <item quantity="other">%d ቀናት</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">%d ሰዓት</item>
+        <item quantity="other">%d ሰዓታት</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">የተጣራ %d የማይደገፍ ንጥል</item>
+        <item quantity="other">የተጣሩ %d የማይደገፉ ንጥሎች</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">የPDF ፋይሎች እስከ %d ምስል ሊይዙ ይችላሉ</item>
+        <item quantity="other">የPDF ፋይሎች እስከ %d ምስሎች ሊይዙ ይችላሉ</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">የተመረጠው ፎቶ በመሣሪያው ላይ የለም። የሞባይል ዳታ በመጠቀም ያውርዱት?</item>
+        <item quantity="other">የተመረጡት ፎቶዎች በመሣሪያው ላይ የሉም። የሞባይል ዳታ በመጠቀም ያውርዷቸው?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">የተመረጠው ፎቶ በመሣሪያው ላይ የለም። ይወርዳል።</item>
+        <item quantity="other">የተመረጡት ፎቶዎች በመሣሪያው ላይ የሉም። ይወርዳሉ።</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">የተመረጠ ፎቶ (%d ሜባ) በመሣሪያው ላይ የለም። የሞባይል ዳታ በመጠቀም ያውርዱት?</item>
+        <item quantity="other">የተመረጡ ፎቶዎች (%d ሜባ) በመሣሪያው ላይ የሉም። የሞባይል ዳታ በመጠቀም ያውርዷቸው?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">%d ፋይል አስካሁን አልወረደም። ያም ሆኖ ይቅር?</item>
+        <item quantity="other">%d ፋይሎች እስካሁን አልወረዱም። ያም ሆኖ ይቅር?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">ቀሪውን %d ፋይል በማውረድ ላይ</item>
+        <item quantity="other">ቀሪዎቹን %d ፋይሎች በማውረድ ላይ</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">%d ፋይል ማውረድ አልተቻለም። ከአውታረ መረቡ ጋር ይገናኙ እና እንደገና ይሞክሩ።</item>
+        <item quantity="other">%d ፋይሎች ማውረድ አልተቻለም። ከአውታረ መረቡ ጋር ይገናኙ እና እንደገና ይሞክሩ።</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">%1$d ፋይል (%2$d ሜባ) ማውረድ አልተቻለም። ከአውታረ መረቡ ጋር ይገናኙ እና እንደገና ይሞክሩ።</item>
+        <item quantity="other">%1$d ፋይሎች (%2$d ሜባ) ማውረድ አልተቻለም። ከአውታረ መረቡ ጋር ይገናኙ እና እንደገና ይሞክሩ።</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">%1$d ፋይል (%2$d ሜባ) እስካሁን አልወረደም። የሞባይል ዳታ በመጠቀም ያውርዱ?</item>
+        <item quantity="other">%1$d ፋይሎች (%2$d ሜባ) እስካሁን አልወረዱም። የሞባይል ዳታ በመጠቀም ያውርዱ?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">%1$d ንጥል ተመርጧል</item>
+        <item quantity="other">%1$d ንጥሎች ተመርጠዋል</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">%d ፋይል ማውረድ አልተቻለም። እንደገና ይሞክሩ?</item>
+        <item quantity="other">%d ፋይሎች ማውረድ አልተቻለም። እንደገና ይሞክሩ?</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">%1$d ፋይል (%2$d ሜባ) ማውረድ አልተቻለም። እንደገና ይሞክሩ?</item>
+        <item quantity="other">%1$d ፋይሎች (%2$d ሜባ) ማውረድ አልተቻለም። እንደገና ይሞክሩ?</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">%d በመሣሪያው ላይ የሌለ ፎቶ ተዘሏል።</item>
+        <item quantity="other">%d በመሣሪያው ላይ የሌሉ ፎቶዎች ተዘለዋል።</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">%1$d–%2$d ንጥል ይምረጡ</item>
+        <item quantity="other">%1$d–%2$d ንጥሎች ይምረጡ</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">%1$d ~ %2$d ፎቶ ይምረጡ</item>
+        <item quantity="other">%1$d ~ %2$d ፎቶዎች ይምረጡ</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">%d ንጥል ይምረጡ</item>
+        <item quantity="other">%d ንጥሎች ይምረጡ</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">%d ክፍል ምረጥ</item>
+        <item quantity="other">%d ክፍሎች ምረጥ</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">%1$d ክፍል (%2$d) ምረጥ</item>
+        <item quantity="other">%1$d ክፍሎች (%2$d) ምረጥ</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">%1$d ክፍል ምረጥ</item>
+        <item quantity="other">%1$d ክፍሎች ምረጥ</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">እስከ %d ተጨማሪ ቁምፊ ያስገቡ</item>
+        <item quantity="other">እስከ %d ተጨማሪ ቁምፊዎች ያስገቡ</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">%1$d አዲስ ፎቶ ተገኝቷል</item>
+        <item quantity="other">%1$d አዲስ ፎቶዎች ተገኝተዋል</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">መለጠፍ አልተቻለም። በአንድ ጊዜ እስከ %d ንጥል መለጠፍ ይችላሉ።</item>
+        <item quantity="other">መለጠፍ አልተቻለም። በአንድ ጊዜ እስከ %d ንጥሎች መለጠፍ ይችላሉ።</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">%d ንጥል አሁን ይሰረዝ?</item>
+        <item quantity="other">%d ንጥሎች አሁን ይሰረዙ?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">ጠቅላላ %d ፎቶ</item>
+        <item quantity="other">ጠቅላላ %d ፎቶዎች</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d ንጥል ከግል አልበም ሊወገድ አይችልም። %1$s።</item>
+        <item quantity="other">%2$d ንጥሎች ከግል አልበም ሊወገዱ አይችሉም። %1$s።</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">%d ንጥልን ወደነበረበት መመለስ አልተቻለም</item>
+        <item quantity="other">%d ንጥሎችን ወደነበሩበት መመለስ አልተቻለም</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">%1$d ፎቶ ወደ \"%2$s\" ታክሏል እና ወደ የዳታ ቋት ታክሏል።</item>
+        <item quantity="other">%1$d ፎቶዎች ወደ \"%2$s\" ታክለዋል እና ወደ የዳታ ቋት ታክለዋል።</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">ከ\"%2$s\" %1$d ፎቶ ተወግዷል እና ወደ የዳታ ቋት ታክሏል።</item>
+        <item quantity="other">ከ\"%2$s\" %1$d ፎቶዎች ተወግደዋል እና ወደ የዳታ ቋት ታክለዋል።</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">%1$d ፎቶ ወደ \"%2$s\" ታክሏል።</item>
+        <item quantity="other">%1$d ፎቶዎች ወደ \"%2$s\" ታክለዋል።</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">ከ\"%2$s\" %1$d ፎቶ ተወግዷል።</item>
+        <item quantity="other">ከ\"%2$s\" %1$d ፎቶዎች ተወግደዋል።</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">%d ንጥል ተገኝቷል</item>
+        <item quantity="other">%dንጥሎች ተገኝተዋል</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">%d ንጥል ተገኝቷል</item>
+        <item quantity="other">%dንጥሎች ተገኝተዋል</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">%d ሰከንድ</item>
+        <item quantity="other">%d ሰከንዶች</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">ማጋራት አልተቻለም። አሁንም %d ፎቶ በመከናወን ላይ ነው…</item>
+        <item quantity="other">ማጋራት አልተቻለም። አሁንም %d ፎቶዎች በመከናወን ላይ ናቸው…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">ለመላክ እስከ %d ንጥል ይምረጡ</item>
+        <item quantity="other">ለመላክ እስከ %d ንጥሎች ይምረጡ</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">%d ፎቶ ተሰቅሏል</item>
+        <item quantity="other">%d ፎቶዎች ተሰቅለዋል</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">%1$d ክፍል</item>
+        <item quantity="other">%1$d ክፍሎች</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">%1$d ማያ ገጽ</item>
+        <item quantity="other">%1$d ማያ ገጾች</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">%1$d ማያ ገጽ</item>
+        <item quantity="other">%1$d ማያ ገጾች</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">%1$d የተጋራ ማያ ገጽ</item>
+        <item quantity="other">%1$d የተጋሩ ማያ ገጾች</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">%d ንጥል ለማዋሃድ በጣም ትልቅ ነው</item>
+        <item quantity="other">%d ንጥሎች ለማዋሃድ በጣም ትልቅ ናቸው</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">%d ንጥልን ማዋሃድ አልተቻለም። የማከማቻ ዕቅድዎን ያሻሽሉ።</item>
+        <item quantity="other">%d ንጥሎችን ማዋሃድ አልተቻለም። የማከማቻ ዕቅድዎን ያሻሽሉ።</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">%d ንጥልን ማዋሃድ አልተቻለም። እንደገና ይሞክሩ።</item>
+        <item quantity="other">%d ንጥሎችን ማዋሃድ አልተቻለም። እንደገና ይሞክሩ።</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">%d ንጥልን ማዋሃድ አልተቻለም። የዚህ አልበም ባለቤት የክላውድ ማከማቻ ቦታ የለውም።</item>
+        <item quantity="other">%d ንጥሎችን ማዋሃድ አልተቻለም። የዚህ አልበም ባለቤት የክላውድ ማከማቻ ቦታ የለውም።</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">መላክ አልተቻለም። ፈጣን ተከታታይ ፎቶዎችን ጨምሮ፣ ጠቅላላ ንጥሎች %dን ይበልጣሉ።</item>
+        <item quantity="other">መላክ አልተቻለም። ፈጣን ተከታታይ ፎቶዎችን ጨምሮ፣ ጠቅላላ ንጥሎች %dን ይበልጣሉ።</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">መላክ አልተቻለም። ጠቅላላ ንጥሎች %dን ይበልጣሉ።</item>
+        <item quantity="other">መላክ አልተቻለም። ጠቅላላ ንጥሎች %dን ይበልጣሉ።</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">%1$d ሰከንድ</item>
+        <item quantity="other">%1$d ሰከንዶች</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">የተሻሻለ %d ፎቶ</item>
+        <item quantity="other">የተሻሻሉ %d ፎቶዎች</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">የተሻሻለ %d ፎቶ</item>
+        <item quantity="other">የተሻሻሉ %d ፎቶዎች</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">የተሻሻለ %d ቪዲዮ</item>
+        <item quantity="other">የተሻሻሉ %d ቪዲዮዎች</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d ፎቶ አልተሻሻለም። አሁን ይቁም?</item>
+        <item quantity="other">%d ፎቶዎች አልተሻሻሉም። አሁን ይቁም?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d ፎቶ</item>
+        <item quantity="other">%d ፎቶዎች</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">%d ፎቶ ቀርቷል</item>
+        <item quantity="other">%d ፎቶዎች ቀርተዋል</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">%d ንጥል ለመሻሻል ቀርቷል</item>
+        <item quantity="other">%d ንጥሎች ለመሻሻል ቀርተዋል</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d ቪዲዮ</item>
+        <item quantity="other">%d ቪዲዮዎች</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">%d ንጥል አልተዋሃደም</item>
+        <item quantity="other">%d ንጥሎች አልተዋሃደም</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">%d ንጥል በምትኬ ለመቀመጥ በጣም ትልቅ ነው</item>
+        <item quantity="other">%d ንጥሎች በምትኬ ለመቀመጥ በጣም ትልቅ ናቸው</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d ንጥል</item>
+        <item quantity="other">%d ንጥሎች</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">%d ፎቶ ተዋህዷል</item>
+        <item quantity="other">%d ፎቶዎች ተዋህደዋል</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">%d ቪዲዮ ተዋህዷል</item>
+        <item quantity="other">%d ቪዲዮዎች ተዋህደዋል</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">%d ንጥልን የሞባይል ዳታ በመጠቀም ማዋሃድ</item>
+        <item quantity="other">%d ንጥሎችን የሞባይል ዳታ በመጠቀም ማዋሃድ</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">%d ንጥልን ማዋሃድ</item>
+        <item quantity="other">%d ንጥሎችን ማዋሃድ</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s፣ %2$s ንጥል</item>
+        <item quantity="other">%1$s፣ %2$s ንጥሎች</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">%d ቀን</item>
+        <item quantity="other">%d ቀናት</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">%d ወር</item>
+        <item quantity="other">%d ወራት</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">%d ዓመት</item>
+        <item quantity="other">%d ዓመታት</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">%1$d ንጥልን ማስተላለፍ አልተቻለም</item>
+        <item quantity="other">%1$d ንጥሎችን ማስተላለፍ አልተቻለም</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">%1$d ንጥልን ማስተላለፍ አልተቻለም። እሱን ለማውረድ i.mi.comን ይጎብኙ።</item>
+        <item quantity="other">%1$d ንጥሎችን ማስተላለፍ አልተቻለም። እነሱን ለማውረድ i.mi.comን ይጎብኙ።</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">(%d ሰ) ሰርዝ</item>
+        <item quantity="other">(%d ሰ) ሰርዝ</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">%d የተመረጠ ንጥል ከክላውዱ እና ከተዋሃዱ መሣሪያዎች በሙሉ በቋሚነት ይሰረዛል። ቢሆንም ይሰረዝ?</item>
+        <item quantity="other">%d የተመረጡ ንጥሎች ከክላውዱ እና ከተዋሃዱ መሣሪያዎች በሙሉ በቋሚነት ይሰረዛሉ። ቢሆንም ይሰረዝ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">ከሰረዙት %d የተመረጠ ንጥልን ወደነበረበት መመለስ አይችሉም። ቢሆንም ይሰረዝ?</item>
+        <item quantity="other">ከሰረዟቸው %d የተመረጡ ንጥሎችን ወደነበሩበት መመለስ አይችሉም። ቢሆንም ይሰረዝ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">%d የተመረጠ ንጥል በቋሚነት ይሰረዛል። ቢሆንም ይሰረዝ?</item>
+        <item quantity="other">%d የተመረጡ ንጥሎች በቋሚነት ይሰረዛሉ። ቢሆንም ይሰረዝ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">ከሰረዙት %d የተመረጠ ንጥልን ወደነበረበት መመለስ አይችሉም። ቢሆንም ይሰረዝ?</item>
+        <item quantity="other">ከሰረዟቸው %d የተመረጡ ንጥሎችን ወደነበሩበት መመለስ አይችሉም። ቢሆንም ይሰረዝ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">ከሰረዙት %d የተመረጠ ንጥልን ወደነበረበት መመለስ አይችሉም። ቢሆንም ይሰረዝ?</item>
+        <item quantity="other">ከሰረዟቸው %d የተመረጡ ንጥሎችን ወደነበሩበት መመለስ አይችሉም። ቢሆንም ይሰረዝ?</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">ንጥሎች እዚህ ለ%1$d ቀን (%2$s) መከማቸት ይችላሉ።</item>
+        <item quantity="other">ንጥሎች እዚህ ለ%1$d ቀናት (%2$s) መከማቸት ይችላሉ።</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">ንጥሎች እዚህ ለ%1$s ቀን መከማቸት ይችላሉ። ይህን ጊዜ ለማራዘም መታ ያድርጉ።</item>
+        <item quantity="other">ንጥሎች እዚህ ለ%1$s ቀናት መከማቸት ይችላሉ። ይህን ጊዜ ለማራዘም መታ ያድርጉ።</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">ንጥሎች እዚህ ለ%1$d ቀን መከማቸት ይችላሉ። ይህን ጊዜ ለማራዘም ዕቅድዎን ያሻሽሉ።</item>
+        <item quantity="other">ንጥሎች እዚህ ለ%1$d ቀናት መከማቸት ይችላሉ። ይህን ጊዜ ለማራዘም ዕቅድዎን ያሻሽሉ።</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">%.1f ሰ</item>
+        <item quantity="other">%.1f ሰ</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">%d የተመረጠ ንጥል ማሳያ</item>
+        <item quantity="other">%d የተመረጡ ንጥሎች ማሳያ</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">%1$d ፋይል</item>
+        <item quantity="other">%1$d ፋይሎች</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">%1$d ክፍል (%2$d/%3$d) አክል</item>
+        <item quantity="other">%1$d ክፍሎች (%2$d/%3$d) አክል</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">ክፍተት %1$d፦ ከ%2$s ሰከንድ ያላነሰ ክፍል ያክሉ</item>
+        <item quantity="other">ክፍተት %1$d፦ ከ%2$s ሰከንድ ያላነሱ ክፍሎች ያክሉ</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">ክፍል %1$d። ቢያንስ %2$.1f ሰከንድ ርዝመት ያለው ፎቶ ወይም ቪዲዮ ያክሉ</item>
+        <item quantity="other">ክፍል %1$d። ቢያንስ %2$.1f ሰከንዶች ርዝመት ያለው ፎቶ ወይም ቪዲዮ ያክሉ</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">ለመቀጠል ተጨማሪ %d ክፍል ያክሉ</item>
+        <item quantity="other">ለመቀጠል ተጨማሪ %d ክፍሎች ያክሉ</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">%d ሰዓት</item>
+        <item quantity="other">%d ሰዓታት</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">%d ሚሊሴኮንድ</item>
+        <item quantity="other">%d ሚሊሴኮንዶች</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">%d ደቂቃ</item>
+        <item quantity="other">%d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">%d ሰከንድ</item>
+        <item quantity="other">%d ሰከንዶች</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d ቪዲዮ</item>
+        <item quantity="other">%d ቪዲዮዎች</item>
+    </plurals>
+</resources>

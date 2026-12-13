@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="83.0dp" android:width="218.0dp" android:viewportWidth="218.0" android:viewportHeight="83.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_collection_card_bottom_shadow__0" android:pathData="M0,0h218v83h-218z" />
+</vector>

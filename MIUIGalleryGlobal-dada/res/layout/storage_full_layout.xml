@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="?preferenceItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/full_container" android:paddingTop="@dimen/google_storage_progress_bar_padding_top" android:paddingBottom="@dimen/google_storage_progress_bar_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" app:outlineCornerRadius="@dimen/google_storage_progress_bar_radius">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/icon" android:layout_width="@dimen/banner_icon_width" android:layout_height="@dimen/banner_icon_height" android:layout_marginTop="@dimen/banner_icon_margin_tob" android:src="@drawable/sync_error_orange" android:contentDescription="@null" />
+            <LinearLayout android:orientation="vertical" android:id="@id/text_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/banner_title_margin_tob" android:layout_weight="1.0" android:layout_marginStart="@dimen/backup_title_item_padding">
+                <TextView android:textSize="@dimen/home_page_banner_title_size" android:textColor="@color/home_tob_banner_title_color" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="3" android:drawablePadding="@dimen/backup_title_drawable_padding" android:fontFamily="MiSans" />
+                <TextView android:textSize="@dimen/home_page_banner_summary_size" android:textColor="@color/home_tob_banner_summary_color" android:id="@id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/banner_summary_margin_tob" android:fontFamily="MiSans" />
+            </LinearLayout>
+            <ImageView android:id="@id/close_btn" android:layout_width="@dimen/banner_icon_width" android:layout_height="@dimen/banner_icon_height" android:src="@drawable/close_icon_banner" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

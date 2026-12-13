@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="galleryplus_8k_btn_parent_snapshot_margin_bottom">78.53998dp</dimen>
+    <dimen name="galleryplus_8k_snapshot_middle_btn_width_height">72.72998dp</dimen>
+    <dimen name="galleryplus_8k_snapshot_side_btn_margin_horizontal">34.179993dp</dimen>
+    <dimen name="galleryplus_8k_snapshot_side_btn_width_height">57.089996dp</dimen>
+    <dimen name="galleryplus_dp_22_33">21.089996dp</dimen>
+    <dimen name="galleryplus_dp_33_33">36.359985dp</dimen>
+    <dimen name="galleryplus_dp_5_8">5.819977dp</dimen>
+    <dimen name="galleryplus_dp_78">74.56dp</dimen>
+    <dimen name="galleryplus_dp_9">10.909973dp</dimen>
+</resources>

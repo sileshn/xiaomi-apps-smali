@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="?preferenceItemBackground" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="81.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.gallery.widget.RoundedImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:background="@drawable/people_default_icon" android:layout_width="@dimen/icon_width_back_up_setting" android:layout_height="@dimen/icon_width_back_up_setting" android:scaleType="centerCrop" app:outlineCornerRadius="@dimen/general_radius" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/info_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="@dimen/baby_lock_wallpaper_name_margin" android:paddingEnd="@dimen/baby_lock_wallpaper_name_margin">
+        <TextView android:textSize="@dimen/give_name_back_up_setting" android:id="@id/user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Gallery.TextAppearance.Info.Title" />
+        <TextView android:textSize="@dimen/account_name_back_up_setting" android:id="@id/account_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Gallery.TextAppearance.Info.Subtitle" />
+    </LinearLayout>
+    <ImageView android:ellipsize="end" android:id="@id/banner_right" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/settings_banner_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginStart="14.0dp" />
+</LinearLayout>

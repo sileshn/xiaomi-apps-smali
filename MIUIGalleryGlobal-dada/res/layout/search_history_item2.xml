@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.gallery.widget.RoundedImageView android:id="@id/icon" android:layout_width="@dimen/search_history_item_icon_width" android:layout_height="@dimen/search_history_item_icon_height" android:scaleType="centerCrop" app:outlineCornerRadius="12.0dp" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/search_history_item_text_color" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:maxWidth="@dimen/search_history_item_icon_width" android:textFontWeight="500" />
+</merge>

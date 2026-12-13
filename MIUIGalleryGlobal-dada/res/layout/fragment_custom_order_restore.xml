@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/card_layout" android:background="@drawable/item_card_bg" android:layout_width="match_parent" android:layout_height="@dimen/custom_order_item_height" android:layout_marginBottom="@dimen/custom_order_restore_margin_bottom" android:layout_marginStart="@dimen/custom_order_item_margin_inter" android:layout_marginEnd="@dimen/custom_order_item_margin_inter"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="17.0sp" android:textColor="@color/custom_reset_text" android:layout_gravity="center" android:id="@id/restore_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/revert" android:fontFamily="mipro-medium" android:layout_marginStart="@dimen/photo_page_top_bar_margin_end" />
+</LinearLayout>

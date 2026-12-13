@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sample_list_page_main" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/cloud_album_list_card_margin_left_and_right" android:layout_marginRight="@dimen/cloud_album_list_card_margin_left_and_right"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <miuix.springback.view.SpringBackLayout android:id="@id/spring_back_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/scroll_view">
+        <miuix.core.widget.NestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/lv_album_list_container" android:layout_width="match_parent" android:layout_height="match_parent">
+                <miuix.cardview.HyperCardView android:id="@id/card_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:shadowColor="@color/transparent" android:shadowRadius="@dimen/cloud_album_list_card_shadow_radius" style="@style/HyperCardView.DayNight">
+                    <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/recyclerViewList" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" android:nestedScrollingEnabled="false" />
+                </miuix.cardview.HyperCardView>
+            </LinearLayout>
+        </miuix.core.widget.NestedScrollView>
+    </miuix.springback.view.SpringBackLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

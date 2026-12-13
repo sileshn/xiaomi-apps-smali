@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/galleryplus_dp_0_67" android:color="@color/galleryplus_stroke_common_color" />
+            <solid android:color="@color/galleryplus_bottom_common_color" />
+            <corners android:radius="@dimen/galleryplus_dp_28_67" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/galleryplus_dp_0_67" android:color="@color/galleryplus_stroke_common_color" />
+            <solid android:color="@color/galleryplus_press_bottom_common_color" />
+            <corners android:radius="@dimen/galleryplus_dp_28_67" />
+        </shape>
+    </item>
+</layer-list>

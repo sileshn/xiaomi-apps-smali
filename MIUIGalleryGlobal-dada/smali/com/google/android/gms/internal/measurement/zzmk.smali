@@ -1,0 +1,6 @@
+.class public interface abstract Lcom/google/android/gms/internal/measurement/zzmk;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-measurement-base@@22.5.0"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/measurement/zzmn;

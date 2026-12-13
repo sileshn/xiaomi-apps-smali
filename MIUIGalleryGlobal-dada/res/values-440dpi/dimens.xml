@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="galleryplus_8k_btn_parent_snapshot_margin_bottom">78.53998dp</dimen>
+    <dimen name="galleryplus_8k_snapshot_middle_btn_width_height">72.72998dp</dimen>
+    <dimen name="galleryplus_8k_snapshot_side_btn_margin_horizontal">61.44998dp</dimen>
+    <dimen name="galleryplus_8k_snapshot_side_btn_width_height">57.089996dp</dimen>
+    <dimen name="galleryplus_current_time_dp_35">35.0dp</dimen>
+    <dimen name="galleryplus_frame_controller_center_width">8.25dp</dimen>
+    <dimen name="photo_choice_title_height">112.0dp</dimen>
+    <dimen name="photo_detail_dolby_vision_icon_height">13.089996dp</dimen>
+    <dimen name="photo_detail_dolby_vision_icon_width">88.16dp</dimen>
+    <dimen name="px_212">77.09dp</dimen>
+    <dimen name="px_352">128.36398dp</dimen>
+    <dimen name="px_430">156.35999dp</dimen>
+    <dimen name="px_517">183.26999dp</dimen>
+    <dimen name="px_678">246.54999dp</dimen>
+</resources>

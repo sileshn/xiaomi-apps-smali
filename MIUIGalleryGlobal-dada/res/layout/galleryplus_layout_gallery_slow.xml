@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/controller_container" android:clipChildren="false" android:layout_width="@dimen/gp_dp_306_66" android:layout_height="@dimen/galleryplus_dp_98_67" android:layout_marginBottom="@dimen/galleryplus_dp_27" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <com.miui.video.gallery.galleryvideo.widget.GallerySpeedController android:id="@id/speed_controller" android:background="@drawable/gp_slow_edit_speed_controller_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_28_67" android:paddingStart="@dimen/galleryplus_dp_17" android:paddingEnd="@dimen/galleryplus_dp_17" />
+        <com.miui.video.gallery.galleryvideo.widget.GalleryProgressController android:id="@id/progress_controller" android:background="@drawable/gp_slow_edit_speed_controller_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_50" android:layout_marginTop="@dimen/galleryplus_dp_20" android:paddingStart="@dimen/galleryplus_dp_17" android:paddingEnd="@dimen/galleryplus_dp_17" />
+    </LinearLayout>
+</RelativeLayout>

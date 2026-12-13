@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="fill_horizontal" android:orientation="horizontal" android:padding="@dimen/ocr_popup_window_margin" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:id="@id/all_popup_window" android:background="@drawable/ocr_popup_window_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="clip_horizontal|center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:id="@id/segment_copy" android:text="@string/segment_copy" style="@style/Gallery.Widget.PopUpWindow.TextView" />
+            <TextView android:gravity="center" android:id="@id/segment_save" android:text="@string/segment_save" style="@style/Gallery.Widget.PopUpWindow.TextView" />
+            <TextView android:gravity="center" android:id="@id/segment_send" android:text="@string/segment_send" style="@style/Gallery.Widget.PopUpWindow.TextView" />
+            <TextView android:gravity="center" android:id="@id/segment_change_background" android:text="@string/segment_change_background" style="@style/Gallery.Widget.PopUpWindow.TextView" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

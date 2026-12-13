@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/galleryplus_dp_0_67" android:color="@color/galleryplus_stroke_common_color" />
+    <solid android:color="#1effffff" />
+    <corners android:radius="@dimen/galleryplus_dp_30" />
+</shape>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.gallery.ui.PeoplePageGridItem android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/face_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <com.miui.gallery.widget.RoundedImageView android:id="@id/face" android:duplicateParentState="false" android:layout_width="match_parent" android:layout_height="146.79999dp" android:scaleType="centerCrop" android:layout_centerHorizontal="true" android:contentDescription="@null" app:outlineCornerRadius="16.0dp" />
+        <LinearLayout android:gravity="bottom" android:background="@drawable/people_merge_page_item_shadow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignBottom="@id/face" android:layout_alignStart="@id/face">
+            <TextView android:textAppearance="@style/Gallery.TextAppearance.PeopleName" android:ellipsize="end" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp" android:text="@string/people_page_unname" android:maxLines="2" android:importantForAccessibility="no" android:layout_marginStart="12.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.miui.gallery.ui.PeoplePageGridItem>

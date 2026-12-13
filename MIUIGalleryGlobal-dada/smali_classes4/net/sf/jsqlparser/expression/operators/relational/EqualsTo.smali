@@ -1,0 +1,16 @@
+.class public Lnet/sf/jsqlparser/expression/operators/relational/EqualsTo;
+.super Lnet/sf/jsqlparser/expression/operators/relational/ComparisonOperator;
+.source "EqualsTo.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 18
+    const-string v0, "="
+
+    invoke-direct {p0, v0}, Lnet/sf/jsqlparser/expression/operators/relational/ComparisonOperator;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

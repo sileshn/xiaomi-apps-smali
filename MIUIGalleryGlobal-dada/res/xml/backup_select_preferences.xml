@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="backup_item_list_category" />
+    <miuix.preference.DropDownPreference android:title="@string/backup_display" android:key="backup_display" app:entries="@array/global_backup_display_title" app:entryValues="@array/global_backup_display_value" />
+</PreferenceScreen>

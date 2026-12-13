@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/photo_permission" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/permission_overlay_image_size" android:layout_height="@dimen/permission_overlay_image_size" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <ScrollView android:scrollbarThumbVertical="@drawable/back_screen_scrollbar" android:id="@id/sv_title" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="@dimen/permission_overlay_text_view_height" android:layout_marginTop="@dimen/permission_overlay_text_view_margin_top" android:fadeScrollbars="true" app:layout_constraintBottom_toTopOf="@id/btn_primary" app:layout_constraintTop_toBottomOf="@id/iv_icon">
+        <TextView android:textSize="@dimen/permission_overlay_text_view_size" android:textColor="@color/photo_page_delete_dialog_text" android:id="@id/tv_text_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAlignment="center" android:paddingStart="@dimen/permission_overlay_text_view_padding" android:paddingEnd="@dimen/permission_overlay_text_view_padding" />
+    </ScrollView>
+    <Button android:textSize="@dimen/permission_overlay_text_view_size" android:textColor="@color/photo_page_delete_cancel_button" android:id="@id/btn_primary" android:layout_width="match_parent" android:layout_height="@dimen/permission_overlay_button_height" android:layout_marginTop="@dimen/permission_overlay_button_margin_top" app:layout_constraintTop_toBottomOf="@id/sv_title" style="@style/Widget.Button.Primary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

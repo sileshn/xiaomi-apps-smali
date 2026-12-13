@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/widget_editor_text_position_item_root" android:background="@drawable/bg_widget_editor_text_position_root_selector" android:layout_width="74.0dp" android:layout_height="74.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_text_position" android:layout_width="64.0dp" android:layout_height="64.0dp" android:layout_centerInParent="true" />
+</RelativeLayout>

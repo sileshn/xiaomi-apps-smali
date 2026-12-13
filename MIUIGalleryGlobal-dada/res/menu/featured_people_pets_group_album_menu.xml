@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/pin_to_collection" android:visible="true" android:title="@string/operation_force_common" android:contentDescription="@string/operation_force_common" />
+        <item android:id="@id/edit_group_name" android:visible="true" android:title="@string/featured_edit_group_name" android:contentDescription="@string/featured_edit_group_name" />
+        <item android:id="@id/change_group_cover" android:visible="true" android:title="@string/replace_group_cover" android:contentDescription="@string/replace_group_cover" />
+        <item android:id="@id/menu_ignore_group" android:visible="true" android:title="@string/ignore_group" />
+    </group>
+</menu>

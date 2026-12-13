@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/near_share_tips_root" android:background="@drawable/near_share_tips_gallery" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <VideoView android:id="@id/near_share_tips_icon" android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_marginStart="10.0dp" />
+    <ImageView android:id="@id/near_share_tips_icon_first_frame" android:visibility="gone" android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_marginStart="10.0dp" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="52.0dp" android:layout_marginStart="8.0dp" android:layout_toStartOf="@id/near_share_tips_close" android:layout_toEndOf="@id/near_share_tips_icon">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/tips_view_title_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tap_share_tips_title" android:layout_centerVertical="true" android:contentDescription="@string/tap_share_tips_title" android:fontFamily="sans-serif-medium" />
+    </RelativeLayout>
+    <ImageView android:id="@id/near_share_tips_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/near_share_tips_close" android:layout_centerVertical="true" android:contentDescription="@string/hide" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

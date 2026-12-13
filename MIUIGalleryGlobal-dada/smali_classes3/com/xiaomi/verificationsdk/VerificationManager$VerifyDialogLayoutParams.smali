@@ -1,0 +1,143 @@
+.class public Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;
+.super Ljava/lang/Object;
+.source "VerificationManager.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/xiaomi/verificationsdk/VerificationManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "VerifyDialogLayoutParams"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams$Builder;
+    }
+.end annotation
+
+
+# instance fields
+.field public final bgDrawable:Landroid/graphics/drawable/Drawable;
+
+.field public final bgResId:I
+
+.field public final dialogHeight:I
+
+.field public final dialogMarginRect:Landroid/graphics/Rect;
+
+.field public final dialogWidth:I
+
+.field public final gravity:I
+
+.field public final webViewHeight:I
+
+.field public final webViewMarginRect:Landroid/graphics/Rect;
+
+.field public final webViewWidth:I
+
+
+# direct methods
+.method public constructor <init>(ILandroid/graphics/drawable/Drawable;IIIIILandroid/graphics/Rect;Landroid/graphics/Rect;)V
+    .locals 0
+
+    .line 968
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 969
+    iput p1, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->bgResId:I
+
+    .line 970
+    iput-object p2, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->bgDrawable:Landroid/graphics/drawable/Drawable;
+
+    .line 971
+    iput p3, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->gravity:I
+
+    .line 972
+    iput p4, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->dialogWidth:I
+
+    .line 973
+    iput p5, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->dialogHeight:I
+
+    .line 974
+    iput p6, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->webViewWidth:I
+
+    .line 975
+    iput p7, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->webViewHeight:I
+
+    .line 976
+    iput-object p8, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->dialogMarginRect:Landroid/graphics/Rect;
+
+    .line 977
+    iput-object p9, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->webViewMarginRect:Landroid/graphics/Rect;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILandroid/graphics/drawable/Drawable;IIIIILandroid/graphics/Rect;Landroid/graphics/Rect;Lcom/xiaomi/verificationsdk/VerificationManager$1;)V
+    .locals 0
+
+    .line 948
+    invoke-direct/range {p0 .. p9}, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;-><init>(ILandroid/graphics/drawable/Drawable;IIIIILandroid/graphics/Rect;Landroid/graphics/Rect;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public isCustomDialogSize()Z
+    .locals 1
+
+    .line 981
+    iget v0, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->dialogWidth:I
+
+    if-gtz v0, :cond_1
+
+    iget p0, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->dialogHeight:I
+
+    if-lez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    :goto_1
+    return p0
+.end method
+
+.method public isCustomWebViewSize()Z
+    .locals 1
+
+    .line 985
+    iget v0, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->webViewWidth:I
+
+    if-gtz v0, :cond_1
+
+    iget p0, p0, Lcom/xiaomi/verificationsdk/VerificationManager$VerifyDialogLayoutParams;->webViewHeight:I
+
+    if-lez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    :goto_1
+    return p0
+.end method

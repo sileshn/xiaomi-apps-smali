@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="onedrive_setting_category">
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/backup_onedrive_name" android:key="onedrive_backup_status" android:summary="@string/backup_onedrive_description" android:defaultValue="false" />
+        <miuix.preference.TextPreference android:title="@string/gallery_setting" android:key="onedrive_setting" />
+    </PreferenceCategory>
+</PreferenceScreen>

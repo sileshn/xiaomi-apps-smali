@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/group_11">
+        <item android:id="@id/order_by_latest_shooting" android:title="@string/order_by_latest_shooting" android:checkable="true" android:contentDescription="@string/order_by_latest_shooting" />
+        <item android:id="@id/order_by_latest_additions" android:title="@string/order_by_latest_additions" android:checkable="true" android:contentDescription="@string/order_by_latest_additions" />
+    </group>
+    <group android:id="@id/group_12">
+        <item android:id="@id/view_mode" android:title="@string/view_mode" android:contentDescription="@string/view_mode">
+            <menu>
+                <item android:id="@id/divide_column" android:title="@string/divide_column" android:checkable="true" android:contentDescription="@string/divide_column" />
+                <item android:id="@id/compact" android:title="@string/compact" android:checkable="true" android:contentDescription="@string/compact" />
+            </menu>
+        </item>
+        <item android:id="@id/view_sift" android:title="@string/view_sift" android:contentDescription="@string/view_sift">
+            <menu>
+                <item android:id="@id/menu_all_photos" android:title="@string/immersion_menu_all_photos" android:checkable="true" android:contentDescription="@string/immersion_menu_all_photos" />
+                <item android:id="@id/menu_camera_photos" android:title="@string/immersion_menu_camera_photos" android:checkable="true" android:contentDescription="@string/immersion_menu_camera_photos" />
+            </menu>
+        </item>
+    </group>
+</menu>

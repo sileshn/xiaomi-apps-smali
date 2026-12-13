@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>சிறப்பு தினம்</item>
+        <item>நினைவு கூற வேண்டிய தினம்</item>
+        <item>உற்சாகமான தருணங்கள்</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>சுவைமிகுந்த வருடம்</item>
+        <item>மூன்று நிலை உணவுகள். நான்கு பருவங்கள்</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>வணக்கம் உலகமே!</item>
+        <item>சாலை வழியே</item>
+        <item>பல்வேறு இடங்களின் கலைடாஸ்கோப்</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>இலையுதிர்கால அழகு</item>
+        <item>ஒளிரும் இலையுதிர்காலம்</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>ஆண்</item>
+        <item>பெண்</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>படங்களைக் காப்புப் பிரதியெடு</item>
+        <item>படங்களை கிளவுட் உடன் ஒத்திசை</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>மறக்க முடியாத இரவு</item>
+        <item>புதிய பக்கம்</item>
+        <item>வாண வேடிக்கை</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>இனிய புத்தாண்டு வாழ்த்துகள்</item>
+        <item>புத்தாண்டின் விடியல்</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>குரங்கு ஆண்டு</item>
+        <item>சேவல் ஆண்டு</item>
+        <item>நாய் ஆண்டு</item>
+        <item>பன்றி ஆண்டு</item>
+        <item>எலி ஆண்டு</item>
+        <item>காளை ஆண்டு</item>
+        <item>புலி ஆண்டு</item>
+        <item>முயல் ஆண்டு</item>
+        <item>டிராகன் ஆண்டு</item>
+        <item>பாம்பு ஆண்டு</item>
+        <item>குதிரை ஆண்டு</item>
+        <item>ஆடு ஆண்டு</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>நகரக் காட்சிகள்</item>
+        <item>தெருக்கள் மற்றும் ஓரங்கள்</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>மென்மையான பூவிதழ்கள்</item>
+        <item>முழுமையாக மலர்ந்தது</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>காட்டிற்குள் கால்நடையாக</item>
+        <item>தடைகளற்ற சுதந்திரம்</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>சந்திப்புகள்</item>
+        <item>நண்பர்கள் கூட்டம்</item>
+        <item>நீண்ட காலம் பார்க்காதவர்கள்</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>உங்கள் விருப்பமான சப்ஜெக்ட்கள்</item>
+        <item>கின்ரெட் ஸ்பிரிட்கள்</item>
+        <item>வாழ்வின் வசந்த நாட்கள்</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>வளர்பருவம்</item>
+        <item>இன்னும் இன்னும் அழகு</item>
+        <item>குட்டி சுற்றுலா வழிகாட்டி</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>ஃபிட்னஸ் டைரி</item>
+        <item>வலிமை கூடும்</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>வயிறார உண்ணவும்</item>
+        <item>இன்னும் கொஞ்சம்</item>
+        <item>உங்கள் உணவை உண்டு மகிழுங்கள்!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>புன்னகையும் கையசைப்பும்</item>
+        <item>பிளேடைம்</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>சிறந்த அவுட்டோர்கள்</item>
+        <item>பனியில் பாதைகள்</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>நிறுத்த முடியாதவை</item>
+        <item>ஃபிட்டாக இருப்பது</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>சிறந்த நாள்</item>
+        <item>திருமண நடை</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>விளையாடுவதற்கான நேரம்</item>
+        <item>சிறுவரின் வாரஇறுதி</item>
+        <item>சிறியவர்</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>என் வார இறுதிகள்</item>
+        <item>வாழ்வின் துளிகள்</item>
+        <item>வார இறுதி நினைவலைகள்</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>புதிய மற்றும் பழைய நண்பர்கள்</item>
+        <item>கடந்த வருட சந்திப்புகள்</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>நகர்த்து</item>
+        <item>நகல்</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>ஜனவரி</item>
+        <item>பிப்ரவரி</item>
+        <item>மார்ச்</item>
+        <item>ஏப்ரல்</item>
+        <item>மே</item>
+        <item>ஜூன்</item>
+        <item>ஜூலை</item>
+        <item>ஆகஸ்ட்</item>
+        <item>செப்டம்பர்</item>
+        <item>அக்டோபர்</item>
+        <item>நவம்பர்</item>
+        <item>டிசம்பர்</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>நீ பெரியவன்!</item>
+        <item>நீ மீண்டும் பெரியவனாகிவிட்டாய்!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>எனது தனிப்பட்ட மெனு</item>
+        <item>சுவையான நினைவுகள்</item>
+        <item>இரண்டாம் உதவி!</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>உலகத்தின் சிறந்த வியூக்கள்</item>
+        <item>ஏறிக்கொண்டே இருங்கள்</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>தந்தை</item>
+        <item>அம்மா</item>
+        <item>தந்தைவழி தாத்தா</item>
+        <item>தந்தைவழி பாட்டி</item>
+        <item>தாய்வழி தாத்தா</item>
+        <item>தாய்வழி பாட்டி</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>ஒன்றிணைந்து</item>
+        <item>நல்ல தருணங்கள்</item>
+        <item>ஒத்திசைவு</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>ஆண்</item>
+        <item>பெண்</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>பாதைகள் வழியே பாதங்கள்</item>
+        <item>நல்லநல்ல பயணங்கள்</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>மகிழ்ச்சியான ஸ்ப்ரிங்</item>
+        <item>மகிழ்வான சம்மர்</item>
+        <item>நிம்மதியான இலையுதிர் காலம்</item>
+        <item>ஜாலியான குளிர்காலம்</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>ஸ்ப்ரிங் உணவுகள்</item>
+        <item>சம்மர் டிரீட்கள்</item>
+        <item>இலையுதிர் கால விருந்துகள்</item>
+        <item>குளிர்கால ஸ்னாக்ஸ்</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>ஒன்றிணைந்து</item>
+        <item>பந்தங்கள் மற்றும் பிணைப்புகள்</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>நான்</item>
+        <item>குழந்தை</item>
+        <item>குடும்பம்</item>
+        <item>உடனுழைப்பவர்</item>
+        <item>உடன் படித்தோர்</item>
+        <item>நண்பர்கள்</item>
+        <item>குழுவிலிருந்து நீக்கப்பட்டது</item>
+    </string-array>
+    <string-array name="season">
+        <item>வசந்தம்</item>
+        <item>கோடை</item>
+        <item>இலையுதிர் காலம்</item>
+        <item>குளிர்காலம்</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>தந்தை</item>
+        <item>அம்மா</item>
+        <item>தந்தைவழி தாத்தா</item>
+        <item>தந்தைவழி பாட்டி</item>
+        <item>தாய்வழி தாத்தா</item>
+        <item>தாய்வழி பாட்டி</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>முன்னேற்றத்தை நோக்கி</item>
+        <item>முழுமையான ஆற்றல்</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>வசந்தகால மலர்கள்</item>
+        <item>வானில் வசந்தம்</item>
+        <item>வசந்தமே வருக!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>சிறு வேனில்</item>
+        <item>முடிவில்லா கோடை</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>கோல்டன் ஹவர்கள்</item>
+        <item>தங்கத்தின் ஒளிகிரணங்கள்</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>விரைவாக வளர்கிறார்கள்</item>
+        <item>குழந்தையின் படங்கள்</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>குளிர்காலங்கள்</item>
+        <item>குளிர்கால அதிசய உலகம்</item>
+    </string-array>
+</resources>

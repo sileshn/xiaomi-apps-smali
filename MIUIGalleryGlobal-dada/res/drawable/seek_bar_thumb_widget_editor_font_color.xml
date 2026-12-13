@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="1.0dp" android:color="@color/gallery_widget_editor_seek_progress_boarder_color" />
+            <size android:height="26.0dp" android:width="26.0dp" />
+            <corners android:radius="26.0dp" />
+        </shape>
+    </item>
+    <item android:left="1.0dp" android:top="1.0dp" android:right="1.0dp" android:bottom="1.0dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="8.139984dp" android:color="@color/white" />
+            <size android:height="24.0dp" android:width="24.0dp" />
+            <corners android:radius="24.0dp" />
+        </shape>
+    </item>
+    <item android:left="9.139984dp" android:top="9.139984dp" android:right="9.139984dp" android:bottom="9.139984dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="1.0dp" android:color="@color/gallery_widget_editor_seek_progress_boarder_color" />
+            <size android:height="7.7099915dp" android:width="7.7099915dp" />
+            <corners android:radius="7.7099915dp" />
+        </shape>
+    </item>
+</layer-list>

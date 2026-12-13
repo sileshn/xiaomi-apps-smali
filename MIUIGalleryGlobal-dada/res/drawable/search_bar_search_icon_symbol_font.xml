@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable app:symbolDisabledAlpha="0.4" app:symbolIconHeight="20.0dp" app:symbolIconSize="15.0dp" app:symbolIconWidth="20.0dp" app:symbolNormalAlpha="0.4" app:symbolPressedAlpha="0.4" app:symbolText="󰀄" app:symbolTintColor="@color/search_bar_icon_color" class="miuix.theme.symbol.SymbolDrawable"
+  xmlns:app="http://schemas.android.com/apk/res-auto" />

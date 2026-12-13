@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="action_mode_title_button_cancel">@drawable/miuix_action_icon_cancel_dark</drawable>
+    <drawable name="action_mode_title_button_confirm">@drawable/miuix_action_icon_confirm_dark</drawable>
+    <drawable name="dialog_spinner_bg">@drawable/miuix_appcompat_dialog_spinner_bg_dark</drawable>
+    <drawable name="edit_mode_title_button_close">@drawable/miuix_action_icon_immersion_close_dark</drawable>
+    <drawable name="edit_mode_title_button_confirm">@drawable/miuix_action_icon_immersion_confirm_dark</drawable>
+    <drawable name="icon_home_more">@drawable/miuix_action_icon_immersion_more_dark</drawable>
+    <drawable name="menu_item_action_add">@drawable/miuix_action_icon_new_dark</drawable>
+    <drawable name="menu_item_action_delete">@drawable/miuix_action_icon_delete_dark</drawable>
+    <drawable name="menu_item_action_details">@drawable/miuix_action_icon_info_dark</drawable>
+    <drawable name="menu_item_action_edit">@drawable/miuix_action_icon_edit_message_dark</drawable>
+    <drawable name="menu_item_action_lock">@drawable/miuix_action_icon_add_secret_dark</drawable>
+    <drawable name="menu_item_action_more">@drawable/miuix_action_icon_more_dark</drawable>
+    <drawable name="menu_item_action_play">@drawable/miuix_action_icon_play_dark</drawable>
+    <drawable name="menu_item_action_redo">@drawable/miuix_action_icon_redo_dark</drawable>
+    <drawable name="menu_item_action_search">@drawable/miuix_action_icon_search_dark</drawable>
+    <drawable name="menu_item_action_unlock">@drawable/miuix_action_icon_remove_secret_dark</drawable>
+    <drawable name="menu_item_action_video_screenshot">@drawable/miuix_action_icon_screen_capture_dark</drawable>
+    <drawable name="miuix_appcompat_action_bar_navigator_switch">@drawable/miuix_action_icon_navigator_switch_dark</drawable>
+    <drawable name="miuix_appcompat_action_mode_title_button_cancel">@drawable/miuix_action_icon_cancel_dark</drawable>
+    <drawable name="miuix_appcompat_action_mode_title_button_confirm">@drawable/miuix_action_icon_immersion_confirm_dark</drawable>
+    <drawable name="miuix_appcompat_action_mode_title_button_delete">@drawable/miuix_action_icon_immersion_delete_dark</drawable>
+    <drawable name="miuix_appcompat_action_mode_title_button_deselect_all">@drawable/miuix_action_icon_deselect_all_dark</drawable>
+    <drawable name="miuix_appcompat_action_mode_title_button_select_all">@drawable/miuix_action_icon_select_all_dark</drawable>
+    <drawable name="miuix_appcompat_pairing_dialog_closable_icon">@drawable/miuix_appcompat_circle_closable_icon_dark</drawable>
+    <drawable name="miuix_appcompat_window_bg">@drawable/miuix_appcompat_window_bg_dark</drawable>
+    <drawable name="miuix_popup_window_list_item_fg">@drawable/miuix_appcompat_list_item_fg_dropdown_popup_dark</drawable>
+    <drawable name="video_icon_back">@drawable/miuix_action_icon_back_dark</drawable>
+    <drawable name="video_icon_lock">@drawable/miuix_action_icon_add_secret_dark</drawable>
+    <drawable name="video_icon_more">@drawable/miuix_action_icon_more_dark</drawable>
+    <drawable name="video_icon_pause">@drawable/miuix_action_icon_pause_dark</drawable>
+    <drawable name="video_icon_play">@drawable/miuix_action_icon_play_dark</drawable>
+    <drawable name="video_icon_unlock">@drawable/miuix_action_icon_remove_secret_dark</drawable>
+</resources>

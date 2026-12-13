@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="album_grid_horizontal_space">20.0dp</dimen>
+    <dimen name="album_grid_veritily_space">20.0dp</dimen>
+    <dimen name="album_linear_item_horizontal_spacing">20.0dp</dimen>
+    <dimen name="album_linear_item_vertical_spacing">20.0dp</dimen>
+</resources>

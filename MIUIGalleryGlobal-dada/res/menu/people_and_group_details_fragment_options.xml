@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/menu_pin" android:visible="true" android:showAsAction="never" />
+        <item android:id="@id/edit_pet_album_name" android:visible="false" android:title="@string/editorial_name" />
+        <item android:id="@id/edit_pet_cover" android:visible="false" android:title="@string/change_cover" />
+        <item android:id="@id/menu_edit_people_name" android:visible="false" android:title="@string/editorial_name" android:showAsAction="never" />
+        <item android:id="@id/menu_replace_people_cover" android:visible="false" android:title="@string/change_cover" android:showAsAction="never" />
+        <item android:id="@id/menu_set_relation" android:visible="false" android:title="@string/set_relation" android:showAsAction="never" />
+        <item android:id="@id/menu_share_to_famliy" android:visible="false" android:title="@string/share_with_family" android:showAsAction="never" />
+        <item android:id="@id/menu_change_to_face_mode" android:visible="false" android:title="@string/change_to_face_mode" android:showAsAction="never" />
+        <item android:id="@id/menu_merge_album_title" android:visible="false" android:title="@string/merge_album" android:showAsAction="never" />
+        <item android:id="@id/menu_ignore_face" android:visible="false" android:title="@string/ignore_album" android:showAsAction="never" />
+        <item android:id="@id/menu_ignore_pet" android:visible="false" android:title="@string/ignore_album" android:showAsAction="never" />
+        <item android:id="@id/menu_edit_group_name" android:visible="false" android:title="@string/edit_group_name" android:showAsAction="never" />
+        <item android:id="@id/menu_replace_group_cover" android:visible="false" android:title="@string/replace_group_cover" android:showAsAction="never" />
+        <item android:id="@id/menu_ignore_group" android:visible="false" android:title="@string/ignore_group" android:showAsAction="never" />
+    </group>
+</menu>

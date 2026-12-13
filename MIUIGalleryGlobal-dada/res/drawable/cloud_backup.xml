@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="28.0dp" android:width="28.0dp" android:viewportWidth="28.0" android:viewportHeight="28.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M7.467,0L20.533,0A7.467,7.467 0,0 1,28 7.467L28,20.533A7.467,7.467 0,0 1,20.533 28L7.467,28A7.467,7.467 0,0 1,0 20.533L0,7.467A7.467,7.467 0,0 1,7.467 0z" />
+        <path android:fillColor="@drawable/$cloud_backup__0" android:pathData="M-2.979,-2.979L30.978,-2.979V30.978H-2.979L-2.979,-2.979Z" />
+        <path android:fillColor="#ffffff" android:pathData="M3.813,16.561C3.813,14.192 5.733,12.271 8.102,12.271H16.919V20.85H8.102C5.733,20.85 3.813,18.93 3.813,16.561Z" />
+        <path android:fillColor="#ffffff" android:pathData="M12.69,7.148C15.092,7.148 17.039,9.096 17.039,11.497L17.039,20.851L8.341,20.851L8.341,11.497C8.341,9.096 10.288,7.148 12.69,7.148Z" />
+        <path android:fillColor="#ffffff" android:pathData="M17.038,18.171C17.038,19.645 18.227,20.839 19.698,20.85C19.685,20.85 19.672,20.852 19.659,20.852H11.08V11.796H17.038V18.171Z" />
+        <path android:fillColor="@drawable/$cloud_backup__1" android:pathData="M17.039,11.795H19.66C22.161,11.795 24.188,13.852 24.188,16.353C24.188,18.82 22.188,20.85 19.72,20.85C18.239,20.85 17.039,19.65 17.039,18.169V11.795Z" />
+    </group>
+</vector>

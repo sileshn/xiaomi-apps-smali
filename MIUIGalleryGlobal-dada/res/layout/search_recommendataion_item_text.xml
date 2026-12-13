@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/search_recommendation_text_size" android:textColor="@color/search_recommendation_text_low" android:ellipsize="end" android:id="@id/recommendation_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="192.0dp" android:maxLines="1" android:layout_weight="380.0" android:fontFamily="MiSans" android:layout_marginStart="@dimen/search_recommendation_item_child_space"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

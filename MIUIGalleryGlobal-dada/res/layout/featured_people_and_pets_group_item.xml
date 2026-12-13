@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:id="@id/album_common_main" android:descendantFocusability="blocksDescendants" android:layout_width="@dimen/featured_people_pets_group_phone_width" android:layout_height="@dimen/featured_people_pets_phone_height" android:layout_marginEnd="@dimen/featured_child_column_spacing" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="@dimen/featured_card_radius" app:miuix_blurRadius="@dimen/featured_card_blur_radius" style="@style/Gallery.Theme.OutlineHyperCardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.miui.gallery.carouse.view.GalleryCarouseView android:id="@id/slide_carousel_view" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+        <com.miui.gallery.widget.RoundedImageView android:id="@id/album_common_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" app:outlineCornerRadius="@dimen/featured_card_radius" style="@style/Gallery.Widget.AlbumCover.Grid" />
+        <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:background="@drawable/bg_collection_card_bottom_shadow" android:paddingBottom="@dimen/feature_people_pets_item_text_margin_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/feature_people_pets_item_shadow_height" android:paddingStart="@dimen/feature_people_pets_item_text_margin_start">
+            <TextView android:textSize="@dimen/featured_peo_pets_text_size" android:textStyle="normal" android:textColor="@color/featured_image_card_title_color" android:ellipsize="end" android:id="@id/album_common_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:maxLines="2" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" app:layout_constrainedWidth="true" />
+        </LinearLayout>
+    </FrameLayout>
+</miuix.cardview.HyperCardView>

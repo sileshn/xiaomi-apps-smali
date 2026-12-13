@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient android:startColor="#19000000" android:endColor="#00000000" android:type="radial" android:centerX="50.0%" android:centerY="50.0%" android:gradientRadius="29.999996%p" />
+            <size android:height="@dimen/photo_page_ic_shadow_size" android:width="@dimen/photo_page_ic_shadow_size" />
+        </shape>
+    </item>
+    <item android:height="@dimen/photo_page_ic_size" android:width="@dimen/photo_page_ic_size" android:drawable="@drawable/icon_delete" android:left="@dimen/photo_page_ic_margin" android:top="@dimen/photo_page_ic_margin" />
+</layer-list>

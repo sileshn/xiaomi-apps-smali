@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>روز خاص</item>
+        <item>روزی برای به یاد ماندن</item>
+        <item>لحظات پر جنب و جوش</item>
+    </string-array>
+    <string-array name="alphabet_table">
+        <item>ا</item>
+        <item>ب</item>
+        <item>پ</item>
+        <item>ت</item>
+        <item>ث</item>
+        <item>ج</item>
+        <item>چ</item>
+        <item>ح</item>
+        <item>خ</item>
+        <item>د</item>
+        <item>ز</item>
+        <item>ذ</item>
+        <item>ر</item>
+        <item>ز</item>
+        <item>ژ</item>
+        <item>س</item>
+        <item>ش</item>
+        <item>ص</item>
+        <item>ض</item>
+        <item>ط</item>
+        <item>ظ</item>
+        <item>ع</item>
+        <item>غ</item>
+        <item>ف</item>
+        <item>ق</item>
+        <item>ک</item>
+        <item>گ</item>
+        <item>ل</item>
+        <item>م</item>
+        <item>ن</item>
+        <item>و</item>
+        <item>ه</item>
+        <item>ی</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="alphabet_table_with_starred">
+        <item>!</item>
+        <item>ا</item>
+        <item>ب</item>
+        <item>پ</item>
+        <item>ت</item>
+        <item>ث</item>
+        <item>ج</item>
+        <item>چ</item>
+        <item>ح</item>
+        <item>خ</item>
+        <item>د</item>
+        <item>ز</item>
+        <item>ذ</item>
+        <item>ر</item>
+        <item>ز</item>
+        <item>ژ</item>
+        <item>س</item>
+        <item>ش</item>
+        <item>ص</item>
+        <item>ض</item>
+        <item>ط</item>
+        <item>ظ</item>
+        <item>ع</item>
+        <item>غ</item>
+        <item>ف</item>
+        <item>ق</item>
+        <item>ک</item>
+        <item>گ</item>
+        <item>ل</item>
+        <item>م</item>
+        <item>ن</item>
+        <item>و</item>
+        <item>ه</item>
+        <item>ی</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>سالی خوشمزه</item>
+        <item>سه وعده، چهار فصل.</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>سلام دنیا!</item>
+        <item>توی جاده</item>
+        <item>هزار رنگی از مکان‌ها</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>شکوه پاییزی</item>
+        <item>پاییز تابناک</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>پسر</item>
+        <item>دختر</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>پشتیبان‌گیری عکس‌ها</item>
+        <item>همگام‌سازی عکس‌ها با فضای ابری</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>شبی به یاد ماندنی</item>
+        <item>صفحه نو</item>
+        <item>آتش بازی</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>سال نو مبارک!</item>
+        <item>طلوع سال نو</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>سال میمون</item>
+        <item>سال خروس</item>
+        <item>سال سگ</item>
+        <item>سال خوک</item>
+        <item>سال موش</item>
+        <item>سال گاو</item>
+        <item>سال ببر</item>
+        <item>سال خرگوش</item>
+        <item>سال اژدها</item>
+        <item>سال مار</item>
+        <item>سال اسب</item>
+        <item>سال بز</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>مناظر شهری</item>
+        <item>خیابان‌ها و گوشه و کنارها</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>گلبرگ‌های لطیف</item>
+        <item>در اوج شکوفایی</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>به دل طبیعت</item>
+        <item>وحشی و آزاد</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>دورهمی‌های ما</item>
+        <item>در جمع دوستان</item>
+        <item>خیلی وقته ندیدیم</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>موضوعات مورد پسند شما</item>
+        <item>همدل‌ها</item>
+        <item>لحظات درخشان زندگی</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>مشغول بزرگ شدن</item>
+        <item>شیرین و دوست‌داشتنی</item>
+        <item>جهانگرد کوچک</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>خاطرات تناسب اندام</item>
+        <item>قوی و قوی‌تر</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>نوش جان!</item>
+        <item>یه گاز دیگه؟</item>
+        <item>از غذاتون لذت ببرید!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>لبخند بزن و دست تکان بده</item>
+        <item>هنگام بازی</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>گردش‌های عالی</item>
+        <item>ردپاها توی برف</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>توقف ناپذیر</item>
+        <item>حفظ تناسب اندام</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>یک روز بزرگ</item>
+        <item>قدم در مسیر عشق!</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>وقت بازی کردن</item>
+        <item>آخر هفته‌های نی‌نی</item>
+        <item>کوچولو</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>آخر هفته‌های من</item>
+        <item>لحظات زندگی</item>
+        <item>خاطرات آخر هفته</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>دوستان جدید و رفقای قدیمی</item>
+        <item>دورهمی‌های پارسال</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>انتقال</item>
+        <item>کپی</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>ژانویه</item>
+        <item>فوریه</item>
+        <item>مارس</item>
+        <item>آپریل</item>
+        <item>می</item>
+        <item>جون</item>
+        <item>جولای</item>
+        <item>آگوست</item>
+        <item>سپتامبر</item>
+        <item>اکتبر</item>
+        <item>نوامبر</item>
+        <item>دسامبر</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>بزرگ شدی!</item>
+        <item>دوباره بزرگ شدی!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>منوی شخصیم</item>
+        <item>خاطرات خوشمزه</item>
+        <item>یکی دیگه از همین لطفاً!</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>بهترین مناظر جهان</item>
+        <item>به صعود ادامه بده</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>پدر</item>
+        <item>مادر</item>
+        <item>پدربزرگ پدری</item>
+        <item>مادربزرگ پدری</item>
+        <item>پدربزرگ مادری</item>
+        <item>مادربزرگ مادری</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>با هم</item>
+        <item>زمان‌های خوب</item>
+        <item>در اتحاد</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>مرد</item>
+        <item>زن</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>راه به کجا می‌برد ما را</item>
+        <item>سفرهای به اشتراک گذاشته شده خوب</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>بهاری دل‌انگیز</item>
+        <item>تابستانی شاد</item>
+        <item>پاییزی خوش</item>
+        <item>زمستانی شاداب</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>غذاهای بهاری</item>
+        <item>خوراکی‌های تابستانی</item>
+        <item>ضیافت‌های پاییزی</item>
+        <item>طعمِ گرمای زمستان</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>با هم</item>
+        <item>دست جمعی</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>من</item>
+        <item>بچه</item>
+        <item>خانواده</item>
+        <item>همکاران</item>
+        <item>همکلاسی‌ها</item>
+        <item>دوستان</item>
+        <item>گروه‌بندی نشده</item>
+    </string-array>
+    <string-array name="season">
+        <item>بهار</item>
+        <item>تابستان</item>
+        <item>پاییز</item>
+        <item>زمستان</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>پدر</item>
+        <item>مادر</item>
+        <item>پدربزرگ پدری</item>
+        <item>مادربزرگ پدری</item>
+        <item>پدربزرگ مادری</item>
+        <item>مادربزرگ مادری</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>حرکت به جلو</item>
+        <item>پر از انرژی</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>شکوفه‌های بهاری</item>
+        <item>بهار در هوا جاریست</item>
+        <item>سلام بر بهار!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>بخشی از تابستان</item>
+        <item>جایی که تابستان هرگز تمام نمی‌شود</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>ساعات طلایی</item>
+        <item>پرتوهای طلایی</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>خیلی سریع بزرگ می‌شوند</item>
+        <item>عکس‌های نی‌نی</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>روزهای زمستانی</item>
+        <item>سرزمین عجایب زمستانی</item>
+    </string-array>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.gallery.widget.RoundedConstraintLayout android:id="@id/album_common_wrapper_main" android:background="@null" app:outlineCornerRadius="@dimen/album_grid_rounded_corner_value" style="@style/Gallery.Widget.ListView.Item.Album"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/view_model_child_stub" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+    <ViewStub android:id="@id/album_other_view_group" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.miui.gallery.widget.RoundedConstraintLayout>

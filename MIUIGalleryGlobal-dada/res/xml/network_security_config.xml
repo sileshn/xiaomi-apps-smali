@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">preview.n.xiaomi.net</domain>
+        <domain includeSubdomains="false">staging.help.center.miui.srv</domain>
+        <domain includeSubdomains="true">xiaomi.com</domain>
+        <domain includeSubdomains="true">mi.com</domain>
+        <domain includeSubdomains="true">xiaomi.net</domain>
+        <domain includeSubdomains="true">amap.com</domain>
+        <domain includeSubdomains="true">sinaimg.cn</domain>
+        <domain includeSubdomains="true">qlogo.cn</domain>
+        <domain includeSubdomains="true">miui.com</domain>
+        <domain includeSubdomains="true">cmpassport.com</domain>
+        <domain includeSubdomains="true">10010.com</domain>
+    </domain-config>
+</network-security-config>

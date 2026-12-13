@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/DesktopWidgetRootBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/layout_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/image_view" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_recommend_preview_right_no_title_4x4" android:scaleType="centerCrop" android:contentDescription="@string/widget_talkback_recommend" />
+        <TextView android:textSize="@dimen/gallery_widget_recommend_title_size" android:textColor="@color/gallery_widget_recommend_title_color" android:ellipsize="end" android:id="@id/text_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:maxLines="1" android:layout_alignTop="@id/image_view" android:fontFamily="miclock-qinghe-75w" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" android:layout_alignStart="@id/image_view" />
+        <TextView android:textSize="@dimen/gallery_widget_recommend_description_size" android:textColor="@color/gallery_widget_recommend_desc_color" android:ellipsize="end" android:id="@id/text_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/text_title" android:fontFamily="mipro-regular" android:layout_alignStart="@id/text_title" android:layout_alignEnd="@id/text_title" />
+    </RelativeLayout>
+</FrameLayout>

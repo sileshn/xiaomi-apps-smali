@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/v_layout" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/galleryplus_comm_dialog_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/v_layout_title" android:paddingBottom="@dimen/galleryplus_dp_22" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/v_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="123" style="@style/galleryplus_comm_dialog_title" />
+        <TextView android:id="@id/v_alert" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/galleryplus_dp_4" android:text="2323525" style="@style/galleryplus_comm_dialog_alert" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/v_layout_content" android:paddingBottom="@dimen/galleryplus_dp_16" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/v_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="123" style="@style/galleryplus_comm_dialog_content" />
+        <TextView android:id="@id/v_remark" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/galleryplus_dp_8" android:text="2323525" style="@style/galleryplus_comm_dialog_remark" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/v_layout_input" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@id/v_input" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/galleryplus_comm_dialog_layout" />
+    </LinearLayout>
+    <ScrollView android:id="@id/v_layout_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/v_layout_page" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/v_layout_check" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/v_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1234" style="@style/galleryplus_comm_dialog_check" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/v_layout_btn" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/v_layout_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/v_layout_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ProgressBar style="@style/galleryplus_comm_dialog_loading_progress" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/galleryplus_comm_dialog_loading_text" />
+    </LinearLayout>
+</LinearLayout>

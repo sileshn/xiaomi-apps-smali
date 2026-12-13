@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/remove_pinned_item" android:orderInCategory="0" android:title="@string/gallery_remove_common" android:checkable="true" android:contentDescription="@string/gallery_remove_common" app:showAsAction="always" />
+        <item android:id="@id/editor_pinned_title" android:orderInCategory="1" android:title="@string/editor_gallery_title" android:checkable="true" android:contentDescription="@string/editor_gallery_title" android:showAsAction="always" />
+        <item android:id="@id/change_pinned_cover" android:orderInCategory="2" android:title="@string/operation_replace_album_cover" android:checkable="true" android:contentDescription="@string/operation_replace_album_cover" android:showAsAction="always" />
+        <item android:id="@id/delete_album" android:visible="false" android:orderInCategory="3" android:title="@string/delete" android:contentDescription="@string/delete" android:showAsAction="always" />
+        <item android:id="@id/hide_album" android:visible="false" android:orderInCategory="4" android:title="@string/operation_hide" android:contentDescription="@string/operation_hide" android:showAsAction="always" />
+        <item android:id="@id/menu_ignore_group" android:visible="false" android:orderInCategory="5" android:title="@string/ignore_group" android:showAsAction="always" />
+        <item android:id="@id/menu_ignore_face" android:visible="false" android:orderInCategory="6" android:title="@string/ignore_album" android:showAsAction="always" />
+        <item android:id="@id/menu_ignore_pet" android:visible="false" android:orderInCategory="6" android:title="@string/ignore_album" android:showAsAction="always" />
+        <item android:id="@id/menu_merge_album_title" android:visible="false" android:orderInCategory="6" android:title="@string/merge_album" android:showAsAction="always" />
+        <item android:id="@id/card_license_operation_close" android:visible="false" android:title="@string/card_license_operation_close" android:contentDescription="@string/card_license_operation_close" />
+    </group>
+</menu>

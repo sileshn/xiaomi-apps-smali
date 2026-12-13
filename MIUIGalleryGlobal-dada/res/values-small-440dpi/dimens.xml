@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="galleryplus_top_menu_bar_action_back_margin_start">26.939972dp</dimen>
+    <dimen name="photo_page_top_menu_bar_location_container_max_width">49.23999dp</dimen>
+    <dimen name="photo_page_top_menu_bar_location_max_width">39.47998dp</dimen>
+    <dimen name="photo_page_top_menu_bar_menu_margin_end">0.0dp</dimen>
+    <dimen name="update_dialog_log_max_height">89.09dp</dimen>
+</resources>

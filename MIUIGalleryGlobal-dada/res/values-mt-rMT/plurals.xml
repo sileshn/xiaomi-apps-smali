@@ -1,0 +1,1187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">Siegħa ilu</item>
+        <item quantity="few">Sigħat ilu</item>
+        <item quantity="many">(-il) siegħa ilu</item>
+        <item quantity="other">(-il) siegħa ilu</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Siegħa %d ilu</item>
+        <item quantity="few">Siegħa %d ilu</item>
+        <item quantity="many">Siegħa %d ilu</item>
+        <item quantity="other">Siegħa %d ilu</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Nofs siegħa ilu</item>
+        <item quantity="few">Nofs siegħa ilu</item>
+        <item quantity="many">Nofs siegħa ilu</item>
+        <item quantity="other">Nofs siegħa ilu</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Fi żmien siegħa %d</item>
+        <item quantity="few">Fi żmien siegħa %d</item>
+        <item quantity="many">Fi żmien siegħa %d</item>
+        <item quantity="other">Fi żmien siegħa %d</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Nofs siegħa oħra</item>
+        <item quantity="few">Nofs siegħa oħra</item>
+        <item quantity="many">Nofs siegħa oħra</item>
+        <item quantity="other">Nofs siegħa oħra</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Minnufih</item>
+        <item quantity="few">Minnufih</item>
+        <item quantity="many">Minnufih</item>
+        <item quantity="other">Minnufih</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Fi żmien minuta %d</item>
+        <item quantity="few">Fi żmien %d minuti</item>
+        <item quantity="many">Fi żmien %d-il minuta</item>
+        <item quantity="other">Fi żmien %d minuta</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Issa</item>
+        <item quantity="few">Issa</item>
+        <item quantity="many">Issa</item>
+        <item quantity="other">Issa</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Minuta %d ilu</item>
+        <item quantity="few">%d minuti ilu</item>
+        <item quantity="many">%d-il minuta ilu</item>
+        <item quantity="other">%d minuta ilu</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">"Trid tpoġġi dil-ħaġa f'album privat?"</item>
+        <item quantity="few">"Trid tpoġġi dal-affarijiet f'album privat?"</item>
+        <item quantity="many">"Trid tpoġġi dal-affarijiet f'album privat?"</item>
+        <item quantity="other">"Trid tpoġġi dal-affarijiet f'album privat?"</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">Żidt ritratt (%d) tal-cloud, itfi \"Uri biss l-albums fuq it-tagħmir\" biex issibu.</item>
+        <item quantity="few">Żidt %d ritratti tal-cloud, itfi \"Uri biss albums fuq it-tagħmir\" biex issibhom.</item>
+        <item quantity="many">Żidt %d-il ritratt tal-cloud, itfi \"Uri biss albums fuq it-tagħmir\" biex issibhom.</item>
+        <item quantity="other">Żidt%d ritratt tal-cloud, itfi \"Uri biss albums fuq it-tagħmir\" biex issibhom.</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">Ħaġa ( %2$d) ma setgħetx tiżdied mal-album. %1$s.</item>
+        <item quantity="few">" %2$d iħwejjeġ ma setgħux jiżdiedu mal-album. %1$s."</item>
+        <item quantity="many">" %2$d-il ħaġa ma setgħux jiżdiedu mal-album. %1$s."</item>
+        <item quantity="other">" %2$d ħaġa ma setgħux jiżdiedu mal-album. %1$s."</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">"Ħaġa (%2$d) ma tistax titqiegħed f'album privat. %1$s."</item>
+        <item quantity="few">"%2$d iħwejjeġ ma jistgħux jitqiegħdu f'album privat. %1$s."</item>
+        <item quantity="many">"%2$d-il ħaġa ma jistgħux jitqiegħdu f'album privat. %1$s."</item>
+        <item quantity="other">"%2$d ħaġa ma jistgħux jitqiegħdu f'album privat. %1$s."</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">jum (%d)</item>
+        <item quantity="few">%d ijiem</item>
+        <item quantity="many">%d-il jum</item>
+        <item quantity="other">%d jum</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">xahar (%d)</item>
+        <item quantity="few">%d xhur</item>
+        <item quantity="many">%d-il xahar</item>
+        <item quantity="other">%d xahar</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d sena</item>
+        <item quantity="few">%d snin</item>
+        <item quantity="many">%d sena</item>
+        <item quantity="other">%d sena</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">Persuna waħda (%1d) qablek</item>
+        <item quantity="few">%1d min-nies qablek</item>
+        <item quantity="many">%1d-il ruħ qablek</item>
+        <item quantity="other">%1d ruħ qablek</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">"Ħin ta' stennija: siegħa (%s)"</item>
+        <item quantity="few">"Ħin ta' stennija: %s sgħ"</item>
+        <item quantity="many">"Ħin ta' stennija: %s-il sgħ"</item>
+        <item quantity="other">"Ħin ta' stennija: %s sgħ"</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">"Ħin ta' stennija: minuta (%s)"</item>
+        <item quantity="few">"Ħin ta' stennija: %s min"</item>
+        <item quantity="many">"Ħin ta' stennija: %s-il min"</item>
+        <item quantity="other">"Ħin ta' stennija: %s min"</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">Qed joħloq… | Ħin tal-istennija: sekonda (%d)</item>
+        <item quantity="few">Qed joħloq… | Ħin tal-istennija: %d sek</item>
+        <item quantity="many">Qed joħloq… | Ħin tal-istennija: %d-il sek</item>
+        <item quantity="other">Qed joħloq… | Ħin tal-istennija: %d sek</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">Qed joħloq… | persuna (%d) qablek</item>
+        <item quantity="few">Qed joħloq… | %d min-nies qablek</item>
+        <item quantity="many">Qed joħloq… | %d-il ruħ qablek</item>
+        <item quantity="other">Qed joħloq… | %d ruħ qablek</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">Ħin tal-istennija: minuta (%d)</item>
+        <item quantity="few">Ħin tal-istennija: %d min</item>
+        <item quantity="many">Ħin tal-istennija: %d-il min</item>
+        <item quantity="other">Ħin tal-istennija: %d min</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">Qed joħloq… | Fadallek sekonda (%d) oħra</item>
+        <item quantity="few">Qed joħloq… | Fadallek %d sek</item>
+        <item quantity="many">Qed joħloq… | Fadallek %d-il sek</item>
+        <item quantity="other">Qed joħloq… | Fadallek %d sek</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">siegħa (%s)</item>
+        <item quantity="few">%s sgħ</item>
+        <item quantity="many">%s-il sgħ</item>
+        <item quantity="other">%s sgħ</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">"Persuna waħda tista' toħloq sa Stampa bl-IA (%d)."</item>
+        <item quantity="few">"Persuna waħda tista' toħloq sa %d Stampi bl-IA."</item>
+        <item quantity="many">"Persuna waħda tista' toħloq sa %d-il Stampa bl-IA."</item>
+        <item quantity="other">"Persuna waħda tista' toħloq sa %d Stampa bl-IA."</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">minuta (%d)</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d-il min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">Agħżel ritratt jew filmat %1$d-%2$d (%3$d magħżul)</item>
+        <item quantity="few">Agħżel %1$d-%2$d -il ritratt jew filmat (%3$d magħżul)</item>
+        <item quantity="many">Agħżel %1$d-%2$d ritratt jew filmat (%3$d magħżul)</item>
+        <item quantity="other">Agħżel %1$d-%2$d rirtatti jew filmati (%3$d magħżula)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">It-tul tal-filmat ma jistax jaqbeż is-sekonda (%d)</item>
+        <item quantity="few">It-tul tal-filmat ma jistax jaqbeż %d sekondi</item>
+        <item quantity="many">It-tul tal-filmat ma jistax jaqbeż %d-il sekonda</item>
+        <item quantity="other">It-tul tal-filmat ma jistax jaqbeż %d sekonda</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">Qed nagħżlu r-ritratti (fadal sekonda (%d))…</item>
+        <item quantity="few">Qed nagħżlu r-ritratti (fadal %d sekondi)…</item>
+        <item quantity="many">Qed nagħżlu r-ritratti (fadal %d-il sekonda)…</item>
+        <item quantity="other">Qed nagħżlu r-ritratti (fadal %d sekonda)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">"Maqsum ma' persuna (%d)"</item>
+        <item quantity="few">"Maqsum ma' %d min-nies"</item>
+        <item quantity="many">"Maqsum ma' %d-il ruħ"</item>
+        <item quantity="other">"Maqsum ma' %d ruħ"</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">ritratt (%d)</item>
+        <item quantity="few">%d ritratti</item>
+        <item quantity="many">%d-il ritratt</item>
+        <item quantity="other">%d ritratt</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">ħaġa (%1$d) | %2$s</item>
+        <item quantity="few">%1$d iħwejjeġ | %2$s</item>
+        <item quantity="many">%1$d-il ħaġa | %2$s</item>
+        <item quantity="other">%1$d ħaġa | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(ħaġa (%d))</item>
+        <item quantity="few">(%d iħwejjeġ)</item>
+        <item quantity="many">(%d-il ħaġa)</item>
+        <item quantity="other">(%d ħaġa)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">album (%d)</item>
+        <item quantity="few">%d albums</item>
+        <item quantity="many">%d-il album</item>
+        <item quantity="other">%d album</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">"%s wieħed tan-nies jista' jara dan l-album"</item>
+        <item quantity="few">%s tan-nies jistgħu jaraw dan l-album</item>
+        <item quantity="many">%s tan-nies jistgħu jaraw dan l-album</item>
+        <item quantity="other">%s tan-nies jistgħu jaraw dan l-album</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">Album %2$d inkluż %1$s</item>
+        <item quantity="few">%2$d albums inkluż %1$s</item>
+        <item quantity="many">%2$d-il album inkluż %1$s</item>
+        <item quantity="other">%2$d album inkluż %1$s</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">ħaġa (%1$d)</item>
+        <item quantity="few">%1$d iħwejjeġ</item>
+        <item quantity="many">%1$d-il ħaġa</item>
+        <item quantity="other">%1$d ħaġa</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">tifkira (%d)</item>
+        <item quantity="few">%d tifkiriet</item>
+        <item quantity="many">%d-il tifkira</item>
+        <item quantity="other">%d tifkira</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">"Se żżid ritratt (%1$d) ta' %2$s"</item>
+        <item quantity="few">"Se żżid %1$d ritratti ta' %2$s"</item>
+        <item quantity="many">"Se żżid %1$d-il ritratt ta' %2$s"</item>
+        <item quantity="other">"Se żżid %1$d ritratt ta' %2$s"</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">"Se żżid ritratt (%1$d) ta' %2$s"</item>
+        <item quantity="few">"Se żżid %1$d ritratti ta' %2$s"</item>
+        <item quantity="many">"Se żżid %1$d-il ritratt ta' %2$s"</item>
+        <item quantity="other">"Se żżid %1$d ritratt ta' %2$s"</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">Kompli l-ħażna tal-kopja fi żmien siegħa (%d)</item>
+        <item quantity="few">Kompli l-ħażna tal-kopja fi żmien %d sigħat</item>
+        <item quantity="many">Kompli l-ħażna tal-kopja fi żmien %d-il siegħa</item>
+        <item quantity="other">Kompli l-ħażna tal-kopja fi żmien %d siegħa</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">Ħaġa (%d) hija kbira wisq biex tinħażnilha kopja</item>
+        <item quantity="few">%d iħwejjeġ huma kbar wisq biex tinħażnilhom kopja</item>
+        <item quantity="many">%d-il ħaġa huma kbar wisq biex tinħażnilhom kopja</item>
+        <item quantity="other">%d ħaġa huma kbar wisq biex tinħażnilhom kopja</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">Se tkompli fi żmien minuta (%d)</item>
+        <item quantity="few">Se tkompli fi żmien %d minuti</item>
+        <item quantity="many">Se tkompli fi żmien %d-il minuta</item>
+        <item quantity="other">Se tkompli fi żmien %d minuta</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">"Issospendi s-sinkronizzazjoni tar-ritratti, tal-filmati, tal-kuntatti, tan-noti u ta' ħwejjeġ oħra mal-cloud għal minuta (%d)."</item>
+        <item quantity="few">"Issospendi s-sinkronizzazjoni tar-ritratti, tal-filmati, tal-kuntatti, tan-noti u ta' ħwejjeġ oħra mal-cloud għal %d minuti."</item>
+        <item quantity="many">"Issospendi s-sinkronizzazjoni tar-ritratti, tal-filmati, tal-kuntatti, tan-noti u ta' ħwejjeġ oħra mal-cloud għal %d-il minuta."</item>
+        <item quantity="other">"Issospendi s-sinkronizzazjoni tar-ritratti, tal-filmati, tal-kuntatti, tan-noti u ta' ħwejjeġ oħra mal-cloud għal %d minuta."</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">Ritratt jew filmat (%1$d) | %2$s</item>
+        <item quantity="few">%1$d ritratti jew filmati | %2$s</item>
+        <item quantity="many">%1$d-il ritratt jew filmat | %2$s</item>
+        <item quantity="other">%1$d ritratt jew filmat | %2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">Ritratt jew filmat (%1$d)</item>
+        <item quantity="few">%1$d ritratti jew filmati</item>
+        <item quantity="many">%1$d-il ritratt jew filmat</item>
+        <item quantity="other">%1$d ritratt jew filmat</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">ritratt (%d)</item>
+        <item quantity="few">%d ritratti</item>
+        <item quantity="many">%d-il ritratt</item>
+        <item quantity="other">%d ritratt</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">"Tixtieq tħassar ritratt (%d) li m'għażiltx?"</item>
+        <item quantity="few">"Tixtieq tħassar %d ritratti li m'għażiltx?"</item>
+        <item quantity="many">"Tixtieq tħassar %d-il ritratt li m'għażiltx?"</item>
+        <item quantity="other">"Tixtieq tħassar %d ritratt li m'għażiltx?"</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">Ħassar ritratt (%d)</item>
+        <item quantity="few">Ħassar %d ritratti</item>
+        <item quantity="many">Ħassar %d-il ritratt</item>
+        <item quantity="other">Ħassar %d ritratt</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">Ħalli ritratt (%d) magħżul</item>
+        <item quantity="few">Ħalli %d ritratti magħżula</item>
+        <item quantity="many">Ħalli %d-il ritratt magħżula</item>
+        <item quantity="other">Ħalli %d ritratt magħżula</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">ritratt (%d)</item>
+        <item quantity="few">%d ritratti</item>
+        <item quantity="many">%d-il ritratt</item>
+        <item quantity="other">%d ritratt</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">filmat (%d)</item>
+        <item quantity="few">%d filmati</item>
+        <item quantity="many">%d-il filmat</item>
+        <item quantity="other">%d filmat</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">"Ma setax jissinkronizza ħaġa (%d) minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+        <item quantity="few">"Ma setax jissinkronizza %d iħwejjeġ minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+        <item quantity="many">"Ma setax jissinkronizza %d-il ħaġa minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+        <item quantity="other">"Ma setax jissinkronizza %d ħaġa minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">Il-collages jistgħu jkunu magħmulin minn ħaġa %1$d sa %2$d</item>
+        <item quantity="few">Il-collages jistgħu jkunu magħmulin minn ħaġa %1$d sa %2$d iħwejjeġ</item>
+        <item quantity="many">Il-collages jistgħu jkunu magħmulin minn ħaġa %1$d sa %2$d-il ħaġa</item>
+        <item quantity="other">Il-collages jistgħu jkunu magħmulin minn ħaġa %1$d sa %2$d ħaġa</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">Agħżel sa ritratt (%d)</item>
+        <item quantity="few">Agħżel sa %d ritratti</item>
+        <item quantity="many">Agħżel sa %d-il ritratt</item>
+        <item quantity="other">Agħżel sa %d ritratt</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">Ħaġa (%d) magħżula</item>
+        <item quantity="few">%d iħwejjeġ magħżula</item>
+        <item quantity="many">%d-il ħaġa magħżula</item>
+        <item quantity="other">%d ħaġa magħżula</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">"Tixtieq tħassar sensiela ta' ritratti %d?"</item>
+        <item quantity="few">"Tixtieq tħassar %d sensiliet ta' ritratti?"</item>
+        <item quantity="many">"Tixtieq tħassar %d-il sensiela ta' ritratti?"</item>
+        <item quantity="other">"Tixtieq tħassar %d sensiela ta' ritratti?"</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">"Tixtieq tħassar ritratt (%d) meħud f'sensiela?"</item>
+        <item quantity="few">"Tixtieq tħassar %d ritratti meħuda f'sensiela?"</item>
+        <item quantity="many">"Tixtieq tħassar %d-il ritratt meħuda f'sensiela?"</item>
+        <item quantity="other">"Tixtieq tħassar %d ritratt meħuda f'sensiela?"</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">Ħassar (sekonda (%d))</item>
+        <item quantity="few">Ħassar (%d sek)</item>
+        <item quantity="many">Ħassar (%d-il sek)</item>
+        <item quantity="other">Ħassar (%d sek)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">Ħassart ħaġa (%d)</item>
+        <item quantity="few">Ħassart %d iħwejjeġ</item>
+        <item quantity="many">Ħassart %d-il ħaġa</item>
+        <item quantity="other">Ħassart %d ħaġa</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">"Tixtieq tħassar il-ħaġa (%d) magħżula? Tista' tmur fi \"Ħwejjeġ imħassra dal-aħħar\" biex tirkupraha jew tħassarha għalkollox."</item>
+        <item quantity="few">"Tixtieq tħassar %d iħwejjeġ magħżula? Tista' tmur fi \"Ħwejjeġ imħassra dal-aħħar\" biex tirkuprahom jew tħassarhom għalkollox."</item>
+        <item quantity="many">"Tixtieq tħassar %d-il ħaġa magħżula? Tista' tmur fi \"Ħwejjeġ imħassra dal-aħħar\" biex tirkuprahom jew tħassarhom għalkollox."</item>
+        <item quantity="other">"Tixtieq tħassar %d ħaġa magħżula? Tista' tmur fi \"Ħwejjeġ imħassra dal-aħħar\" biex tirkuprahom jew tħassarhom għalkollox."</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">Tixtieq tħassar ħaġa (%d) mit-tagħmir kollu u mix-Xiaomi Cloud?</item>
+        <item quantity="few">Tixtieq tħassar %d iħwejjeġ mit-tagħmir kollu u mix-Xiaomi Cloud?</item>
+        <item quantity="many">Tixtieq tħassar %d-il ħaġa mit-tagħmir kollu u mix-Xiaomi Cloud?</item>
+        <item quantity="other">Tixtieq tħassar %d ħaġa mit-tagħmir kollu u mix-Xiaomi Cloud?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">Tixtieq tħassar ħaġa (%d)?</item>
+        <item quantity="few">Tixtieq tħassar %d iħwejjeġ?</item>
+        <item quantity="many">Tixtieq tħassar %d-il ħaġa?</item>
+        <item quantity="other">Tixtieq tħassar %d ħaġa?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">Tixtieq tħassar ħaġa %d?</item>
+        <item quantity="few">Tixtieq tħassar %d iħwejjeġ?</item>
+        <item quantity="many">Tixtieq tħassar %d-il ħaġa?</item>
+        <item quantity="other">Tixtieq tħassar %d ħaġa?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">"Tixtieq tħassar sensiela ta' ritratti (%d) mit-tagħmir tiegħek?"</item>
+        <item quantity="few">"Tixtieq tħassar %d sensiliet ta' ritratti waħda mit-tagħmir tiegħek?"</item>
+        <item quantity="many">"Tixtieq tħassar %d-il sensiela ta' ritratti waħda mit-tagħmir tiegħek?"</item>
+        <item quantity="other">"Tixtieq tħassar %d sensiela ta' ritratti waħda mit-tagħmir tiegħek?"</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">Ma setax iniżżel fajl (%1$d)</item>
+        <item quantity="few">Ma setax iniżżel %1$d fajls</item>
+        <item quantity="many">Ma setax iniżżel %1$d-il fajl</item>
+        <item quantity="other">Ma setax iniżżel %1$d fajl</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">Fajl (%1$d) mistenni. Qed iniżżel %2$d/%3$d</item>
+        <item quantity="few">%1$d fajls mistennija. Qed iniżżel %2$d/%3$d</item>
+        <item quantity="many">%1$d-il fajl mistenni. Qed iniżżel %2$d/%3$d</item>
+        <item quantity="other">%1$d fajl mistenni. Qed iniżżel %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">"Ma setax iniżżel fajl (%1$d), iċċekja l-konnesjoni tan-netwerk u erġa' pprova"</item>
+        <item quantity="few">"Ma setax iniżżel %1$d fajls, iċċekja l-konnesjoni tan-netwerk u erġa' pprova"</item>
+        <item quantity="many">"Ma setax iniżżel %1$d-il fajl, iċċekja l-konnesjoni tan-netwerk u erġa' pprova"</item>
+        <item quantity="other">"Ma setax iniżżel %1$d fajl, iċċekja l-konnesjoni tan-netwerk u erġa' pprova"</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">"Qed itella' l-ħwejjeġ mill-cloud (%2$d/%1$d)"</item>
+        <item quantity="few">"Qed itella' l-ħwejjeġ mill-cloud (%2$d/%1$d)"</item>
+        <item quantity="many">"Qed itella' l-ħwejjeġ mill-cloud (%2$d/%1$d)"</item>
+        <item quantity="other">"Qed itella' l-ħwejjeġ mill-cloud (%2$d/%1$d)"</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">Ma jistax jerfgħu. Diġà hemm fajl (%d) bl-istess isem.</item>
+        <item quantity="few">Ma jistax jerfagħhom. Diġà hemm %d fajls bl-istess isem.</item>
+        <item quantity="many">Ma jistax jerfagħhom. Diġà hemm %d-il fajl bl-istess isem.</item>
+        <item quantity="other">Ma jistax jerfagħhom. Diġà hemm %d fajl bl-istess isem.</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">"Total ta' ritratt (%d)"</item>
+        <item quantity="few">"Total ta' %d ritratti"</item>
+        <item quantity="many">"Total ta' %d-il ritratt"</item>
+        <item quantity="other">"Total ta' %d ritratt"</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">Qed jiproċessa ritratt…</item>
+        <item quantity="few">Qed jiproċessa r-ritratti…</item>
+        <item quantity="many">Qed jiproċessa r-ritratti…</item>
+        <item quantity="other">Qed jiproċessa r-ritratti…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">Inqabeż ritratt (%1$d) li ma setax jintwera.</item>
+        <item quantity="few">Inqabżu %1$d ritratti li ma setgħux jintwerew.</item>
+        <item quantity="many">Inqabżu %1$d-il ritratt li ma setgħux jintwerew.</item>
+        <item quantity="other">Inqabżu %1$d ritratt li ma setgħux jintwerew.</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">"Ma setax jaħżen kopja ta' ħaġa (%d) minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+        <item quantity="few">"Ma setax jaħżen kopja ta' %d iħwejjeġ minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+        <item quantity="many">"Ma setax jaħżen kopja ta' %d-il ħaġa minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+        <item quantity="other">"Ma setax jaħżen kopja ta' %d ħaġa minħabba li m'hemmx biżżejjed spazju fil-cloud"</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">"Ma ħżintx kopja ta' ħaġa (%d)"</item>
+        <item quantity="few">"Ma ħżintx kopja ta' %d iħwejjeġ"</item>
+        <item quantity="many">"Ma ħżintx kopja ta' %d-il ħaġa"</item>
+        <item quantity="other">"Ma ħżintx kopja ta' %d ħaġa"</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">"Qed jaħżen kopja ta' ħaġa (%d) bid-dejta tal-mowbajl…"</item>
+        <item quantity="few">"Qed jaħżen kopja ta' %d iħwejjeġ bid-dejta tal-mowbajl…"</item>
+        <item quantity="many">"Qed jaħżen kopja ta' %d-il ħaġa bid-dejta tal-mowbajl…"</item>
+        <item quantity="other">"Qed jaħżen kopja ta' %d ħaġa bid-dejta tal-mowbajl…"</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">"Qed jaħżen kopja ta' ħaġa (%d)…"</item>
+        <item quantity="few">"Qed jaħżen kopja ta' %d iħwejjeġ…"</item>
+        <item quantity="many">"Qed jaħżen kopja ta' %d-il ħaġa…"</item>
+        <item quantity="other">"Qed jaħżen kopja ta' %d ħaġa…"</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Nofs siegħa ilu</item>
+        <item quantity="few">Nofs siegħa ilu</item>
+        <item quantity="many">Nofs siegħa ilu</item>
+        <item quantity="other">Nofs siegħa ilu</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">"Tista' tkaxkar sa ħaġa (%d) (fosthom ir-ritratti meħuda f'sensiela)"</item>
+        <item quantity="few">"Tista' tkaxkar sa %d iħwejjeġ (fosthom ir-ritratti meħuda f'sensiela)"</item>
+        <item quantity="many">"Tista' tkaxkar sa %d-il ħaġa (fosthom ir-ritratti meħuda f'sensiela)"</item>
+        <item quantity="other">"Tista' tkaxkar sa %d ħaġa (fosthom ir-ritratti meħuda f'sensiela)"</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">"Tista' tkaxkar sa ħaġa (%d)"</item>
+        <item quantity="few">"Tista' tkaxkar sa %d iħwejjeġ"</item>
+        <item quantity="many">"Tista' tkaxkar sa %d-il ħaġa"</item>
+        <item quantity="other">"Tista' tkaxkar sa %d ħaġa"</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">siegħa (%d)</item>
+        <item quantity="few">%d siegħa</item>
+        <item quantity="many">%d-il siegħa</item>
+        <item quantity="other">%d siegħa</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Siegħa oħra</item>
+        <item quantity="few">Siegħa oħra</item>
+        <item quantity="many">Siegħa oħra</item>
+        <item quantity="other">Siegħa oħra</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Nofs siegħa oħra</item>
+        <item quantity="few">Nofs siegħa oħra</item>
+        <item quantity="many">Nofs siegħa oħra</item>
+        <item quantity="other">Nofs siegħa oħra</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Minnufih</item>
+        <item quantity="few">Minnufih</item>
+        <item quantity="many">Minnufih</item>
+        <item quantity="other">Minnufih</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">minuta oħra</item>
+        <item quantity="few">%d minuti oħra</item>
+        <item quantity="many">%d(-il) minuta oħra</item>
+        <item quantity="other">%d(-il) minuta oħra</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Issa</item>
+        <item quantity="few">Issa</item>
+        <item quantity="many">Issa</item>
+        <item quantity="other">Issa</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">minuta (%d)</item>
+        <item quantity="few">%d-il minuta</item>
+        <item quantity="many">%d-il minuta</item>
+        <item quantity="other">%d minuta</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">minuta (%d)</item>
+        <item quantity="few">%d minuti</item>
+        <item quantity="many">%d-il minuta</item>
+        <item quantity="other">%d minuta</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">sekonda (%d)</item>
+        <item quantity="few">%d sekondi</item>
+        <item quantity="many">%d-il sekonda</item>
+        <item quantity="other">%d sekonda</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Ħaġa waħda magħżula</item>
+        <item quantity="few">%d iħwejjeġ magħżulin</item>
+        <item quantity="many">%d-il ħaġa magħżula</item>
+        <item quantity="other">%d ħaġa magħżula</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Minuta ilu</item>
+        <item quantity="few">%d minuti ilu</item>
+        <item quantity="many">%d(-il) minuta ilu</item>
+        <item quantity="other">%d(-il) minuta ilu</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">Ħaġa (%1$d) qed tistenna biex tiġi sinkronizzata</item>
+        <item quantity="few">%1$d iħwejjeġ qed jistennew biex jiġu sinkronizzati</item>
+        <item quantity="many">%1$d-il ħaġa qed jistennew biex jiġu sinkronizzati</item>
+        <item quantity="other">%1$d ħaġa qed jistennew biex jiġu sinkronizzati</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">Ritratt (%1$d)</item>
+        <item quantity="few">%1$d ritratti</item>
+        <item quantity="many">%1$d-il ritratt</item>
+        <item quantity="other">%1$d ritratt</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">Ritratt (%1$d) qed jistenna li jiġi sinkronizzat</item>
+        <item quantity="few">%1$d ritratti qed jistennew biex jiġu sinkronizzati</item>
+        <item quantity="many">%1$d-il ritratt qed jistennew biex jiġu sinkronizzati</item>
+        <item quantity="other">%1$d ritratt qed jistennew biex jiġu sinkronizzati</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">Qed jissinkronizza ritratt (%1$d)…</item>
+        <item quantity="few">Qed jissinkronizza %1$d ritratti…</item>
+        <item quantity="many">Qed jissinkronizza %1$d-il ritratt…</item>
+        <item quantity="other">Qed jissinkronizza %1$d ritratt…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">Qed jissinkronizza ħaġa (%1$d)…</item>
+        <item quantity="few">Qed jissinkronizza %1$d iħwejjeġ…</item>
+        <item quantity="many">Qed jissinkronizza %1$d-il ħaġa…</item>
+        <item quantity="other">Qed jissinkronizza %1$d ħaġa…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">Qed jissinkronizza filmat (%1$d)…</item>
+        <item quantity="few">Qed jissinkronizza %1$d filmati…</item>
+        <item quantity="many">Qed jissinkronizza %1$d-il filmat…</item>
+        <item quantity="other">Qed jissinkronizza %1$d filmat…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">filmat (%1$d)</item>
+        <item quantity="few">%1$d filmati</item>
+        <item quantity="many">%1$d-il filmat</item>
+        <item quantity="other">%1$d filmat</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">Filmat (%1$d) qed jistenna biex jiġi sinkronizzat</item>
+        <item quantity="few">%1$d filmati qed jistennew biex jiġu sinkronizzati</item>
+        <item quantity="many">%1$d-il filmat qed jistennew biex jiġu sinkronizzati</item>
+        <item quantity="other">%1$d filmat qed jistennew biex jiġu sinkronizzati</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s u bniedem (%2$d) ieħor</item>
+        <item quantity="few">%1$s u %2$d bnedmin oħra</item>
+        <item quantity="many">%1$s u %2$d-il bniedem ieħor</item>
+        <item quantity="other">%1$s u %2$d bniedem ieħor</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">ritratt (%d)</item>
+        <item quantity="few">%d ritratti</item>
+        <item quantity="many">%d-il ritratt</item>
+        <item quantity="other">%d ritratt</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">"Total ta' ħaġa (%1$d)"</item>
+        <item quantity="few">"Total ta' %1$d iħwejjeġ"</item>
+        <item quantity="many">"Total ta' %1$d-il ħaġa"</item>
+        <item quantity="other">"Total ta' %1$d ħaġa"</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">ħaġa (%d)</item>
+        <item quantity="few">%d iħwejjeġ</item>
+        <item quantity="many">%d-il ħaġa</item>
+        <item quantity="other">%d ħaġa</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">Agħżel ritratt (%d)</item>
+        <item quantity="few">Agħżel %d ritratti</item>
+        <item quantity="many">Agħżel %d ritratti</item>
+        <item quantity="other">Agħżel %d ritratti</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">jum (%d)</item>
+        <item quantity="few">%d ijiem</item>
+        <item quantity="many">%d-il jum</item>
+        <item quantity="other">%d jum</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">sgħ (%d)</item>
+        <item quantity="few">%d sgħ</item>
+        <item quantity="many">%d-il sgħ</item>
+        <item quantity="other">%d sgħ</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">Iffiltra ħaġa (%d) mhux kompatibbli</item>
+        <item quantity="few">Iffiltra %d iħwejjeġ mhux kompatibbli</item>
+        <item quantity="many">Iffiltra %d-il ħaġa mhux kompatibbli</item>
+        <item quantity="other">Iffiltra %d ħaġa mhux kompatibbli</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">Il-fajls PDFs ma jistax ikollhom iktar minn stampa (%d)</item>
+        <item quantity="few">Il-fajls PDF ma jistax ikollhom iktar minn %d istampi</item>
+        <item quantity="many">Il-fajls PDF ma jistax ikollhom iktar minn %d-il stampa</item>
+        <item quantity="other">Il-fajls PDF ma jistax ikollhom iktar minn %d stampa</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">Ir-ritratt li għażilt mhux qiegħed fuq it-tagħmir. Trid inniżluh bl-użu tad-dejta tal-mowbajl?</item>
+        <item quantity="few">Ir-ritratti li għażilt mhux qiegħdin fuq it-tagħmir. Trid inniżluhom bl-użu tad-dejta tal-mowbajl?</item>
+        <item quantity="many">Ir-ritratti li għażilt mhux qiegħdin fuq it-tagħmir. Trid inniżluhom bl-użu tad-dejta tal-mowbajl?</item>
+        <item quantity="other">Ir-ritratti li għażilt mhux qiegħdin fuq it-tagħmir. Trid inniżluhom bl-użu tad-dejta tal-mowbajl?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">Ir-ritratt magħżul mhux qiegħed fuq it-tagħmir. Se jkollna nniżluh.</item>
+        <item quantity="few">Ir-ritratti magħżula mhux qiegħdin fuq it-tagħmir. Se jkollna nniżluhom.</item>
+        <item quantity="many">Ir-ritratti magħżula mhux qiegħdin fuq it-tagħmir. Se jkollna nniżluhom.</item>
+        <item quantity="other">Ir-ritratti magħżula mhux qiegħdin fuq it-tagħmir. Se jkollna nniżluhom.</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">Ir-ritratt magħżul (%d MB) mhux fuq it-tagħmir. Trid tniżżlu bid-dejta tal-mowbajl?</item>
+        <item quantity="few">Ir-ritratti magħżula (%d MB) mhux fuq it-tagħmir. Tixtieq tniżżilhom bl-internet tal-mowbajl?</item>
+        <item quantity="many">Ir-ritratti magħżula (%d MB) mhux fuq it-tagħmir. Tixtieq tniżżilhom bl-internet tal-mowbajl?</item>
+        <item quantity="other">Ir-ritratti magħżula (%d MB) mhux fuq it-tagħmir. Tixtieq tniżżilhom bl-internet tal-mowbajl?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">Fajl (%d) għadu ma niżilx. Tixtieq tikkanċella xorta waħda?</item>
+        <item quantity="few">%d fajls għadhom ma niżlux. Tixtieq tikkanċella xorta waħda?</item>
+        <item quantity="many">%d-il fajl għadhom ma niżlux. Tixtieq tikkanċella xorta waħda?</item>
+        <item quantity="other">%d fajl għadhom ma niżlux. Tixtieq tikkanċella xorta waħda?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">Qed iniżżel il-fajls li fadal: %d</item>
+        <item quantity="few">Qed iniżżel il-fajls li fadal: %d</item>
+        <item quantity="many">Qed iniżżel il-fajls li fadal: %d</item>
+        <item quantity="other">Qed iniżżel il-fajls li fadal: %d</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">"Ma setax iniżżel fajl (%d). Aqbad man-netwerk u erġa' pprova."</item>
+        <item quantity="few">"Ma setax iniżżel %d fajls. Aqbad man-netwerk u erġa' pprova."</item>
+        <item quantity="many">"Ma setax iniżżel %d-il fajl. Aqbad man-netwerk u erġa' pprova."</item>
+        <item quantity="other">"Ma setax iniżżel %d fajl. Aqbad man-netwerk u erġa' pprova."</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">"Ma setax iniżżel fajl (%1$d) (%2$d MB). Aqbad man-netwerk u erġa' pprova."</item>
+        <item quantity="few">"Ma setax iniżżel %1$d fajls (%2$d MB). Aqbad man-netwerk u erġa' pprova."</item>
+        <item quantity="many">"Ma setax iniżżel %1$d-il fajl (%2$d MB). Aqbad man-netwerk u erġa' pprova."</item>
+        <item quantity="other">"Ma setax iniżżel %1$d fajl (%2$d MB). Aqbad man-netwerk u erġa' pprova."</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">Fajl (%1$d) (%2$d MB) għadu ma niżilx. Tixtieq tniżżlu bl-internet tal-mowbajl?</item>
+        <item quantity="few">%1$d fajls (%2$d MB) għadhom ma niżlux. Tixtieq tniżżilhom bl-internet tal-mowbajl?</item>
+        <item quantity="many">%1$d-il fajl (%2$d MB) għadhom ma niżlux. Tixtieq tniżżilhom bl-internet tal-mowbajl?</item>
+        <item quantity="other">%1$d fajl (%2$d MB) għadhom ma niżlux. Tixtieq tniżżilhom bl-internet tal-mowbajl?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">Għażilt ħaġa (%1$d)</item>
+        <item quantity="few">Għażilt %1$d iħwejjeġ</item>
+        <item quantity="many">Għażilt %1$d-il ħaġa</item>
+        <item quantity="other">Għażilt %1$d ħaġa</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">"Ma setax iniżżel fajl (%d). Tixtieq terġa' tipprova?"</item>
+        <item quantity="few">"Ma setax iniżżel %d fajls. Tixtieq terġa' tipprova?"</item>
+        <item quantity="many">"Ma setax iniżżel %d-il fajl. Tixtieq terġa' tipprova?"</item>
+        <item quantity="other">"Ma setax iniżżel %d fajl. Tixtieq terġa' tipprova?"</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">"Ma setax iniżżel fajl (%1$d) (%2$dMB). Tixtieq terġa' tipprova?"</item>
+        <item quantity="few">"Ma setax iniżżel %1$d fajls (%2$dMB). Tixtieq terġa' tipprova?"</item>
+        <item quantity="many">"Ma setax iniżżel %1$d-il fajl (%2$dMB). Tixtieq terġa' tipprova?"</item>
+        <item quantity="other">"Ma setax iniżżel %1$d fajl (%2$dMB). Tixtieq terġa' tipprova?"</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">Inqabeż ritratt (%d) li mhux fuq it-tagħmir.</item>
+        <item quantity="few">Inqabżu %d ritratti li mhux fuq it-tagħmir.</item>
+        <item quantity="many">Inqabżu %d-il ritratt li mhux fuq it-tagħmir.</item>
+        <item quantity="other">Inqabżu %d ritratt li mhux fuq it-tagħmir.</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">Agħżel bejn ħaġa %1$d u %2$d</item>
+        <item quantity="few">Agħżel bejn %1$d u %2$d iħwejjeġ</item>
+        <item quantity="many">Agħżel bejn %1$d u %2$d-il ħaġa</item>
+        <item quantity="other">Agħżel bejn %1$d u %2$d ħaġa</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">Agħżel ritratt (%1$d) minn ritratt (%2$d)</item>
+        <item quantity="few">Agħżel %1$d minn %2$d ritratti</item>
+        <item quantity="many">Agħżel %1$d minn %2$d-il ritratt</item>
+        <item quantity="other">Agħżel %1$d minn %2$d ritratt</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">Agħżel ħaġa (%d)</item>
+        <item quantity="few">Agħżel %d iħwejjeġ</item>
+        <item quantity="many">Agħżel %d-il ħaġa</item>
+        <item quantity="other">Agħżel %d ħaġa</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">Agħżel biċċa (%d)</item>
+        <item quantity="few">Agħżel %d biċċiet</item>
+        <item quantity="many">Agħżel %d-il biċċa</item>
+        <item quantity="other">Agħżel %d biċċa</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">Agħżel segment (%1$d) (%2$d)</item>
+        <item quantity="few">Agħżel %1$d segmenti (%2$d)</item>
+        <item quantity="many">Agħżel %1$d-il segment (%2$d)</item>
+        <item quantity="other">Agħżel %1$d segment (%2$d)</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">Agħżel segment (%1$d)</item>
+        <item quantity="few">Agħżel %1$d segmenti</item>
+        <item quantity="many">Agħżel %1$d-il segment</item>
+        <item quantity="other">Agħżel %1$d segment</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">Ikteb sa simbolu (%d) ieħor</item>
+        <item quantity="few">Ikteb sa %d simboli oħra</item>
+        <item quantity="many">Ikteb sa %d-il simbolu ieħor</item>
+        <item quantity="other">Ikteb sa %d simbolu ieħor</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">Instab ritratt (%1$d) ġdid</item>
+        <item quantity="few">Instabu %1$d ritratti ġodda</item>
+        <item quantity="many">Instabu %1$d-il ritratt ġdid</item>
+        <item quantity="other">Instabu %1$d ritratt ġdid</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">"Ma setax iwaħħal. Ma tistax twaħħal iktar minn ħaġa %d waħda f'daqqa."</item>
+        <item quantity="few">"Ma setax iwaħħal. Ma tistax twaħħal iktar minn %d iħwejjeġ f'daqqa."</item>
+        <item quantity="many">"Ma setax iwaħħal. Ma tistax twaħħal iktar minn %d-il ħaġa f'daqqa."</item>
+        <item quantity="other">"Ma setax iwaħħal. Ma tistax twaħħal iktar minn %d ħaġa f'daqqa."</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">Tixiteq tħassar ħaġa (%d) issa?</item>
+        <item quantity="few">Tixtieq tħassar %d iħwejjeġ issa?</item>
+        <item quantity="many">Tixtieq tħassar %d-il ħaġa issa?</item>
+        <item quantity="other">Tixtieq tħassar %d ħaġa issa?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">"Total ta' ritratt (%d)"</item>
+        <item quantity="few">"Total ta' %d ritratti"</item>
+        <item quantity="many">"Total ta' %d-il ritratt"</item>
+        <item quantity="other">"Total ta' %d ritratt"</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">Ħaġa (%2$d) ma tistax titneħħa mill-album privat. %1$s.</item>
+        <item quantity="few">%2$d iħwejjeġ ma jistgħux jitneħħew minn album privat. %1$s.</item>
+        <item quantity="many">%2$d-il ħaġa ma jistgħux jitneħħew minn album privat. %1$s.</item>
+        <item quantity="other">%2$d ħaġa ma jistgħux jitneħħew minn album privat. %1$s.</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">Ma setax jirkupra ħaġa (%d)</item>
+        <item quantity="few">Ma setax jirkupra %d iħwejjeġ</item>
+        <item quantity="many">Ma setax jirkupra %d-il ħaġa</item>
+        <item quantity="other">Ma setax jirkupra %d ħaġa</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">"Żidt ritratt (%1$d) ma' \"%2$s\" u żidtu mad-database."</item>
+        <item quantity="few">"Żidt %1$d ritratti ma' \"%2$s\" u żidthom mad-database."</item>
+        <item quantity="many">"Żidt %1$d-il ritratt ma' \"%2$s\" u żidthom mad-database."</item>
+        <item quantity="other">"Żidt %1$d ritratt ma' \"%2$s\" u żidthom mad-database."</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">Neħħejt ritratt (%1$d) minn \"%2$s\" u żidtu mad-database.</item>
+        <item quantity="few">Neħħejt %1$d ritratti minn \"%2$s\" u żidthom mad-database.</item>
+        <item quantity="many">Neħħejt %1$d-il ritratt minn \"%2$s\" u żidthom mad-database.</item>
+        <item quantity="other">Neħħejt %1$d ritratt minn \"%2$s\" u żidthom mad-database.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">"Żidt ritratt (%1$d) ma' \"%2$s\"."</item>
+        <item quantity="few">"Żidt %1$d ritratti ma' \"%2$s\"."</item>
+        <item quantity="many">"Żidt %1$d-il ritratt ma' \"%2$s\"."</item>
+        <item quantity="other">"Żidt %1$d ritratt ma' \"%2$s\"."</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">Neħħejt ritratt (%1$d) minn \"%2$s\".</item>
+        <item quantity="few">Neħħejt %1$d ritratti minn \"%2$s\".</item>
+        <item quantity="many">Neħħejt %1$d-il ritratt minn \"%2$s\".</item>
+        <item quantity="other">Neħħejt %1$d ritratt minn \"%2$s\".</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">Sab ħaġa (%d)</item>
+        <item quantity="few">Sab %d iħwejjeġ</item>
+        <item quantity="many">Sab %d-il ħaġa</item>
+        <item quantity="other">Sab %d ħaġa</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">Sab ħaġa (%d)</item>
+        <item quantity="few">Sab %d iħwejjeġ</item>
+        <item quantity="many">Sab %d-il ħaġa</item>
+        <item quantity="other">Sab %d ħaġa</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">sekonda (%d)</item>
+        <item quantity="few">%d sekondi</item>
+        <item quantity="many">%d-il sekonda</item>
+        <item quantity="other">%d sekonda</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">Ma setax jaqsam mal-oħrajn. Għadu qed jiproċessa ritratt (%d)…</item>
+        <item quantity="few">Ma setax jaqsam mal-oħrajn. Għadu qed jiproċessa %d ritratti…</item>
+        <item quantity="many">Ma setax jaqsam mal-oħrajn. Għadu qed jiproċessa %d-il ritratt…</item>
+        <item quantity="other">Ma setax jaqsam mal-oħrajn. Għadu qed jiproċessa %d ritratt…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">Agħżel sa ħaġa %d biex tibgħat</item>
+        <item quantity="few">Agħżel sa %d iħwejjeġ biex tibgħat</item>
+        <item quantity="many">Agħżel sa %d-il ħaġa biex tibgħat</item>
+        <item quantity="other">Agħżel sa %d ħaġa biex tibgħat</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">Tellajt ritratt %d</item>
+        <item quantity="few">Tellajt %d ritratti</item>
+        <item quantity="many">Tellajt %d-il ritratt</item>
+        <item quantity="other">Tellajt %d ritratt</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">Kamra %1$d</item>
+        <item quantity="few">%1$d ikmamar</item>
+        <item quantity="many">%1$d-il kamra</item>
+        <item quantity="other">%1$d kamra</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">Skrin %1$d</item>
+        <item quantity="few">%1$d-il skrin</item>
+        <item quantity="many">%1$d skrin</item>
+        <item quantity="other">%1$d skrins</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">Tagħmir %1$d</item>
+        <item quantity="few">%1$d tagħmir</item>
+        <item quantity="many">%1$d-il tagħmir</item>
+        <item quantity="other">%1$d tagħmir</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">Skrin maqsum %1$d</item>
+        <item quantity="few">%1$d skrins maqsuma</item>
+        <item quantity="many">%1$d-il skrin maqsuma</item>
+        <item quantity="other">%1$d skrin maqsum</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">Ħaġa %d kbira wisq biex tiġi sinkronizzata</item>
+        <item quantity="few">%d iħwejjeġ kbar wisq biex jiġu sinkronizzati</item>
+        <item quantity="many">%d-il ħaġa kbar wisq biex jiġu sinkronizzati</item>
+        <item quantity="other">%d ħaġa kbar wisq biex jiġu sinkronizzati</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">Ma setax jissinkronizza ħaġa %d. Aġġorna l-pakkett tal-ħażna tiegħek.</item>
+        <item quantity="few">Ma setax jissinkronizza %d iħwejjeġ. Aġġorna l-pakkett tal-ħażna tiegħek.</item>
+        <item quantity="many">Ma setax jissinkronizza %d-il ħaġa. Aġġorna l-pakkett tal-ħażna tiegħek.</item>
+        <item quantity="other">Ma setax jissinkronizza %d ħaġa. Aġġorna l-pakkett tal-ħażna tiegħek.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">"Ma setax jissinkronizza ħaġa %d. Erġa' pprova."</item>
+        <item quantity="few">"Ma setax jissinkronizza %d iħwejjeġ. Erġa' pprova."</item>
+        <item quantity="many">"Ma setax jissinkronizza %d-il ħaġa. Erġa' pprova."</item>
+        <item quantity="other">"Ma setax jissinkronizza %d ħaġa. Erġa' pprova."</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">Ma setax jissinkronizza ħaġa %d. Sid l-album ma fadallux spazju tal-ħażna.</item>
+        <item quantity="few">Ma setax jissinkronizza %d iħwejjeġ. Sid l-album ma fadallux spazju tal-ħażna.</item>
+        <item quantity="many">Ma setax jissinkronizza %d-il ħaġa. Sid l-album ma fadallux spazju tal-ħażna.</item>
+        <item quantity="other">Ma setax jissinkronizza %d ħaġa. Sid l-album ma fadallux spazju tal-ħażna.</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">"Ma setax jibgħat. Bir-ritratti f'seniela, l-għadd qabeż ħaġa (%d)."</item>
+        <item quantity="few">"Ma setax jibgħat. Bir-ritratti f'seniela, l-għadd qabeż %d iħwejjeġ."</item>
+        <item quantity="many">"Ma setax jibgħat. Bir-ritratti f'seniela, l-għadd qabeż %d-il ħaġa."</item>
+        <item quantity="other">"Ma setax jibgħat. Bir-ritratti f'seniela, l-għadd qabeż %d ħaġa."</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">Ma setax jibgħat. L-għadd qabeż ħaġa (%d).</item>
+        <item quantity="few">Ma setax jibgħat. L-għadd qabeż %d iħwejjeġ.</item>
+        <item quantity="many">Ma setax jibgħat. L-għadd qabeż %d-il ħaġa.</item>
+        <item quantity="other">Ma setax jibgħat. L-għadd qabeż %d ħaġa.</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">sekonda (%1$d)</item>
+        <item quantity="few">%1$d sekondi</item>
+        <item quantity="many">%1$d-il sekonda</item>
+        <item quantity="other">%1$d sekonda</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">Tejjeb ritratt (%d)</item>
+        <item quantity="few">Tejjeb %d ritratti</item>
+        <item quantity="many">Tejjeb %d-il ritratt</item>
+        <item quantity="other">Tejjeb %d ritratt</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">Tejjeb ritratt (%d)</item>
+        <item quantity="few">Tejjeb %d ritratti</item>
+        <item quantity="many">Tejjeb %d-il ritratt</item>
+        <item quantity="other">Tejjeb %d ritratt</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">Tejjeb filmat (%d)</item>
+        <item quantity="few">Tejjeb %d filmati</item>
+        <item quantity="many">Tejjeb %d-il filmat</item>
+        <item quantity="other">Tejjeb %d filmat</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">Ritratt (%d) ma ttejjibx. Tixtieq tieqaf issa?</item>
+        <item quantity="few">%d ritratti ma ttejbux. Tixtieq tieqaf issa?</item>
+        <item quantity="many">%d-il ritratt ma ttejbux. Tixtieq tieqaf issa?</item>
+        <item quantity="other">%d ritratt ma ttejbux. Tixtieq tieqaf issa?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">ritratt (%d)</item>
+        <item quantity="few">%d ritratti</item>
+        <item quantity="many">%d-il ritratt</item>
+        <item quantity="other">%d ritratt</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">Jonqos ritratt (%d)</item>
+        <item quantity="few">Jonqos %d ritratti</item>
+        <item quantity="many">Jonqos %d-il ritratt</item>
+        <item quantity="other">Jonqos %d ritratt</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">Fadallek ħaġa (%d) xi ttejjeb</item>
+        <item quantity="few">Fadallek %d iħwejjeġ xi ttejjeb</item>
+        <item quantity="many">Fadallek %d-il ħaġa xi ttejjeb</item>
+        <item quantity="other">Fadallek %d ħaġa xi ttejjeb</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">filmat (%d)</item>
+        <item quantity="few">%d filmati</item>
+        <item quantity="many">%d-il filmat</item>
+        <item quantity="other">%d filmat</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">Ħaġa (%d) mhix sinkronizzata</item>
+        <item quantity="few">%d iħwejjeġ mhux sinkronizzati</item>
+        <item quantity="many">%d-il ħaġa mhux sinkronizzati</item>
+        <item quantity="other">%d ħaġa mhux sinkronizzati</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">Ħaġa (%d) hija kbira wisq biex tinħażnilha kopja</item>
+        <item quantity="few">%d iħwejjeġ huma kbar wisq biex tinħażnilhom kopja</item>
+        <item quantity="many">%d-il ħaġa huma kbar wisq biex tinħażnilhom kopja</item>
+        <item quantity="other">%d ħaġa huma kbar wisq biex tinħażnilhom kopja</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">ħaġa (%d)</item>
+        <item quantity="few">%d iħwejjeġ</item>
+        <item quantity="many">%d-il ħaġa</item>
+        <item quantity="other">%d ħaġa</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">Ritratt %d issinkronizzat</item>
+        <item quantity="few">%d -ir ritratt issinkronizzat</item>
+        <item quantity="many">%d ritratt issinkronizzat</item>
+        <item quantity="other">%d ritratti sinkronizzati</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">Vidjo %d issinkronizzat</item>
+        <item quantity="few">%d -il vidjo ssinkronizzat</item>
+        <item quantity="many">%d vidjos issinkronizzati</item>
+        <item quantity="other">%d vidjos issinkronizzati</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">Qed jissinkronizza ħaġa (%d) bl-internet tal-mowbajl</item>
+        <item quantity="few">Qed jissinkronizza %d iħwejjeġ bl-internet tal-mowbajl</item>
+        <item quantity="many">Qed jissinkronizza %d-il ħaġa bl-internet tal-mowbajl</item>
+        <item quantity="other">Qed jissinkronizza %d ħaġa bl-internet tal-mowbajl</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">Qed jissinkronizza ħaġa (%d)</item>
+        <item quantity="few">Qed jissinkronizza %d iħwejjeġ</item>
+        <item quantity="many">Qed jissinkronizza %d-il ħaġa</item>
+        <item quantity="other">Qed jissinkronizza %d ħaġa</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s, ħaġa %2$s</item>
+        <item quantity="few">%1$s, %2$s ħwejjeġ</item>
+        <item quantity="many">%1$s, %2$s-il ħaġa</item>
+        <item quantity="other">%1$s, %2$s ħaġa</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">jum (%d)</item>
+        <item quantity="few">%d ijiem</item>
+        <item quantity="many">%d-il jum</item>
+        <item quantity="other">%d jum</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">xahar (%d)</item>
+        <item quantity="few">%d xhur</item>
+        <item quantity="many">%d-il xahar</item>
+        <item quantity="other">%d xahar</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">Sena %d</item>
+        <item quantity="few">%d snin</item>
+        <item quantity="many">%d-il sena</item>
+        <item quantity="other">%d sena</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">Ma setax imexxi ħaġa %1$d</item>
+        <item quantity="few">Ma setax imexxi %1$d ħwejjeġ</item>
+        <item quantity="many">Ma setax imexxi %1$d-il ħaġa</item>
+        <item quantity="other">Ma setax imexxi %1$d ħaġa</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">Ma setax imexxi ħaġa %1$d. Żur i.mi.com biex tniżżilha.</item>
+        <item quantity="few">Ma setax imexxi %1$d ħwejjeġ. Żur i.mi.com biex tniżżilhom.</item>
+        <item quantity="many">Ma setax imexxi %1$d-il ħaġa. Żur i.mi.com biex tniżżilhom.</item>
+        <item quantity="other">Ma setax imexxi %1$d ħaġa. Żur i.mi.com biex tniżżilhom.</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">Ħassar (sekonda (%d))</item>
+        <item quantity="few">Ħassar (%d sek)</item>
+        <item quantity="many">Ħassar (%d-il sek)</item>
+        <item quantity="other">Ħassar (%d sek)</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">Ħaġa (%d) waħda magħżula se titħassar għalkollox mill-cloud u mit-tagħmir sinkronizzat kollu. Tixtieq tħassarha xorta waħda?</item>
+        <item quantity="few">%d iħwejjeġ magħżula se jitħassru għalkollox mill-cloud u mit-tagħmir sinkronizzat kollu. Tixtieq tħassarhom xorta waħda?</item>
+        <item quantity="many">%d-il ħaġa magħżula se jitħassru għalkollox mill-cloud u mit-tagħmir sinkronizzat kollu. Tixtieq tħassarhom xorta waħda?</item>
+        <item quantity="other">%d ħaġa magħżula se jitħassru għalkollox mill-cloud u mit-tagħmir sinkronizzat kollu. Tixtieq tħassarhom xorta waħda?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">"Mhux se tkun tista' tirkupra ħaġa (%d) magħżula jekk tħassarha. Tixtieq tħassarha xorta waħda?"</item>
+        <item quantity="few">"Mhux se tkun tista' tirkupra %d iħwejjeġ magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+        <item quantity="many">"Mhux se tkun tista' tirkupra %d-il ħaġa magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+        <item quantity="other">"Mhux se tkun tista' tirkupra %d ħaġa magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">Ħaġa (%d) magħżula se titħassar għalkollox. Tixtieq tħassarha xorta waħda?</item>
+        <item quantity="few">%d iħwejjeġ magħżula se jitħassru għalkollox. Tixtieq tħassarhom xorta waħda?</item>
+        <item quantity="many">%d-il ħaġa magħżula se jitħassru għalkollox. Tixtieq tħassarhom xorta waħda?</item>
+        <item quantity="other">%d ħaġa magħżula se jitħassru għalkollox. Tixtieq tħassarhom xorta waħda?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">"Mhux se tkun tista' tirkupra ħaġa (%d) magħżula jekk tħassarha. Tixtieq tħassarha xorta waħda?"</item>
+        <item quantity="few">"Mhux se tkun tista' tirkupra %d iħwejjeġ magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+        <item quantity="many">"Mhux se tkun tista' tirkupra %d-il ħaġa magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+        <item quantity="other">"Mhux se tkun tista' tirkupra %d ħaġa magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">"Mhux se tkun tista' tirkupra ħaġa (%d) magħżula jekk tħassarha. Tixtieq tħassarha xorta waħda?"</item>
+        <item quantity="few">"Mhux se tkun tista' tirkupra %d iħwejjeġ magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+        <item quantity="many">"Mhux se tkun tista' tirkupra %d-il ħaġa magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+        <item quantity="other">"Mhux se tkun tista' tirkupra %d ħaġa magħżula jekk tħassarhom. Tixtieq tħassarhom xorta waħda?"</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">Il-ħwejjeġ jistgħu jinħażnu hawn għal jum (%1$d) (%2$s)</item>
+        <item quantity="few">Il-ħwejjeġ jistgħu jinħażnu hawn għal %1$d ijiem (%2$s)</item>
+        <item quantity="many">Il-ħwejjeġ jistgħu jinħażnu hawn għal %1$d-il jum (%2$s)</item>
+        <item quantity="other">Il-ħwejjeġ jistgħu jinħażnu hawn għal %1$d jum (%2$s)</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">Oġġetti jistgħu jinħażnu hawn għal %1$s ġurnata. Agħfas biex testendi dan il-perjodu.</item>
+        <item quantity="few">Oġġetti jistgħu jinħażnu hawn għal %1$s -il ġurnata. Agħfas hawn biex testendi dan il-perjodu.</item>
+        <item quantity="many">Oġġetti jistgħu jinħażnu hawn għal%1$s ġurnata. Agħfas hawn biex testendi dan il-perjodu.</item>
+        <item quantity="other">Oġġetti jistgħu jinħażnu hawn għal %1$s ġranet. Agħfas hawn biex testendi dan il-perjodu.</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">Il-ħwejjeġ jistgħu jinħażnu hawn għal jum (%1$d). Ikseb abbonament aħjar biex ittawwal daż-żmien.</item>
+        <item quantity="few">Il-ħwejjeġ jistgħu jinħażnu hawn għal %1$d ijiem. Ikseb abbonament aħjar biex ittawwal daż-żmien.</item>
+        <item quantity="many">Il-ħwejjeġ jistgħu jinħażnu hawn għal %1$d-il jum. Ikseb abbonament aħjar biex ittawwal daż-żmien.</item>
+        <item quantity="other">Il-ħwejjeġ jistgħu jinħażnu hawn għal %1$d jum. Ikseb abbonament aħjar biex ittawwal daż-żmien.</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">sek (%.1f)</item>
+        <item quantity="few">%.1fsek</item>
+        <item quantity="many">%.1f-il sek</item>
+        <item quantity="other">%.1fsek</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">Uri ħaġa (%d) magħżula</item>
+        <item quantity="few">Uri %d iħwejjeġ magħżula</item>
+        <item quantity="many">Uri %d-il ħaġa magħżula</item>
+        <item quantity="other">Uri %d ħaġa magħżula</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">Fajl %1$d</item>
+        <item quantity="few">%1$d fajls</item>
+        <item quantity="many">%1$d fajls</item>
+        <item quantity="other">%1$d fajls</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">Żid biċċa (%1$d) oħra (%2$d/%3$d)</item>
+        <item quantity="few">Żid %1$d biċċiet oħra (%2$d/%3$d)</item>
+        <item quantity="many">Żid %1$d-il biċċa oħra (%2$d/%3$d)</item>
+        <item quantity="other">Żid %1$d biċċa oħra (%2$d/%3$d)</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">Post numru %1$d: Żid biċċa mhux iqsar minn sekonda (%2$s)</item>
+        <item quantity="few">Post numru %1$d: Żid biċċa mhux iqsar minn %2$s sekondi</item>
+        <item quantity="many">Post numru %1$d: Żid biċċa mhux iqsar minn %2$s-il sekonda</item>
+        <item quantity="other">Post numru %1$d: Żid biċċa mhux iqsar minn %2$s sekonda</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">Biċċa numru %1$d. Żid ritratt jew filmat twal mill-inqas sekonda (%2$.1f)</item>
+        <item quantity="few">Biċċa numru %1$d. Żid ritratt jew filmat twal mill-inqas %2$.1f sekondi</item>
+        <item quantity="many">Biċċa numru %1$d. Żid ritratt jew filmat twal mill-inqas %2$.1f-il sekonda</item>
+        <item quantity="other">Biċċa numru %1$d. Żid ritratt jew filmat twal mill-inqas %2$.1f sekonda</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">Żid biċċa (%d) oħra biex tkompli</item>
+        <item quantity="few">Żid %d biċċiet oħra biex tkompli</item>
+        <item quantity="many">Żid %d-il biċċa oħra biex tkompli</item>
+        <item quantity="other">Żid %d biċċa oħra biex tkompli</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">siegħa (%d)</item>
+        <item quantity="few">%d sigħat</item>
+        <item quantity="many">%d-il siegħa</item>
+        <item quantity="other">%d siegħa</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">millisekonda (%d)</item>
+        <item quantity="few">%d millisekondi</item>
+        <item quantity="many">%d-il millisekonda</item>
+        <item quantity="other">%d millisekonda</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">minuta (%d)</item>
+        <item quantity="few">%d minuti</item>
+        <item quantity="many">%d-il minuta</item>
+        <item quantity="other">%d minuta</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">sekonda (%d)</item>
+        <item quantity="few">%d sekondi</item>
+        <item quantity="many">%d-il sekonda</item>
+        <item quantity="other">%d sekonda</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">filmat (%d)</item>
+        <item quantity="few">%d filmati</item>
+        <item quantity="many">%d-il filmat</item>
+        <item quantity="other">%d filmat</item>
+    </plurals>
+</resources>

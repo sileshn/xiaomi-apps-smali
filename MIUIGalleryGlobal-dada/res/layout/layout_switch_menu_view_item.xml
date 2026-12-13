@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/switch_menu_view_item_min_height" style="@style/SwitchMenuItem"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/front_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" android:layout_marginEnd="@dimen/switch_menu_view_item_icon_margin" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/miuix_appcompat_spinner_double_line_title_size" android:ellipsize="end" android:id="@id/text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:textAlignment="viewStart" style="@style/Gallery.TextAppearance.PreferenceList" />
+    </LinearLayout>
+    <ImageView android:id="@id/select_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_single_select" android:contentDescription="@null" android:layout_marginStart="@dimen/switch_menu_view_item_icon_margin" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:drawable="@drawable/galleryplus_cloud_no_network_pressed" />
+    <item android:drawable="@drawable/galleryplus_clound_no_network_normal" />
+</selector>

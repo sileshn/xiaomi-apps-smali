@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.cardview.HyperCardView android:orientation="vertical" android:id="@id/cover_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:foreground="@null" app:layout_constraintDimensionRatio="103:140" app:miuix_blurRadius="0.0dp" style="@style/Gallery.Theme.OutlineHyperCardView">
+        <RelativeLayout android:id="@id/face_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true">
+            <com.miui.gallery.widget.RoundedImageView android:id="@id/face" android:duplicateParentState="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:layout_centerHorizontal="true" android:contentDescription="@null" app:outlineCornerRadius="@dimen/featured_card_radius" />
+            <TextView android:textAppearance="@style/Gallery.TextAppearance.PeopleName" android:ellipsize="end" android:gravity="bottom" android:id="@id/name" android:background="@drawable/collection_album_header_gradient_mask" android:paddingBottom="7.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/feature_people_pets_item_shadow_height" android:text="@string/people_page_unname" android:maxLines="2" android:layout_alignBottom="@id/face" android:textAlignment="viewStart" android:paddingStart="12.0dp" android:layout_alignStart="@id/face" />
+            <View android:id="@id/ignore_icon" android:background="@drawable/recovery_button" android:visibility="gone" android:layout_width="@dimen/ignore_item_checkbox_size" android:layout_height="@dimen/ignore_item_checkbox_size" android:layout_marginTop="7.0dp" android:layout_alignTop="@id/face" android:layout_marginEnd="12.0dp" android:layout_alignEnd="@id/face" />
+        </RelativeLayout>
+    </miuix.cardview.HyperCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

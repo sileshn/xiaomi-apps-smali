@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">1 ଘଣ୍ଟା ପୂର୍ବରୁ</item>
+        <item quantity="other">1 ଘଣ୍ଟା ପୂର୍ବରୁ</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d ଘଣ୍ଟା ପୂର୍ବେ</item>
+        <item quantity="other">%d ଘଣ୍ଟା ପୂର୍ବେ</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">ଅଧ ଘଣ୍ଟା ପୂର୍ବରୁ</item>
+        <item quantity="other">ଅଧ ଘଣ୍ଟା ପୂର୍ବରୁ</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d ଘଣ୍ଟାରେ</item>
+        <item quantity="other">%d ଘଣ୍ଟାରେ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">ଅଧ ଘଣ୍ଟାରେ</item>
+        <item quantity="other">ଅଧ ଘଣ୍ଟାରେ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">ଶୀଘ୍ର</item>
+        <item quantity="other">ଶୀଘ୍ର</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d ମିନିଟରେ</item>
+        <item quantity="other">%d ମିନିଟରେ</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">ଏହିକ୍ଷଣି</item>
+        <item quantity="other">ଏହିକ୍ଷଣି</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d ମିନିଟ ପୂର୍ବରୁ</item>
+        <item quantity="other">%d ମିନିଟ ପୂର୍ବରୁ</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">ଏହି ଆଇଟମକୁ ବ୍ୟକ୍ତିଗତ ଆଲବମରେ ଯୋଗ କରିବେ?</item>
+        <item quantity="other">ଏହି ଆଇଟମଗୁଡ଼ିକୁ ବ୍ୟକ୍ତିଗତ ଆଲବମରେ ଯୋଗ କରିବେ?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">%d କ୍ଲାଉଡ୍ ଫଟୋ ଯୋଡ଼ା ଯାଇଛି, \"କେବଳ ସ୍ଥାନୀୟ ଆଲବମଗୁଡ଼ିକ ଦେଖାନ୍ତୁ\" ଦେଖିବାକୁ ବନ୍ଦ କରନ୍ତୁ।</item>
+        <item quantity="other">%dଟି କ୍ଲାଉଡ୍ ଫଟୋ ଯୋଡ଼ା ଯାଇଛି, \"କେବଳ ସ୍ଥାନୀୟ ଆଲବମଗୁଡ଼ିକ ଦେଖାନ୍ତୁ\" ଦେଖିବାକୁ ବନ୍ଦ କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">%2$dଆଇଟମ୍‌ ଆଲବମରେ ଯୋଗ କରାଯାଇପାରିବ ନାହିଁ। %1$s</item>
+        <item quantity="other">%2$dଟି ଆଇଟମ୍‌ ଆଲବମରେ ଯୋଗ କରାଯାଇପାରିବ ନାହିଁ। %1$s</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d ଆଇଟମ୍‌ ବ୍ୟକ୍ତିଗତ ଆଲବମରେ ଯୋଗ କରାଯାଇପାରିବ ନାହିଁ। %1$s।</item>
+        <item quantity="other">%2$dଟି ଆଇଟମ୍‌ ବ୍ୟକ୍ତିଗତ ଆଲବମରେ ଯୋଗ କରାଯାଇପାରିବ ନାହିଁ। %1$s।</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d ଦିନ</item>
+        <item quantity="other">%dଟି ଦିନ</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d ମାସ</item>
+        <item quantity="other">%dଟି ମାସ</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d ବର୍ଷ</item>
+        <item quantity="other">%dଟି ବର୍ଷ</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">ଆପଣଙ୍କ ଆଗରେ %1d ବ୍ୟକ୍ତି</item>
+        <item quantity="other">ଆପଣଙ୍କ ଆଗରେ %1d ବ୍ୟକ୍ତି</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">ଅପେକ୍ଷାରତ ସମୟ: %s ଘଣ୍ଟା</item>
+        <item quantity="other">ଅପେକ୍ଷାରତ ସମୟ: %s ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">ଅପେକ୍ଷାରତ ସମୟ: %s ମିନିଟ</item>
+        <item quantity="other">ଅପେକ୍ଷାରତ ସମୟ: %s ମିନିଟ</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">ତିଆରି କରାଯାଉଛି… | ଅପେକ୍ଷାରତ ସମୟ: %d ସେକେଣ୍ଡ</item>
+        <item quantity="other">ତିଆରି କରାଯାଉଛି… | ଅପେକ୍ଷାରତ ସମୟ: %d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">ତିଆରି କରାଯାଉଛି… | ଆପଣଙ୍କ ଆଗରେ %d ବ୍ୟକ୍ତି</item>
+        <item quantity="other">ତିଆରି କରାଯାଉଛି… | ଆପଣଙ୍କ ଆଗରେ %d ବ୍ୟକ୍ତି</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">ଅପେକ୍ଷାରତ ସମୟ: %d ମିନିଟ</item>
+        <item quantity="other">ଅପେକ୍ଷାରତ ସମୟ: %d ମିନିଟ</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">ତିଆରି କରାଯାଉଛି… | %d ସେକେଣ୍ଡ ବାକି ଅଛି</item>
+        <item quantity="other">ତିଆରି କରାଯାଉଛି… | %d ସେକେଣ୍ଡ ବାକି ଅଛି</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">%s ଘଣ୍ଟା</item>
+        <item quantity="other">%s ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">ଜଣେ ବ୍ୟକ୍ତି ଅତିବେଶିରେ %d AI ଇମେଜ ତିଆରି କରିପାରିବେ।</item>
+        <item quantity="other">ଜଣେ ବ୍ୟକ୍ତି ଅତିବେଶିରେ %d AI ଇମେଜ ତିଆରି କରିପାରିବେ।</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">%d ମିନିଟ</item>
+        <item quantity="other">%d ମିନିଟ</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">%1$d-%2$d ଫଟୋ ବା ଭିଡିଓ ଚୟନ କରନ୍ତୁ (%3$d ଚୟନିତ)</item>
+        <item quantity="other">%1$d-%2$d ଫଟୋ ବା ଭିଡିଓ ଚୟନ କରନ୍ତୁ (%3$d ଚୟନିତ)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">ମୋଟ ଭିଡିଓ ଅବଧି %d ସେକେଣ୍ଡ ଅତିକ୍ରମ କରିପାରିବ ନାହିଁ</item>
+        <item quantity="other">ମୋଟ ଭିଡିଓ ଅବଧି %d ସେକେଣ୍ଡ ଅତିକ୍ରମ କରିପାରିବ ନାହିଁ</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">ଫଟୋଗୁଡ଼ିକୁ ଚୟନ କରାଯାଉଛି (%d ସେକେଣ୍ଡ ବାକି)…</item>
+        <item quantity="other">ଫଟୋଗୁଡ଼ିକୁ ଚୟନ କରାଯାଉଛି (%d ସେକେଣ୍ଡ ବାକି)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">%d ଜଣ ବ୍ୟକ୍ତିଙ୍କୁ ସେଆର ହୋଇଛି</item>
+        <item quantity="other">%d ଜଣ ବ୍ୟକ୍ତିଙ୍କୁ ସେଆର ହୋଇଛି</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">%d ଫଟୋ</item>
+        <item quantity="other">%d ଫଟୋଗୁଡ଼ିକ</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">%1$d ଆଇଟମ୍ | %2$s</item>
+        <item quantity="other">%1$dଟି ଆଇଟମ୍ | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(%dଟି ଆଇଟମ୍‌)</item>
+        <item quantity="other">(%d ଆଇଟମ୍‌ଗୁଡ଼ିକ)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">%d ଆଲବମ</item>
+        <item quantity="other">%dଟି ଆଲବମ</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">%s ବ୍ୟକ୍ତି ଏଇ ଆଲବମ ଦେଖିପାରିବେ</item>
+        <item quantity="other">%s ଜଣ ବ୍ୟକ୍ତି ଏଇ ଆଲବମ ଦେଖିପାରିବେ</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">%2$d ଆଲବମ %1$sକୁ ମିଶାଇ</item>
+        <item quantity="other">%2$d ଆଲବମ %1$sକୁ ମିଶାଇ</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">%1$d ଆଇଟମ</item>
+        <item quantity="other">%1$dଟି ଆଇଟମ</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">%d ସ୍ମୃତି</item>
+        <item quantity="other">%d ସ୍ମୃତି</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">%2$sର %1$dଟି ଫଟୋ ଯୋଗ କରାହେବ</item>
+        <item quantity="other">%2$sର %1$dଟି ଫଟୋ ଯୋଗ କରାହେବ</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">%2$sର %1$dଟି ଫଟୋ ଯୋଗ କରାହେବ</item>
+        <item quantity="other">%2$sର %1$dଟି ଫଟୋ ଯୋଗ କରାହେବ</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">ବ୍ୟାକଅପ୍‌ ରିଜ୍ୟୁମ୍‌ କରନ୍ତୁ %d ଘଣ୍ଟାରେ</item>
+        <item quantity="other">ବ୍ୟାକଅପ୍‌ ରିଜ୍ୟୁମ୍‌ କରନ୍ତୁ %d ଘଣ୍ଟାରେ</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">%d ଆଇଟମ ବ୍ୟାକଅପ କରିବାକୁ ବହୁତ ବଡ଼</item>
+        <item quantity="other">%d ଆଇଟମ ବ୍ୟାକଅପ କରିବାକୁ ବହୁତ ବଡ଼</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">%d ମିନିଟରେ ଆରମ୍ଭ କରିବ</item>
+        <item quantity="other">%d ମିନିଟରେ ଆରମ୍ଭ କରିବ</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">%d ମିନିଟ ପାଇଁ Cloud ସହିତ ଫଟୋ, ଭିଡିଓ, ସମ୍ପର୍କ, ନୋଟ୍ ଏବଂ ଅନ୍ୟ ଆଇଟମ୍ ସିଙ୍କ୍ କରିବାକୁ ବିରତ କରନ୍ତୁ |</item>
+        <item quantity="other">%d ମିନିଟ ପାଇଁ Cloud ସହିତ ଫଟୋ, ଭିଡିଓ, ସମ୍ପର୍କ, ନୋଟ୍ ଏବଂ ଅନ୍ୟ ଆଇଟମ୍ ସିଙ୍କ୍ କରିବାକୁ ବିରତ କରନ୍ତୁ |</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">%1$dଫଟୋ କିମ୍ବା ଭିଡିଓ|%2$s</item>
+        <item quantity="other">%1$dଫଟୋଗୁଡ଼ିକ କିମ୍ବା ଭିଡିଓଗୁଡ଼ିକ|%2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">%1$dଫଟୋ କିମ୍ବା ଭିଡିଓ</item>
+        <item quantity="other">%1$dଫଟୋଗୁଡ଼ିକ କିମ୍ବା ଭିଡିଓଗୁଡ଼ିକ</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">%d ଫଟୋ</item>
+        <item quantity="other">%d ଫଟୋ</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">ଆପଣ ଚୟନ କରିନଥିବା %d ଫଟୋ ବିଲୋପ କରିବେ?</item>
+        <item quantity="other">ଆପଣ ଚୟନ କରିନଥିବା %dଟି ଫଟୋ ବିଲୋପ କରିବେ?</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">%d ଫଟୋ ବିଲୋପ କରନ୍ତୁ</item>
+        <item quantity="other">%dଟି ଫଟୋ ବିଲୋପ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">%d ଚୟନିତ ଫଟୋ ରଖନ୍ତୁ</item>
+        <item quantity="other">%dଟି ଚୟନିତ ଫଟୋ ରଖନ୍ତୁ</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%dଫଟୋ</item>
+        <item quantity="other">%d ଫଟୋଗୁଡ଼ିକ</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d ଭିଡିଓ</item>
+        <item quantity="other">%d ଭିଡିଓଗୁଡ଼ିକ</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">ଅଯଥେଷ୍ଟ କ୍ଲାଉଡ୍ ଷ୍ଟୋରେଜ୍ ଯୋଗୁଁ %d ଆଇଟମ ସିଙ୍କ୍ ହୋଇପାରିଲା ନାହିଁ</item>
+        <item quantity="other">ଅଯଥେଷ୍ଟ କ୍ଲାଉଡ୍ ଷ୍ଟୋରେଜ୍ ଯୋଗୁଁ %dଟି ଆଇଟମ ସିଙ୍କ୍ ହୋଇପାରିଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">କୋଲାଜରେ %1$d–%2$d ଆଇଟମ ରହିପାରିବ</item>
+        <item quantity="other">କୋଲାଜରେ %1$d–%2$d ଆଇଟମ ରହିପାରିବ</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">%d ଫଟୋ ପର୍ଯ୍ୟନ୍ତ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%d ଫଟୋ ପର୍ଯ୍ୟନ୍ତ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d ଆଇଟମ୍‌ ଚୟନ କରାଯାଇଛି</item>
+        <item quantity="other">%dଟି ଆଇଟମ୍‌ ଚୟନ କରାଯାଇଛି</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">%d ବର୍ଷ୍ଟ ସଟ୍ ଡିଲିଟ୍ କରିବେ?</item>
+        <item quantity="other">%d ବର୍ଷ୍ଟ ସଟ୍ ଡିଲିଟ କରିବେ?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">%d ବର୍ଷ୍ଟ ସଟ୍ ଡିଲିଟ୍ କରିବେ?</item>
+        <item quantity="other">%d ବର୍ଷ୍ଟ ସଟ୍ ଡିଲିଟ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">ଡିଲିଟ (%dସେ)</item>
+        <item quantity="other">ଡିଲିଟ (%dସେ)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">%d ଆଇଟମ୍ ବିଲୋପ ହୋଇଛି</item>
+        <item quantity="other">%d ଆଇଟମ୍ ବିଲୋପ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">%d ଚୟନିତ ଆଇଟମ ଡିଲିଟ କରିବେ? ସେଗୁଡ଼ିକୁ ରିକଭର କରିବାକୁ ବା ସ୍ଥାୟୀରୂପେ ଡିଲିଟ୍ କରିବାକୁ ଆପଣ \"ବର୍ତ୍ତମାନ ଡିଲିଟ ହୋଇଥିବା ଆଇଟମ\"କୁ ଯାଇପାରିବେ।</item>
+        <item quantity="other">%d ଚୟନିତ ଆଇଟମ ଡିଲିଟ କରିବେ? ସେଗୁଡ଼ିକୁ ରିକଭର କରିବାକୁ ବା ସ୍ଥାୟୀରୂପେ ଡିଲିଟ୍ କରିବାକୁ ଆପଣ \"ବର୍ତ୍ତମାନ ଡିଲିଟ ହୋଇଥିବା ଆଇଟମ\"କୁ ଯାଇପାରିବେ।</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">ସମସ୍ତ ଡିଭାଇସ ଏବଂ Xiaomi Cloudରୁ %dଟି ଆଇଟମ୍ ବିଲୋପ କରିବେ?</item>
+        <item quantity="other">ସମସ୍ତ ଡିଭାଇସ ଏବଂ Xiaomi Cloudରୁ %dଟି ଆଇଟମ୍ ବିଲୋପ କରିବେ?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">%d ଆଇଟମ ଡିଲିଟ କରିବେ?</item>
+        <item quantity="other">%d ଆଇଟମ ଡିଲିଟ କରିବେ?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">%d ଆଇଟମ ଡିଲିଟ କରିବେ?</item>
+        <item quantity="other">%d ଆଇଟମ ଡିଲିଟ କରିବେ?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">ଆପଣଙ୍କ ଡିଭାଇସରୁ %d ବର୍ଷ୍ଟ ସଟ୍ ଡିଲିଟ୍ କରିବେ?</item>
+        <item quantity="other">ଆପଣଙ୍କ ଡିଭାଇସରୁ %d ବର୍ଷ୍ଟ ସଟ୍ ଡିଲିଟ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">%1$d ଫାଇଲ୍ ଡାଉନଲୋଡ୍ କରାଯାଇ ପାରିଲା ନାହିଁ</item>
+        <item quantity="other">%1$dଟି ଫାଇଲ୍ ଡାଉନଲୋଡ୍ କରାଯାଇ ପାରିଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">%1$d ଫାଇଲ ବାକିଅଛି। ଡାଉନଲୋଡ ହେଉଛି: %2$d/%3$d</item>
+        <item quantity="other">%1$d ଫାଇଲ ବାକିଅଛି। ଡାଉନଲୋଡ ହେଉଛି: %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">%1$d ଫାଇଲ୍‌ ଡାଉନଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ, ନେଟୱାର୍କ ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</item>
+        <item quantity="other">%1$d ଟି ଫାଇଲ୍‌ ଡାଉନଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ, ନେଟୱାର୍କ ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">କ୍ଲାଉଡରୁ ଆଇଟମଗୁଡ଼ିକୁ ଲୋଡ୍ କରାଯାଉଛି (%2$d/%1$d)</item>
+        <item quantity="other">କ୍ଲାଉଡରୁ ଆଇଟମଗୁଡ଼ିକୁ ଲୋଡ୍ କରାଯାଉଛି (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">ସେଭ୍ କରିପାରିବ ନାହିଁ। ଏହି ନାମରେ %d ଫାଇଲ ଆଗରୁ ଅଛି।</item>
+        <item quantity="other">ସେଭ୍ କରିପାରିବ ନାହିଁ। ଏହି ନାମରେ %d ଫାଇଲ ଆଗରୁ ଅଛି।</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">ମୋଟ %d ଫଟୋ</item>
+        <item quantity="other">ମୋଟ %dଟି ଫଟୋ</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">ଫଟୋ ପ୍ରୋସେସ ହେଉଛି…</item>
+        <item quantity="other">ଫଟୋ ପ୍ରୋସେସ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">%1$d ଫଟୋ ସ୍କିପ୍‌ ହୋଇଛି ଯାହା ରେଣ୍ଡର୍ କରାଯାଇପାରିଲା ନାହିଁ।</item>
+        <item quantity="other">%1$dଟି ଫଟୋ ସ୍କିପ୍‌ ହୋଇଛି ଯାହା ରେଣ୍ଡର୍ କରାଯାଇପାରିଲା ନାହିଁ।</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">ଅଯଥେଷ୍ଟ କ୍ଲାଉଡ ଷ୍ଟୋରେଜ ଯୋଗୁଁ %d ଆଇଟମ ବ୍ୟାକଅପ ହୋଇପାରିଲା ନାହିଁ</item>
+        <item quantity="other">ଅଯଥେଷ୍ଟ କ୍ଲାଉଡ ଷ୍ଟୋରେଜ ଯୋଗୁଁ %d ଆଇଟମ ବ୍ୟାକଅପ ହୋଇପାରିଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">%d ଆଇଟମ ବ୍ୟାକଅପ ହୋଇନାହିଁ</item>
+        <item quantity="other">%d ଆଇଟମ ବ୍ୟାକଅପ ହୋଇନାହିଁ</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">ମୋବାଇଲ ଡାଟା ବ୍ୟବହାର କରି %d ଆଇଟମ ବ୍ୟାକଅପ ହେଉଛି…</item>
+        <item quantity="other">ମୋବାଇଲ ଡାଟା ବ୍ୟବହାର କରି %d ଆଇଟମ ବ୍ୟାକଅପ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">%d ଆଇଟମ ବ୍ୟାକଅପ ହେଉଛି…</item>
+        <item quantity="other">%d ଆଇଟମ ବ୍ୟାକଅପ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">ଅଧ ଘଣ୍ଟା ପୂର୍ବରୁ</item>
+        <item quantity="other">ଅଧ ଘଣ୍ଟା ପୂର୍ବରୁ</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">ଆପଣ %d ଆଇଟମ ପର୍ଯ୍ୟନ୍ତ ଡ୍ରାଗ କରିପାରିବେ (ବର୍ଷ୍ଟ ସଟକୁ ମିଶାଇ)</item>
+        <item quantity="other">ଆପଣ %d ଆଇଟମ ପର୍ଯ୍ୟନ୍ତ ଡ୍ରାଗ କରିପାରିବେ (ବର୍ଷ୍ଟ ସଟକୁ ମିଶାଇ)</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">ଆପଣ %d ଆଇଟମ ପର୍ଯ୍ୟନ୍ତ ଡ୍ରାଗ କରିପାରିବେ</item>
+        <item quantity="other">ଆପଣ %d ଆଇଟମ ପର୍ଯ୍ୟନ୍ତ ଡ୍ରାଗ କରିପାରିବେ</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">%d ଘଣ୍ଟା</item>
+        <item quantity="other">%d ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 ଘଣ୍ଟାରେ</item>
+        <item quantity="other">1 ଘଣ୍ଟାରେ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">ଅଧ ଘଣ୍ଟାରେ</item>
+        <item quantity="other">ଅଧ ଘଣ୍ଟାରେ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">ଶୀଘ୍ର</item>
+        <item quantity="other">ଶୀଘ୍ର</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 ମିନିଟରେ</item>
+        <item quantity="other">in %d ମିନିଟରେ</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">ଏହିକ୍ଷଣି</item>
+        <item quantity="other">ଏହିକ୍ଷଣି</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d ମିନିଟ</item>
+        <item quantity="other">%d ମିନିଟ</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">%d ମିନିଟ</item>
+        <item quantity="other">%d ମିନିଟ</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">%d ସେକେଣ୍ଡ</item>
+        <item quantity="other">%d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d ଆଇଟମ୍‌ ଚୟନିତ</item>
+        <item quantity="other">%d ଆଇଟମ୍‌ ଚୟନିତ</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 ମିନିଟ୍‌ ପୂର୍ବରୁ</item>
+        <item quantity="other">%d ମିନିଟ ପୂର୍ବରୁ</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d ଆଇଟମ୍ ସିଙ୍କ୍ ହେବା ପାଇଁ ଅପେକ୍ଷା କରିଛି</item>
+        <item quantity="other">%1$dଟି ଆଇଟମ୍‌ ସିଙ୍କ୍‌ ହେବା ପାଇଁ ଅପେକ୍ଷା କରିଛି</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">%1$d ଫଟୋ</item>
+        <item quantity="other">%1$dଟି ଫଟୋ</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$dଟି ଫଟୋ ସିଙ୍କ୍ ହେବାକୁ ଅପେକ୍ଷା କରୁଛି</item>
+        <item quantity="other">%1$dଟି ଫଟୋ ସିଙ୍କ୍‌ ହେବା ପାଇଁ ଅପେକ୍ଷା କରିଛି</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">%1$dଟି ଫଟୋ ସିଙ୍କ୍ ହେଉଛି…</item>
+        <item quantity="other">%1$dଟି ଫଟୋ ସିଙ୍କ୍‌ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">%1$dଟି ଆଇଟମ୍‌ ସିଙ୍କ୍‌ ହେଉଛି…</item>
+        <item quantity="other">%1$dଟି ଆଇଟମ୍‌ ସିଙ୍କ୍‌ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">%1$dଟି ଭିଡିଓ ସିଙ୍କ୍‌ ହେଉଛି…</item>
+        <item quantity="other">%1$dଟି ଭିଡିଓ ସିଙ୍କ୍‌ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d ଭିଡିଓ</item>
+        <item quantity="other">%1$dଟି ଭିଡିଓ</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$dଟି ଭିଡିଓ ସିଙ୍କ୍‌ ହେବା ପାଇଁ ଅପେକ୍ଷା କରିଛି</item>
+        <item quantity="other">%1$dଟି ଭିଡିଓ ସିଙ୍କ୍‌ ହେବା ପାଇଁ ଅପେକ୍ଷା କରିଛି</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s ଏବଂ %2$d ଅନ୍ୟ ବ୍ୟକ୍ତି</item>
+        <item quantity="other">%1$s ଏବଂ %2$d ଅନ୍ୟ ବ୍ୟକ୍ତି</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d ଫଟୋ</item>
+        <item quantity="other">%d ଫଟୋ</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">ମୋଟ୍ %1$d ଆଇଟମ୍</item>
+        <item quantity="other">ମୋଟ୍ %1$d ଆଇଟମ୍</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">%d ଆଇଟମ</item>
+        <item quantity="other">%d ଆଇଟମ</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">%dଟି ଫଟୋ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%dଟି ଫଟୋ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">%d ଦିନ</item>
+        <item quantity="other">%dଟି ଦିନ</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">%d ଘଣ୍ଟା</item>
+        <item quantity="other">%d ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">%d ଅସମର୍ଥିତ ଆଇଟମ୍‌ ଫିଲ୍ଟର୍‌ ହୋଇଛି</item>
+        <item quantity="other">%d ଅସମର୍ଥିତ ଆଇଟମ୍‌ ଫିଲ୍ଟର୍‌ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">PDF ଫାଇଲରେ %d ଚିତ୍ର ରହିପାରିବ</item>
+        <item quantity="other">PDF ଫାଇଲରେ %d ଚିତ୍ର ରହିପାରିବ</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">ଚୟନିତ ହୋଇଥିବା ଫଟୋ ଡିଭାଇସରେ ନାହିଁ। ମୋବାଇଲ୍ ଡାଟା ବ୍ୟବହାର କରି ଏହାକୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ?</item>
+        <item quantity="other">ଚୟନିତ ହୋଇଥିବା ଫଟୋଗୁଡ଼ିକ ଡିଭାଇସରେ ନାହିଁ। ମୋବାଇଲ୍ ଡାଟା ବ୍ୟବହାର କରି ସେଗୁଡ଼ିକୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">ଚୟନିତ ହୋଇଥିବା ଫଟୋ ଡିଭାଇସରେ ନାହିଁ। ଏହା ଡାଉନଲୋଡ୍ ହେବ।</item>
+        <item quantity="other">ଚୟନିତ ହୋଇଥିବା ଫଟୋଗୁଡ଼ିକ ଡିଭାଇସରେ ନାହିଁ। ସେଗୁଡ଼ିକ ଡାଉନଲୋଡ୍ ହେବ।</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">ଚୟନିତ ହୋଇଥିବା ଫଟୋ (%d MB) ଡିଭାଇସରେ ନାହିଁ। ମୋବାଇଲ୍ ଡାଟା ବ୍ୟବହାର କରି ଏହାକୁ ଡାଉନଲୋଡ୍ କରିବେ?</item>
+        <item quantity="other">ଚୟନିତ ହୋଇଥିବା ଫଟୋଗୁଡ଼ିକ (%d MB) ଡିଭାଇସରେ ନାହିଁ। ମୋବାଇଲ୍ ଡାଟା ବ୍ୟବହାର କରି ସେଗୁଡ଼ିକୁ ଡାଉନଲୋଡ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">%d ଫାଇଲ ଏଯାଏଁ ଡାଉନଲୋଡ୍ ହୋଇନାହିଁ। ଯେ କୌଣସି ଭାବେ ବାତିଲ କରିବେ?</item>
+        <item quantity="other">%d ଫାଇଲ୍ ଏଯାଏଁ ଡାଉନଲୋଡ୍ ହୋଇନାହିଁ। ଯେ କୌଣସି ଭାବେ ବାତିଲ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">%d ଅବଶିଷ୍ଟ ଫାଇଲ୍ ଡାଉନଲୋଡ୍ ହେଉଛି</item>
+        <item quantity="other">%d ଅବଶିଷ୍ଟ ଫାଇଲ୍ ଡାଉନଲୋଡ୍ ହେଉଛି</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">%d ଫାଇଲ ଡାଉନଲୋଡ୍ କରାଯାଇପାରିଲା ନାହିଁ। ନେଟୱାର୍କକୁ ସଂଯୋଗ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+        <item quantity="other">%d ଫାଇଲ ଡାଉନଲୋଡ୍ କରାଯାଇପାରିଲା ନାହିଁ। ନେଟୱାର୍କକୁ ସଂଯୋଗ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">%1$d ଫାଇଲ(%2$d MB) ଡାଉନଲୋଡ୍ କରାଯାଇ ପାରିଲା ନାହିଁ। ନେଟୱାର୍କକୁ ସଂଯୋଗ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ।</item>
+        <item quantity="other">%1$d ଫାଇଲ (%2$d MB) ଡାଉନଲୋଡ୍ କରାଯାଇ ପାରିଲା ନାହିଁ। ନେଟୱାର୍କକୁ ସଂଯୋଗ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">%1$d ଫାଇଲ(%2$d MB) ଏଯାଏଁ ଡାଉନଲୋଡ୍ ହୋଇନାହିଁ। ମୋବାଇଲ ଡାଟା ବ୍ୟବହାର କରି ଡାଉନଲୋଡ୍ କରିବେ?</item>
+        <item quantity="other">%1$d ଫାଇଲ (%2$d MB) ଏଯାଏଁ ଡାଉନଲୋଡ୍ ହୋଇନାହିଁ। ମୋବାଇଲ୍ ଡାଟା ବ୍ୟବହାର କରି ଡାଉନଲୋଡ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">ଚୟନିତ %1$d ଆଇଟମ</item>
+        <item quantity="other">ଚୟନିତ %1$d ଆଇଟମ</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">%d ଫାଇଲ ଡାଉନଲୋଡ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରିବେ?</item>
+        <item quantity="other">%d ଫାଇଲ ଡାଉନଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରିବେ?</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">%1$d ଫାଇଲ (%2$d MB) ଡାଉନଲୋଡ୍ କରାଯାଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରିବେ?</item>
+        <item quantity="other">%1$d ଫାଇଲ (%2$d MB) ଡାଉନଲୋଡ୍ କରାଯାଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରିବେ?</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">ଡିଭାଇସରେ ନଥିବା %d ଫଟୋ ବାଦ୍ ଦିଆଯାଇଛି</item>
+        <item quantity="other">ଡିଭାଇସରେ ନଥିବା %dଟି ଫଟୋ ବାଦ୍ ଦିଆଯାଇଛି</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">%1$d–%2$d ଆଇଟମ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%1$d–%2$d ଆଇଟମ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">%1$d ~ %2$d ଫଟୋ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%1$d ~ %2$d ଫଟୋ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">%d ଆଇଟମ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%d ଆଇଟମ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">%d ସେଗମେଣ୍ଟ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%d ସେଗମେଣ୍ଟ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">%1$d ସେଗମେଣ୍ଟ ଚୟନ କରନ୍ତୁ (%2$d)</item>
+        <item quantity="other">%1$d ସେଗମେଣ୍ଟ ଚୟନ କରନ୍ତୁ (%2$d)</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">%1$d ସେଗମେଣ୍ଟ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">%1$d ସେଗମେଣ୍ଟ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">ଅତିବେଶିରେ %d ଅଧିକ କ୍ୟାରେକ୍ଟର ଦିଅନ୍ତୁ</item>
+        <item quantity="other">ଅତିବେଶିରେ %d ଅଧିକ କ୍ୟାରେକ୍ଟର ଦିଅନ୍ତୁ</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">%1$d ନୂତନ ଫଟୋ ମିଳିଛି</item>
+        <item quantity="other">%1$dଟି ନୂତନ ଫଟୋ ମିଳିଛି</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">ପେଷ୍ଟ ହୋଇପାରିଲା ନାହିଁ। ଏକ ସମୟରେ ଅତିବେଶିରେ %d ଆଇଟମ ପେଷ୍ଟ କରନ୍ତୁ।</item>
+        <item quantity="other">ପେଷ୍ଟ ହୋଇପାରିଲା ନାହିଁ। ଏକ ସମୟରେ ଅତିବେଶିରେ %d ଆଇଟମ ପେଷ୍ଟ କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">ବର୍ତ୍ତମାନ %d ଆଇଟମ୍ ଡିଲିଟ୍ କରିବେ?</item>
+        <item quantity="other">ବର୍ତ୍ତମାନ %d ଆଇଟମ୍ ଡିଲିଟ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">ମୋଟ %d ଫଟୋ</item>
+        <item quantity="other">ମୋଟ %dଟି ଫଟୋ</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d ଆଇଟମ୍‌ ବ୍ୟକ୍ତିଗତ ଆଲବମରୁ ହଟାଯାଇପାରିବ ନାହିଁ। %1$s।</item>
+        <item quantity="other">%2$dଟି ଆଇଟମ୍‌ ବ୍ୟକ୍ତିଗତ ଆଲବମରୁ ହଟାଯାଇପାରିବ ନାହିଁ। %1$s।</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">%d ଆଇଟମ ରିଷ୍ଟୋର ହୋଇପାରିଲା ନାହିଁ</item>
+        <item quantity="other">%d ଆଇଟମ ରିଷ୍ଟୋର ହୋଇପାରିଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">\"%2$s\"ରେ %1$d ଫଟୋ ଯୋଗ କରାଯାଇଛି ଏବଂ ଡାଟାବେସରେ ଯୋଗ କରାଯାଇଛି |</item>
+        <item quantity="other">\"%2$s\"ରେ %1$dଟି ଫଟୋ ଯୋଗ କରାଯାଇଛି ଏବଂ ଡାଟାବେସରେ ଯୋଗ କରାଯାଇଛି |</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">\"%2$s\"ରୁ %1$d ଫଟୋ ହଟାଯାଇଛି ଏବଂ ଡାଟାବେସରେ ଯୋଗ କରାଯାଇଛି |</item>
+        <item quantity="other">\"%2$s\"ରୁ %1$dଟି ଫଟୋ ହଟାଯାଇଛି ଏବଂ ଡାଟାବେସରେ ଯୋଗ କରାଯାଇଛି |</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">\"%2$s\"ରେ %1$d ଫଟୋ ଯୋଗ କରାଯାଇଛି</item>
+        <item quantity="other">\"%2$s\"ରେ %1$dଟି ଫଟୋ ଯୋଗ କରାଯାଇଛି</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">\"%2$s\"ରୁ %1$d ଫଟୋ ହଟାଯାଇଛି</item>
+        <item quantity="other">\"%2$s\"ରୁ %1$dଟି ଫଟୋ ହଟାଯାଇଛି</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">%d ଆଇଟମ ମିଳିଛି</item>
+        <item quantity="other">%d ଆଇଟମ ମିଳିଛି</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">%d ଆଇଟମ ମିଳିଛି</item>
+        <item quantity="other">%d ଆଇଟମ ମିଳିଛି</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">%d ସେକେଣ୍ଡ</item>
+        <item quantity="other">%d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">ସେଆର କରାଯାଇପାରିଲା ନାହିଁ|%d ଫଟୋ ଏବେବି ପ୍ରୋସେସ ହେଉଛି…</item>
+        <item quantity="other">ସେଆର କରାଯାଇପାରିଲା ନାହିଁ|%dଟି ଫଟୋ ଏବେବି ପ୍ରୋସେସ ହେଉଛି…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">ପଠାଇବାକୁ ଅତିବେଶିରେ %d ଆଇଟମ ଚୟନ କରନ୍ତୁ</item>
+        <item quantity="other">ପଠାଇବାକୁ ଅତିବେଶିରେ %d ଆଇଟମ ଚୟନ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">%d ଫଟୋ ଅପଲୋଡ ହୋଇଛି</item>
+        <item quantity="other">%d ଫଟୋ ଅପଲୋଡ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">%1$d ରୁମ</item>
+        <item quantity="other">%1$d ରୁମ</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">%1$d ସ୍କ୍ରିନ</item>
+        <item quantity="other">%1$d ସ୍କ୍ରିନ</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">%1$d ସ୍କ୍ରିନ</item>
+        <item quantity="other">%1$d ସ୍କ୍ରିନ</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">%1$d ସେଆର ହୋଇଥିବା ସ୍କ୍ରିନ</item>
+        <item quantity="other">%1$d ସେଆର ହୋଇଥିବା ସ୍କ୍ରିନ</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">ସିଙ୍କ କରିବାକୁ %d ଆଇଟମ ବହୁତ ବଡ଼ ଅଟେ</item>
+        <item quantity="other">ସିଙ୍କ କରିବାକୁ %d ଆଇଟମ ବହୁତ ବଡ଼ ଅଟେ</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">%d ଆଇଟମ ସିଙ୍କ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ଷ୍ଟୋରେଜ ପ୍ଲାନ ଅପଗ୍ରେଡ କରନ୍ତୁ।</item>
+        <item quantity="other">%d ଆଇଟମ ସିଙ୍କ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ଷ୍ଟୋରେଜ ପ୍ଲାନ ଅପଗ୍ରେଡ କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">%d ଆଇଟମ ସିଙ୍କ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+        <item quantity="other">%d ଆଇଟମ ସିଙ୍କ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">%d ଆଇଟମ ସିଙ୍କ ହୋଇପାରିଲା ନାହିଁ। ଏହି ଆଲବମର ମାଲିକଙ୍କ ପାଖେ ଯଥେଷ୍ଟ କ୍ଲାଉଡ ଷ୍ଟୋରେଜ ନାହିଁ।</item>
+        <item quantity="other">%d ଆଇଟମ ସିଙ୍କ ହୋଇପାରିଲା ନାହିଁ। ଏହି ଆଲବମର ମାଲିକଙ୍କ ପାଖେ ଯଥେଷ୍ଟ କ୍ଲାଉଡ ଷ୍ଟୋରେଜ ନାହିଁ।</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">ପଠାଯାଇପାରିଲା ନାହିଁ। ବର୍ଷ୍ଟ ସଟ୍ ମିଶାଇ ମୋଟ ଆଇଟମ %d ଅତିକ୍ରମ କରୁଛି।</item>
+        <item quantity="other">ପଠାଯାଇପାରିଲା ନାହିଁ। ବର୍ଷ୍ଟ ସଟ୍ ମିଶାଇ ମୋଟ ଆଇଟମ %d ଅତିକ୍ରମ କରୁଛି।</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">ପଠାଯାଇପାରିଲା ନାହିଁ। ମୋଟ ଆଇଟମ %d ଅତିକ୍ରମ କରୁଛି।</item>
+        <item quantity="other">ପଠାଯାଇପାରିଲା ନାହିଁ। ମୋଟ ଆଇଟମ %d ଅତିକ୍ରମ କରୁଛି।</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">%1$d ସେକେଣ୍ଡ</item>
+        <item quantity="other">%1$d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">%d ଫଟୋ ଅପଟିମାଇଜ ହୋଇଛି</item>
+        <item quantity="other">%dଟି ଫଟୋ ଅପଟିମାଇଜ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">%d ଫଟୋ ଅପ୍ଟିମାଇଜ ହୋଇଛି</item>
+        <item quantity="other">%d ଫଟୋ ଅପ୍ଟିମାଇଜ୍ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">%d ଭିଡିଓ ଅପ୍ଟିମାଇଜ୍ ହୋଇଛି</item>
+        <item quantity="other">%d ଭିଡିଓ ଅପ୍ଟିମାଇଜ୍ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d ଫଟୋ ଅପଟିମାଇଜ ହୋଇନାହିଁ |ବର୍ତ୍ତମାନ ବନ୍ଦ କରିବେ?</item>
+        <item quantity="other">%dଟି ଫଟୋ ଅପଟିମାଇଜ ହୋଇନାହିଁ |ବର୍ତ୍ତମାନ ବନ୍ଦ କରିବେ?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d ଫଟୋ</item>
+        <item quantity="other">%d ଫଟୋ</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">%d ଫଟୋ ରହିଲା</item>
+        <item quantity="other">%dଟି ଫଟୋ ରହିଲା</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">ଅପ୍ଟିମାଇଜ୍ କରିବାକୁ %d ଆଇଟମ ବାକି</item>
+        <item quantity="other">ଅପ୍ଟିମାଇଜ୍ କରିବାକୁ %d ଆଇଟମ ବାକି</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d ଭିଡିଓ</item>
+        <item quantity="other">%d ଭିଡିଓ</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">%d ଆଇଟମ ସିଙ୍କ ହୋଇନାହିଁ</item>
+        <item quantity="other">%d ଆଇଟମ ସିଙ୍କ ହୋଇନାହିଁ</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">%d ଆଇଟମ ବ୍ୟାକଅପ କରିବାକୁ ବହୁତ ବଡ଼</item>
+        <item quantity="other">%d ଆଇଟମ ବ୍ୟାକଅପ କରିବାକୁ ବହୁତ ବଡ଼</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d ଆଇଟମ୍‌</item>
+        <item quantity="other">%d ଆଇଟମ୍‌ଗୁଡ଼ିକ</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">%d ଫଟୋ ସିଙ୍କ୍ ହୋଇଛି</item>
+        <item quantity="other">%d ଫଟୋ ସିଙ୍କ୍ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">%d ଭିଡିଓ ସିଙ୍କ୍ ହୋଇଛି</item>
+        <item quantity="other">%d ଭିଡିଓ ସିଙ୍କ୍ ହୋଇଛି</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">ମୋବାଇଲ ଡାଟା ବ୍ୟବହାର କରି %d ଆଇଟମ ସିଙ୍କ୍ ହେଉଛି</item>
+        <item quantity="other">ମୋବାଇଲ ଡାଟା ବ୍ୟବହାର କରି %dଟି ଆଇଟମ ସିଙ୍କ୍ ହେଉଛି</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">%d ଆଇଟମ ସିଙ୍କ୍ ହେଉଛି</item>
+        <item quantity="other">%dଟି ଆଇଟମ ସିଙ୍କ୍ ହେଉଛି</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s, %2$s ଆଇଟମ</item>
+        <item quantity="other">%1$s, %2$s ଆଇଟମ</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">%d ଦିନ</item>
+        <item quantity="other">%d ଦିନ</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">%d ମାସ</item>
+        <item quantity="other">%d ମାସ</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">%d ବର୍ଷ</item>
+        <item quantity="other">%d ବର୍ଷ</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">%1$d ଆଇଟମ ସ୍ଥାନାନ୍ତର ହୋଇପାରିଲା ନାହିଁ</item>
+        <item quantity="other">%1$d ଆଇଟମ ସ୍ଥାନାନ୍ତର ହୋଇପାରିଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">%1$d ଆଇଟମ ସ୍ଥାନାନ୍ତର ହୋଇପାରିଲା ନାହିଁ। ଏହାକୁ ଡାଉନଲୋଡ କରିବାକୁ i.mi.comକୁ ଭିଜିଟ କରନ୍ତୁ।</item>
+        <item quantity="other">%1$d ଆଇଟମ ସ୍ଥାନାନ୍ତର ହୋଇପାରିଲା ନାହିଁ। ଏଗୁଡ଼ିକୁ ଡାଉନଲୋଡ କରିବାକୁ i.mi.comକୁ ଭିଜିଟ କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">ଡିଲିଟ (%dସେ)</item>
+        <item quantity="other">ଡିଲିଟ (%dସେ)</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">କ୍ଲାଉଡ୍ ଏବଂ ସମସ୍ତ ସିଙ୍କ୍ ହୋଇଥିବା ଡିଭାଇସଗୁଡ଼ିକରୁ %d ଚୟନିତ ଆଇଟମ ସ୍ଥାୟୀରୂପେ ଡିଲିଟ୍ ହେବ। ଯେ କୌଣସି ଭାବେ ଡିଲିଟ୍ କରିବେ?</item>
+        <item quantity="other">କ୍ଲାଉଡ୍ ଏବଂ ସମସ୍ତ ସିଙ୍କ୍ ହୋଇଥିବା ଡିଭାଇସଗୁଡ଼ିକରୁ %d ଚୟନିତ ଆଇଟମ ସ୍ଥାୟୀରୂପେ ଡିଲିଟ୍ ହେବ। ଯେ କୌଣସି ଭାବେ ଡିଲିଟ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">ଆପଣ %dଟି ଚୟନିତ ଆଇଟମ ଯଦି ବିଲୋପ କରନ୍ତି, ତାକୁ ପୁନଃସ୍ଥାପନ କରିବାକୁ ସମର୍ଥ ହେବେ ନାହିଁ। ଯେ କୌଣସି ଭାବେ ବିଲୋପ କରିବେ?</item>
+        <item quantity="other">ଆପଣ %dଟି ଚୟନିତ ଆଇଟମ ଯଦି ବିଲୋପ କରନ୍ତି, ସେଗୁଡ଼ିକୁ ପୁନଃସ୍ଥାପନ କରିବାକୁ ସମର୍ଥ ହେବେ ନାହିଁ। ଯେ କୌଣସି ଭାବେ ବିଲୋପ କରିବେ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">%d ଚୟନିତ ଆଇଟମ ସ୍ଥାୟୀରୂପେ ଡିଲିଟ୍ ହେବ। ଯେ କୌଣସି ଭାବେ ଡିଲି୍ଟ୍ କରିବେ?</item>
+        <item quantity="other">%d ଚୟନିତ ଆଇଟମ ସ୍ଥାୟୀରୂପେ ଡିଲିଟ୍ ହେବ। ଯେ କୌଣସି ଭାବେ ଡିଲି୍ଟ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">ଆପଣ %dଟି ଚୟନିତ ଆଇଟମ ଯଦି ବିଲୋପ କରନ୍ତି, ତାକୁ ପୁନଃସ୍ଥାପନ କରିବାକୁ ସମର୍ଥ ହେବେ ନାହିଁ। ଯେ କୌଣସି ଭାବେ ବିଲୋପ କରିବେ?</item>
+        <item quantity="other">ଆପଣ %dଟି ଚୟନିତ ଆଇଟମ ଯଦି ବିଲୋପ କରନ୍ତି, ସେଗୁଡ଼ିକୁ ପୁନଃସ୍ଥାପନ କରିବାକୁ ସମର୍ଥ ହେବେ ନାହିଁ। ଯେ କୌଣସି ଭାବେ ବିଲୋପ କରିବେ?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">ଆପଣ %dଟି ଚୟନିତ ଆଇଟମ ଯଦି ବିଲୋପ କରନ୍ତି, ତାକୁ ପୁନଃସ୍ଥାପନ କରିବାକୁ ସମର୍ଥ ହେବେ ନାହିଁ। ଯେ କୌଣସି ଭାବେ ବିଲୋପ କରିବେ?</item>
+        <item quantity="other">ଆପଣ %dଟି ଚୟନିତ ଆଇଟମ ଯଦି ବିଲୋପ କରନ୍ତି, ସେଗୁଡ଼ିକୁ ପୁନଃସ୍ଥାପନ କରିବାକୁ ସମର୍ଥ ହେବେ ନାହିଁ। ଯେ କୌଣସି ଭାବେ ବିଲୋପ କରିବେ?</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">ଆଇଟମଗୁଡ଼ିକ %1$d ଦିନ ପାଇଁ (%2$s) ଏଠି ଷ୍ଟୋର୍ କରାଯାଇପାରିବ</item>
+        <item quantity="other">ଆଇଟମଗୁଡ଼ିକ %1$d ଦିନ ପାଇଁ (%2$s) ଏଠି ଷ୍ଟୋର୍ କରାଯାଇପାରିବ</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">ଆଇଟମଗୁଡ଼ିକ ଏଠି %1$s ଦିନ ପାଇଁ ରଖାଯାଇପାରିବ। ଏହି ଅବଧିକୁ ବଢ଼ାଇବାକୁ ଟ୍ୟାପ କରନ୍ତୁ।</item>
+        <item quantity="other">ଆଇଟମଗୁଡ଼ିକ ଏଠି %1$s ଦିନ ପାଇଁ ରଖାଯାଇପାରିବ। ଏହି ଅବଧିକୁ ବଢ଼ାଇବାକୁ ଟ୍ୟାପ କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">ଆଇଟମଗୁଡ଼ିକ %1$d ଦିନ ପାଇଁ ଏଠି ଷ୍ଟୋର୍ କରାଯାଇପାରିବ। ଏହି ଅବଧିକୁ ବଢ଼ାଇବା ପାଇଁ ଆପଣଙ୍କ ପ୍ଲାନକୁ ଅପଗ୍ରେଡ୍ କରନ୍ତୁ।</item>
+        <item quantity="other">ଆଇଟମଗୁଡ଼ିକ %1$d ଦିନ ପାଇଁ ଏଠି ଷ୍ଟୋର୍ କରାଯାଇପାରିବ। ଏହି ଅବଧିକୁ ବଢ଼ାଇବା ପାଇଁ ଆପଣଙ୍କ ପ୍ଲାନକୁ ଅପଗ୍ରେଡ୍ କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">%.1fs</item>
+        <item quantity="other">%.1fs</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">%d ଚୟନିତ ଆଇଟମ ଦେଖାନ୍ତୁ</item>
+        <item quantity="other">%d ଚୟନିତ ଆଇଟମ ଦେଖାନ୍ତୁ</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">%1$d ଫାଇଲ୍‌</item>
+        <item quantity="other">%1$d ଫାଇଲ୍‌</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">%1$d ସେଗମେଣ୍ଟ (%2$d/%3$d) ଯୋଗ କରନ୍ତୁ</item>
+        <item quantity="other">%1$d ସେଗମେଣ୍ଟ (%2$d/%3$d) ଯୋଗ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">ସ୍ଲଟ %1$d: %2$s ସେକେଣ୍ଡରୁ ଅଧିକ ସେଗମେଣ୍ଟ ଯୋଗ କରନ୍ତୁ</item>
+        <item quantity="other">ସ୍ଲଟ %1$d: %2$s ସେକେଣ୍ଡରୁ ଅଧିକ ସେଗମେଣ୍ଟ ଯୋଗ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">ସେଗମେଣ୍ଟ %1$d। ଅତିକମରେ %2$.1f ସେକେଣ୍ଡ ଲମ୍ବା ଏକ ଭିଡିଓ ବା ଏକ ଫଟୋ ଯୋଗ କରନ୍ତୁ</item>
+        <item quantity="other">ସେଗମେଣ୍ଟ %1$d। ଅତିକମରେ %2$.1f ସେକେଣ୍ଡ ଲମ୍ବା ଏକ ଭିଡିଓ ବା ଏକ ଫଟୋ ଯୋଗ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">ଆଗକୁ ବଢ଼ିବାକୁ %d ଅଧିକ ସେଗମେଣ୍ଟ ଯୋଗ କରନ୍ତୁ</item>
+        <item quantity="other">ଆଗକୁ ବଢ଼ିବାକୁ %d ଅଧିକ ସେଗମେଣ୍ଟ ଯୋଗ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">%d ଘଣ୍ଟା</item>
+        <item quantity="other">%d ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">%d ମିଲିସେକେଣ୍ଡ</item>
+        <item quantity="other">%d ମିଲିସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">%d ମିନିଟ</item>
+        <item quantity="other">%d ମିନିଟ</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">%d ସେକେଣ୍ଡ</item>
+        <item quantity="other">%d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d ଭିଡିଓ</item>
+        <item quantity="other">%d ଭିଡିଓ</item>
+    </plurals>
+</resources>

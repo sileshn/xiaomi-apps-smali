@@ -1,0 +1,54 @@
+.class public final Landroidx/work/impl/model/WorkTag;
+.super Ljava/lang/Object;
+.source "WorkTag.kt"
+
+
+# instance fields
+.field public final tag:Ljava/lang/String;
+
+.field public final workSpecId:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "tag"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "workSpecId"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 29
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 42
+    iput-object p1, p0, Landroidx/work/impl/model/WorkTag;->tag:Ljava/lang/String;
+
+    .line 44
+    iput-object p2, p0, Landroidx/work/impl/model/WorkTag;->workSpecId:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getTag()Ljava/lang/String;
+    .locals 0
+
+    .line 43
+    iget-object p0, p0, Landroidx/work/impl/model/WorkTag;->tag:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final getWorkSpecId()Ljava/lang/String;
+    .locals 0
+
+    .line 45
+    iget-object p0, p0, Landroidx/work/impl/model/WorkTag;->workSpecId:Ljava/lang/String;
+
+    return-object p0
+.end method

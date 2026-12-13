@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/journey_story_list_bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:miuix="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_card_list_container" android:paddingTop="4.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="0.0dp" miuix:layout_constraintBottom_toBottomOf="parent" miuix:layout_constraintEnd_toEndOf="parent" miuix:layout_constraintStart_toStartOf="parent" miuix:layout_constraintTop_toTopOf="parent">
+        <miuix.springback.view.SpringBackLayout android:id="@id/spring_back_layout" android:layout_width="match_parent" android:layout_height="match_parent" miuix:scrollableView="@id/rv_all_story_card">
+            <miuix.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:id="@id/rv_all_story_card" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false" />
+        </miuix.springback.view.SpringBackLayout>
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_story_empty_container" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" miuix:layout_constraintBottom_toBottomOf="parent" miuix:layout_constraintEnd_toEndOf="parent" miuix:layout_constraintStart_toStartOf="parent" miuix:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_width="@dimen/featured_subpage_icon_size" android:layout_height="@dimen/featured_subpage_icon_size" android:src="@drawable/featured_time_empty_icon" />
+        <TextView android:textSize="@dimen/featured_empty_title_size" android:textColor="@color/featured_empty_title_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.439972dp" android:text="@string/featured_time_empty_title" />
+        <TextView android:textSize="@dimen/featured_empty_des_size" android:textColor="@color/featured_empty_sub_title_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/featured_time_empty_des" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

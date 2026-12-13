@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="editor_menu_filter_category_gap">7.269989dp</dimen>
+    <dimen name="editor_menu_filter_item_gap">7.269989dp</dimen>
+    <dimen name="editor_menu_filter_top_guide_line_end">147.63998dp</dimen>
+    <dimen name="editor_menu_sticker_tab_width">61.819977dp</dimen>
+    <dimen name="editor_menu_sticker_top_guide_end">228.44dp</dimen>
+    <dimen name="editor_menu_sticker_view_pager_item_width">65.44998dp</dimen>
+    <dimen name="galleryplus_dp_0_67">0.44000006dp</dimen>
+    <dimen name="galleryplus_dp_9">26.97998dp</dimen>
+    <dimen name="galleryplus_specify_type_video_enter_landscape_margin_end">19.559998dp</dimen>
+    <dimen name="galleryplus_specify_type_video_enter_landscape_margin_top">109.32999dp</dimen>
+    <dimen name="galleryplus_top_menu_height">64.889984dp</dimen>
+    <dimen name="galleryplus_top_menu_padding_left">26.529999dp</dimen>
+    <dimen name="v20_specify_type_enter_bg_stroke_width">0.44000006dp</dimen>
+    <dimen name="video_action_bar_max_width">400.0dp</dimen>
+    <dimen name="video_action_bar_max_width_8k">360.0dp</dimen>
+</resources>

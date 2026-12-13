@@ -1,0 +1,145 @@
+.class public synthetic Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;
+.super Ljava/lang/Object;
+.source "JsonAggregateFunction.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/sf/jsqlparser/expression/JsonAggregateFunction;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation
+
+
+# static fields
+.field public static final synthetic $SwitchMap$net$sf$jsqlparser$expression$JsonAggregateOnNullType:[I
+
+.field public static final synthetic $SwitchMap$net$sf$jsqlparser$expression$JsonAggregateUniqueKeysType:[I
+
+.field public static final synthetic $SwitchMap$net$sf$jsqlparser$expression$JsonFunctionType:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 234
+    invoke-static {}, Lnet/sf/jsqlparser/expression/JsonAggregateUniqueKeysType;->values()[Lnet/sf/jsqlparser/expression/JsonAggregateUniqueKeysType;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-array v0, v0, [I
+
+    sput-object v0, Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;->$SwitchMap$net$sf$jsqlparser$expression$JsonAggregateUniqueKeysType:[I
+
+    const/4 v1, 0x1
+
+    :try_start_0
+    sget-object v2, Lnet/sf/jsqlparser/expression/JsonAggregateUniqueKeysType;->WITH:Lnet/sf/jsqlparser/expression/JsonAggregateUniqueKeysType;
+
+    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    aput v1, v0, v2
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    const/4 v0, 0x2
+
+    :try_start_1
+    sget-object v2, Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;->$SwitchMap$net$sf$jsqlparser$expression$JsonAggregateUniqueKeysType:[I
+
+    sget-object v3, Lnet/sf/jsqlparser/expression/JsonAggregateUniqueKeysType;->WITHOUT:Lnet/sf/jsqlparser/expression/JsonAggregateUniqueKeysType;
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aput v0, v2, v3
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 221
+    :catch_1
+    invoke-static {}, Lnet/sf/jsqlparser/expression/JsonAggregateOnNullType;->values()[Lnet/sf/jsqlparser/expression/JsonAggregateOnNullType;
+
+    move-result-object v2
+
+    array-length v2, v2
+
+    new-array v2, v2, [I
+
+    sput-object v2, Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;->$SwitchMap$net$sf$jsqlparser$expression$JsonAggregateOnNullType:[I
+
+    :try_start_2
+    sget-object v3, Lnet/sf/jsqlparser/expression/JsonAggregateOnNullType;->NULL:Lnet/sf/jsqlparser/expression/JsonAggregateOnNullType;
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aput v1, v2, v3
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    :catch_2
+    :try_start_3
+    sget-object v2, Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;->$SwitchMap$net$sf$jsqlparser$expression$JsonAggregateOnNullType:[I
+
+    sget-object v3, Lnet/sf/jsqlparser/expression/JsonAggregateOnNullType;->ABSENT:Lnet/sf/jsqlparser/expression/JsonAggregateOnNullType;
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aput v0, v2, v3
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 189
+    :catch_3
+    invoke-static {}, Lnet/sf/jsqlparser/expression/JsonFunctionType;->values()[Lnet/sf/jsqlparser/expression/JsonFunctionType;
+
+    move-result-object v2
+
+    array-length v2, v2
+
+    new-array v2, v2, [I
+
+    sput-object v2, Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;->$SwitchMap$net$sf$jsqlparser$expression$JsonFunctionType:[I
+
+    :try_start_4
+    sget-object v3, Lnet/sf/jsqlparser/expression/JsonFunctionType;->OBJECT:Lnet/sf/jsqlparser/expression/JsonFunctionType;
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aput v1, v2, v3
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    :catch_4
+    :try_start_5
+    sget-object v1, Lnet/sf/jsqlparser/expression/JsonAggregateFunction$1;->$SwitchMap$net$sf$jsqlparser$expression$JsonFunctionType:[I
+
+    sget-object v2, Lnet/sf/jsqlparser/expression/JsonFunctionType;->ARRAY:Lnet/sf/jsqlparser/expression/JsonFunctionType;
+
+    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    aput v0, v1, v2
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    :catch_5
+    return-void
+.end method

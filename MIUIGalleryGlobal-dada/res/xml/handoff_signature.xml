@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<handoff-app>
+    <item deviceTypes="phone" packageName="com.miui.gallery" signature="27196E386B875E76ADF700E7EA84E4C6EEE33DFA" />
+    <item deviceTypes="pad" packageName="com.miui.gallery" signature="27196E386B875E76ADF700E7EA84E4C6EEE33DFA" />
+    <item deviceTypes="pc" packageName="com.miui.gallery" signature="27196E386B875E76ADF700E7EA84E4C6EEE33DFA" />
+</handoff-app>

@@ -1,0 +1,44 @@
+.class public Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil$Holder;
+.super Ljava/lang/Object;
+.source "CompleteQueryUtil.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Holder"
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;
+
+
+# direct methods
+.method public static bridge synthetic -$$Nest$sfgetINSTANCE()Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;
+    .locals 1
+
+    .line 0
+    sget-object v0, Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil$Holder;->INSTANCE:Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;
+
+    return-object v0
+.end method
+
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 32
+    new-instance v0, Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;-><init>(Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil-IA;)V
+
+    sput-object v0, Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil$Holder;->INSTANCE:Lcom/miui/gallery/search/utils/algodata/CompleteQueryUtil;
+
+    return-void
+.end method

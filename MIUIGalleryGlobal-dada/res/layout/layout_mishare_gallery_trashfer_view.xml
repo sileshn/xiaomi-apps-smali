@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/mishare_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.mishare.app.view.MiShareGalleryTransferView android:id="@id/mishare" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fast_share_mishare_padding_top" app:layout_constraintBottom_toTopOf="@id/dividing_layout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <RelativeLayout android:gravity="center" android:id="@id/dividing_layout" android:layout_width="match_parent" android:layout_height="@dimen/dividing_layout_height" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <View android:gravity="center_horizontal" android:id="@id/dividing_line1" android:background="#000000" android:layout_width="match_parent" android:layout_height="@dimen/dividing_line_height" android:alpha="0.1" android:layout_marginStart="@dimen/default_div_margin" android:layout_marginEnd="@dimen/default_div_margin" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

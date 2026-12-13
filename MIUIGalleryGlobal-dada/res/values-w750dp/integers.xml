@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="featured_photo_album_min_item_width">176</integer>
+    <integer name="featured_time_min_item_width">200</integer>
+</resources>

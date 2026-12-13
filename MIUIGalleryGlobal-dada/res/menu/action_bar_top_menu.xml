@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/button_photo_top_bar_cloud_space" android:id="@id/cloud_space_btn" android:visible="false" android:orderInCategory="0" android:title="@string/backup_cloud_space_low_title" android:checkable="true" android:contentDescription="@string/backup_cloud_space_low_title" app:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_video_screenshot" android:id="@id/screenshot_video_btn" android:visible="false" android:orderInCategory="1" android:title="@string/galleryplus_screenshot_8k" android:checkable="true" android:contentDescription="@string/galleryplus_screenshot_8k" app:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_play" android:id="@id/operation_btn" android:visible="false" android:orderInCategory="2" android:title="@string/live_photo" android:checkable="true" android:contentDescription="@string/live_photo" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_photo_watch_all" android:id="@id/watch_all" android:visible="false" android:orderInCategory="3" android:title="@string/watch_all_photo" android:checkable="true" android:contentDescription="@string/watch_all_photo" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_rotate" android:id="@id/rotate_btn" android:visible="false" android:orderInCategory="4" android:title="@string/photo_page_rotate_screen" android:checkable="true" android:contentDescription="@string/photo_page_rotate_screen" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_lock" android:id="@id/lock_btn" android:visible="false" android:orderInCategory="5" android:title="@string/photo_page_lock_screen" android:checkable="true" android:contentDescription="@string/photo_page_lock_screen" android:showAsAction="always" />
+    </group>
+</menu>

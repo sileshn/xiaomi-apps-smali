@@ -1,0 +1,27 @@
+.class public interface abstract Landroidx/work/impl/foreground/ForegroundProcessor;
+.super Ljava/lang/Object;
+.source "ForegroundProcessor.java"
+
+
+# virtual methods
+.method public abstract isEnqueuedInForeground(Ljava/lang/String;)Z
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "workSpecId"
+        }
+    .end annotation
+.end method
+
+.method public abstract stopForeground(Ljava/lang/String;)V
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "workSpecId"
+        }
+    .end annotation
+.end method

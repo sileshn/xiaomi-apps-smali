@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/icon_bottom_bar_photos_normal" android:enabled="true" android:id="@id/home_page" android:title="@string/home_page_label" app:miuixNavigationId="1000" />
+    <item android:icon="@drawable/icon_bottom_bar_albums_normal" android:enabled="true" android:id="@id/album_page" android:title="@string/featured_page_label" app:miuixNavigationId="1001" />
+    <item android:icon="@drawable/icon_bottom_bar_albums_normal" android:enabled="true" android:id="@id/album_page" android:title="@string/album_page_label" app:miuixNavigationId="1002" />
+    <item android:icon="@drawable/icon_bottom_bar_recommend_normal" android:enabled="true" android:id="@id/recommend_page" android:title="@string/recommend_page_label" app:miuixNavigationId="1003" />
+</menu>

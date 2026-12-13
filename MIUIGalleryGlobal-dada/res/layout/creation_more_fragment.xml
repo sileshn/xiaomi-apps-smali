@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/pinned_gallery_bg_color_surface_low" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:gravity="center" android:layout_gravity="center" android:id="@id/spring_back_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/scroll_view">
+        <miuix.core.widget.NestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <miuix.cardview.HyperCardView android:layout_gravity="center_horizontal" android:id="@id/card_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/creation_more_item_padding_top" android:layout_marginBottom="@dimen/creation_more_item_padding_start_bottom" app:cardBackgroundColor="@color/featured_card_bg" app:cardCornerRadius="@dimen/featured_card_radius" app:miuix_blurRadius="@dimen/featured_card_blur_radius" style="@style/GalleryTheme.HyperCardView.NotSupportedShadow">
+                    <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/creation_list" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" />
+                </miuix.cardview.HyperCardView>
+            </LinearLayout>
+        </miuix.core.widget.NestedScrollView>
+    </miuix.springback.view.SpringBackLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

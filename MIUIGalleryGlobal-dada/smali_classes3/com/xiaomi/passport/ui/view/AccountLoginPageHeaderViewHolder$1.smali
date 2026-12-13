@@ -1,0 +1,75 @@
+.class public Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder$1;
+.super Landroid/view/View$AccessibilityDelegate;
+.source "AccountLoginPageHeaderViewHolder.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder;->setCountryAccessibilityClick(Landroid/content/Intent;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder;
+
+.field public final synthetic val$chooseCountryIntent:Landroid/content/Intent;
+
+
+# direct methods
+.method public constructor <init>(Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder;Landroid/content/Intent;)V
+    .locals 0
+
+    .line 77
+    iput-object p1, p0, Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder$1;->this$0:Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder;
+
+    iput-object p2, p0, Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder$1;->val$chooseCountryIntent:Landroid/content/Intent;
+
+    invoke-direct {p0}, Landroid/view/View$AccessibilityDelegate;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .locals 0
+
+    .line 80
+    invoke-super {p0, p1, p2}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    .line 82
+    iget-object p0, p0, Lcom/xiaomi/passport/ui/view/AccountLoginPageHeaderViewHolder$1;->val$chooseCountryIntent:Landroid/content/Intent;
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    .line 83
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
+
+    .line 84
+    sget-object p0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_CLICK:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->removeAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)Z
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 86
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
+
+    .line 87
+    sget-object p0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_CLICK:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)V
+
+    :goto_0
+    return-void
+.end method

@@ -1,0 +1,135 @@
+.class public Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;
+.super Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;
+.source "PubSubStatImpl.java"
+
+
+# instance fields
+.field public final mPubSubTrack:Lcom/ot/pubsub/PubSubTrack;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Z)V
+    .locals 2
+
+    .line 21
+    invoke-direct {p0}, Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;-><init>()V
+
+    .line 22
+    new-instance v0, Lcom/ot/pubsub/Configuration$Builder;
+
+    invoke-direct {v0}, Lcom/ot/pubsub/Configuration$Builder;-><init>()V
+
+    const-string v1, "31000401513"
+
+    .line 23
+    invoke-virtual {v0, v1}, Lcom/ot/pubsub/Configuration$Builder;->setAppId(Ljava/lang/String;)Lcom/ot/pubsub/Configuration$Builder;
+
+    move-result-object v0
+
+    const-string v1, "default"
+
+    .line 24
+    invoke-virtual {v0, v1}, Lcom/ot/pubsub/Configuration$Builder;->setChannel(Ljava/lang/String;)Lcom/ot/pubsub/Configuration$Builder;
+
+    move-result-object v0
+
+    .line 25
+    invoke-virtual {v0, p2}, Lcom/ot/pubsub/Configuration$Builder;->setInternational(Z)Lcom/ot/pubsub/Configuration$Builder;
+
+    move-result-object p2
+
+    const-string v0, "05c0962f3ced93ddb5558f1c6fcb7f0ffa86d338"
+
+    .line 26
+    invoke-virtual {p2, v0}, Lcom/ot/pubsub/Configuration$Builder;->setPrivateKeyId(Ljava/lang/String;)Lcom/ot/pubsub/Configuration$Builder;
+
+    move-result-object p2
+
+    const-string/jumbo v0, "xiaomiaccount"
+
+    .line 27
+    invoke-virtual {p2, v0}, Lcom/ot/pubsub/Configuration$Builder;->setProjectId(Ljava/lang/String;)Lcom/ot/pubsub/Configuration$Builder;
+
+    move-result-object p2
+
+    .line 28
+    invoke-virtual {p2}, Lcom/ot/pubsub/Configuration$Builder;->build()Lcom/ot/pubsub/Configuration;
+
+    move-result-object p2
+
+    .line 29
+    invoke-static {p1, p2}, Lcom/ot/pubsub/PubSubTrack;->createInstance(Landroid/content/Context;Lcom/ot/pubsub/Configuration;)Lcom/ot/pubsub/PubSubTrack;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;->mPubSubTrack:Lcom/ot/pubsub/PubSubTrack;
+
+    .line 31
+    invoke-static {p1}, Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;->getDefaultCommonProperty(Landroid/content/Context;)Ljava/util/Map;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;->setCommonProperty(Ljava/util/Map;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public setCommonProperty(Ljava/util/Map;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 66
+    iget-object p0, p0, Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;->mPubSubTrack:Lcom/ot/pubsub/PubSubTrack;
+
+    invoke-virtual {p0, p1}, Lcom/ot/pubsub/PubSubTrack;->setCommonProperty(Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public track(Ljava/lang/String;Ljava/util/Map;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    if-nez p2, :cond_0
+
+    .line 58
+    new-instance p2, Ljava/util/HashMap;
+
+    invoke-direct {p2}, Ljava/util/HashMap;-><init>()V
+
+    .line 61
+    :cond_0
+    iget-object p0, p0, Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;->mPubSubTrack:Lcom/ot/pubsub/PubSubTrack;
+
+    const-string v0, "account-global"
+
+    invoke-virtual {p0, v0, p1, p2}, Lcom/ot/pubsub/PubSubTrack;->track(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public trackNetAvailable(Lcom/xiaomi/accountsdk/account/stat/NetStatParam;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method

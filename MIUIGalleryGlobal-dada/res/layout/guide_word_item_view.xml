@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:shadowColor="@color/transparent" android:shadowRadius="@dimen/featured_card_blur_radius" android:layout_marginEnd="12.0dp" app:cardBackgroundColor="@color/search_guide_item_bg_color" app:cardCornerRadius="12.0dp" app:miuix_blurRadius="0.0dp" style="@style/HyperCardView.DayNight"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dp" android:textColor="@color/search_guide_word_text_color" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="21.0dp" android:layout_marginEnd="21.0dp" android:textFontWeight="500" />
+</miuix.cardview.HyperCardView>

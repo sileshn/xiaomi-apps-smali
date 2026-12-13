@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/unpin_from_collection" android:visible="true" android:title="@string/gallery_remove_common" android:contentDescription="@string/gallery_remove_common" />
+        <item android:id="@id/pin_to_collection" android:visible="true" android:title="@string/operation_force_common" android:contentDescription="@string/operation_force_common" />
+        <item android:id="@id/edit_album_name" android:visible="true" android:title="@string/featured_edit_album_name" android:contentDescription="@string/featured_edit_album_name" />
+        <item android:id="@id/change_album_cover" android:visible="true" android:title="@string/featured_change_album_cover" android:contentDescription="@string/featured_change_album_cover" />
+        <item android:id="@id/delete_album" android:visible="true" android:title="@string/delete" android:contentDescription="@string/delete" />
+        <item android:id="@id/hide_album" android:visible="true" android:title="@string/operation_hide" android:contentDescription="@string/operation_hide" />
+        <item android:id="@id/card_license_operation_close" android:visible="false" android:title="@string/card_license_operation_close" android:contentDescription="@string/card_license_operation_close" />
+    </group>
+</menu>

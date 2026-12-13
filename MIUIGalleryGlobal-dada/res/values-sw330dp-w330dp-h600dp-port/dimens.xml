@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="airplay_nestedscrollview_change_device_pad_width">150.0dp</dimen>
+    <dimen name="airplay_nestedscrollview_exit_pad_width">150.0dp</dimen>
+    <dimen name="galleryplus_dp_22_33">20.71997dp</dimen>
+    <dimen name="galleryplus_dp_5_8">5.819977dp</dimen>
+    <dimen name="galleryplus_dp_78">94.899994dp</dimen>
+</resources>

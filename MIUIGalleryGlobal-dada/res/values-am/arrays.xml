@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>ልዩ ቀን</item>
+        <item>የሚታወስ ቀን</item>
+        <item>አስደሳች ቅጽበቶች</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>ጣፋጭ ዓመት</item>
+        <item>ሶስት ኮርሶች። አራት ወቅቶች።</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>ሰላም ዓለም!</item>
+        <item>በመንገድ ላይ</item>
+        <item>የቦታዎች ካሌይዶስኮፕ</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>የበልግ ግርማ ሞገስ</item>
+        <item>ብሩህ በልግ</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>ወንድ ልጅ</item>
+        <item>ሴት ልጅ</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>ፎቶዎችን በምትኬ አስቀምጥ</item>
+        <item>ፎቶዎችን ከክላውዱ ጋር አዋህድ</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>የሚታወስ ምሽት</item>
+        <item>አዲስ ገጽ</item>
+        <item>ርችቶች</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>መልካም አዲስ ዓመት!</item>
+        <item>የአዲስ ዓመት ንጋት</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>የጦጣው ዓመት</item>
+        <item>የአውራ ዶሮው ዓመት</item>
+        <item>የውሻው ዓመት</item>
+        <item>የአሳማው ዓመት</item>
+        <item>የአይጡ ዓመት</item>
+        <item>የበሬው ዓመት</item>
+        <item>የነብሩ ዓመት</item>
+        <item>የጥንቸሉ ዓመት</item>
+        <item>የድራጎኑ ዓመት</item>
+        <item>የእባቡ ዓመት</item>
+        <item>የፈረሱ ዓመት</item>
+        <item>የፍየሉ ዓመት</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>የከተማ መልክዓ ምድሮች</item>
+        <item>ጎዳናዎች እና ማዕዘኖች</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>ለስላሳ የአበባ ቅጠሎች</item>
+        <item>በሙሉ የፈካ አበባ ውስጥ</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>ወደ ዱር ውስጥ</item>
+        <item>ዱር እና ነፃ</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>የእኛ የመገናኛ ስብሰባዎች</item>
+        <item>ከጓደኞች ጋር በመሆን</item>
+        <item>ለረጅም ጊዜ ያለመተያየት</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>የእርስዎ ተወዳጅ ትምህርቶች</item>
+        <item>ልብ ለልብ መገናኘቶች</item>
+        <item>የሕይወት ብሩህ ቅጽበቶች</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>በማደግ ላይ የተጠመደ</item>
+        <item>የበለጠ ቆንጆ እና የበለጠ ቆንጆ</item>
+        <item>ትንሽ አሳሽ</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>የአካል ብቃት ማስታወሻ ደብተር</item>
+        <item>የበለጠ ጠንካራ እና የበለጠ ጠንካራ</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>መልካም ምግብ!</item>
+        <item>ሌላ ጉርሻ?</item>
+        <item>ምግብዎን ያጣጥሙ!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>ፈገግ ይበሉ እና እጅዎን ያውለብልቡ!</item>
+        <item>የጨዋታ ጊዜ</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>ምርጥ የሆኑ ከቤት ውጪዎች</item>
+        <item>በበረዶ ላይ ያሉ የእግር ዱካዎች</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>የማይቆም</item>
+        <item>ጤናማ ሆኖ መቆየት</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>ትልቅ ቀን</item>
+        <item>ከመተላለፊያው ወደታች!</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>የመጫወቻ ጊዜ</item>
+        <item>የሕፃናት ቅዳሜ እና እሁድ</item>
+        <item>ትንሹ</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>የእኔ ቅዳሜ እና እሁዶች</item>
+        <item>የሕይወት ትንሽ ክፍሎች</item>
+        <item>የቅዳሜ እና እሁድ ትዝታዎች</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>አዲስ ጓደኞች እና የድሮ ጓደኞች</item>
+        <item>የባለፈው ዓመት የመገናኛ ስብሰባዎች</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>ውሰድ</item>
+        <item>ቅዳ</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>ጃንዋሪ</item>
+        <item>ፌብሩዋሪ</item>
+        <item>ማርች</item>
+        <item>ኤፕሪል</item>
+        <item>ሜይ</item>
+        <item>ጁን</item>
+        <item>ጁላይ</item>
+        <item>ኦገስት</item>
+        <item>ሴፕቴምበር</item>
+        <item>ኦክቶበር</item>
+        <item>ኖቬምበር</item>
+        <item>ዲሴምበር</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>አድገዋል!</item>
+        <item>እንደገና አድገዋል!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>የእኔ የግል ምናሌ</item>
+        <item>ጣፋጭ ትዝታዎች</item>
+        <item>ሁለተኛ እርዳታ፣ እባክዎ!</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>በዓለም ላይ ያሉ ምርጥ እይታዎች</item>
+        <item>ወደላይ መውጣትዎን ይቀጥሉ</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>አባት</item>
+        <item>እናት</item>
+        <item>በአባት በኩል ወንድ አያት</item>
+        <item>በአባት በኩል ሴት አያት</item>
+        <item>በእናት በኩል ወንድ አያት</item>
+        <item>በእናት በኩል ሴት አያት</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>አንድ ላይ</item>
+        <item>ጥሩ ጊዜያት</item>
+        <item>በአንድነት</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>ወንድ</item>
+        <item>ሴት</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>መንገዱ የሚወስደን ቦታ</item>
+        <item>ጉዞዎች በሚገባ ተጋርተዋል</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>በደስታ የተሞላ ፀደይ</item>
+        <item>አስደሳች በጋ</item>
+        <item>ደስ የሚል በልግ</item>
+        <item>አስደሳች ክረምት</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>የፀደይ ምግቦች</item>
+        <item>የበጋ ጣፋጭ ምግቦች</item>
+        <item>የበልግ በዓላት</item>
+        <item>የክረምት መሸፋፈኖች</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>አንድ ላይ</item>
+        <item>ግንኙነቶች እና ትስስሮች</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>እኔ</item>
+        <item>ልጅ</item>
+        <item>ቤተሰብ</item>
+        <item>የሥራ ባልደረባዎች</item>
+        <item>የክፍል ጓደኞች</item>
+        <item>ጓደኞች</item>
+        <item>በቡድን ያልተመደቡ</item>
+    </string-array>
+    <string-array name="season">
+        <item>ፀደይ</item>
+        <item>በጋ</item>
+        <item>በልግ</item>
+        <item>ክረምት</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>አባት</item>
+        <item>እናት</item>
+        <item>በአባት በኩል ወንድ አያት</item>
+        <item>በአባት በኩል ሴት አያት</item>
+        <item>በእናት በኩል ወንድ አያት</item>
+        <item>በእናት በኩል ሴት አያት</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>ወደፊት መጓዝ</item>
+        <item>ሙሉ ጉልበት ያለው</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>የፀደይ የፈኩ አበባዎች</item>
+        <item>የፀደይ ወቅት እየጀመረ ነው</item>
+        <item>ሰላም ፀደይ!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>የበጋ ወቅት ትንሽ ክፍል</item>
+        <item>የበጋ ወቅት የማያበቃበት ቦታ</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>ወርቃማ ሰዓታት</item>
+        <item>የወርቅ ጨረሮች</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>በጣም በፍጥነት ያድጋሉ</item>
+        <item>የሕፃናት ፎቶዎች</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>የክረምት ቀናት</item>
+        <item>የክረምት ድንቅ ምድር</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16.0dp" />
+            <solid android:color="@color/add_to_album_page_create_and_secret_icon_bg_color" />
+            <size android:height="78.0dp" android:width="78.0dp" />
+        </shape>
+    </item>
+    <item>
+        <miuix.theme.symbol.SymbolDrawable app:symbolDisabledAlpha="0.3" app:symbolIconHeight="20.0dp" app:symbolIconSize="20.0dp" app:symbolIconWidth="20.0dp" app:symbolNormalAlpha="1.0" app:symbolPressedAlpha="0.5" app:symbolText="󰁿" app:symbolTintColor="@color/add_to_album_page_create_and_secret_icon_content_color" />
+    </item>
+</layer-list>

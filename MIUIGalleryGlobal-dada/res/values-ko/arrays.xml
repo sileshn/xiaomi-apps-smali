@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>특별한 날</item>
+        <item>기억나는 하루</item>
+        <item>찬란한 순간</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>맛있는 한 해</item>
+        <item>세 가지 코스. 사계절.</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>안녕 세상아!</item>
+        <item>길 위에서</item>
+        <item>만화경 같은 풍경</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>화려한 가을</item>
+        <item>빛나는 가을</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>소년</item>
+        <item>소녀</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>사진 백업</item>
+        <item>클라우드와 사진 동기화</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>기억에 남는 하룻밤</item>
+        <item>새로운 페이지</item>
+        <item>불꽃놀이</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>근하신년!</item>
+        <item>새해의 시작</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>원숭이의 해</item>
+        <item>닭의 해</item>
+        <item>개의 해</item>
+        <item>돼지의 해</item>
+        <item>쥐의 해</item>
+        <item>소의 해</item>
+        <item>호랑이의 해</item>
+        <item>토끼의 해</item>
+        <item>용의 해</item>
+        <item>뱀의 해</item>
+        <item>말의 해</item>
+        <item>양의 해</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>도시 풍경</item>
+        <item>도시 산책</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>부드러운 꽃잎</item>
+        <item>만개</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>야생의 세계로</item>
+        <item>야생과 자유</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>우리의 모임</item>
+        <item>동료와 함께</item>
+        <item>오랜만입니다</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>좋아하는 피사체</item>
+        <item>마음이 맞는 친구</item>
+        <item>인생의 밝은 순간들</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>빠른 성장</item>
+        <item>귀엽고 사랑스러운</item>
+        <item>작은 탐험가</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>피트니스 일기</item>
+        <item>더욱 더 강하게</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>맛있게 드세요!</item>
+        <item>한 입 더?</item>
+        <item>맛있는 식사하세요!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>미소로 손을 흔들기!</item>
+        <item>플레이 타임</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>대자연</item>
+        <item>눈 속의 흔적</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>멈출 수 없는</item>
+        <item>건강 유지</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>중요한 날</item>
+        <item>결혼합니다!</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>즐거운 놀이 시간</item>
+        <item>아기의 주말</item>
+        <item>작은 귀염둥이</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>내 주말</item>
+        <item>사소한 이야기들</item>
+        <item>주말의 추억</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>지나온 시간</item>
+        <item>지난해 단체사진</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>이동</item>
+        <item>복사</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>1월</item>
+        <item>2월</item>
+        <item>3월</item>
+        <item>4월</item>
+        <item>5월</item>
+        <item>6월</item>
+        <item>7월</item>
+        <item>8월</item>
+        <item>9월</item>
+        <item>10월</item>
+        <item>11월</item>
+        <item>12월</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>자랐습니다!</item>
+        <item>또 자랐습니다!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>내 개인 메뉴</item>
+        <item>맛있는 추억</item>
+        <item>미식 체크인</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>세계 최고의 뷰</item>
+        <item>계속 오르기</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>아버지</item>
+        <item>어머니</item>
+        <item>친할아버지</item>
+        <item>친할머니</item>
+        <item>외할아버지</item>
+        <item>외할머니</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>함께</item>
+        <item>좋은 시간들</item>
+        <item>함께하는 순간</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>남성</item>
+        <item>여성</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>길이 우리를 이끄는 곳</item>
+        <item>함께 나누는 여행</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>기분 좋은 봄</item>
+        <item>즐거운 여름</item>
+        <item>행복한 가을</item>
+        <item>즐거운 겨울</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>봄철 식사</item>
+        <item>여름 간식</item>
+        <item>가을 축제</item>
+        <item>겨울의 신선함</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>다 같이</item>
+        <item>함께한 하루</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>나</item>
+        <item>어린이</item>
+        <item>가족</item>
+        <item>동료</item>
+        <item>반친구</item>
+        <item>친구</item>
+        <item>그룹 해제됨</item>
+    </string-array>
+    <string-array name="season">
+        <item>봄</item>
+        <item>여름</item>
+        <item>가을</item>
+        <item>겨울</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>아버지</item>
+        <item>어머니</item>
+        <item>친할아버지</item>
+        <item>친할머니</item>
+        <item>외할아버지</item>
+        <item>외할머니</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>건강한 생활</item>
+        <item>활력있는 하루</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>만연한 봄꽃</item>
+        <item>충만한 봄 기운</item>
+        <item>안녕 여름아!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>여름의 조각</item>
+        <item>여름이 끝나지 않는 곳</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>황금 시간</item>
+        <item>황금 광선</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>성장일지</item>
+        <item>아기 사진</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>겨울날</item>
+        <item>겨울 원더랜드</item>
+    </string-array>
+</resources>

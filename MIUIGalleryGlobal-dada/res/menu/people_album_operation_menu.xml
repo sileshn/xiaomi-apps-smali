@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/pin_album_menu" android:title="@string/operation_force_common" />
+    <item android:id="@id/unpin_album_menu" android:title="@string/gallery_remove_common" />
+    <item android:id="@id/edit_pet_album_name" android:visible="false" android:title="@string/editorial_name" />
+    <item android:id="@id/edit_people_album_name" android:title="@string/editorial_name" />
+    <item android:id="@id/edit_group_album_name" android:title="@string/edit_group_name" />
+    <item android:id="@id/edit_people_cover" android:title="@string/change_cover" />
+    <item android:id="@id/edit_group_cover" android:title="@string/replace_group_cover" />
+    <item android:id="@id/edit_pet_cover" android:visible="false" android:title="@string/change_cover" />
+    <item android:id="@id/menu_ignore_group" android:visible="false" android:title="@string/ignore_group" />
+    <item android:id="@id/menu_ignore_face" android:visible="false" android:title="@string/ignore_album" />
+    <item android:id="@id/menu_ignore_pet" android:visible="false" android:title="@string/ignore_album" />
+    <item android:id="@id/menu_merge_album_title" android:visible="false" android:title="@string/merge_album" android:showAsAction="never" />
+</menu>

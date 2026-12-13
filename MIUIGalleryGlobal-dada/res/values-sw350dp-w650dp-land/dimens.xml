@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ai_suggestion_end_margin">64.0dp</dimen>
+    <dimen name="ai_suggestion_item_height">98.879974dp</dimen>
+    <dimen name="ai_suggestion_item_length">98.879974dp</dimen>
+    <dimen name="ai_suggestion_start_margin">64.0dp</dimen>
+    <dimen name="assistant_banner_card_height">302.0dp</dimen>
+    <dimen name="assistant_page_margin_end">20.0dp</dimen>
+    <dimen name="assistant_page_margin_start">20.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_bottom_height">123.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_bottom_width">104.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_margin_end">54.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_margin_top">17.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_padding_bottom">26.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_padding_end">4.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_padding_start">4.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_padding_top">4.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_top_height">140.0dp</dimen>
+    <dimen name="assistant_today_of_year_image_top_width">117.0dp</dimen>
+    <dimen name="assistant_today_of_year_title_margin_start">24.0dp</dimen>
+    <dimen name="assistant_today_of_year_title_margin_top">22.0dp</dimen>
+    <dimen name="default_suggestion_end_margin">64.0dp</dimen>
+    <dimen name="default_suggestion_start_margin">64.0dp</dimen>
+    <dimen name="detail_today_of_year_margin_start_and_end">40.0dp</dimen>
+    <dimen name="people_face_size_wigth">117.82999dp</dimen>
+    <dimen name="search_bar_pending_top">35.0dp</dimen>
+    <dimen name="search_section_item_height">33.0dp</dimen>
+    <dimen name="share_album_detail_title_margin_start">62.25dp</dimen>
+    <dimen name="tab_or_assistant_place_holder_height">55.549988dp</dimen>
+    <dimen name="today_of_year_empty_gallery_icon_margin_top">94.0dp</dimen>
+    <dimen name="today_of_year_empty_text_margin_top">176.0dp</dimen>
+</resources>

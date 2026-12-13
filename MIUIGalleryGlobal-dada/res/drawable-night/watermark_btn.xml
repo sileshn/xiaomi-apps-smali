@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="34.0dp" android:width="34.0dp" android:viewportWidth="34.0" android:viewportHeight="34.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#000000" android:pathData="M17,17m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" android:fillAlpha="0.85" />
+    <path android:fillColor="#00000000" android:pathData="M17,17m-16.381,0a16.381,16.381 0,1 1,32.762 0a16.381,16.381 0,1 1,-32.762 0" android:strokeColor="#ffffff" android:strokeWidth="0.761905" android:strokeAlpha="0.15" />
+    <path android:fillColor="@drawable/$watermark_btn__0" android:pathData="M15.323,8.223L10.118,11.247C9.349,11.694 8.877,12.519 8.877,13.411V17.584L15.012,14.017C15.78,13.57 16.253,12.746 16.253,11.853V8.763C16.254,8.283 15.737,7.981 15.323,8.223Z" />
+    <path android:fillColor="@drawable/$watermark_btn__1" android:pathData="M23.883,11.247L18.677,8.223C18.263,7.983 17.746,8.283 17.746,8.764V11.854C17.746,12.747 18.219,13.571 18.988,14.018L25.123,17.584V13.411C25.123,12.519 24.651,11.694 23.883,11.247Z" />
+    <path android:fillColor="@drawable/$watermark_btn__2" android:pathData="M15.323,8.223L10.118,11.247C9.349,11.694 8.877,12.519 8.877,13.411V17.584L15.012,14.017C15.78,13.57 16.253,12.746 16.253,11.853V8.763C16.254,8.283 15.737,7.981 15.323,8.223Z" />
+    <path android:fillColor="@drawable/$watermark_btn__3" android:pathData="M23.883,11.247L18.677,8.223C18.263,7.983 17.746,8.283 17.746,8.764V11.854C17.746,12.747 18.219,13.571 18.988,14.018L25.123,17.584V13.411C25.123,12.519 24.651,11.694 23.883,11.247Z" />
+    <path android:fillColor="@drawable/$watermark_btn__4" android:pathData="M10.272,11.156L10.117,11.247C9.349,11.694 8.877,12.519 8.877,13.411V20.056C8.877,20.948 9.351,21.773 10.117,22.218L15.321,25.243C15.735,25.483 16.253,25.183 16.253,24.702V17.697C16.253,16.805 15.78,15.98 15.012,15.534C15.012,15.534 11.51,13.498 10.272,12.779C9.653,12.419 9.653,11.518 10.272,11.156Z" />
+    <path android:fillColor="@drawable/$watermark_btn__5" android:pathData="M23.883,11.247L23.728,11.156C24.349,11.517 24.349,12.419 23.728,12.779C22.49,13.498 18.988,15.534 18.988,15.534C18.22,15.98 17.747,16.804 17.747,17.697V24.702C17.747,25.183 18.265,25.483 18.679,25.243L23.883,22.218C24.651,21.772 25.123,20.948 25.123,20.055V13.411C25.123,12.519 24.651,11.694 23.883,11.247Z" />
+</vector>

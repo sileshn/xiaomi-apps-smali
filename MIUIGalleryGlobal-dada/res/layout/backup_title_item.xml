@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/color_backup_detail_background" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:background="@drawable/custom_backup_detail_bar_background" android:paddingTop="@dimen/backup_title_item_padding_top" android:paddingBottom="@dimen/backup_title_item_padding_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/backup_title_item_padding_start" android:paddingEnd="@dimen/backup_title_item_padding_start">
+        <miuix.flexible.view.HyperCellLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:template="standard_button">
+            <LinearLayout android:orientation="vertical" android:id="@id/text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:area_id="@id/area_title">
+                <TextView android:textSize="@dimen/backup_title_size" android:textColor="@color/backup_title_color" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="@dimen/backup_title_drawable_padding" android:textFontWeight="380" />
+                <TextView android:textSize="@dimen/backup_summary_size" android:textColor="@color/backup_summary_color" android:id="@id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="330" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/panel_item_text_size" android:textColor="@color/backup_edit_text_color" android:gravity="center" android:layout_gravity="end|center" android:id="@id/btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/backup_title_edit_width" android:minHeight="@dimen/backup_btn_height" android:textFontWeight="380" app:area_id="@id/area_text_button" />
+        </miuix.flexible.view.HyperCellLayout>
+    </LinearLayout>
+</FrameLayout>

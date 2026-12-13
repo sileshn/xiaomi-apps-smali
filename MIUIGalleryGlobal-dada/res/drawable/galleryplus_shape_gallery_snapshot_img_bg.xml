@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="0.30000007dp" android:color="@color/galleryplus_gallery_edit_btn_stroke_color" />
+    <corners android:radius="@dimen/galleryplus_dp_12" />
+</shape>

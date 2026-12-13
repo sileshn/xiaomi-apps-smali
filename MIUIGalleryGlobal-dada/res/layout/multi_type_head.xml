@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceHasOverlappingRendering="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/today_of_year_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/featured_child_column_margin_bottom" layout="@layout/layout_today_of_year_card" />
+</LinearLayout>

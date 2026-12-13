@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/search_recommendation_bg_color" app:cardBlendColorModes="@array/card_blend_colors_modes" app:cardBlendColors="@array/card_blend_colors" app:cardCornerRadius="16.0dp" app:miuix_blurRadius="50.0dp" app:miuix_blurSelfBackground="true" app:miuix_shadowDispersion="@dimen/switch_view_card_shadow_dispersion" app:miuix_strokeWidth="0.0dp" style="@style/HyperCardView.DayNight.Border"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginStart="@dimen/search_recommendation_view_horizontal_space" android:layout_marginEnd="@dimen/search_recommendation_view_horizontal_space">
+        <com.miui.gallery.search.resultpage.SearchRecommendationItemView android:id="@id/recommendation1" android:layout_width="match_parent" android:layout_height="@dimen/search_recommendation_item_height" />
+        <com.miui.gallery.search.resultpage.SearchRecommendationItemView android:id="@id/recommendation2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/search_recommendation_item_height" />
+        <com.miui.gallery.search.resultpage.SearchRecommendationItemView android:id="@id/recommendation3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/search_recommendation_item_height" />
+        <com.miui.gallery.search.resultpage.SearchRecommendationItemView android:id="@id/recommendation4" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/search_recommendation_item_height" />
+        <com.miui.gallery.search.resultpage.SearchRecommendationItemView android:id="@id/recommendation5" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/search_recommendation_item_height" />
+    </LinearLayout>
+</miuix.cardview.HyperCardView>

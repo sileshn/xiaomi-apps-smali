@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/switch_menu_view_item_background_color" />
+    <padding android:left="@dimen/drop_down_menu_padding_start_end" android:top="@dimen/drop_down_menu_padding_top_bottom" android:right="@dimen/drop_down_menu_padding_start_end" android:bottom="@dimen/drop_down_menu_padding_top_bottom" />
+</shape>

@@ -1,0 +1,110 @@
+.class public final enum Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+.super Ljava/lang/Enum;
+.source "DuplicateFilter.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/apache/lucene/sandbox/queries/DuplicateFilter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4019
+    name = "ProcessingMode"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+.field public static final enum PM_FAST_INVALIDATION:Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+.field public static final enum PM_FULL_VALIDATION:Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 64
+    new-instance v0, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    const-string v1, "PM_FULL_VALIDATION"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;->PM_FULL_VALIDATION:Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    new-instance v1, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    const-string v2, "PM_FAST_INVALIDATION"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;->PM_FAST_INVALIDATION:Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    .line 63
+    filled-new-array {v0, v1}, [Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    move-result-object v0
+
+    sput-object v0, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;->$VALUES:[Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 63
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+    .locals 1
+
+    .line 63
+    const-class v0, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    return-object p0
+.end method
+
+.method public static values()[Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+    .locals 1
+
+    .line 63
+    sget-object v0, Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;->$VALUES:[Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    invoke-virtual {v0}, [Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lorg/apache/lucene/sandbox/queries/DuplicateFilter$ProcessingMode;
+
+    return-object v0
+.end method

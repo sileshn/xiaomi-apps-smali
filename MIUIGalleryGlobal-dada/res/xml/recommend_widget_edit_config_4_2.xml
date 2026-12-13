@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetConfig>
+    <EditConfig displayTitle="@string/switch_gallery_recommend_widget_show_title" msgSwitchOff="@string/msg_toast_recommend_widget_show_title_off" name="switch_show_title" providerName="com.miui.gallery.gallerywidget.RecommendWidgetProvider4_2" type="switchConfig" />
+</WidgetConfig>

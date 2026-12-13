@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/featured_card_bg" app:miuix_blurRadius="0.0dp" style="@style/HyperCardView.DayNight"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:layout_gravity="center" android:orientation="vertical" android:id="@id/content_container" android:paddingTop="8.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+        <com.miui.gallery.widget.RoundedImageView android:id="@id/image" android:layout_width="match_parent" android:layout_height="@dimen/search_banner_img_height" android:scaleType="centerCrop" app:outlineCornerRadius="8.0dp" />
+        <TextView android:textSize="@dimen/search_result_banner_title_size" android:textStyle="normal" android:textColor="@color/search_banner_title_color" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/search_result_banner_title_top_margin" android:maxLines="2" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:layout_marginStart="4.0dp" />
+        <TextView android:textSize="@dimen/search_result_banner_subtitle_size" android:textColor="@color/search_banner_subtitle_color" android:id="@id/sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginStart="4.0dp" android:textFontWeight="400" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</miuix.cardview.HyperCardView>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.gallery.ui.PhotoPageVideoItem android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.github.chrisbanes.photoview.PhotoView android:id="@id/photoview" android:duplicateParentState="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+    <FrameLayout android:id="@id/fl_container" android:background="@drawable/shape_item_video_play_bg" android:visibility="gone" android:layout_width="@dimen/photo_page_play_icon_size" android:layout_height="@dimen/photo_page_play_icon_size" android:layout_centerInParent="true">
+        <ImageView android:id="@id/play_icon" android:layout_width="@dimen/photo_page_play_icon_size" android:layout_height="@dimen/photo_page_play_icon_size" android:src="@drawable/video_play_icon" android:contentDescription="@string/play_video_desc" />
+    </FrameLayout>
+    <ProgressBar android:id="@id/buffering_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:max="100" android:indeterminateDrawable="@drawable/galleryplus_vp_video_progressbar" android:layout_centerInParent="true" />
+    <TextView android:textSize="@dimen/video_adjust_text_size" android:textColor="@color/video_seek_precise_adjust_text_color" android:id="@id/tv_adjustment" android:background="@drawable/bg_precise_adjustment" android:paddingTop="@dimen/video_adjust_padding_vertical" android:paddingBottom="@dimen/video_adjust_padding_vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter_precise_adjustment" android:layout_centerHorizontal="true" android:paddingStart="@dimen/video_adjust_padding_horizontal" android:paddingEnd="@dimen/video_adjust_padding_horizontal" />
+    <ViewStub android:id="@id/page_item_check" android:layout="@layout/page_item_check" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" layout="@layout/video_progress_seek_bar" />
+</com.miui.gallery.ui.PhotoPageVideoItem>

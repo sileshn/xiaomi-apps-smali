@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.miui.gallery.ui.GoogleBackupSettingsFragment" android:id="@id/google_backup_setting" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <FrameLayout android:id="@id/button_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:textSize="@dimen/stop_scan_btn_text_size" android:textColor="@color/cloud_backup_text" android:layout_gravity="center_horizontal" android:id="@id/google_turn_off_backup" android:layout_width="@dimen/big_button_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cloud_backup_btn_margin_top" android:layout_marginBottom="@dimen/cloud_backup_btn_margin_bottom" android:minHeight="@dimen/big_button_height" android:text="@string/google_setting_turn_off_backup" android:fontFamily="miui-bold" />
+    </FrameLayout>
+</LinearLayout>

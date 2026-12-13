@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:id="@id/content_container" android:background="@color/search_page_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/card_license_detail_margin_top" app:scrollableView="@id/data_view">
+        <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/data_view" android:scrollbars="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+    </miuix.springback.view.SpringBackLayout>
+    <ViewStub android:gravity="center" android:layout_gravity="center" android:id="@id/empty_stub" android:visibility="gone" android:layout="@layout/card_license_empty_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

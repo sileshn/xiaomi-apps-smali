@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_frame_img" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+    <ImageView android:id="@id/v_play_icon" android:layout_width="58.0dp" android:layout_height="58.0dp" android:src="@drawable/galleryplus_selector_gallery_play_small" android:layout_centerInParent="true" />
+</RelativeLayout>

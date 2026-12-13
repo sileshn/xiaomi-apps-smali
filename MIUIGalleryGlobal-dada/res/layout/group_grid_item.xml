@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.cardview.HyperCardView android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:shadowColor="@color/search_card_shadow_color" android:shadowRadius="@dimen/search_shadow_radius" app:cardBackgroundColor="@color/featured_card_bg" app:layout_constraintDimensionRatio="242:168" app:miuix_blurRadius="0.0dp" style="@style/GalleryTheme.HyperCardView.NotSupportedShadow">
+        <RelativeLayout android:id="@id/face_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true">
+            <com.miui.gallery.widget.RoundedImageView android:id="@id/group_item" android:duplicateParentState="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:layout_centerHorizontal="true" android:contentDescription="@null" app:outlineCornerRadius="16.0dp" />
+            <TextView android:textAppearance="@style/Gallery.TextAppearance.PeopleName" android:ellipsize="end" android:gravity="bottom" android:id="@id/name" android:background="@drawable/collection_album_header_gradient_mask" android:paddingBottom="7.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="67.0dp" android:maxLines="2" android:layout_alignBottom="@id/group_item" android:importantForAccessibility="no" android:textAlignment="viewStart" android:paddingStart="12.0dp" android:paddingEnd="7.0dp" android:layout_alignStart="@id/group_item" />
+            <View android:id="@id/ignore_icon" android:background="@drawable/recovery_button" android:visibility="gone" android:layout_width="@dimen/ignore_item_checkbox_size" android:layout_height="@dimen/ignore_item_checkbox_size" android:layout_marginTop="7.0dp" android:layout_alignTop="@id/group_item" android:importantForAccessibility="no" android:layout_marginEnd="12.0dp" android:layout_alignEnd="@id/group_item" />
+        </RelativeLayout>
+    </miuix.cardview.HyperCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.gallery.pinned.view.PinnedGallerySpringBackLayout android:id="@id/pinned_page_spring_back" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/pinned_recycler_view">
+        <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/pinned_recycler_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" app:fastScrollEnabled="false" />
+    </com.miui.gallery.pinned.view.PinnedGallerySpringBackLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

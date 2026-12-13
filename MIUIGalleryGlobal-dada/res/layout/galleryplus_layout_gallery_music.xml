@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center|bottom" android:id="@id/gallery_music_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_100" android:layout_marginBottom="@dimen/galleryplus_dp_27"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/gallery_video_adjust_layout" android:clipChildren="false" android:layout_width="@dimen/gp_dp_306_66" android:layout_height="@dimen/galleryplus_dp_98_67" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <com.miui.video.gallery.galleryvideo.widget.GallerySpeedController android:id="@id/gallery_video_speed_controller" android:background="@drawable/gp_slow_edit_speed_controller_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_28_67" android:paddingStart="@dimen/galleryplus_dp_18" android:paddingEnd="@dimen/galleryplus_dp_18" />
+        <com.miui.video.gallery.galleryvideo.widget.GalleryProgressController android:id="@id/gallery_video_adjust_view" android:background="@drawable/gp_slow_edit_speed_controller_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_50" android:layout_marginTop="@dimen/galleryplus_dp_20" android:layout_below="@id/gallery_video_speed_controller" android:paddingStart="@dimen/galleryplus_dp_18" android:paddingEnd="@dimen/galleryplus_dp_18">
+            <View android:layout_gravity="center_vertical" android:id="@id/gallery_video_adjust_bar" android:background="@drawable/gp_slow_edit_progress_controller_bar_bg" android:layout_width="@dimen/galleryplus_dp_2" android:layout_height="@dimen/galleryplus_dp_44" />
+        </com.miui.video.gallery.galleryvideo.widget.GalleryProgressController>
+    </RelativeLayout>
+    <com.miui.video.gallery.galleryvideo.widget.GalleryRecyclerView android:id="@id/music_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_70" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/group1">
+        <item android:id="@id/menu_sort_create_time" android:title="@string/album_sort_type_create_time" android:checkable="true" />
+        <item android:id="@id/menu_sort_update_time" android:title="@string/album_sort_type_update_time" android:checkable="true" />
+        <item android:id="@id/menu_sort_name" android:title="@string/album_sort_type_by_name" android:checkable="true" />
+        <item android:id="@id/menu_sort_custom" android:title="@string/album_sort_type_custom" android:checkable="true" />
+    </group>
+</menu>

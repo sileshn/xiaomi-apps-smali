@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dual_camera_enter_margin_bottom">139.63599dp</dimen>
+    <dimen name="storage_frame_height">1309.0px</dimen>
+    <dimen name="storage_hint_margin_top">114.0px</dimen>
+</resources>

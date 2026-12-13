@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/galleryplus_comm_dialog_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/v_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/galleryplus_dp_22" android:layout_alignParentTop="true" style="@style/galleryplus_c_dialog_title" />
+    <TextView android:id="@id/v_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/galleryplus_dp_20" android:layout_marginRight="@dimen/galleryplus_dp_20" android:layout_marginBottom="@dimen/galleryplus_dp_16" android:maxHeight="@dimen/galleryplus_h_dialog_max" android:layout_below="@id/v_title" android:lineSpacingExtra="@dimen/galleryplus_dp_3" style="@style/galleryplus_comm_dialog_content" />
+    <CheckBox android:id="@id/v_check" android:padding="@dimen/galleryplus_d_ui_4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/galleryplus_d_ui_20" android:layout_marginBottom="@dimen/galleryplus_dp_6" android:button="@drawable/galleryplus_selector_check" android:layout_weight="0.0" android:layout_below="@id/v_info" style="@style/galleryplus_comm_dialog_check" />
+    <View android:background="@color/galleryplus_c_9" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_px_1" android:layout_marginTop="@dimen/galleryplus_d_dialog_title_margin_top" android:layout_weight="0.0" android:layout_below="@id/v_check" />
+    <com.miui.video.gallery.corelocalvideo.ui.UIOkCancelBar android:id="@id/ui_okcancelbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.0" />
+</LinearLayout>

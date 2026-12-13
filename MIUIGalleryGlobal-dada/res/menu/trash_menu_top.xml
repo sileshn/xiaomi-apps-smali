@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/menu_item_action_redo" android:id="@id/recovery" android:visible="true" android:orderInCategory="6" android:title="@string/trash_menu_recovery" android:showAsAction="always" />
+        <item android:icon="?actionBarDeleteIcon" android:id="@id/purge" android:visible="true" android:orderInCategory="7" android:title="@string/trash_menu_delete" android:showAsAction="always" />
+    </group>
+</menu>

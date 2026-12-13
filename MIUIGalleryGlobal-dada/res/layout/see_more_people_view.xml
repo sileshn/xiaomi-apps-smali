@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/see_more_lyt" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/see_more_people_ll" android:background="@drawable/rounded_more_people_bg" android:descendantFocusability="blocksDescendants" android:layout_width="@dimen/big_button_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/people_page_footer_margin_top" android:layout_marginBottom="@dimen/people_page_footer_margin_bottom" android:minHeight="@dimen/big_button_height">
+        <include android:layout_gravity="center_vertical" android:id="@id/see_more_people_progress" android:visibility="gone" android:layout_width="@dimen/see_more_people_progress_height" android:layout_height="@dimen/see_more_people_progress_height" android:layout_marginRight="@dimen/see_more_people_progress_margin_end" layout="@layout/layout_progress" />
+        <TextView android:textSize="@dimen/people_page_footer_text_size" android:textColor="@color/custom_title_text_color" android:gravity="center" android:id="@id/see_more_people_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expand_content" android:maxLines="2" android:fontFamily="misans-medium" />
+    </LinearLayout>
+</LinearLayout>

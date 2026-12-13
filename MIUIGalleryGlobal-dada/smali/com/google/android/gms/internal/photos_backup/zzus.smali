@@ -1,0 +1,45 @@
+.class public final Lcom/google/android/gms/internal/photos_backup/zzus;
+.super Ljava/lang/Object;
+.source "com.google.android.libraries.photos:photos-backup@@1.1.3"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/photos_backup/zzut;
+
+
+# static fields
+.field public static final zza:Lcom/google/android/gms/internal/photos_backup/zzut;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 0
+    new-instance v0, Lcom/google/android/gms/internal/photos_backup/zzus;
+
+    invoke-direct {v0}, Lcom/google/android/gms/internal/photos_backup/zzus;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/internal/photos_backup/zzus;->zza:Lcom/google/android/gms/internal/photos_backup/zzut;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zza()Ljava/lang/String;
+    .locals 0
+
+    .line 0
+    const-string p0, "identity"
+
+    return-object p0
+.end method

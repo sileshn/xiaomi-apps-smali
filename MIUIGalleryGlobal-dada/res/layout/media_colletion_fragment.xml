@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/media_colletion_fragment_0" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/scrolling_layout" app:springBackMode="bottom">
+        <com.miui.gallery.widget.GalleryPullZoomLayout android:orientation="vertical" android:id="@id/scrolling_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:gpzl_contentView="@id/grid" app:gpzl_headerView="@id/face_header_item" app:gpzl_zoomableView="@id/header_layout">
+            <RelativeLayout android:orientation="vertical" android:id="@id/face_header_item" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/header_layout" android:background="@color/custom_corner_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="-1.0dp">
+                    <com.miui.gallery.carouse.view.GalleryCarouseView android:id="@id/slide_show_header_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </FrameLayout>
+                <View android:background="@drawable/collection_album_header_gradient_mask" android:layout_width="match_parent" android:layout_height="@dimen/detail_journey_blur_image_hight" android:layout_alignParentBottom="true" android:elevation="0.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/detail_journey_header_title_margin" android:layout_marginEnd="@dimen/detail_journey_header_title_margin" android:layout_toStartOf="@id/icon_play" android:elevation="1.0dp">
+                    <TextView android:textSize="@dimen/detail_journey_header_title_text_size" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:textAlignment="viewStart" />
+                    <TextView android:textSize="@dimen/detail_journey_header_subtitle_text_size" android:textColor="@color/white" android:id="@id/title_relation" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/drop_down_menu_padding_start_end" android:singleLine="true" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:textAlignment="viewStart" android:lineHeight="@dimen/drop_down_menu_padding_extra_top_bottom" />
+                </LinearLayout>
+                <ImageView android:id="@id/icon_play" android:paddingBottom="@dimen/drop_down_menu_padding_start_end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/media_collection_video_play_icon" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/detail_journey_header_title_margin" android:layout_alignParentEnd="true" android:elevation="1.0dp" />
+            </RelativeLayout>
+            <com.miui.gallery.widget.recyclerview.InterceptableRecyclerView android:id="@id/grid" android:paddingTop="@dimen/story_header_description_margin_top" android:paddingBottom="@dimen/safe_distance_bottom" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+        </com.miui.gallery.widget.GalleryPullZoomLayout>
+    </miuix.springback.view.SpringBackLayout>
+    <View android:background="@drawable/icon_home_action_bar_mask" android:layout_width="match_parent" android:layout_height="@dimen/immersive_header_decoration_height" />
+</FrameLayout>

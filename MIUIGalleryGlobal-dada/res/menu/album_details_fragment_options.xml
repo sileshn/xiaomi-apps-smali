@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/menu_force_top" android:title="@string/operation_force_common" android:showAsAction="never" />
+        <item android:id="@id/menu_force_un_top" android:title="@string/gallery_remove_common" android:showAsAction="never" />
+        <item android:id="@id/menu_edit_people_name" android:title="@string/editorial_name" android:showAsAction="never" />
+        <item android:id="@id/menu_replace_people_cover" android:title="@string/change_cover" android:showAsAction="never" />
+        <item android:id="@id/menu_set_relation" android:title="@string/set_relation" android:showAsAction="never" />
+        <item android:id="@id/menu_change_to_face_mode" android:title="@string/change_to_face_mode" android:showAsAction="never" />
+        <item android:id="@id/menu_merge_album_title" android:visible="false" android:title="@string/merge_album" android:showAsAction="never" />
+        <item android:id="@id/menu_ignore_face" android:title="@string/ignore_album" android:showAsAction="never" />
+        <item android:id="@id/menu_edit_group_name" android:title="@string/edit_group_name" android:showAsAction="never" />
+        <item android:id="@id/menu_replace_group_cover" android:title="@string/replace_group_cover" android:showAsAction="never" />
+        <item android:id="@id/menu_ignore_group" android:title="@string/ignore_group" android:showAsAction="never" />
+    </group>
+</menu>

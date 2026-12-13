@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/produce_creation_item_padding_vertical" android:paddingBottom="@dimen/produce_creation_item_padding_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/produce_creation_item_padding_horizontal" android:paddingEnd="@dimen/produce_creation_item_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/creation_collage" android:layout_marginEnd="@dimen/produce_creation_icon_layout_margin_end" />
+    <TextView android:textSize="@dimen/produce_card_item_text_size" android:textStyle="normal" android:textColor="@color/produce_dialog_title_color" android:ellipsize="marquee" android:gravity="start|center" android:id="@id/creation_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:textAlignment="viewStart" android:breakStrategy="balanced" />
+</LinearLayout>

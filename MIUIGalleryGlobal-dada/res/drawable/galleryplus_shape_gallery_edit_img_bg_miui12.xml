@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/galleryplus_bottom_common_color" />
+    <stroke android:width="@dimen/galleryplus_dp_0_67" android:color="@color/galleryplus_stroke_common_color" />
+    <size android:height="@dimen/galleryplus_dp_35_33" android:width="@dimen/galleryplus_dp_35_33" />
+</shape>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.gallery.widget.RoundedRelativeLayout android:background="@drawable/date_select_background" android:layout_width="wrap_content" android:layout_height="@dimen/floating_time_picker_height" app:outlineCornerRadius="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:id="@id/current_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:fontFamily="mipro-medium" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" android:fontFeatureSettings="tnum" />
+    <LinearLayout android:id="@id/preDay" android:layout_width="@dimen/today_of_year_time_pick_btn_width" android:layout_height="@dimen/floating_time_picker_height" android:layout_centerVertical="true" android:layout_toStartOf="@id/current_day">
+        <ImageView android:layout_gravity="center" android:id="@id/preDay_icon" android:background="@drawable/time_back_btn" android:layout_width="@dimen/navigate_button_size" android:layout_height="@dimen/navigate_button_size" android:contentDescription="@string/today_of_year_pre_day" android:layout_marginStart="@dimen/navigate_button_margin" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/nextDay" android:layout_width="@dimen/today_of_year_time_pick_btn_width" android:layout_height="@dimen/floating_time_picker_height" android:layout_centerVertical="true" android:layout_toEndOf="@id/current_day">
+        <ImageView android:layout_gravity="center" android:id="@id/nextDay_icon" android:background="@drawable/time_next_btn" android:layout_width="@dimen/navigate_button_size" android:layout_height="@dimen/navigate_button_size" android:contentDescription="@string/today_of_year_next_day" android:layout_marginEnd="@dimen/navigate_button_margin" />
+    </LinearLayout>
+</com.miui.gallery.widget.RoundedRelativeLayout>

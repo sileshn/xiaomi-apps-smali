@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="18.199982dp" android:width="@dimen/galleryplus_dp_1_5" />
+    <solid android:color="@color/galleryplus_subtitle_popup_cursor_color" />
+    <corners android:radius="4.399994dp" />
+</shape>

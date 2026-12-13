@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:supportsRtl="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/set_order_actionbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bottom_sheet_dialog_title_margin_top" android:layout_marginBottom="@dimen/bottom_sheet_dialog_title_margin_bottom" android:layout_alignParentTop="true" layout="@layout/set_order_title" />
+    <miuix.springback.view.SpringBackLayout android:id="@id/springBackLayout" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical" app:scrollableView="@id/recycler_view">
+        <miuix.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/bottom_sheet_dialog_recycler_view_padding_top" android:overScrollMode="never" android:paddingStart="@dimen/custom_order_item_margin_end" android:paddingEnd="@dimen/custom_order_item_margin_end" android:nestedScrollingEnabled="false" />
+    </miuix.springback.view.SpringBackLayout>
+</LinearLayout>

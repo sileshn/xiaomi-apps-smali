@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tag_frame_c" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_56_67" layout="@layout/galleryplus_gallery_video_tag_controller_land_newfeature" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_tag_operate_c_height2" layout="@layout/galleryplus_gallery_video_tag_controller" />
+</FrameLayout>

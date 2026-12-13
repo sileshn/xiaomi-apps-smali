@@ -1,0 +1,61 @@
+.class public interface abstract Lcom/miui/gallery/search/sound/SearchSoundManager$IDetectVideoListener;
+.super Ljava/lang/Object;
+.source "SearchSoundManager.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/miui/gallery/search/sound/SearchSoundManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "IDetectVideoListener"
+.end annotation
+
+
+# direct methods
+.method public static synthetic detectSuccess$default(Lcom/miui/gallery/search/sound/SearchSoundManager$IDetectVideoListener;Ljava/lang/String;IDILjava/lang/Object;)V
+    .locals 0
+
+    if-nez p6, :cond_1
+
+    and-int/lit8 p5, p5, 0x4
+
+    if-eqz p5, :cond_0
+
+    const-wide/16 p3, 0x0
+
+    .line 322
+    :cond_0
+    invoke-interface {p0, p1, p2, p3, p4}, Lcom/miui/gallery/search/sound/SearchSoundManager$IDetectVideoListener;->detectSuccess(Ljava/lang/String;ID)V
+
+    return-void
+
+    :cond_1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string p1, "Super calls with default arguments not supported in this target, function: detectSuccess"
+
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public connectFail(I)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public abstract connectSuccess()V
+.end method
+
+.method public abstract detectFinish()V
+.end method
+
+.method public abstract detectSuccess(Ljava/lang/String;ID)V
+.end method

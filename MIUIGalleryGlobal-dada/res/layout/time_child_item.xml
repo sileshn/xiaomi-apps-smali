@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:id="@id/album_common_main" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="@dimen/featured_time_phone_height" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="@dimen/featured_card_radius" style="@style/GalleryTheme.HyperCardView.NotSupportedShadow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">> 
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.miui.gallery.carouse.view.GalleryCarouseView android:id="@id/album_common_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.miui.gallery.widget.BlendTextLayout android:id="@id/btl_time_item_title" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.miui.gallery.widget.RoundedImageView android:id="@id/iv_time_segment" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" android:importantForAccessibility="no" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Gallery.Widget.AlbumCover.Grid" />
+    </FrameLayout>
+</miuix.cardview.HyperCardView>

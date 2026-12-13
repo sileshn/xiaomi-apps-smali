@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">1 timme sedan</item>
+        <item quantity="other">1 timme sedan</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d timma sedan</item>
+        <item quantity="other">%d timmar sedan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">En halvtimme sedan</item>
+        <item quantity="other">En halvtimme sedan</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Om %d timma</item>
+        <item quantity="other">Om %d timmar</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Om en halvtimma</item>
+        <item quantity="other">Om en halvtimma</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Omedelbart</item>
+        <item quantity="other">Omedelbart</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Om %d minut</item>
+        <item quantity="other">Om %d minuter</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Nyss</item>
+        <item quantity="other">Nyss</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d minut sedan</item>
+        <item quantity="other">%d minuter sedan</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">Lägg till detta objekt till privat album?</item>
+        <item quantity="other">Lägg till dessa objekt till privat album?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">Lade till %d bild i molnet, stäng av \"Visa endast lokala album\" för att visa.</item>
+        <item quantity="other">Lade till %d bilder i molnet, stäng av \"Visa endast lokala album\" för att visa.</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">" %2$d objekt kan inte läggas till i album. %1$s."</item>
+        <item quantity="other">" %2$d objekt kan inte läggas till i album. %1$s."</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d objekt kan inte läggas till privat album. %1$s.</item>
+        <item quantity="other">%2$d objekt kan inte läggas till privat album. %1$s.</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagar</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d månad</item>
+        <item quantity="other">%d månader</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d år</item>
+        <item quantity="other">%d år</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">%1d person framför dig</item>
+        <item quantity="other">%1d personer framför dig</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">Väntetiden: %s tim</item>
+        <item quantity="other">Väntetiden: %s tim</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">Väntetid: %s min</item>
+        <item quantity="other">Väntetid: %s min</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">Skapar… | Väntetid: %d sek.</item>
+        <item quantity="other">Skapar… | Väntetid: %d sek.</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">Skapar… | %d person framför dig</item>
+        <item quantity="other">Skapar… | %d personer framför dig</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">Väntetid: %d min</item>
+        <item quantity="other">Väntetid: %d min</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">Skapar… | %d sek. återstår</item>
+        <item quantity="other">Skapar… | %d sek. återstår</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">%s tim</item>
+        <item quantity="other">%s tim</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">En person kan skapa upp till %d AI-bild.</item>
+        <item quantity="other">En person kan skapa upp till %d AI-bilder.</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">Välj %1$d-%2$d foto, eller video (%3$d vald)</item>
+        <item quantity="other">Välj %1$d-%2$d foton, eller videor (%3$d valda)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">Totala videovaraktigheten kan inte överskrida %d sekund</item>
+        <item quantity="other">Totala videovaraktigheten kan inte överskrida %d sekunder</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">Markerar foton (%d sek. återstår)…</item>
+        <item quantity="other">Markerar foton (%d sek. återstår)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">Delad till %d person</item>
+        <item quantity="other">Delad till %d personer</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">%d bild</item>
+        <item quantity="other">%d bilder</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">%1$d objekt | %2$s</item>
+        <item quantity="other">%1$d objekt | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(%d objekt)</item>
+        <item quantity="other">(%d objekt)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">%d album</item>
+        <item quantity="other">%d album</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">%s person kan se detta album</item>
+        <item quantity="other">%s personer kan se detta album</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">%2$d album inklusive %1$s</item>
+        <item quantity="other">%2$d album inklusive %1$s</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">%1$d objekt</item>
+        <item quantity="other">%1$d objekt</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">%d minne</item>
+        <item quantity="other">%d minnen</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">%1$d bild av %2$s kommer bli tillagd</item>
+        <item quantity="other">%1$d bilder av %2$s kommer bli tillagda</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">%1$d bild av %2$s kommer bli tillagd</item>
+        <item quantity="other">%1$d bilder av %2$s kommer bli tillagda</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">Återupptar säkerhetskopiering om %d timme</item>
+        <item quantity="other">Återupptar säkershetskopiering om %d timmar</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">%d objekt är för stort för att säkerhetskopiera</item>
+        <item quantity="other">%d objekt är för stora för att säkerhetskopiera</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">Återupptar om %d min.</item>
+        <item quantity="other">Återupptar om %d min.</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">Pausa synkronisering av foton, videor, kontakter, anteckningar och andra objekt med molnet i %d minut.</item>
+        <item quantity="other">Pausa synkronisering av foton, videor, kontakter, anteckningar och andra objekt med molnet i %d minuter.</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">%1$d foto eller video| %2$s</item>
+        <item quantity="other">%1$d foto eller video| %2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">%1$d foto eller video</item>
+        <item quantity="other">%1$d foton och videor</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">%d bild</item>
+        <item quantity="other">%d bilder</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">Ta bort %d foto som du inte valt?</item>
+        <item quantity="other">Ta bort %d foton som du inte valt?</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">Ta bort %d foto</item>
+        <item quantity="other">Ta bort %d foton</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">Behåll %d valt foto</item>
+        <item quantity="other">Behåll %d valda foton</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foton</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videor</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">Kunde inte synkronisera %d objekt på grund av otillräckligt molnutrymme</item>
+        <item quantity="other">Kunde inte synkronisera %d objekt på grund av otillräckligt molnutrymme</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">Kollage kan innehålla %1$d–%2$d objekt</item>
+        <item quantity="other">Kollage kan innehålla %1$d–%2$d objekt</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">Välj upp till %d foto</item>
+        <item quantity="other">Välj upp till %d foton</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d objekt vald</item>
+        <item quantity="other">%d objekt valda</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">Ta bort %d fotoserie?</item>
+        <item quantity="other">Ta bort %d fotoserier?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">Ta bort %d sprängskiss?</item>
+        <item quantity="other">Ta bort %d sprängskisser?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">Radera (%d s)</item>
+        <item quantity="other">Radera (%d s)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">%d artikeln raderad</item>
+        <item quantity="other">%d artiklarna raderade</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">Radera %d valda objekt? Du kan gå till \"Nyligen raderade objekt\" för att återställa, eller permanent radera dem.</item>
+        <item quantity="other">Radera %d valda objekt? Du kan gå till \"Nyligen raderade objekt\" för att återställa, eller permanent radera dem.</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">Ta bort %d objekt från alla enheter och från Xiaomi Cloud?</item>
+        <item quantity="other">Ta bort %d objekt från alla enheter och från Xiaomi Cloud?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">Ta bort %d objekt?</item>
+        <item quantity="other">Ta bort %d objekt?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">Ta bort %d objekt?</item>
+        <item quantity="other">Ta bort %d objekt?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">Ta bort %d sprängskiss från din enhet?</item>
+        <item quantity="other">Ta bort %d sprängskisser från din enhet?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">Kunde inte ladda ner %1$d fil</item>
+        <item quantity="other">Kunde inte ladda ner %1$d filer</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">%1$d fil väntar. Hämtar: %2$d/%3$d</item>
+        <item quantity="other">%1$d filer väntar. Hämtar: %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">Kunde inte ladda ner %1$d filer, kolla nätverket och försök igen</item>
+        <item quantity="other">Kunde inte ladda ner %1$d filer, kontrollera nätverket och försök igen</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">Laddar objekt från molnet (%2$d/%1$d)</item>
+        <item quantity="other">Laddar objekt från molnet (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">Kan inte spara. %d fil med det här namnet finns redan.</item>
+        <item quantity="other">Kan inte spara. %d filer med det här namnet finns redan.</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">Totalt %d foto</item>
+        <item quantity="other">Totalt %d foton</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">Berarbetar foto…</item>
+        <item quantity="other">Berarbetar foton…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">Hoppade över %1$d foto som inte kunde renderas.</item>
+        <item quantity="other">Hoppade över %1$d foton som inte kunde renderas.</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">Kunde inte säkerhetskopiera %d objekt på grund av otillräckligt molnutrymme</item>
+        <item quantity="other">Kunde inte säkerhetskopiera %d objekt på grund av otillräckligt molnutrymme</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">Har inte säkerhetskopierat %d objekt</item>
+        <item quantity="other">Har inte säkerhetskopierat %d objekt</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">Säkerhetskopierar %d objekt via mobildata…</item>
+        <item quantity="other">Säkerhetskopierar %d objekt via mobildata…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">Säkerhetskopierar %d objekt…</item>
+        <item quantity="other">Säkerhetskopierar %d objekt…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">En halvtimme sedan</item>
+        <item quantity="other">En halvtimme sedan</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">Du kan dra upp till %d objekt (inklusive kontinuerligt fotoläge)</item>
+        <item quantity="other">Du kan dra upp till %d objekt (inklusive kontinuerligt fotoläge)</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">Du kan dra upp till %d objekt</item>
+        <item quantity="other">Du kan dra upp till %d objekt</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">%d timme</item>
+        <item quantity="other">%d timmar</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Om 1 timme</item>
+        <item quantity="other">Om 1 timme</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Om en halvtimma</item>
+        <item quantity="other">Om en halvtimma</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Omedelbart</item>
+        <item quantity="other">Omedelbart</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">om 1 minut</item>
+        <item quantity="other">om %d minuter</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Nyss</item>
+        <item quantity="other">Nyss</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minuter</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minuter</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d objekt valt</item>
+        <item quantity="other">%d objekt valda</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minut sedan</item>
+        <item quantity="other">%d minuter sedan</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d objekt väntar på att synkronisera</item>
+        <item quantity="other">%1$d objekt väntar på att synkroniseras</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d foton</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$d videor väntar på att synkas</item>
+        <item quantity="other">%1$d bilder väntar på att synkroniseras</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">Synkroniserar %1$d bild…</item>
+        <item quantity="other">Synkroniserar %1$d bilder…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">Synkroniserar %1$d objekt…</item>
+        <item quantity="other">Synkroniserar %1$d objekt…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">Synkar %1$d video…</item>
+        <item quantity="other">Synkroniserar %1$d videor…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d videor</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$d videor väntar på att synkas</item>
+        <item quantity="other">%1$d videor väntar på att synkroniseras</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s och %2$d till person</item>
+        <item quantity="other">%1$s och %2$d andra personer</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foton</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">Totalt %1$d objekt</item>
+        <item quantity="other">Totalt %1$d objekt</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">%d objekt</item>
+        <item quantity="other">%d objekt</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">Välj %d bild</item>
+        <item quantity="other">Välj %d bilder</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagar</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">%d timme</item>
+        <item quantity="other">%d timmar</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">Filtrerade %d objekt som inte stöds</item>
+        <item quantity="other">Filtrerade %d objekt som inte stöds</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">PDF-filer kan innehålla upp till %d bild</item>
+        <item quantity="other">PDF-filer kan innehålla upp till %d bilder</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">Valt foto finns inte på enheten. Ladda ner med mobildata?</item>
+        <item quantity="other">Valda foton finns inte på enheten. Ladda ner dem med mobildata?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">Valt foto finns inte på enheten. Det kommer att laddas ner.</item>
+        <item quantity="other">Valda foton finns inte på enheten. De kommer att laddas ner.</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">Valt foto (%d MB) finns inte på enheten. Ladda ner med mobildata?</item>
+        <item quantity="other">Valda foton (%d MB) finns inte på enheten. Ladda ner med mobildata?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">%d fil är inte nedladdad än. Avbryt ändå?</item>
+        <item quantity="other">%d filer är inte nedladdade än. Avbryt ändå?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">Laddar ner %d kvarstående fil</item>
+        <item quantity="other">Laddar ner %d kvarstående filer</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">Kunde inte ladda ned %d fil. Anslut till nätverket och försök igen.</item>
+        <item quantity="other">Kunde inte ladda ned %d filer. Anslut till nätverket och försök igen.</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">Kunde inte ladda ner %1$d fil (%2$d MB). Anslut till nätverket och försök igen.</item>
+        <item quantity="other">Kunde inte ladda ner %1$d filer (%2$d MB). Anslut till nätverket och försök igen.</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">%1$d fil (%2$d MB) är inte nedladdad än. Ladda ner med mobildata?</item>
+        <item quantity="other">%1$d filer (%2$d MB) är inte nedladdade än. Ladda ner med mobildata?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">%1$d objekt valt</item>
+        <item quantity="other">%1$d objekt valda</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">Kunde inte ladda ned %d fil. Försök igen?</item>
+        <item quantity="other">Kunde inte ladda ned %d filer. Försök igen?</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">Kunde inte ladda ned %1$d fil (%2$d MB). Försök igen?</item>
+        <item quantity="other">Kunde inte ladda ned %1$d filer (%2$d MB). Försök igen?</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">Hoppade över %d foto som inte finns på enheten.</item>
+        <item quantity="other">Hoppade över %d foton som inte finns på enheten.</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">Välj %1$d - %2$d objekt</item>
+        <item quantity="other">Välj %1$d - %2$d objekt</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">Välj %1$d ~ %2$d foto</item>
+        <item quantity="other">Välj %1$d ~ %2$d foton</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">Välj %d objekt</item>
+        <item quantity="other">Välj %d objekt</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">Välj %d segment</item>
+        <item quantity="other">Välj %d segment</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">Välj %1$d segment (%2$d)</item>
+        <item quantity="other">Välj %1$d segment (%2$d)</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">Välj %1$d segment</item>
+        <item quantity="other">Välj %1$d segment</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">Ange upp till %d tecken till</item>
+        <item quantity="other">Ange upp till %d tecken till</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">Hittade %1$d nytt foto</item>
+        <item quantity="other">Hittade %1$d nya foton</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">Kunde inte klistra in. Klistra in upp till %d objekt samtidigt.</item>
+        <item quantity="other">Kunde inte klistra in. Klistra in upp till %d objekt samtidigt.</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">Ta bort %d objekt nu?</item>
+        <item quantity="other">Vill du ta bort %d-objekt nu?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">Totalt %d bild</item>
+        <item quantity="other">Totalt %d bilder</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d objekt kan inte tas bort från privat album. %1$s.</item>
+        <item quantity="other">%2$d objekt kan inte tas bort från privat album. %1$s.</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">Kunde inte årterställa %d objekt</item>
+        <item quantity="other">Kunde inte årterställa %d objekt</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">La till %1$d bild från \"%2$s\" och la till i databasen.</item>
+        <item quantity="other">La till %1$d bilder från \"%2$s\" och la till i databasen.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">Tog bort %1$d bild från \"%2$s\" och la till i databasen.</item>
+        <item quantity="other">Tog bort %1$d bilder från \"%2$s\" och la till i databasen.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">La till %1$d bild till \"%2$s\".</item>
+        <item quantity="other">La till %1$d bilder till \"%2$s\".</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">Tog bort %1$d bild från \"%2$s\".</item>
+        <item quantity="other">Tog bort %1$d bilder från \"%2$s\".</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">Hittade %d objekt</item>
+        <item quantity="other">Hittade %d objekt</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">Hittade %d objekt</item>
+        <item quantity="other">Hittade %d objekt</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">Det gick inte att dela. Bearbetar fortfarande %d foto…</item>
+        <item quantity="other">Det gick inte att dela. Bearbetar fortfarande %d foton…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">Välj upp till %d objekt att skicka</item>
+        <item quantity="other">Välj upp till %d objekt att skicka</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">Ladda upp %d foto</item>
+        <item quantity="other">Ladda upp %d foton</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">%1$d rum</item>
+        <item quantity="other">%1$d rum</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">%1$d skärm</item>
+        <item quantity="other">%1$d skärmar</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">%1$d skärm</item>
+        <item quantity="other">%1$d skärmar</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">%1$d delad skärm</item>
+        <item quantity="other">%1$d delade skärmar</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">%d objekt är för stora för att synkronisera</item>
+        <item quantity="other">%d objekt är för stora för att synkronisera</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">Kunde inte synkronisera %d objekt. Uppgradera din lagringsplan.</item>
+        <item quantity="other">Kunde inte synkronisera %d objekt. Uppgradera din lagringsplan.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">Kunde inte synkronisera %d objekt. Försök igen.</item>
+        <item quantity="other">Kunde inte synkronisera %d objekt. Försök igen.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">Kunde inte synkronisera %d objekt. Det här albumets ägare har inget molnutrymme kvar.</item>
+        <item quantity="other">Kunde inte synkronisera %d objekt. Det här albumets ägare har inget molnutrymme kvar.</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">Kunde inte skicka. Inklusive kontinuerligt fotoläge, totalt antal objekt överskrider %d.</item>
+        <item quantity="other">Kunde inte skicka. Inklusive kontinuerligt fotoläge, totalt antal objekt överskrider %d.</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">Kunde inte skicka. Totala objekt överskrider %d.</item>
+        <item quantity="other">Kunde inte skicka. Totala objekt överskrider %d.</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">%1$d sekund</item>
+        <item quantity="other">%1$d sekunder</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">Optimerade %d bild</item>
+        <item quantity="other">Optimerade %d bilder</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">Optimerade %d foto</item>
+        <item quantity="other">Optimerade %d foton</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">Optimerade %d video</item>
+        <item quantity="other">Optimerade %d videor</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d bild har inte optimerats. Avsluta nu?</item>
+        <item quantity="other">%d bilder har inte optimerats. Avsluta nu?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foton</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">%d bild återstår</item>
+        <item quantity="other">%d bilder återstår</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">%d objekt kvar att optimera</item>
+        <item quantity="other">%d objekt kvar att optimera</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videor</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">%d objekt är inte synkroniserat</item>
+        <item quantity="other">%d objekt är inte synkroniserade</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">%d objekt är för stort för att säkerhetskopiera</item>
+        <item quantity="other">%d objekt är för stora för att säkerhetskopiera</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d objekt</item>
+        <item quantity="other">%d objekt</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">Synkade %d foto</item>
+        <item quantity="other">Synkade %d foton</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">Synkade %d video</item>
+        <item quantity="other">Synkade %d videor</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">Synkroniserar %d objekt med mobildata</item>
+        <item quantity="other">Synkroniserar %d objekt med mobildata</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">Synkroniserar %d objekt</item>
+        <item quantity="other">Synkroniserar %d objekt</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s %2$s produkt</item>
+        <item quantity="other">%1$s, %2$s produkter</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagar</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">%d månad</item>
+        <item quantity="other">%d månader</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">%d år</item>
+        <item quantity="other">%d år</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">Kunde inte överföra %1$d objekt</item>
+        <item quantity="other">Kunde inte överföra %1$d objekt</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">Kunde inte överföra %1$d objekt. Besök i.mi.com för att ladda ner det.</item>
+        <item quantity="other">Kunde inte överföra %1$d objekt. Besök i.mi.com för att ladda ner dem.</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">Radera (%d s)</item>
+        <item quantity="other">Radera (%d s)</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">%d valt objekt kommer att tas bort permanent från molnet och alla synkroniserade enheter. Vill du ändå ta bort?</item>
+        <item quantity="other">%d valda objekt kommer att tas bort permanent från molnet och alla synkroniserade enheter. Vill du ändå ta bort?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">Du kommer inte kunna återställa %d valt objekt om du raderar det. Radera ändå?</item>
+        <item quantity="other">Du kommer inte kunna återställa %d valda objekt om du raderar dem. Radera ändå?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">%d valt objekt kommer att tas bort permanent. Vill du ändå ta bort?</item>
+        <item quantity="other">%d valda objekt kommer att tas bort permanent. Vill du ändå ta bort?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">Du kommer inte kunna återställa %d valt objekt om du raderar det. Radera ändå?</item>
+        <item quantity="other">Du kommer inte kunna återställa %d valda objekt om du raderar dem. Radera ändå?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">Du kommer inte kunna återställa %d valt objekt om du raderar det. Radera ändå?</item>
+        <item quantity="other">Du kommer inte kunna återställa %d valda objekt om du raderar dem. Radera ändå?</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">Objekt kan lagras här i %1$d dag (%2$s)</item>
+        <item quantity="other">Objekt kan lagras här i upp till %1$d dagar (%2$s)</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">Objekt kan lagras här i %1$s dag. Tryck för att förlänga den här perioden.</item>
+        <item quantity="other">Objekt kan lagras här i %1$s dagar. Tryck för att förlänga den här perioden.</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">Objekt kan lagras här i %1$d dag. Uppgradera din plan för att förlänga denna period.</item>
+        <item quantity="other">Objekt kan lagras här i upp till %1$d dagar. Uppgradera din plan för att förlänga denna period.</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">%.1f s</item>
+        <item quantity="other">%.1f c</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">Visa %d valt objekt</item>
+        <item quantity="other">Visa %d valda objekt</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">%1$d fil</item>
+        <item quantity="other">%1$d filer</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">Lägg till %1$d segment (%2$d/%3$d)</item>
+        <item quantity="other">Lägg till %1$d segment (%2$d/%3$d)</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">Ram %1$d: Lägg till ett segment som inte är kortare än %2$s s</item>
+        <item quantity="other">Ram %1$d: Lägg till ett segment som inte är kortare än %2$s s</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">Segment %1$d. Lägg till ett foto eller en video som är minst %2$.1f sekund lång</item>
+        <item quantity="other">Segment %1$d. Lägg till ett foto eller en video som är minst %2$.1f sekund lång</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">Lägg till %d segment till för att fortsätta</item>
+        <item quantity="other">Lägg till %d segment till för att fortsätta</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">%d timme</item>
+        <item quantity="other">%d timmar</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">%d millisekund</item>
+        <item quantity="other">%d millisekunder</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minuter</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videor</item>
+    </plurals>
+</resources>

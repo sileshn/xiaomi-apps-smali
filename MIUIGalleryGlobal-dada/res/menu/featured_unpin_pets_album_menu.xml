@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:id="@id/unpin_from_collection" android:visible="true" android:title="@string/gallery_remove_common" android:contentDescription="@string/gallery_remove_common" />
+        <item android:id="@id/edit_pet_album_name" android:visible="true" android:title="@string/editorial_name" />
+        <item android:id="@id/edit_pet_cover" android:visible="true" android:title="@string/change_cover" />
+        <item android:id="@id/menu_ignore_pet" android:visible="true" android:title="@string/ignore_album" />
+        <item android:id="@id/menu_merge_album_title" android:visible="false" android:title="@string/merge_album" android:showAsAction="never" />
+    </group>
+</menu>

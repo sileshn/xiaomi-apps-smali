@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">1 tund tagasi</item>
+        <item quantity="other">1 tund tagasi</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d tund tagasi</item>
+        <item quantity="other">%d tundi tagasi</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Pool tundi tagasi</item>
+        <item quantity="other">Pool tundi tagasi</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d tunni pärast</item>
+        <item quantity="other">%d tunni pärast</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Poole tunni pärast</item>
+        <item quantity="other">Poole tunni pärast</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Otsekohe</item>
+        <item quantity="other">Otsekohe</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d minuti pärast</item>
+        <item quantity="other">%d minuti pärast</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Just nüüd</item>
+        <item quantity="other">Just nüüd</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d minut tagasi</item>
+        <item quantity="other">%d minutit tagasi</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">Kas lisada see üksus privaatalbumisse?</item>
+        <item quantity="other">Kas lisada need üksused privaatalbumisse?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">Lisatud %d pilvefoto, vaatamiseks lülitage \"Näita ainult kohalikke albumeid\" välja.</item>
+        <item quantity="other">Lisatud %d pilvefotot, vaatamiseks lülitage „Näita ainult kohalikke albumeid“ välja.</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">" %2$d üksust ei saa albumisse lisada %1$s."</item>
+        <item quantity="other">" %2$d üksuseid ei saa albumisse lisada. %1$s."</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d üksust ei saa lisada isiklikku albumisse. %1$s.</item>
+        <item quantity="other">%2$d üksust ei saa lisada isiklikku albumisse. %1$s.</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d päev</item>
+        <item quantity="other">%d päeva</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d kuu</item>
+        <item quantity="other">%d kuud</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d aasta</item>
+        <item quantity="other">%d aastat</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">Sinu ees on %1d inimene</item>
+        <item quantity="other">Sinu ees on %1d inimest</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">Ooteaeg: %s h</item>
+        <item quantity="other">Ooteaeg: %s h</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">Ooteaeg: %s min</item>
+        <item quantity="other">Ooteaeg: %s min</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">Loomine… | Ooteaeg: %d s</item>
+        <item quantity="other">Loomine… | Ooteaeg: %d s</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">Loomine… | %d inimene on teie ees</item>
+        <item quantity="other">Loomine… | %d inimest on teie ees</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">Ooteaeg: %d min</item>
+        <item quantity="other">Ooteaeg: %d min</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">Loomine… | %d s jäänud</item>
+        <item quantity="other">Loomine… | %d s jäänud</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">%s h</item>
+        <item quantity="other">%s h</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">Üks inimene saab luua kuni %d AI-pildi.</item>
+        <item quantity="other">Üks inimene saab luua kuni %d AI-pilti.</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">Valige %1$d–%2$d foto või video (valitud on %3$d)</item>
+        <item quantity="other">Valige %1$d–%2$d fotot või videot (valitud on %3$d)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">Video kogukestus ei tohi ületada %d sekundit</item>
+        <item quantity="other">Video kogukestus ei tohi ületada %d sekundit</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">Fotode valimine (jäänud on %d s)…</item>
+        <item quantity="other">Fotode valimine (jäänud on %d s)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">Jagatud %d inimesega</item>
+        <item quantity="other">Jagatud %d inimestega</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d fotot</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">%1$d üksus | %2$s</item>
+        <item quantity="other">%1$d üksust | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(%d ese)</item>
+        <item quantity="other">(%d eset)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">%d album</item>
+        <item quantity="other">%d albumit</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">%s inimene saab seda albumit vaadata</item>
+        <item quantity="other">%s inimest saab seda albumit vaadata</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">%2$d album, kaasa arvatud %1$s</item>
+        <item quantity="other">%2$d albumit, kaasa arvatud %1$s</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">%1$d üksus</item>
+        <item quantity="other">%1$d üksust</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">%d mälestus</item>
+        <item quantity="other">%d mälestust</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">%1$d, %2$s foto lisatakse</item>
+        <item quantity="other">%1$d, %2$s fotod lisatakse</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">%1$d, %2$s foto lisatakse</item>
+        <item quantity="other">%1$d, %2$s fotod lisatakse</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">Jätkake varundamist %d tunni pärast</item>
+        <item quantity="other">Jätkake varundamist %d tunni pärast</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">%d üksus on liiga suur varundamiseks</item>
+        <item quantity="other">%d üksust on liiga suured varundamiseks</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">Jätkub %d min pärast</item>
+        <item quantity="other">Jätkub %d min pärast</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">Peatage fotode, videote, kontaktide, märkmete ja muude üksuste sünkroonimine pilvega %d minutiks.</item>
+        <item quantity="other">Peatage fotode, videote, kontaktide, märkmete ja muude üksuste sünkroonimine pilvega %d minutiks.</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">%1$d foto või video | %2$s</item>
+        <item quantity="other">%1$d fotot ja videot | %2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">%1$d foto või video</item>
+        <item quantity="other">%1$d fotot ja videot</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d fotot</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">Kustutada %d foto, mida sa ei valinud?</item>
+        <item quantity="other">Kustutada %d fotot, mida sa ei valinud?</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">Kustuta %d foto</item>
+        <item quantity="other">Kustutada %d fotot</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">Säilita %d valitud foto</item>
+        <item quantity="other">Säilita %d valitud fotot</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d fotot</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videot</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">%d üksust ei õnnestunud sünkroonida ebapiisava pilvemälu tõttu</item>
+        <item quantity="other">%d üksust ei õnnestunud sünkroonida ebapiisava pilvemälu tõttu</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">Kollaažid võivad sisaldada %1$d–%2$d üksust</item>
+        <item quantity="other">Kollaažid võivad sisaldada %1$d–%2$d üksust</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">Vali kuni %d foto</item>
+        <item quantity="other">Vali kuni %d fotot</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d üksus kustutatud</item>
+        <item quantity="other">%d üksust kustutatud</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">Kas kustutada %d sarivõte?</item>
+        <item quantity="other">Kas kustutada %d sarivõtet?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">Kustuta %d sarivõte?</item>
+        <item quantity="other">Kustuta %d sarivõtet?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">Kustuta (%ds)</item>
+        <item quantity="other">Kustuta (%ds)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">%d üksus on kustutatud</item>
+        <item quantity="other">%d üksust on kustutatud</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">Kas kustutada %d valitud üksus? Nende taastamiseks või jäädavalt kustutamiseks võite minna jaotisse „Hiljuti kustutatud üksused”.</item>
+        <item quantity="other">Kas kustutada %d valitud üksust? Nende taastamiseks või jäädavalt kustutamiseks võite minna jaotisse „Hiljuti kustutatud üksused”.</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">Kustuta %d üksus kõigist seadmetest ja Xiaomi pilvest?</item>
+        <item quantity="other">Kustuta %d üksust kõigist seadmetest ja Xiaomi pilvest?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">Kustuta %d eset?</item>
+        <item quantity="other">Kas kustutada %d üksust?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">Kas kustutada %d üksus?</item>
+        <item quantity="other">Kas kustutada %d üksust?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">Kustuta %d sarivõte sinu seadmest?</item>
+        <item quantity="other">Kustuta %d sarivõtet sinu seadmest?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">%1$d faili ei saanud alla laadida</item>
+        <item quantity="other">%1$d faile ei saanud alla laadida</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">%1$d fail ootel. Allalaadimine: %2$d/%3$d</item>
+        <item quantity="other">%1$d faili ootel. Allalaadimine: %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">%1$d faili ei saanud alla laadida, kontrollige internetiühendust ja proovige uuesti</item>
+        <item quantity="other">%1$d faile ei saanud alla laadida, kontrollige internetiühendust ja proovige uuesti</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">Üksuste laadimine pilvest (%2$d/%1$d)</item>
+        <item quantity="other">Üksuste laadimine pilvest (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">Ei saa salvestada. %d selle nimega fail on juba olemas.</item>
+        <item quantity="other">Ei saa salvestada. %d selle nimega faili on juba olemas.</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">Kukku %d foto</item>
+        <item quantity="other">Kukku %d fotot</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">Foto töötlemine…</item>
+        <item quantity="other">Fotode töötlemine…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">Jäeti vahele %1$d foto, mida ei saanud muuta.</item>
+        <item quantity="other">Jäeti vahele %1$d fotod, mida ei saanud muuta.</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">%d üksust ei õnnestunud varundada ebapiisava pilvemälu tõttu</item>
+        <item quantity="other">%d üksust ei õnnestunud varundada ebapiisava pilvemälu tõttu</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">Ei ole %d üksust varundanud</item>
+        <item quantity="other">Ei ole %d üksust varundanud</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">%d üksuse varundamine mobiilse andmeside abil…</item>
+        <item quantity="other">%d üksuse varundamine mobiilse andmeside abil…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">Varundatakse %d üksus…</item>
+        <item quantity="other">Varundatakse %d üksust…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Pool tundi tagasi</item>
+        <item quantity="other">Pool tundi tagasi</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">Lohistada saab kuni %d üksust (sh sarivõtted)</item>
+        <item quantity="other">Lohistada saab kuni %d üksust (sh sarivõtted)</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">Lohistada saab kuni %d üksust</item>
+        <item quantity="other">Lohistada saab kuni %d üksust</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">%d tund</item>
+        <item quantity="other">%d tundi</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 tunni pärast</item>
+        <item quantity="other">1 tunni jooksul</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Poole tunni pärast</item>
+        <item quantity="other">Poole tunni pärast</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Kohe</item>
+        <item quantity="other">Kohe</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 minuti pärast</item>
+        <item quantity="other">%d minuti pärast</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Just praegu</item>
+        <item quantity="other">Just praegu</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutit</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutit</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekundit</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d üksus valitud</item>
+        <item quantity="other">%d üksust valitud</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minut tagasi</item>
+        <item quantity="other">%d minutit tagasi</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d üksus ootab sünkroonimist</item>
+        <item quantity="other">%1$d kirjet ootavad sünkroonimist</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d fotot</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$d foto ootab sünkroonimist</item>
+        <item quantity="other">%1$d fotot ootavad sünkroonimist</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">%1$d foto sünkroonimine…</item>
+        <item quantity="other">%1$d foto sünkroonimine…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">%1$d üksuse sünkroonimine…</item>
+        <item quantity="other">%1$d üksuse sünkroonimine…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">%1$d video sünkroonimine…</item>
+        <item quantity="other">%1$d video sünkroonimine…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d videod</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$d videot ootab sünkroonimist</item>
+        <item quantity="other">%1$d videot ootavad sünkroonimist</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s ja veel %2$d inimene</item>
+        <item quantity="other">%1$s ja veel %2$d inimest</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d fotot</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">Kokku %1$d üksus</item>
+        <item quantity="other">Kokku %1$d üksust</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">%d üksus</item>
+        <item quantity="other">%d üksust</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">Valige %d foto</item>
+        <item quantity="other">Valige %d fotot</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">%d päev</item>
+        <item quantity="other">%d päeva</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">%d tund</item>
+        <item quantity="other">%d tundi</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">Filtreeriti välja %d element, mida ei toetata</item>
+        <item quantity="other">Filtreeriti välja %d elementi, mida ei toetata</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">PDF-failid võivad sisaldada kuni %d pildi</item>
+        <item quantity="other">PDF-failid võivad sisaldada kuni %d pilti</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">Valitud foto ei ole seadmes. Lae alla kasutades mobiilset andmesidet?</item>
+        <item quantity="other">Valitud fotosid ei ole seadmes. Lae need alla kasutades mobiilset andmesidet?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">Valitud foto ei ole seadmes. See laetakse alla.</item>
+        <item quantity="other">Valitud fotod ei ole seadmes. Need laetakse alla.</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">Valitud foto (%d MB) ei ole seadmes. Lae alla kasutades mobiilset andmesidet?</item>
+        <item quantity="other">Valitud fotosid (%d MB) ei ole seadmes. Lae need alla kasutades mobiilset andmesidet?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">%d fail pole veel alla laaditud. Loobuda ikkagi?</item>
+        <item quantity="other">%d faili pole veel alla laaditud. Loobuda ikkagi?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">%d allesjäänud faili allalaadimine</item>
+        <item quantity="other">%d allesjäänud faili allalaadimine</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">%d faili ei saanud alla laadida. Ühendage võrguga ja proovige uuesti.</item>
+        <item quantity="other">%d faili ei saanud alla laadida. Ühendage võrguga ja proovige uuesti.</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">Ei saanud %1$d faili (%2$d MB) alla laadida. Ühendage võrguga ja proovige uuesti.</item>
+        <item quantity="other">Ei saanud %1$d faili (%2$d MB) alla laadida. Ühendage võrguga ja proovige uuesti.</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">%1$d fail (%2$d MB) pole veel alla laaditud. Kas soovite alla laadida mobiilse andmeside abil?</item>
+        <item quantity="other">%1$d faili (%2$d MB) pole veel alla laaditud. Kas soovite alla laadida mobiilse andmeside abil?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">Valitud %1$d üksus</item>
+        <item quantity="other">Valitud %1$d üksust</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">%d faili ei saanud alla laadida. Kas proovida uuesti?</item>
+        <item quantity="other">%d faili ei saanud alla laadida. Kas proovida uuesti?</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">%1$d faili (%2$d MB) ei õnnestunud alla laadida. Kas proovida uuesti?</item>
+        <item quantity="other">%1$d faili (%2$d MB) ei õnnestunud alla laadida. Kas proovida uuesti?</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">Vahele jäetud %d foto, mis ei ole seadmes.</item>
+        <item quantity="other">Vahele jäetud %d fotot, mis ei ole seadmes.</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">Valige %1$d–%2$d üksus</item>
+        <item quantity="other">Valige %1$d–%2$d üksust</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">Vali %1$d ~ %2$d foto</item>
+        <item quantity="other">Vali %1$d ~ %2$d fotot</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">Valige %d üksus</item>
+        <item quantity="other">Valige %d üksust</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">Vali %d segment</item>
+        <item quantity="other">Vali %d segmenti</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">Vali %1$d segment (%2$d)</item>
+        <item quantity="other">Vali %1$d segmenti (%2$d)</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">Vali %1$d segment</item>
+        <item quantity="other">Vali %1$d segmenti</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">Sisestage rohkem kui %d tähemärk</item>
+        <item quantity="other">Sisestage rohkem kui %d tähemärki</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">Leitud %1$d uus foto</item>
+        <item quantity="other">Leitud %1$d uut fotot</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">Ei saanud kleepida. Kleepige korraga kuni %d üksus.</item>
+        <item quantity="other">Ei saanud kleepida. Kleepige korraga kuni %d üksust.</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">Kustutad %d üksust kohe?</item>
+        <item quantity="other">Kas kustutada %d üksust kohe?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">Kukku %d foto</item>
+        <item quantity="other">Kukku %d fotot</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d üksusi ei saa isiklikku albumisse lisada. %1$s.</item>
+        <item quantity="other">%2$d üksust ei saa isiklikku albumisse lisada. %1$s.</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">%d üksuse taastamine nurjus</item>
+        <item quantity="other">%d üksuse taastamine nurjus</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">%1$d foto lisatud \"%2$s\"-sse ja lisatud andmebaasi.</item>
+        <item quantity="other">%1$d fotot lisatud \"%2$s\"-sse ja lisatud andmebaasi.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">\"%2$s -st eemaldatud %1$d foto ja lisatud andmebaasi.</item>
+        <item quantity="other">\"%2$s -st eemaldatud %1$d fotot ja lisatud andmebaasi.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">%1$d foto lisatud \"%2$s\"-sse.</item>
+        <item quantity="other">%1$d fotot lisatud \"%2$s\"-sse.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">\"%2$s -st eemaldatud %1$d foto.</item>
+        <item quantity="other">\"%2$s -st eemaldatud %1$d fotot.</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">Leiti %d üksus</item>
+        <item quantity="other">Leiti %d üksust</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">Leiti %d üksus</item>
+        <item quantity="other">Leiti %d üksust</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekundit</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">Jagada ei saanud. Töötleb endiselt %d fotot…</item>
+        <item quantity="other">Jagada ei saanud. Töötleb endiselt %d fotosid…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">Vali saatmiseks kuni %d üksus</item>
+        <item quantity="other">Vali saatmiseks kuni %d üksust</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">Laaditi üles %d foto</item>
+        <item quantity="other">Laaditi üles %d fotot</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">%1$d ruum</item>
+        <item quantity="other">%1$d ruumi</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">%1$d ekraan</item>
+        <item quantity="other">%1$d ekraani</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">%1$d ekraan</item>
+        <item quantity="other">%1$d ekraani</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">%1$d jagatud ekraan</item>
+        <item quantity="other">%1$d jagatud ekraani</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">%d üksus on sünkroonimiseks liiga suur</item>
+        <item quantity="other">%d üksust on sünkroonimiseks liiga suured</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">%d üksust ei saanud sünkroonida. Täiendage oma salvestusmahupaketti.</item>
+        <item quantity="other">%d üksust ei saanud sünkroonida. Täiendage oma salvestusmahupaketti.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">%d üksust ei saanud sünkroonida. Proovi uuesti.</item>
+        <item quantity="other">%d üksust ei saanud sünkroonida. Proovi uuesti.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">%d üksust ei saanud sünkroonida. Selle albumi omaniku pilvmälu on otsas.</item>
+        <item quantity="other">%d üksust ei saanud sünkroonida. Selle albumi omaniku pilvmälu on otsas.</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">Ei saanud saata. Sarivõtetega ületas üksuste koguarv %d.</item>
+        <item quantity="other">Ei saanud saata. Sarivõtetega ületas üksuste koguarv %d.</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">Ei saanud saata. Elementide koguarv ületas %d.</item>
+        <item quantity="other">Ei saanud saata. Elementide koguarv ületas %d.</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">%1$d sekund</item>
+        <item quantity="other">%1$d sekundit</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">Optimeeritud %d foto</item>
+        <item quantity="other">Optimeeritud %d fotot</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">Optimeeritud %d foto</item>
+        <item quantity="other">Optimeeritud %d fotot</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">Optimeeritud %d video</item>
+        <item quantity="other">Optimeeritud %d videot</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d fotot ei optimeeritud. Lõpeta kohe?</item>
+        <item quantity="other">%d fotosid ei optimeeritud. Lõpeta kohe?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d fotot</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">%d foto jäänud</item>
+        <item quantity="other">%d fotot jäänud</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">%d üksus jääb optimeerimiseks</item>
+        <item quantity="other">%d üksust jääb optimeerimiseks</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videot</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">%d üksus pole sünkroonitud</item>
+        <item quantity="other">%d üksust pole sünkroonitud</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">%d üksus on liiga suur varundamiseks</item>
+        <item quantity="other">%d üksust on liiga suured varundamiseks</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d üksus</item>
+        <item quantity="other">%d üksuseid</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">Sünkroonitud %d foto</item>
+        <item quantity="other">Sünkroonitud %d fotot</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">Sünkroonitud %d video</item>
+        <item quantity="other">Sünkroonitud %d videot</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">%d üksuse sünkroonimine mobiilse andmeside abil</item>
+        <item quantity="other">%d üksuse sünkroonimine mobiilse andmeside abil</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">%d üksuse sünkroonimine</item>
+        <item quantity="other">%d üksuse sünkroonimine</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s, %2$s üksus</item>
+        <item quantity="other">%1$s, %2$s üksust</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">%d päev</item>
+        <item quantity="other">%d päeva</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">%d kuu</item>
+        <item quantity="other">%d kuud</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">%d aasta</item>
+        <item quantity="other">%d aastat</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">%1$d üksust ei saanud teisaldada</item>
+        <item quantity="other">%1$d üksust ei saanud teisaldada</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">%1$d üksust ei saanud teisaldada. Selle allalaadimiseks külasta saiti i.mi.com.</item>
+        <item quantity="other">%1$d üksust ei saanud teisaldada. Nende allalaadimiseks külasta saiti i.mi.com.</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">Kustuta (%ds)</item>
+        <item quantity="other">Kustuta (%ds)</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">%d valitud üksus kustutatakse pilvest ja kõigist sünkroonitud seadmetest jäädavalt. Kas ikka kustutada?</item>
+        <item quantity="other">%d valitud üksust kustutatakse pilvest ja kõigist sünkroonitud seadmetest jäädavalt. Kas ikka kustutada?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">Te ei saa valitud %d üksust pärast kustutamist taastada. Kustutada ikkagi?</item>
+        <item quantity="other">Te ei saa valitud %d üksust pärast kustutamist taastada. Kustutada ikkagi?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">%d valitud üksus kustutatakse jäädavalt. Kas ikka kustutada?</item>
+        <item quantity="other">%d valitud üksust kustutatakse jäädavalt. Kas ikka kustutada?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">Te ei saa valitud %d üksust pärast kustutamist taastada. Kustutada ikkagi?</item>
+        <item quantity="other">Te ei saa valitud %d üksust pärast kustutamist taastada. Kustutada ikkagi?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">Te ei saa valitud %d üksust pärast kustutamist taastada. Kustutada ikkagi?</item>
+        <item quantity="other">Te ei saa valitud %d üksust pärast kustutamist taastada. Kustutada ikkagi?</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">Üksused saab salvestada siia %1$d päevaks (%2$s)</item>
+        <item quantity="other">Üksused saab salvestada siia %1$d päevaks (%2$s)</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">Üksusi saab siin salvestada %1$s päevaks. Toksa selle perioodi pikendamiseks.</item>
+        <item quantity="other">Üksusi saab siin salvestada %1$s päevaks. Toksa selle perioodi pikendamiseks.</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">Üksused saab salvestada siia %1$d päevaks. Uuendage oma plaani selle perioodi pikendamiseks.</item>
+        <item quantity="other">Üksused saab salvestada siia %1$d päevaks. Uuendage oma plaani selle perioodi pikendamiseks.</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">%.1f s</item>
+        <item quantity="other">%.1f s</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">Kuva %d valitud üksus</item>
+        <item quantity="other">Kuva %d valitud üksust</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">%1$d fail</item>
+        <item quantity="other">%1$d faili</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">Lisage %1$d segment (%2$d/%3$d)</item>
+        <item quantity="other">Lisage %1$d segmenti (%2$d/%3$d)</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">Pesa %1$d: lisage segment, mis ei ole lühem kui %2$s s</item>
+        <item quantity="other">Pesa %1$d: lisage segment, mis ei ole lühem kui %2$s s</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">Lõik %1$d. Lisage foto või video, mis on vähemalt %2$.1f sekundi pikkune</item>
+        <item quantity="other">Lõik %1$d. Lisage foto või video, mis on vähemalt %2$.1f sekundi pikkune</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">Jätkamiseks lisage veel %d segment</item>
+        <item quantity="other">Jätkamiseks lisage veel %d segmenti</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">%d tund</item>
+        <item quantity="other">%d tundi</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">%d millisekund</item>
+        <item quantity="other">%d millisekundit</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutit</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekundit</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videot</item>
+    </plurals>
+</resources>

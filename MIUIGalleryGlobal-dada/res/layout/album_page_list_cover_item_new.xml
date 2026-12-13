@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.gallery.widget.WHRatioRoundedImageView android:id="@id/album_common_cover" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Gallery.Widget.AlbumCover.Grid2" />
+    <ImageView android:id="@id/album_cloud_status" android:visibility="gone" android:layout_width="@dimen/album_common_cloud_status_view_size" android:layout_height="@dimen/album_common_cloud_status_view_size" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/album_type_indicator" android:visibility="gone" android:layout_width="@dimen/pinned_gallery_icon_logo_size" android:layout_height="@dimen/pinned_gallery_icon_logo_size" android:layout_marginBottom="@dimen/featured_shadow_radius" android:layout_marginStart="@dimen/featured_shadow_radius" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

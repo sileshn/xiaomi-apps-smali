@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/galleryplus_gallery_video_save_video_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_74" android:layout_margin="@dimen/galleryplus_dp_9_3" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center_vertical" android:id="@id/v_progress" android:padding="0.0dp" android:layout_width="@dimen/galleryplus_dp_20_7" android:layout_height="@dimen/galleryplus_dp_20_7" android:indeterminate="true" android:indeterminateDrawable="@anim/galleryplus_gallery_rotate_loadingbar" android:layout_marginStart="@dimen/galleryplus_dp_26_7" style="?android:progressBarStyleInverse" />
+    <TextView android:textSize="@dimen/galleryplus_sp_14_7" android:textColor="@color/galleryplus_gallery_top_bar_title" android:layout_gravity="center_vertical" android:id="@id/gallery_screenshot_save_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/galleryplus_screenshot_8k_saving" android:layout_marginStart="@dimen/galleryplus_dp_15_3" />
+</LinearLayout>

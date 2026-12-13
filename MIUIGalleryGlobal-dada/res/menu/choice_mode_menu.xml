@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_split_action_menu_group">
+        <item android:icon="@drawable/menu_item_action_favorite" android:id="@id/action_favorite" android:orderInCategory="1" android:title="@string/operation_favorites" android:checkable="true" android:showAsAction="always" />
+    </group>
+</menu>

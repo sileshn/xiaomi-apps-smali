@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@id/top_view_detail_today_of_year" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/view_detail_today_of_year_lyt" android:layout_width="match_parent" android:layout_height="@dimen/today_of_year_top_card_height" android:layout_marginStart="@dimen/detail_today_of_year_margin_start_and_end" android:layout_marginEnd="@dimen/detail_today_of_year_margin_start_and_end" layout="@layout/view_detail_today_of_year" />
+    </LinearLayout>
+    <com.miui.gallery.widget.DatePickerLayout android:layout_gravity="center|bottom" android:id="@id/date_picker" android:layout_width="wrap_content" android:layout_height="@dimen/floating_time_picker_height" android:layout_marginBottom="@dimen/take_pic_button_margin_bottom" android:layout_alignParentBottom="true" />
+</FrameLayout>

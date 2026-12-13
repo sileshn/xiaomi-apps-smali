@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">Duela ordubete</item>
+        <item quantity="other">Duela ordubete</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Duela ordu %d</item>
+        <item quantity="other">Duela %d ordu</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Duela ordu erdi</item>
+        <item quantity="other">Duela ordu erdi</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Ordu %d barru</item>
+        <item quantity="other">Ordu %d barru</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Ordu erdi barru</item>
+        <item quantity="other">Ordu erdi barru</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Berehala</item>
+        <item quantity="other">Berehala</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Minutu %d barru</item>
+        <item quantity="other">%d minutu barru</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Oraintxe bertan</item>
+        <item quantity="other">Oraintxe bertan</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Duela min %d</item>
+        <item quantity="other">Duela %d min</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">Elementu hau album pribatuan gehitu?</item>
+        <item quantity="other">Elementu hauek album pribatuan gehitu?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">Hodeiaren argazki %d gehitu da, \"Bilduma lokalak soilik erakutsi\" desaktibatu ikusteko.</item>
+        <item quantity="other">Hodeiaren %d argazki gehitu dira, \"Bilduma lokalak soilik erakutsi\" desaktibatu ikusteko.</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">" %2$d itemak ezin dira albumean gehitu. %1$s."</item>
+        <item quantity="other">" %2$d itemak ezin dira albumean gehitu. %1$s."</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d elementu ezin da album pribatuan gehitu. %1$s.</item>
+        <item quantity="other">%2$d elementu ezin dira album pribatuan gehitu. %1$s.</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d egun</item>
+        <item quantity="other">%d egun</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d hilabete</item>
+        <item quantity="other">%d hilabete</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d urte</item>
+        <item quantity="other">%d urte</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">Pertsona %1d zure aurrean</item>
+        <item quantity="other">%1d pertsona zure aurrean</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">Itxarote-denbora: %s or</item>
+        <item quantity="other">Itxarote-denbora: %s or</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">Itxarote-denbora: %s min</item>
+        <item quantity="other">Itxarote-denbora: %s min</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">Sortzen… | Itxarote-denbora: seg %d</item>
+        <item quantity="other">Sortzen… | Itxarote-denbora: seg %d</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">Sortzen… | Pertsona %d zure aurretik</item>
+        <item quantity="other">Sortzen… | %d pertsona zure aurretik</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">Itxarote-denbora: %d min</item>
+        <item quantity="other">Itxarote-denbora: %d min</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">Sortzen… | Seg %d falta da</item>
+        <item quantity="other">Sortzen… | %d seg falta dira</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">%s or</item>
+        <item quantity="other">%s or</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">Pertsona batek AA Irudi %d sor dezake gehienez.</item>
+        <item quantity="other">Pertsona batek %d AA Irudi sor ditzake gehienez.</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">Hautatu %1$d-%2$d argazki edo bideo (%3$d hautatuta)</item>
+        <item quantity="other">Hautatu %1$d-%2$d argazki edo bideo (%3$d hautatuta)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">Bideoaren iraupena ezin da segundo %d baino handiagoa izan</item>
+        <item quantity="other">Bideoaren iraupena ezin da %d segundo baino handiagoa izan</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">Argazkiak hautatzen (%d seg falta da)…</item>
+        <item quantity="other">Argazkiak hautatzen (%d seg falta dira)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">%d pertsonekin partekatuta</item>
+        <item quantity="other">%d pertsonekin partekatuta</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">%d argazki</item>
+        <item quantity="other">%d argazkiak</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">%1$d elementu | %2$s</item>
+        <item quantity="other">%1$d elementuen | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(%d elementu)</item>
+        <item quantity="other">(%d elementuen)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">%d bilduma</item>
+        <item quantity="other">%d bilduma</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">Album hau %s pertsona ikus dezake</item>
+        <item quantity="other">Album hau %s pertsona ikus dezakete</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">%2$d album, %1$s barne</item>
+        <item quantity="other">%2$d album, %1$s barne</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">Elementu %1$d</item>
+        <item quantity="other">%1$d elementu</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">Oroitzapen %d</item>
+        <item quantity="other">%d oroitzapen</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">%2$s -ren %1$d argazki gehituko dira</item>
+        <item quantity="other">%2$s -ren %1$d argazki gehituko dira</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">%2$s -ren %1$d argazki gehituko dira</item>
+        <item quantity="other">%2$s -ren %1$d argazki gehituko dira</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">Babeskopia berriro hasi %d ordutan</item>
+        <item quantity="other">Babeskopia berriro hasi %d ordutan</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">Elementu %d handiegia da babeskopia egiteko</item>
+        <item quantity="other">%d elementu handiegiak dira babeskopia egiteko</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">Minutu %d barru berriz hasiko da</item>
+        <item quantity="other">%d minutu barru berriz hasiko da</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">Gelditu argazkiak, bideoak, kontaktuak, oharrak eta beste elementuak hodeiarekin sinkronizatzen minutu %d -ez.</item>
+        <item quantity="other">Gelditu argazkiak, bideoak, kontaktuak, oharrak eta beste elementuak hodeiarekin sinkronizatzen %d minutuz.</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">%1$d argazki eta bideo | %2$s</item>
+        <item quantity="other">%1$d argazkiak eta bideoak | %2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">%1$d argazki eta bideo</item>
+        <item quantity="other">%1$d argazkiak eta bideoak</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">Argazki %d</item>
+        <item quantity="other">%d argazki</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">Ezabatu aukeratu ez zenuen argazki %d?</item>
+        <item quantity="other">Ezabatu aukeratu ez zenituen %d argazki?</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">Ezabatu argazki %d</item>
+        <item quantity="other">Ezabatu %d argazki</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">Mantendu aukeratutako argazki %d</item>
+        <item quantity="other">Mantendu %d aukeratutako argazki</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%d argazki</item>
+        <item quantity="other">%d argazki</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d bideo</item>
+        <item quantity="other">%d bideo</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">Ezin izan da %d elementu sinkronizatu behar adina hodeiko biltegiratzea ez dagoelako</item>
+        <item quantity="other">Ezin izan dira %d elementu sinkronizatu behar adina hodeiko biltegiratzea ez dagoelako</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">Collage-ek %1$d-%2$d elementu eduki ditzakete</item>
+        <item quantity="other">Collage-ek %1$d-%2$d elementu eduki ditzakete</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">%d argazki arte aukeratu</item>
+        <item quantity="other">%d argazkiak arte aukeratu</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d elementu aukeratuta</item>
+        <item quantity="other">%d elementu aukeratuta</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">Argazki sorta %d ezabatu?</item>
+        <item quantity="other">%d argazki sorta ezabatu?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">Argazki sorta %d ezabatu?</item>
+        <item quantity="other">%d argazki sorta ezabatu?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">Ezabatu (%ds)</item>
+        <item quantity="other">Ezabatu (%ds)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">Elementu %d ezabatuta</item>
+        <item quantity="other">%d elementu ezabatuta</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">Hautatutako elementu %d ezabatu? \"Duela gutxi ezabatutako elementuak\" atalera joan zaitezke berreskuratzeko edo betiko ezabatzeko.</item>
+        <item quantity="other">Hautatutako %d elementu ezabatu? \"Duela gutxi ezabatutako elementuak\" atalera joan zaitezke berreskuratzeko edo betiko ezabatzeko.</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">Elementu %d gailu guztietatik eta Xiaomi Cloud-etik ezabatu?</item>
+        <item quantity="other">%d elementu gailu guztietatik eta Xiaomi Cloud-etik ezabatu?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">Elementu %d ezabatu?</item>
+        <item quantity="other">%d elementu ezabatu?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">Elementu %d ezabatu?</item>
+        <item quantity="other">%d elementu ezabatu?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">Argazki sorta %d zure gailutik ezabatu?</item>
+        <item quantity="other">%d argazki sorta zure gailutik ezabatu?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">Ezin izan dira %1$d fitxategi deskargatu</item>
+        <item quantity="other">"Couldn't download %1$d files"</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">Fitxategi %1$d zain. Deskargatzen: %2$d/%3$d</item>
+        <item quantity="other">%1$d fitxategi zain. Deskargatzen: %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">Ezin izan dira %1$d fitxategi deskargatu, sare-konexioa egiaztatu eta berriro saiatu</item>
+        <item quantity="other">"Couldn't download %1$d files, check network connection and try again"</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">Elementuak hodeitik kargatzen (%2$d/%1$d)</item>
+        <item quantity="other">Elementuak hodeitik kargatzen (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">Ezin izan da gorde. Izen hau duen fitxategi %d bat existitzen da dagoeneko.</item>
+        <item quantity="other">Ezin izan da gorde. Izen hau duten %d fitxategi existitzen dira dagoeneko.</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">Guztira %d argazkia</item>
+        <item quantity="other">Guztira %d argazki</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">Argazkiak prozesatzen…</item>
+        <item quantity="other">Argazkiak prozesatzen…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">Ireki izan ez den %1$d argazki saihestu da.</item>
+        <item quantity="other">Ireki izan ez diren %1$d argazki saihestu dira.</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">Ezin izan da elementu %d-en babeskopia egin hodeiko memoria nahikorik ez dagoelako</item>
+        <item quantity="other">Ezin da %d elementuren babeskopia egin hodeiko memoria nahikorik ez dagoelako</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">Ez da elementu %d-en babeskopia egin</item>
+        <item quantity="other">Ez da %d elementuren babeskopia egin</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">Elementu %d-en babeskopia egiten datu mugikorrak erabiliz…</item>
+        <item quantity="other">%d elementuren babeskopia egiten datu mugikorrak erabiliz…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">Elementu %d-en babeskopia egiten…</item>
+        <item quantity="other">%d elementuren babeskopia egiten…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Duela ordu erdi</item>
+        <item quantity="other">Duela ordu erdi</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">%d elementu arte arrastatu dezakezu (argazkia sortak barne)</item>
+        <item quantity="other">%d elementu arte arrastatu ditzakezu (argazkia sortak barne)</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">%d elementu arte arrastatu dezakezu</item>
+        <item quantity="other">%d elementu arte arrastatu ditzakezu</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">Ordu %d</item>
+        <item quantity="other">%d ordu</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Ordubete barru</item>
+        <item quantity="other">Ordubete barru</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Ordu erdi barru</item>
+        <item quantity="other">Ordu erdi barru</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Berehala</item>
+        <item quantity="other">Berehala</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">Minutu 1 barru</item>
+        <item quantity="other">%d minutu barru</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Oraintxe bertan</item>
+        <item quantity="other">Oraintxe bertan</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d minutu</item>
+        <item quantity="other">%d minutu</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">%d minutu</item>
+        <item quantity="other">%d minutu</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">%d segundu</item>
+        <item quantity="other">%d segundu</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d elementu aukeratuta</item>
+        <item quantity="other">%d elementu aukeratuta</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Duela minutu 1</item>
+        <item quantity="other">Duela %d minutu</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d elementu sinkronizatzeko zain</item>
+        <item quantity="other">%1$d elementu sinkronizatzeko zain</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">%1$d argazki</item>
+        <item quantity="other">%1$d argazki</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$d argazki sinkronizatzeko zain</item>
+        <item quantity="other">%1$d argazki sinkronizatzeko zain</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">%1$d argazki sinkronizatzen…</item>
+        <item quantity="other">%1$d argazki sinkronizatzen…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">%1$d elementu sinkronizatzen…</item>
+        <item quantity="other">%1$d elementu sinkronizatzen…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">%1$d bideo sinkronizatzen…</item>
+        <item quantity="other">%1$d bideo sinkronizatzen…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d bideo</item>
+        <item quantity="other">%1$d bideo</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$d bideo sinkronizatzeko zain</item>
+        <item quantity="other">%1$d bideo sinkronizatzeko zain</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s eta beste pertsona %2$d</item>
+        <item quantity="other">%1$s eta beste %2$d pertsona</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d argazki</item>
+        <item quantity="other">%d argazki</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">Guztira elementu %1$d</item>
+        <item quantity="other">Guztira %1$d elementu</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">Elementu %d</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">Argazki %d hautatu</item>
+        <item quantity="other">%d argazki hautatu</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">%d egun</item>
+        <item quantity="other">%d egun</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">%d ordu</item>
+        <item quantity="other">%d ordu</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">Onartu gabeko %d elementu iragazi da</item>
+        <item quantity="other">Onartu gabeko %d elementu iragazi dira</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">PDF fitxategiek %d irudi arte eduki dezakete</item>
+        <item quantity="other">PDF fitxategiek %d irudi arte eduki ditzakete</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">Aukeratutako argazkiak ez daude gailuan. Mugikorraren datuak erabiliz deskargatu?</item>
+        <item quantity="other">Aukeratutako argazkiak ez daude gailuan. Mugikorraren datuak erabiliz deskargatu?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">Aukeratutako argazkiak ez daude gailuan. Deskargatuak izango dira.</item>
+        <item quantity="other">Aukeratutako argazkiak ez daude gailuan. Deskargatuak izango dira.</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">Aukeratutako argazkia (%d MB) ez dago gailuan. Datu mugikorrak erabiliz deskargatu?</item>
+        <item quantity="other">Aukeratutako argazkiak (%d MB) ez daude gailuan. Datu mugikorrak erabiliz deskargatu?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">%d fitxategi oraindik ez dago deskargatuta. Hala ere ezeztatu?</item>
+        <item quantity="other">%d fitxategi oraindik ez daude deskargatuta. Hala ere ezeztatu?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">Gainontzeko %d fitxategi deskargatzen</item>
+        <item quantity="other">Gainontzeko %d fitxategi deskargatzen</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">Ezin izan da fitxategi %d deskargatu. Sarera konektatu eta saiatu berriz.</item>
+        <item quantity="other">Ezin izan dira %d fitxategi deskargatu. Sarera konektatu eta saiatu berriz.</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">Ezin izan da %1$d fitxategi (%2$d MB) deskargatu. Konektatu sarera eta saiatu berriro.</item>
+        <item quantity="other">Ezin izan dira %1$d fitxategi (%2$d MB) deskargatu. Konektatu sarera eta saiatu berriro.</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">%1$d fitxategi (%2$d MB) oraindik ez dago deskargatuta. Datu mugikorrak erabiliz deskargatu?</item>
+        <item quantity="other">%1$d fitxategi (%2$d MB) oraindik ez daude deskargatuta. Datu mugikorrak erabiliz deskargatu?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">Elementu %1$d hautatuta</item>
+        <item quantity="other">%1$d elementu hautatuta</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">Ezin izan da fitxategi %d deskargatu. Saiatu berriz?</item>
+        <item quantity="other">Ezin izan dira %d fitxategi deskargatu. Saiatu berriz?</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">Ezin izan da fitxategi %1$d (%2$d MB) deskargatu. Saiatu berriz?</item>
+        <item quantity="other">Ezin izan dira %1$d (%2$d MB) fitxategi deskargatu. Saiatu berriz?</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">Gailuan ez dagoen %d argazki saltatu da.</item>
+        <item quantity="other">Gailuan ez dagoen %d argazki saltatu dira.</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">%1$d–%2$d elementu aukeratu</item>
+        <item quantity="other">%1$d–%2$d elementu aukeratu</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">%1$d ~ %2$d photo argazki aukeratu</item>
+        <item quantity="other">%1$d ~ %2$d photo argazki aukeratu</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">Elementu %d aukeratu</item>
+        <item quantity="other">%d elementu aukeratu</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">Zati %d hautatu</item>
+        <item quantity="other">%d zati hautatu</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">Hautatu zati %1$d (%2$d)</item>
+        <item quantity="other">Hautatu %1$d zati (%2$d)</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">Segmentu %1$d aukeratu</item>
+        <item quantity="other">%1$d segmentu aukeratu</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">Sartu karaktere %d gehiago arte</item>
+        <item quantity="other">Sartu %d karaktere gehiago arte</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">%1$d argazki berri aurkitu da</item>
+        <item quantity="other">%1$d argazki berri aurkitu dira</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">Ezin izan da itsatsi. Itsatsi elementu %d gehienez aldi berean.</item>
+        <item quantity="other">Ezin izan da itsatsi. Itsatsi %d elementu gehienez aldi berean.</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">%d elementu ezabatu orain?</item>
+        <item quantity="other">%d elementu ezabatu orain?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">Guztira %d argazkia</item>
+        <item quantity="other">Guztira %d argazki</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d elementu ezin da album pribatutik kendu. %1$s.</item>
+        <item quantity="other">%2$d elementu ezin dira album pribatutik kendu. %1$s.</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">Ezin izan da elementu %d leheneratu</item>
+        <item quantity="other">Ezin izan dira %d elementu leheneratu</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">%1$d argazki gehituta \"%2$s\"-ean eta datu-basean gehituta.</item>
+        <item quantity="other">%1$d argazki gehituta \"%2$s\"-ean eta datu-basean gehituta.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">%1$d argazki kenduta \"%2$s\"-tik eta datu-basean gehituta.</item>
+        <item quantity="other">%1$d argazki kenduta \"%2$s\"-tik eta datu-basean gehituta.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">%1$d argazki gehituta \"%2$s\"-ean.</item>
+        <item quantity="other">%1$d argazki gehituta \"%2$s\"-ean.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">%1$d argazki kenduta \"%2$s\"-tik.</item>
+        <item quantity="other">%1$d argazki kenduta \"%2$s\"-tik.</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">Elementu %d aurkituta</item>
+        <item quantity="other">%d elementu aurkituta</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">Elementu %d aurkituta</item>
+        <item quantity="other">%d elementu aurkituta</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">Segundo %d</item>
+        <item quantity="other">%d segundo</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">Ezin izan da partekatu. %d argazki oraindik prozesatzen…</item>
+        <item quantity="other">Ezin izan da partekatu. %d argazki oraindik prozesatzen…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">Aukeratu elementu %d gehienez bidaltzeko</item>
+        <item quantity="other">Aukeratu %d elementu gehienez bidaltzeko</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">Argazki %d igota</item>
+        <item quantity="other">%d argazki igota</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">Gela %1$d</item>
+        <item quantity="other">%1$d gela</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">Pantaila %1$d</item>
+        <item quantity="other">%1$d pantaila</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">Pantaila %1$d</item>
+        <item quantity="other">%1$d pantaila</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">Partekatutako pantaila %1$d</item>
+        <item quantity="other">Partekatutako %1$d pantaila</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">Elementu %d handiegia da sinkronizatzeko</item>
+        <item quantity="other">%d elementu handiegiak dira sinkronizatzeko</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">Ezin izan da elementu %d sinkronizatu. Zure biltegiratze plana eguneratu.</item>
+        <item quantity="other">Ezin izan dira %d elementu sinkronizatu. Zure biltegiratze plana eguneratu.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">Ezin izan da elementu %d sinkronizatu. Berriro saiatu.</item>
+        <item quantity="other">Ezin izan dira %d elementu sinkronizatu. Berriro saiatu.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">Ezin izan da elementu %d sinkronizatu. Albumaren jabearen hodeiko biltegiratzea beteta dago.</item>
+        <item quantity="other">Ezin izan dira %d elementu sinkronizatu. Albumaren jabearen hodeiko biltegiratzea beteta dago.</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">Ezin izan da bidali. Argazki sortak barne, elementuen kopurua %d baino handiagoa da.</item>
+        <item quantity="other">Ezin izan da bidali. Argazki sortak barne, elementuen kopurua %d baino handiagoa da.</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">Ezin izan da bidali. Elementu kopurua %d baino handiagoa da.</item>
+        <item quantity="other">Ezin izan da bidali. Elementu kopurua %d baino handiagoa da.</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">Segundo %1$d</item>
+        <item quantity="other">%1$d segundo</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">%d argazki optimizatu dira</item>
+        <item quantity="other">%d argazki optimizatu dira</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">%d argazki optimizatuta</item>
+        <item quantity="other">%d argazki optimizatuta</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">%d bideo optimizatuta</item>
+        <item quantity="other">%d bideo optimizatuta</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d argazki ez dira optimizatu. Geldi orain?</item>
+        <item quantity="other">%d argazki ez dira optimizatu. Geldi orain?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d argazki</item>
+        <item quantity="other">%d argazki</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">%d argazki falta dira</item>
+        <item quantity="other">%d argazki falta dira</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">%d elementu geratzen da optimizatzeko</item>
+        <item quantity="other">%d elementu geratzen dira optimizatzeko</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d bideo</item>
+        <item quantity="other">%d bideo</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">Elementu %d ez dago sinkronizatuta</item>
+        <item quantity="other">%d elementu ez daude sinkronizatuta</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">Elementu %d handiegia da babeskopia egiteko</item>
+        <item quantity="other">%d elementu handiegiak dira babeskopia egiteko</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d elementu</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">%d argazki sinkronizatuta</item>
+        <item quantity="other">%d argazki sinkronizatuta</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">%d bideo sinkronizatuta</item>
+        <item quantity="other">%d bideo sinkronizatuta</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">%d elementu sinkronizatzen datu mugikorrak erabilita</item>
+        <item quantity="other">%d elementu sinkronizatzen datu mugikorrak erabilita</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">%d elementu sinkronizatzen</item>
+        <item quantity="other">%d elementu sinkronizatzen</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s, %2$s elementu</item>
+        <item quantity="other">%1$s, %2$s item</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">Egun %d</item>
+        <item quantity="other">%d egun</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">Hilabete %d</item>
+        <item quantity="other">%d hilabete</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">Urte %d</item>
+        <item quantity="other">%d urte</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">Ezin izan da elementu %1$d transferitu</item>
+        <item quantity="other">Ezin izan dira %1$d elementu transferitu</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">Ezin izan da elementu %1$d transferitu. Bisitatu i.mi.com deskargatzeko.</item>
+        <item quantity="other">Ezin izan dira %1$d elementu transferitu. Bisitatu i.mi.com deskargatzeko.</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">Ezabatu (%ds)</item>
+        <item quantity="other">Ezabatu (%ds)</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">Hautatutako %d elementu betiko ezabatuko da hodeitik eta sinkronizatutako gailu guztietatik. Hala ere, ezabatu nahi duzu?</item>
+        <item quantity="other">Hautatutako %d elementu betiko ezabatuko dira hodeitik eta sinkronizatutako gailu guztietatik. Hala ere, ezabatu nahi dituzu?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">Ezin izango duzu aukeratutako %d elementu berreskuratu ezabatu ondoren. Ezabatu hala ere?</item>
+        <item quantity="other">Ezin izango duzu aukeratutako %d elementu berreskuratu ezabatu ondoren. Ezabatu hala ere?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">Hautatutako %d elementu betiko ezabatuko da. Hala ere, ezabatu nahi duzu?</item>
+        <item quantity="other">Hautatutako %d elementu betiko ezabatuko dira. Hala ere, ezabatu nahi dituzu?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">Ezin izango duzu aukeratutako %d elementu berreskuratu ezabatu ondoren. Ezabatu hala ere?</item>
+        <item quantity="other">Ezin izango duzu aukeratutako %d elementu berreskuratu ezabatu ondoren. Ezabatu hala ere?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">Ezin izango duzu aukeratutako %d elementu berreskuratu ezabatu ondoren. Ezabatu hala ere?</item>
+        <item quantity="other">Ezin izango duzu aukeratutako %d elementu berreskuratu ezabatu ondoren. Ezabatu hala ere?</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">Elementuak hemen gorde daitezke %1$d egunez (%2$s)</item>
+        <item quantity="other">Elementuak hemen gorde daitezke %1$d egunez (%2$s)</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">Elementuak hemen gorde daitezke egun %1$s-ez. Sakatu epe hau luzatzeko.</item>
+        <item quantity="other">Elementuak hemen gorde daitezke %1$s egunez. Sakatu epe hau luzatzeko.</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">Elementuak hemen gorde daitezke %1$d egunez. Eguneratu zure plana denbora luzatzeko.</item>
+        <item quantity="other">Elementuak hemen gorde daitezke %1$d egunez. Eguneratu zure plana denbora luzatzeko.</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">%.1fs</item>
+        <item quantity="other">%.1fs</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">Hautatutako elementu %d erakutsi</item>
+        <item quantity="other">Hautatutako %d elementu erakutsi</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">Fitxategi %1$d</item>
+        <item quantity="other">%1$d fitxategi</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">Segmentu %1$d gehitu (%2$d/%3$d)</item>
+        <item quantity="other">%1$d segmentu gehitu (%2$d/%3$d)</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">%1$d eremua: %2$s segundo baino luzeagoa den zati bat gehitu</item>
+        <item quantity="other">%1$d eremua: %2$s segundo baino luzeagoa den zati bat gehitu</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">%1$d segmentua. Gehitu gutxienez %2$.1f segundoko iraupena duen argazki edo bideo bat.</item>
+        <item quantity="other">%1$d segmentua. Gehitu gutxienez %2$.1f segundoko iraupena duen argazki edo bideo bat.</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">Zati %d gehiago gehitu jarraitzeko</item>
+        <item quantity="other">%d zati gehiago gehitu jarraitzeko</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">Ordu %d</item>
+        <item quantity="other">%d ordu</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">milisegundo %d</item>
+        <item quantity="other">%d milisegundo</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">Minutu %d</item>
+        <item quantity="other">%d minutu</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">Segundo %d</item>
+        <item quantity="other">%d segundo</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d bideo</item>
+        <item quantity="other">%d bideo</item>
+    </plurals>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/galleryplus_gallery_video_save_video_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_86_3" android:layout_marginBottom="@dimen/galleryplus_dp_9.33" android:paddingStart="@dimen/galleryplus_dp_36.67" android:paddingEnd="@dimen/galleryplus_dp_36.67" android:layout_marginStart="@dimen/galleryplus_dp_9.33" android:layout_marginEnd="@dimen/galleryplus_dp_9.33"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/galleryplus_dp_25">
+        <TextView android:textSize="@dimen/galleryplus_sp_14.67" android:textColor="@color/galleryplus_gallery_save_dialog_text" android:ellipsize="end" android:id="@id/gallery_video_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/galleryplus_dp_200" android:text="@string/galleryplus_gallery_video_save_video" android:singleLine="true" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/galleryplus_sp_14.67" android:textColor="@color/galleryplus_gallery_save_dialog_percent" android:id="@id/gallery_video_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ProgressBar android:id="@id/gallery_video_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/galleryplus_dp_12" android:max="100" android:progress="50" style="@style/galleryplus_Widget.ProgressBar.Horizontal" />
+</LinearLayout>

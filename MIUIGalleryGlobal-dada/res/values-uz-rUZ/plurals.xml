@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="one">1 soat oldin</item>
+        <item quantity="other">1 soat oldin</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d soat oldin</item>
+        <item quantity="other">%d soat oldin</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Yarim soat oldin</item>
+        <item quantity="other">Yarim soat oldin</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d soatdan keyin</item>
+        <item quantity="other">%d soatdan keyin</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Yarim soat ichida</item>
+        <item quantity="other">Yarim soat ichida</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Darhol</item>
+        <item quantity="other">Darhol</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d daqiqadan keyin</item>
+        <item quantity="other">%d daqiqadan keyin</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Hozirgina</item>
+        <item quantity="other">Hozirgina</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d daqiqa oldin</item>
+        <item quantity="other">%d daqiqa oldin</item>
+    </plurals>
+    <plurals name="add_secret_ensure_message">
+        <item quantity="one">Ushbu element shaxsiy albomga qo‘shilsinmi?</item>
+        <item quantity="other">Ushbu elementlar shaxsiy albomga qo‘shilsinmi?</item>
+    </plurals>
+    <plurals name="add_to_album_cloud_photo_count_tip">
+        <item quantity="one">%d ta bulut rasmi qo‘shildi, ko‘rish uchun \"Faqat mahalliy albomlarni ko‘rsatish\"ni o‘chiring.</item>
+        <item quantity="other">%d bulut rasmlari qo‘shildi, ko‘rish uchun \"Faqat mahalliy albomlarni ko‘rsatish\"ni o‘chiring.</item>
+    </plurals>
+    <plurals name="add_to_album_failed_with_reason_and_count">
+        <item quantity="one">" %2$d ta elementni albomga qo‘shib bo‘lmadi. %1$s."</item>
+        <item quantity="other">" %2$d ta elementni albomga qo‘shib bo‘lmadi. %1$s."</item>
+    </plurals>
+    <plurals name="add_to_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d ta elementni yashirin albomga qo‘shib bo‘lmadi. %1$s.</item>
+        <item quantity="other">%2$d ta elementni yashirin albomga qo‘shib bo‘lmadi. %1$s.</item>
+    </plurals>
+    <plurals name="age_day">
+        <item quantity="one">%d kun</item>
+        <item quantity="other">%d kun</item>
+    </plurals>
+    <plurals name="age_month">
+        <item quantity="one">%d oy</item>
+        <item quantity="other">%d oy</item>
+    </plurals>
+    <plurals name="age_year">
+        <item quantity="one">%d yil</item>
+        <item quantity="other">%d yil</item>
+    </plurals>
+    <plurals name="ai_create_image_queue">
+        <item quantity="one">Sizning oldingizda %1d kishi</item>
+        <item quantity="other">Sizning oldingizda %1d kishi</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_hour">
+        <item quantity="one">Kutish vaqti: %s soat</item>
+        <item quantity="other">Kutish vaqti: %s soat</item>
+    </plurals>
+    <plurals name="ai_create_remain_time_minute">
+        <item quantity="one">Kutish vaqti: %s min</item>
+        <item quantity="other">Kutish vaqti: %s daqiqa</item>
+    </plurals>
+    <plurals name="ai_creation_wait_message_time">
+        <item quantity="one">Yaratilmoqda… | Kutish vaqti: %d sek</item>
+        <item quantity="other">Yaratilmoqda… | Kutish vaqti: %d sek</item>
+    </plurals>
+    <plurals name="ai_creation_wait_queue">
+        <item quantity="one">Yaratilmoqda… | Sizning oldingizda %d kishi</item>
+        <item quantity="other">Yaratilmoqda… | Sizning oldingizda %d kishi</item>
+    </plurals>
+    <plurals name="ai_creation_wait_time_minute">
+        <item quantity="one">Kutish vaqti: %d min</item>
+        <item quantity="other">Kutish vaqti: %d daqiqa</item>
+    </plurals>
+    <plurals name="ai_enhance_bar_waiting">
+        <item quantity="one">Yaratilmoqda… | %d soniya qoldi</item>
+        <item quantity="other">Yaratilmoqda… | %d soniya qoldi</item>
+    </plurals>
+    <plurals name="ai_hour">
+        <item quantity="one">%s soat</item>
+        <item quantity="other">%s soat</item>
+    </plurals>
+    <plurals name="ai_image_over_limit_msg">
+        <item quantity="one">Bir kishi %d tagacha AI Tasvirini yaratishi mumkin.</item>
+        <item quantity="other">Bir kishi %d tagacha AI Tasvirini yaratishi mumkin.</item>
+    </plurals>
+    <plurals name="ai_minute">
+        <item quantity="one">%d daq</item>
+        <item quantity="other">%d daq</item>
+    </plurals>
+    <plurals name="ai_search_picker_hint_text">
+        <item quantity="one">%1$d-%2$d ta rasm yoki videoni tanlang (%3$d tanlangan)</item>
+        <item quantity="other">%1$d-%2$d ta rasm yoki videoni tanlang (%3$d tanlangan)</item>
+    </plurals>
+    <plurals name="ai_search_picker_total_duration_exceed_limit">
+        <item quantity="one">Videoning umumiy davomiyligi %d soniyadan oshmasligi kerak</item>
+        <item quantity="other">Videoning umumiy davomiyligi %d soniyadan oshmasligi kerak</item>
+    </plurals>
+    <plurals name="ai_select_photo_time_count">
+        <item quantity="one">Rasmlar tanlanmoqda (%d soniya qoldi)…</item>
+        <item quantity="other">Rasmlar tanlanmoqda (%d soniya qoldi)…</item>
+    </plurals>
+    <plurals name="album_already_share_user_count">
+        <item quantity="one">%d odamga jo‘natildi</item>
+        <item quantity="other">%d odamga jo‘natildi</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="one">%d ta rasm</item>
+        <item quantity="other">%d ta rasm</item>
+    </plurals>
+    <plurals name="album_count_and_size">
+        <item quantity="one">%1$d element | %2$s</item>
+        <item quantity="other">%1$d element | %2$s</item>
+    </plurals>
+    <plurals name="album_item_msg_format">
+        <item quantity="one">(%d ob‘ekt)</item>
+        <item quantity="other">(%d ob‘ekt)</item>
+    </plurals>
+    <plurals name="album_item_msg_format_new">
+        <item quantity="one">%d ta albom</item>
+        <item quantity="other">%d ta albom</item>
+    </plurals>
+    <plurals name="album_member">
+        <item quantity="one">Ushbu albomni %s odam ko‘ra oladi</item>
+        <item quantity="other">Ushbu albomni %s odam ko‘ra oladi</item>
+    </plurals>
+    <plurals name="album_permission_subtitle_multiple">
+        <item quantity="one">%2$d ta albom, shu jumladan %1$s</item>
+        <item quantity="other">%2$d ta albom, shu jumladan %1$s</item>
+    </plurals>
+    <plurals name="album_photo_count_text">
+        <item quantity="one">%1$d ta element</item>
+        <item quantity="other">%1$d ta element</item>
+    </plurals>
+    <plurals name="all_story_count_desc">
+        <item quantity="one">%d xotira</item>
+        <item quantity="other">%d xotira</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_new_pictures">
+        <item quantity="one">%2$sning %1$d rasmi qo‘shiladi</item>
+        <item quantity="other">%2$sning %1$d rasmi qo‘shiladi</item>
+    </plurals>
+    <plurals name="baby_album_sharer_recommand_old_pictures">
+        <item quantity="one">%2$sning %1$d rasmi qo‘shiladi</item>
+        <item quantity="other">%2$sning %1$d rasmi qo‘shiladi</item>
+    </plurals>
+    <plurals name="backup_after_hours">
+        <item quantity="one">Nusxalashni %d soat ichida davom ettirish</item>
+        <item quantity="other">Nusxalashni %d soat ichida davom ettirish</item>
+    </plurals>
+    <plurals name="backup_file_over_size_title">
+        <item quantity="one">%d ta juda katta ob‘ekt</item>
+        <item quantity="other">%d ta juda katta ob‘ekt</item>
+    </plurals>
+    <plurals name="backup_pause_desc">
+        <item quantity="one">%d daq ichida davom ettiriladi</item>
+        <item quantity="other">%d daq ichida davom ettiriladi</item>
+    </plurals>
+    <plurals name="backup_pause_dialog_message">
+        <item quantity="one">Rasmlar, videolar, kontaktlar, qaydlar va boshqa elementlarni bulut bilan sinxronlashni %d daqiqaga to‘xtatish.</item>
+        <item quantity="other">Rasmlar, videolar, kontaktlar, qaydlar va boshqa elementlarni bulut bilan sinxronlashni %d daqiqaga to‘xtatish.</item>
+    </plurals>
+    <plurals name="backuping_desc_gprs">
+        <item quantity="one">%1$d ta rasm yoki video | %2$s</item>
+        <item quantity="other">%1$d ta rasm yoki video | %2$s</item>
+    </plurals>
+    <plurals name="backuping_desc_normal">
+        <item quantity="one">%1$d rasm yoki video</item>
+        <item quantity="other">%1$d rasm yoki video</item>
+    </plurals>
+    <plurals name="burst_image_download_item_title_count">
+        <item quantity="one">%d ta rasm</item>
+        <item quantity="other">%d ta rasm</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_message">
+        <item quantity="one">Tanlanmagan %d ta rasm o‘chirilsinmi?</item>
+        <item quantity="other">Tanlanmagan %d ta rasm o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="burst_save_confirm_dialog_title">
+        <item quantity="one">%d ta rasmni o‘chirish</item>
+        <item quantity="other">%d ta rasmni o‘chirish</item>
+    </plurals>
+    <plurals name="burst_save_selected">
+        <item quantity="one">%d ta tanlangan rasmni qoldirish</item>
+        <item quantity="other">%d ta tanlangan rasmni qoldirish</item>
+    </plurals>
+    <plurals name="cloud_storage_photo_num">
+        <item quantity="one">%d ta rasm</item>
+        <item quantity="other">%d ta rasm</item>
+    </plurals>
+    <plurals name="cloud_storage_video_num">
+        <item quantity="one">%d ta video</item>
+        <item quantity="other">%d ta video</item>
+    </plurals>
+    <plurals name="cloud_storage_warn_title_link">
+        <item quantity="one">Bulut xotirasi yetarli emasligi sababli %d ta element sinxronlanmadi</item>
+        <item quantity="other">Bulut xotirasi yetarli emasligi sababli %d ta element sinxronlanmadi</item>
+    </plurals>
+    <plurals name="collage_select_image_dynamic_range">
+        <item quantity="one">"Kollajlar %1$d–%2$d elementni o'z ichiga olishi mumkin"</item>
+        <item quantity="other">"Kollajlar %1$d–%2$d elementlarni o'z ichiga olishi mumkin"</item>
+    </plurals>
+    <plurals name="creation_max_image">
+        <item quantity="one">Eng ko‘p %d ta rasm tanlang</item>
+        <item quantity="other">Eng ko‘p %d ta rasm tanlang</item>
+    </plurals>
+    <plurals name="custom_select_title_items_selected">
+        <item quantity="one">%d ta element tanlandi</item>
+        <item quantity="other">%d ta element tanlandi</item>
+    </plurals>
+    <plurals name="delete_brust_title">
+        <item quantity="one">%d ta seriya rasmi o‘chirilsinmi?</item>
+        <item quantity="other">%d ta seriya rasmi o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="delete_burst_photo_from_local">
+        <item quantity="one">%d ta seriya rasmi o‘chirilsinmi?</item>
+        <item quantity="other">%d ta seriya rasmi o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="delete_confirm_count_down">
+        <item quantity="one">O‘chirish (%d son.)</item>
+        <item quantity="other">O‘chirish (%d son.)</item>
+    </plurals>
+    <plurals name="delete_finish_format">
+        <item quantity="one">%d ta element o‘chirildi</item>
+        <item quantity="other">%d ta element o‘chirildi</item>
+    </plurals>
+    <plurals name="delete_media_dialog_local">
+        <item quantity="one">%d ta tanlangan element o‘chirilsinmi? Ularni tiklash yoki butunlay o‘chirish uchun \"Yaqinda o‘chirilgan elementlar\"ga o‘tishingiz mumkin.</item>
+        <item quantity="other">%d ta tanlangan element o‘chirilsinmi? Ularni tiklash yoki butunlay o‘chirish uchun \"Yaqinda o‘chirilgan elementlar\"ga o‘tishingiz mumkin.</item>
+    </plurals>
+    <plurals name="delete_media_from_all_devices_and_cloud_msg">
+        <item quantity="one">%d ta element barcha qurilmalar va Xiaomi Cloud‘dan o‘chirilsinmi?</item>
+        <item quantity="other">%d ta element barcha qurilmalar va Xiaomi Cloud‘dan o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="delete_media_from_local">
+        <item quantity="one">%d ta element o‘chirilsinmi?</item>
+        <item quantity="other">%d ta element o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="delete_media_title">
+        <item quantity="one">%d ta element o‘chirilsinmi?</item>
+        <item quantity="other">%d ta ob‘ekt o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="delete_third_party_burst_photo">
+        <item quantity="one">Qurilmangizdagi %d ta seriya rasmi o‘chirilsinmi?</item>
+        <item quantity="other">Qurilmangizdagi %d ta seriya rasmi o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="download_error">
+        <item quantity="one">%1$d faylni yuklab olib bo‘lmadi</item>
+        <item quantity="other">%1$d faylni yuklab olib bo‘lmadi</item>
+    </plurals>
+    <plurals name="download_progress_file_message">
+        <item quantity="one">%1$d ta fayl navbatda. Yuklab olinmoqda: %2$d/%3$d</item>
+        <item quantity="other">%1$d ta fayl navbatda. Yuklab olinmoqda: %2$d/%3$d</item>
+    </plurals>
+    <plurals name="download_retry_message">
+        <item quantity="one">%1$d ta faylni yuklab olib bo‘lmadi, tarmoq bog‘lanishini tekshirib qaytadan urinib ko‘ring</item>
+        <item quantity="other">%1$d ta faylni yuklab olib bo‘lmadi, tarmoq bog‘lanishini tekshirib qaytadan urinib ko‘ring</item>
+    </plurals>
+    <plurals name="downloading_title_link">
+        <item quantity="one">Bulutdan elementlar yuklash (%2$d/%1$d)</item>
+        <item quantity="other">Bulutdan elementlar yuklash (%2$d/%1$d)</item>
+    </plurals>
+    <plurals name="drop_contain_several_same_name_file">
+        <item quantity="one">Saqlab boʻlmadi. Bu nomli %d fayl allaqachon mavjud.</item>
+        <item quantity="other">Saqlab boʻlmadi. Bu nomli %d fayl allaqachon mavjud.</item>
+    </plurals>
+    <plurals name="face_count">
+        <item quantity="one">Jami %d ta rasm</item>
+        <item quantity="other">Jami %d ta rasm</item>
+    </plurals>
+    <plurals name="fail_reason_processing_file">
+        <item quantity="one">Rasm qayta ishlanmoqda…</item>
+        <item quantity="other">Rasmlar qayta ishlanmoqda…</item>
+    </plurals>
+    <plurals name="fast_share_auto_render_failed">
+        <item quantity="one">Chizib bo‘lmagan %1$d ta rasm o‘tkazildi.</item>
+        <item quantity="other">Chizib bo‘lmagan %1$d ta rasm o‘tkazildi.</item>
+    </plurals>
+    <plurals name="global_cloud_storage_warn_title_link">
+        <item quantity="one">Bulutli xotira yetarli emasligi sababli %d ta elementni zaxiralab bo‘lmadi</item>
+        <item quantity="other">Bulutli xotira yetarli emasligi sababli %d ta elementni zaxiralab bo‘lmadi</item>
+    </plurals>
+    <plurals name="global_sync_error_title">
+        <item quantity="one">%d ta element zaxiralanmadi</item>
+        <item quantity="other">%d ta element zaxiralanmadi</item>
+    </plurals>
+    <plurals name="global_syncing_gprs_title_link">
+        <item quantity="one">%d ta fayl mobil internet orqali zaxiralanmoqda…</item>
+        <item quantity="other">%d ta fayl mobil internet orqali zaxiralanmoqda…</item>
+    </plurals>
+    <plurals name="global_syncing_title_link">
+        <item quantity="one">%d ta element zaxiralanmoqda…</item>
+        <item quantity="other">%d ta element zaxiralanmoqda…</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Yarim soat oldin</item>
+        <item quantity="other">Yarim soat oldin</item>
+    </plurals>
+    <plurals name="home_page_share_burst_over_limit_toast">
+        <item quantity="one">Siz ko‘pi bilan %d ta elementni sudrab olishingiz mumkin (jumladan, seriya rasmlari)</item>
+        <item quantity="other">Siz ko‘pi bilan %d ta elementni sudrab olishingiz mumkin (jumladan, seriya rasmlari)</item>
+    </plurals>
+    <plurals name="home_page_share_count_over_limit_toast">
+        <item quantity="one">Siz %d tagacha elementni tortib olishingiz mumkin</item>
+        <item quantity="other">Siz %d tagacha elementni tortib olishingiz mumkin</item>
+    </plurals>
+    <plurals name="hours_talkback">
+        <item quantity="one">%d soat</item>
+        <item quantity="other">%d soat</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 soat ichida</item>
+        <item quantity="other">1 soat ichida</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Yarim soat ichida</item>
+        <item quantity="other">Yarim soat ichida</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Darhol</item>
+        <item quantity="other">Darhol</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 daqiqa ichida</item>
+        <item quantity="other">%d daqiqa ichida</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Hozirgina</item>
+        <item quantity="other">Hozirgina</item>
+    </plurals>
+    <plurals name="minutes_talkback">
+        <item quantity="one">%d daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="miplay_time_minute_unit">
+        <item quantity="one">%d daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="miplay_time_second_unit">
+        <item quantity="one">%d soniya</item>
+        <item quantity="other">%d soniya</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d ta element tanlandi</item>
+        <item quantity="other">%d ta element tanlandi</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 daqiqa oldin</item>
+        <item quantity="other">%d daqiqa oldin</item>
+    </plurals>
+    <plurals name="number_of_images_and_videos_to_upload">
+        <item quantity="one">%1$d ta element sinxronlashni kutmoqda</item>
+        <item quantity="other">%1$d ta element sinxronlashni kutmoqda</item>
+    </plurals>
+    <plurals name="number_of_images_synced">
+        <item quantity="one">Rasm: %1$d</item>
+        <item quantity="other">%1$d ta rasm</item>
+    </plurals>
+    <plurals name="number_of_images_to_upload">
+        <item quantity="one">%1$d ta rasm sinxronlashni kutmoqda</item>
+        <item quantity="other">%1$d ta rasm sinxronlashni kutmoqda</item>
+    </plurals>
+    <plurals name="number_of_uploading_images">
+        <item quantity="one">%1$d ta rasm sinxronlanmoqda…</item>
+        <item quantity="other">%1$d ta rasm sinxronlanmoqda…</item>
+    </plurals>
+    <plurals name="number_of_uploading_images_and_videos">
+        <item quantity="one">%1$d ta element sinxronlanmoqda…</item>
+        <item quantity="other">%1$d ta element sinxronlanmoqda…</item>
+    </plurals>
+    <plurals name="number_of_uploading_videos">
+        <item quantity="one">%1$d ta video sinxronlanmoqda…</item>
+        <item quantity="other">%1$d ta video sinxronlanmoqda…</item>
+    </plurals>
+    <plurals name="number_of_videos_synced">
+        <item quantity="one">%1$d ta video</item>
+        <item quantity="other">%1$d ta video</item>
+    </plurals>
+    <plurals name="number_of_videos_to_upload">
+        <item quantity="one">%1$d ta video sinxronlashni kutmoqda</item>
+        <item quantity="other">%1$d ta video sinxronlashni kutmoqda</item>
+    </plurals>
+    <plurals name="other_group_name">
+        <item quantity="one">%1$s va %2$d ta boshqa odam</item>
+        <item quantity="other">%1$s va %2$d ta boshqa odam</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d ta rasm</item>
+        <item quantity="other">%d ta rasm</item>
+    </plurals>
+    <plurals name="photo_count_format">
+        <item quantity="one">Jami %1$d ta element</item>
+        <item quantity="other">Jami %1$d ta element</item>
+    </plurals>
+    <plurals name="photo_count_talkback">
+        <item quantity="one">%d ta element</item>
+        <item quantity="other">%d ta element</item>
+    </plurals>
+    <plurals name="photo_picker_title_format">
+        <item quantity="one">%d ta rasm tanlang</item>
+        <item quantity="other">%d ta rasm tanlang</item>
+    </plurals>
+    <plurals name="photo_remain_days">
+        <item quantity="one">%d kun</item>
+        <item quantity="other">%d kun</item>
+    </plurals>
+    <plurals name="photo_remain_hours">
+        <item quantity="one">%d soat</item>
+        <item quantity="other">%d soat</item>
+    </plurals>
+    <plurals name="pic_to_pdf_filter_count">
+        <item quantity="one">Qo‘llanmaydigan %d ta element filtrlandi</item>
+        <item quantity="other">Qo‘llanmaydigan %d ta element filtrlandi</item>
+    </plurals>
+    <plurals name="pic_to_pdf_support_max_count">
+        <item quantity="one">PDF fayllarda %d gacha rasm bo‘lishi mumkin</item>
+        <item quantity="other">PDF fayllarda %d tagacha rasm bo‘lishi mumkin</item>
+    </plurals>
+    <plurals name="picker_all_image_need_download">
+        <item quantity="one">Tanlangan rasm qurilmada mavjud emas. Mobil internet orqali yuklab olinsinmi?</item>
+        <item quantity="other">Tanlangan rasmlar qurilmada mavjud emas. Mobil internet orqali yuklab olinsinmi?</item>
+    </plurals>
+    <plurals name="picker_all_image_will_download">
+        <item quantity="one">Tanlangan rasm qurilmada mavjud emas. U yuklab olinadi.</item>
+        <item quantity="other">Tanlangan rasmlar qurilmada mavjud emas. Ular yuklab olinadilar.</item>
+    </plurals>
+    <plurals name="picker_all_origin_need_download">
+        <item quantity="one">Tanlangan rasm (%dMB) qurilmada mavjud emas. Mobil internet orqali yuklab olinsinmi?</item>
+        <item quantity="other">Tanlangan rasmlar (%dMB) qurilmada mavjud emas. Mobil internet orqali yuklab olinsinmi?</item>
+    </plurals>
+    <plurals name="picker_cancel_confirm_message">
+        <item quantity="one">%d ta fayl hali yuklab olinmadi. Baribir bekor qilinsinmi?</item>
+        <item quantity="other">%d ta fayl hali yuklab olinmadi. Baribir bekor qilinsinmi?</item>
+    </plurals>
+    <plurals name="picker_file_will_download">
+        <item quantity="one">Qolgan %d ta fayl yuklab olinmoqda</item>
+        <item quantity="other">Qolgan %d ta fayl yuklab olinmoqda</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_image_confirm_message">
+        <item quantity="one">%d faylni yuklab bo‘lmadi. Tarmoqqa ulaning va qaytadan urining.</item>
+        <item quantity="other">%d faylni yuklab bo‘lmadi. Tarmoqqa ulaning va qaytadan urining.</item>
+    </plurals>
+    <plurals name="picker_no_network_retry_origin_confirm_message">
+        <item quantity="one">%1$d ta faylni yuklab olib bo‘lmadi (%2$d MB). Tarmoqqa bog‘lanib qaytadan ko‘ring.</item>
+        <item quantity="other">%1$d ta faylni yuklab olib bo‘lmadi (%2$d MB). Tarmoqqa bog‘lanib qaytadan ko‘ring.</item>
+    </plurals>
+    <plurals name="picker_origin_need_to_download">
+        <item quantity="one">%1$d ta fayl hali yuklab olinmadi (%2$dMB). Mobil internet orqali yuklab olinsinmi?</item>
+        <item quantity="other">%1$d ta fayl hali yuklab olinmadi (%2$dMB). Mobil internet orqali yuklab olinsinmi?</item>
+    </plurals>
+    <plurals name="picker_overview_page_title">
+        <item quantity="one">%1$d ta element tanlandi</item>
+        <item quantity="other">%1$d ta element tanlandi</item>
+    </plurals>
+    <plurals name="picker_retry_image_confirm_message">
+        <item quantity="one">%d faylni yuklab bo‘lmadi. Qayta urinib ko‘ring?</item>
+        <item quantity="other">%d faylni yuklab bo‘lmadi. Qayta urinib ko‘ring?</item>
+    </plurals>
+    <plurals name="picker_retry_origin_confirm_message">
+        <item quantity="one">%1$d faylni yuklab bo‘lmadi (%2$d MB). Qayta urinib ko‘rasizmi?</item>
+        <item quantity="other">%1$d faylni yuklab bo‘lmadi (%2$d MB). Qayta urinib ko‘rasizmi?</item>
+    </plurals>
+    <plurals name="picker_skip_unavailable_images">
+        <item quantity="one">Qurilmada mavjud bo‘lmagan %d ta rasm o‘tkazildi.</item>
+        <item quantity="other">Qurilmada mavjud bo‘lmagan %d ta rasm o‘tkazildi.</item>
+    </plurals>
+    <plurals name="picker_title_format_allow_image_and_video">
+        <item quantity="one">%1$d–%2$d ta elementni tanlang</item>
+        <item quantity="other">%1$d–%2$d ta elementni tanlang</item>
+    </plurals>
+    <plurals name="picker_title_selection_format_multiple_os2">
+        <item quantity="one">%1$d ~ %2$d ta rasm tanlang</item>
+        <item quantity="other">%1$d ~ %2$d ta rasm tanlang</item>
+    </plurals>
+    <plurals name="picker_title_specify_format_allow_image_and_video">
+        <item quantity="one">%d ta elementni tanlang</item>
+        <item quantity="other">%d ta elementni tanlang</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component">
+        <item quantity="one">%d segmentni tanlang</item>
+        <item quantity="other">%d segmentlarni tanlang</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format">
+        <item quantity="one">%1$d segmentni tanlang (%2$d)</item>
+        <item quantity="other">%1$d segmentlarni tanlang (%2$d)</item>
+    </plurals>
+    <plurals name="picker_title_video_editor_component_format_os2">
+        <item quantity="one">%1$d ta segmentni tanlang</item>
+        <item quantity="other">%1$d ta segmentni tanlang</item>
+    </plurals>
+    <plurals name="privacy_watermark_word_count_not_full">
+        <item quantity="one">Yana %d tagacha belgi kiriting</item>
+        <item quantity="other">Yana %d tagacha belgi kiriting</item>
+    </plurals>
+    <plurals name="quickly_discovery_message_format">
+        <item quantity="one">%1$d ta yangi rasm topildi</item>
+        <item quantity="other">%1$d ta yangi rasm topildi</item>
+    </plurals>
+    <plurals name="re_edit_paste_points_too_many_files_error">
+        <item quantity="one">"Joylashtirib bo'lmadi. Bir vaqtning o'zida %d tagacha elementni joylashtiring."</item>
+        <item quantity="other">"Joylashtirib bo'lmadi. Bir vaqtning o'zida %d tagacha elementni joylashtiring."</item>
+    </plurals>
+    <plurals name="rear_screen_confirm_delete_media_title">
+        <item quantity="one">%d ta element o‘chirilsinmi?</item>
+        <item quantity="other">%d ta element o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="remind_face_recommend_confirm_text">
+        <item quantity="one">Jami %d ta rasm</item>
+        <item quantity="other">Jami %d ta rasm</item>
+    </plurals>
+    <plurals name="remove_from_secret_failed_with_reason_and_count">
+        <item quantity="one">%2$d ta element shaxsiy albomdan olib tashlanmaydi. %1$s.</item>
+        <item quantity="other">%2$d ta element shaxsiy albomdan olib tashlanmaydi. %1$s.</item>
+    </plurals>
+    <plurals name="restore_failed_count">
+        <item quantity="one">"%d ta elementni tiklab bo'lmadi"</item>
+        <item quantity="other">"%d ta elementni tiklab bo'lmadi"</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_negative">
+        <item quantity="one">%1$d ta rasm \"%2$s\" va ma’lumotlar bazasiga qo‘shildi.</item>
+        <item quantity="other">%1$d ta rasm \"%2$s\" va ma’lumotlar bazasiga qo‘shildi.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_and_contribute_false_positive">
+        <item quantity="one">%1$d ta rasm \"%2$s\"dan olib tashlanib ma’lumotlar bazasiga qo‘shildi.</item>
+        <item quantity="other">%1$d ta rasm \"%2$s\"dan olib tashlanib ma’lumotlar bazasiga qo‘shildi.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_negative">
+        <item quantity="one">%1$d ta rasm \"%2$s\"ga qo‘shildi.</item>
+        <item quantity="other">%1$d ta rasm \"%2$s\"ga qo‘shildi.</item>
+    </plurals>
+    <plurals name="search_feedback_done_mark_false_positive">
+        <item quantity="one">%1$d ta rasm \"%2$s\"dan olib tashlandi.</item>
+        <item quantity="other">%1$d ta rasm \"%2$s\"dan olib tashlandi.</item>
+    </plurals>
+    <plurals name="search_title_ai">
+        <item quantity="one">%d element topildi</item>
+        <item quantity="other">%d ta elementlar topildi</item>
+    </plurals>
+    <plurals name="search_title_new_ai">
+        <item quantity="one">%d ta element topildi</item>
+        <item quantity="other">%d ta element topildi</item>
+    </plurals>
+    <plurals name="seconds_talkback">
+        <item quantity="one">%d soniya</item>
+        <item quantity="other">%d soniya</item>
+    </plurals>
+    <plurals name="send_processing_files_error">
+        <item quantity="one">Ulashib bo‘lmadi. %d ta rasm ishlab chiqarilmoqda…</item>
+        <item quantity="other">Ulashib bo‘lmadi. %d ta rasm ishlab chiqarilmoqda…</item>
+    </plurals>
+    <plurals name="send_too_many_files_error">
+        <item quantity="one">Yuborish uchun %d tagacha elementni tanlang</item>
+        <item quantity="other">Yuborish uchun %d tagacha elementni tanlang</item>
+    </plurals>
+    <plurals name="share_album_detail_photo_count">
+        <item quantity="one">%d ta rasm yuklandi</item>
+        <item quantity="other">%d ta rasm yuklandi</item>
+    </plurals>
+    <plurals name="share_album_home_pref_rooms">
+        <item quantity="one">%1$d ta xona</item>
+        <item quantity="other">%1$d ta xona</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screen_devices">
+        <item quantity="one">%1$d ta ekran</item>
+        <item quantity="other">%1$d ta ekran</item>
+    </plurals>
+    <plurals name="share_album_home_pref_screens">
+        <item quantity="one">%1$d ta ekran</item>
+        <item quantity="other">%1$d ta ekran</item>
+    </plurals>
+    <plurals name="share_album_home_pref_share_home_summary">
+        <item quantity="one">%1$d ta ulashilgan ekran</item>
+        <item quantity="other">%1$d ta ulashilgan ekran</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_oversize">
+        <item quantity="one">%d ta element katta sababli sinxronlanmadi</item>
+        <item quantity="other">%d ta element katta sababli sinxronlanmadi</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_owner_upload_error">
+        <item quantity="one">%d ta elementni sinxronlab bo‘lmadi. Xotira rejangizni oshiring.</item>
+        <item quantity="other">%d ta elementni sinxronlab bo‘lmadi. Xotira rejangizni oshiring.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_retry">
+        <item quantity="one">%d ta elementni sinxronlab bo‘lmadi. Qaytadan urinib ko‘ring.</item>
+        <item quantity="other">%d ta elementni sinxronlab bo‘lmadi. Qaytadan urinib ko‘ring.</item>
+    </plurals>
+    <plurals name="share_album_sync_textline_sharer_upload_error">
+        <item quantity="one">%d ta element sinxronlanmadi. Ushbu albom egasining bulutli xotirasida joy mavjud emas.</item>
+        <item quantity="other">%d ta element sinxronlanmadi. Ushbu albom egasining bulutli xotirasida joy mavjud emas.</item>
+    </plurals>
+    <plurals name="share_burst_over_limit_toast">
+        <item quantity="one">Yuborib bo‘lmadi. Ochiq suratlar bilan birga jami elementlar soni %d dan oshadi.</item>
+        <item quantity="other">Yuborib bo‘lmadi. Ochiq suratlar bilan birga jami elementlar soni %d dan oshadi.</item>
+    </plurals>
+    <plurals name="share_count_over_limit_toast">
+        <item quantity="one">Yuborib bo‘lmadi. Jami elementlar %d dan oshadi.</item>
+        <item quantity="other">Yuborib bo‘lmadi. Jami elementlar %d dan oshadi.</item>
+    </plurals>
+    <plurals name="slideshow_interval_value">
+        <item quantity="one">%1$d soniya</item>
+        <item quantity="other">%1$d soniya</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count">
+        <item quantity="one">%d ta rasm optimallashtirildi</item>
+        <item quantity="other">%d ta rasm optimallashtirildi</item>
+    </plurals>
+    <plurals name="slim_complete_photo_count_v2">
+        <item quantity="one">%d ta rasm optimallashtirildi</item>
+        <item quantity="other">%d ta rasm optimallashtirildi</item>
+    </plurals>
+    <plurals name="slim_complete_video_count">
+        <item quantity="one">%d ta video optimallashtirildi</item>
+        <item quantity="other">%d ta video optimallashtirildi</item>
+    </plurals>
+    <plurals name="slim_exit_dialog_message">
+        <item quantity="one">%d ta rasmni oprtimallashtirib bo‘lmadi. To‘xtatilsinmi?</item>
+        <item quantity="other">%d ta rasmni oprtimallashtirib bo‘lmadi. To‘xtatilsinmi?</item>
+    </plurals>
+    <plurals name="slim_photo_count">
+        <item quantity="one">%d ta rasm</item>
+        <item quantity="other">%d ta rasm</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count">
+        <item quantity="one">%d ta rasm qoldi</item>
+        <item quantity="other">%d ta rasm qoldi</item>
+    </plurals>
+    <plurals name="slim_remain_photo_count_v2">
+        <item quantity="one">Optimallashtiriladigan %d ta element qoldi</item>
+        <item quantity="other">Optimallashtiriladigan %d ta element qoldi</item>
+    </plurals>
+    <plurals name="slim_videos_count">
+        <item quantity="one">%d ta video</item>
+        <item quantity="other">%d ta video</item>
+    </plurals>
+    <plurals name="sync_error_title">
+        <item quantity="one">%d ta element sinxronlanmagan</item>
+        <item quantity="other">%d ta element sinxronlanmagan</item>
+    </plurals>
+    <plurals name="sync_oversized_count">
+        <item quantity="one">%d ta juda katta ob‘ekt</item>
+        <item quantity="other">%d ta juda katta ob‘ekt</item>
+    </plurals>
+    <plurals name="sync_total_count">
+        <item quantity="one">%d ta element</item>
+        <item quantity="other">%d ta element</item>
+    </plurals>
+    <plurals name="synced_photo_count">
+        <item quantity="one">%d ta rasm sinxronlandi</item>
+        <item quantity="other">%d ta rasm sinxronlandi</item>
+    </plurals>
+    <plurals name="synced_videos_count">
+        <item quantity="one">%d ta video sinxronlandi</item>
+        <item quantity="other">%d ta video sinxronlandi</item>
+    </plurals>
+    <plurals name="syncing_gprs_title_link">
+        <item quantity="one">Mobil internetdan foydalanib %d ta element sinxronlanmoqda</item>
+        <item quantity="other">Mobil internetdan foydalanib %d ta element sinxronlanmoqda</item>
+    </plurals>
+    <plurals name="syncing_title_link">
+        <item quantity="one">%d ta element sinxronlanmoqda</item>
+        <item quantity="other">%d ta element sinxronlanmoqda</item>
+    </plurals>
+    <plurals name="talkback_album_item_content">
+        <item quantity="one">%1$s, %2$s ta element</item>
+        <item quantity="other">%1$s, %2$s ta element</item>
+    </plurals>
+    <plurals name="title_age_hint_day">
+        <item quantity="one">%d kun</item>
+        <item quantity="other">%d kun</item>
+    </plurals>
+    <plurals name="title_age_hint_month">
+        <item quantity="one">%d oy</item>
+        <item quantity="other">%d oy</item>
+    </plurals>
+    <plurals name="title_age_hint_year">
+        <item quantity="one">%d yil</item>
+        <item quantity="other">%d yil</item>
+    </plurals>
+    <plurals name="today_of_year_location_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="today_of_year_photo_num_unit">
+        <item quantity="one"></item>
+        <item quantity="other"></item>
+    </plurals>
+    <plurals name="tran_notification_complete_msg">
+        <item quantity="one">%1$d ta elementni o‘tkazib bo‘lmadi</item>
+        <item quantity="other">%1$d ta elementni o‘tkazib bo‘lmadi</item>
+    </plurals>
+    <plurals name="transfer_status_banner_msg_file_failed">
+        <item quantity="one">%1$d ta elementni o‘tkazib bo‘lmadi. Uni yuklab olish uchun i.mi.com saytiga kiring.</item>
+        <item quantity="other">%1$d ta elementni o‘tkazib bo‘lmadi. Ularni yuklab olish uchun i.mi.com saytiga kiring</item>
+    </plurals>
+    <plurals name="trash_purge_count_down">
+        <item quantity="one">O‘chirish (%d son.)</item>
+        <item quantity="other">O‘chirish (%d son.)</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_cloud">
+        <item quantity="one">%d ta tanlangan element bulutdan va barcha sinxronlangan qurilmalardan butunlay o‘chirib tashlanadi. Baribir o‘chirilsinmi?</item>
+        <item quantity="other">%d ta tanlangan element bulutdan va barcha sinxronlangan qurilmalardan butunlay o‘chirib tashlanadi. Baribir o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_image">
+        <item quantity="one">Tanlangan %d ta elementni yo‘q qilsangiz, uni qayta tiklay olmaysiz. Baribir o‘chirilsinmi?</item>
+        <item quantity="other">Tanlangan %d ta elementni yo‘q qilsangiz, uni qayta tiklay olmaysiz. Baribir o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_local">
+        <item quantity="one">%d ta tanlangan element butunlay o‘chirib tashlanadi. Baribir o‘chirilsinmi?</item>
+        <item quantity="other">%d ta tanlangan element butunlay o‘chirib tashlanadi. Baribir o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_media">
+        <item quantity="one">Tanlangan %d ta elementni yo‘q qilsangiz, uni qayta tiklay olmaysiz. Baribir o‘chirilsinmi?</item>
+        <item quantity="other">Tanlangan %d ta elementni yo‘q qilsangiz, uni qayta tiklay olmaysiz. Baribir o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="trash_purge_dialog_message_video">
+        <item quantity="one">Tanlangan %d ta elementni yo‘q qilsangiz, uni qayta tiklay olmaysiz. Baribir o‘chirilsinmi?</item>
+        <item quantity="other">Tanlangan %d ta elementni yo‘q qilsangiz, uni qayta tiklay olmaysiz. Baribir o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login">
+        <item quantity="one">Bu yerdagi narsalarni %1$d kun (%2$s) uchun saqlash mumkin</item>
+        <item quantity="other">Bu yerdagi narsalarni %1$d kun (%2$s) uchun saqlash mumkin</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_login_medium_or_low_level">
+        <item quantity="one">Elementlar bu yerda %1$s kun saqlanishi mumkin. Bu muddatni uzaytirish uchun bosing.</item>
+        <item quantity="other">Elementlar bu yerda %1$s kun saqlanishi mumkin. Bu muddatni uzaytirish uchun bosing.</item>
+    </plurals>
+    <plurals name="trash_vip_info_text_unlogin">
+        <item quantity="one">Bu yerdagi narsalarni %1$d kun davomida saqlash mumkin. Ushbu muddatni uzaytirish uchun rejangizni yangilang.</item>
+        <item quantity="other">Bu yerdagi narsalarni %1$d kun davomida saqlash mumkin. Ushbu muddatni uzaytirish uchun rejangizni yangilang.</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">%.1f son.</item>
+        <item quantity="other">%.1f son.</item>
+    </plurals>
+    <plurals name="universal_pick_bottom_bar_selected_content_format">
+        <item quantity="one">"%d ta tanlangan elementni ko'rsatish"</item>
+        <item quantity="other">"%d ta tanlangan elementni ko'rsatish"</item>
+    </plurals>
+    <plurals name="video_count_format">
+        <item quantity="one">%1$d ta fayl</item>
+        <item quantity="other">%1$d ta fayl</item>
+    </plurals>
+    <plurals name="video_editor_component_hint_text">
+        <item quantity="one">%1$d segment qo‘shish (%2$d/%3$d)</item>
+        <item quantity="other">%1$d segment qo‘shish (%2$d/%3$d)</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description">
+        <item quantity="one">%1$d uyasi: %2$s soniyadan kam bo‘lmagan segment qo‘shish</item>
+        <item quantity="other">%1$d uyasi: %2$s soniyadan kam bo‘lmagan segment qo‘shish</item>
+    </plurals>
+    <plurals name="video_editor_component_imageview_content_description_new">
+        <item quantity="one">%1$d ta segment. Kamida %2$.1f soniya uzunlikdagi rasm yoki video qo‘shing</item>
+        <item quantity="other">%1$d ta segment. Kamida %2$.1f soniya uzunlikdagi rasm yoki video qo‘shing</item>
+    </plurals>
+    <plurals name="video_editor_component_next_step_disabled_content_description">
+        <item quantity="one">Davom etish uchun yana %d ta segment qo‘shing</item>
+        <item quantity="other">Davom etish uchun yana %d ta segment qo‘shing</item>
+    </plurals>
+    <plurals name="video_hours_talkback">
+        <item quantity="one">%d soat</item>
+        <item quantity="other">%d soat</item>
+    </plurals>
+    <plurals name="video_millseconds_talkback">
+        <item quantity="one">%d millisoniya</item>
+        <item quantity="other">%d millisoniya</item>
+    </plurals>
+    <plurals name="video_minutes_talkback">
+        <item quantity="one">%d daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="video_seconds_talkback">
+        <item quantity="one">%d soniya</item>
+        <item quantity="other">%d soniya</item>
+    </plurals>
+    <plurals name="videos_count">
+        <item quantity="one">%d ta video</item>
+        <item quantity="other">%d ta video</item>
+    </plurals>
+</resources>

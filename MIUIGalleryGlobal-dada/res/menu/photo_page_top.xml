@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="?actionBarSendIcon" android:id="@id/action_send" android:orderInCategory="6" android:title="@string/operation_send" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_edit" android:id="@id/action_edit" android:orderInCategory="7" android:title="@string/operation_edit" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_favorite" android:id="@id/action_favorite" android:checked="true" android:orderInCategory="8" android:title="@string/operation_favorites" android:checkable="true" android:showAsAction="always" />
+        <item android:icon="?actionBarDeleteIcon" android:id="@id/action_delete" android:orderInCategory="9" android:title="@string/operation_delete" android:showAsAction="always" />
+        <item android:icon="@drawable/action_button_move_to_rubbish_albums" android:id="@id/action_remove_secret" android:orderInCategory="10" android:title="@string/operation_remove_secret" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_add_cloud" android:id="@id/action_add_cloud" android:orderInCategory="11" android:title="@string/operation_add_album" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_set_wallpager" android:id="@id/action_set_wallpaper" android:orderInCategory="12" android:title="@string/operation_set_wallpaper" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_set_wallpager" android:id="@id/action_set_video_wallpaper" android:orderInCategory="13" android:title="@string/operation_set_wallpaper" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_details" android:id="@id/action_details" android:orderInCategory="14" android:title="@string/operation_detail" android:showAsAction="never" />
+        <item android:icon="@drawable/menu_item_action_more" android:id="@id/action_more" android:visible="false" android:orderInCategory="15" android:showAsAction="always" />
+    </group>
+    <group android:id="@id/group_1">
+        <item android:icon="@drawable/menu_item_copy_edit_points" android:id="@id/action_copy_edit_points" android:orderInCategory="16" android:title="@string/operation_copy_edit_points" android:showAsAction="ifRoom" />
+        <item android:icon="@drawable/menu_item_paste_edit_points" android:id="@id/action_paste_edit_points" android:orderInCategory="17" android:title="@string/operation_paste_edit_points" android:showAsAction="ifRoom" />
+        <item android:icon="@drawable/menu_item_restore_image" android:id="@id/action_restore_original_image" android:orderInCategory="18" android:title="@string/operation_restore_origin_image" android:showAsAction="ifRoom" />
+        <item android:icon="@drawable/action_button_pdf" android:id="@id/action_pic_to_pdf" android:orderInCategory="19" android:title="@string/operation_pic_to_pdf" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_export" android:id="@id/action_export" android:orderInCategory="20" android:title="@string/operation_export" android:showAsAction="never">
+            <menu>
+                <item android:id="@id/action_export_video" android:title="@string/operation_export_video" android:showAsAction="never" />
+                <item android:id="@id/action_export_gif" android:title="@string/operation_export_GIF" android:showAsAction="never" />
+            </menu>
+        </item>
+        <item android:icon="@drawable/action_button_ocr" android:id="@id/action_extract" android:orderInCategory="21" android:title="@string/ocr_extract" android:showAsAction="never">
+            <menu>
+                <item android:id="@id/action_OCR" android:title="@string/ocr_entrance" android:showAsAction="never" />
+                <item android:id="@id/action_scan_form" android:title="@string/str_scan_form" android:showAsAction="never" />
+            </menu>
+        </item>
+        <item android:icon="@drawable/action_button_segment" android:id="@id/action_segment" android:orderInCategory="22" android:title="@string/text_segment" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_doc_correction" android:id="@id/action_correct_doc" android:orderInCategory="23" android:title="@string/operation_doc_correction" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_watermark" android:id="@id/action_watermark" android:orderInCategory="24" android:title="@string/operation_watermark" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_cast_selector" android:id="@id/action_cast" android:checked="false" android:orderInCategory="25" android:title="@string/operation_projection" android:checkable="true" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_loop_selected" android:id="@id/action_video_loop" android:checked="true" android:orderInCategory="26" android:title="@string/operation_video_loop" android:checkable="true" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_video_multiple" android:id="@id/action_video_multiple" android:orderInCategory="27" android:title="@string/operation_video_multiple" android:showAsAction="never">
+            <menu>
+                <item android:id="@id/speed_1" android:visible="false" android:title="0.5x" android:checkable="true" />
+                <item android:id="@id/speed_2" android:visible="false" android:title="0.75x" android:checkable="true" />
+                <item android:id="@id/speed_3" android:checked="true" android:visible="false" android:title="1.0x" android:checkable="true" />
+                <item android:id="@id/speed_4" android:visible="false" android:title="1.25x" android:checkable="true" />
+                <item android:id="@id/speed_5" android:visible="false" android:title="1.5x" android:checkable="true" />
+            </menu>
+        </item>
+        <item android:icon="@drawable/action_button_video_compress" android:id="@id/action_video_compress" android:orderInCategory="28" android:title="@string/operation_video_compress" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_video_to_live" android:id="@id/action_video_to_live" android:orderInCategory="29" android:title="@string/operation_video_to_live" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_google_lens" android:id="@id/action_google_lens" android:orderInCategory="30" android:title="@string/operation_google_lens" android:showAsAction="never" />
+    </group>
+    <group android:id="@id/group_2">
+        <item android:icon="?actionBarSaveIcon" android:id="@id/action_save" android:orderInCategory="31" android:title="@string/operation_save" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_down_selected" android:id="@id/action_download_original" android:orderInCategory="32" android:title="@string/download_tip" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_copy" android:id="@id/action_copy_to_clipboard" android:orderInCategory="33" android:title="@string/operation_copy_to_clipboard" android:showAsAction="never" />
+        <item android:icon="@drawable/action_button_rename" android:id="@id/action_photo_rename" android:orderInCategory="34" android:title="@string/operation_photo_rename" android:showAsAction="never" />
+    </group>
+</menu>

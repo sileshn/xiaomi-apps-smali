@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="editor_menu_filter_category_gap">7.269989dp</dimen>
+    <dimen name="editor_menu_filter_item_gap">7.269989dp</dimen>
+    <dimen name="editor_menu_filter_top_guide_line_end">147.63998dp</dimen>
+    <dimen name="editor_menu_sticker_tab_width">61.819977dp</dimen>
+    <dimen name="editor_menu_sticker_top_guide_end">186.91dp</dimen>
+    <dimen name="editor_menu_sticker_view_pager_item_width">65.44998dp</dimen>
+</resources>

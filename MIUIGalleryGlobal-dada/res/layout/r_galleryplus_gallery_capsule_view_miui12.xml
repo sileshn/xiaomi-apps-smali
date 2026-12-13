@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_capsule_enter" android:background="@drawable/galleryplus_special_type_enter_bg_miui12" android:layout_width="wrap_content" android:layout_height="@dimen/galleryplus_specify_type_enter_bg_height_cn_v20">
+        <ImageView android:id="@id/iv_capsule_enter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/galleryplus_specify_type_enter_text_padding_start_v20" />
+        <TextView android:textSize="@dimen/galleryplus_specify_type_enter_text_size_v20" android:textStyle="bold" android:textColor="@color/galleryplus_text_common_color" android:id="@id/tv_capsule_enter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/galleryplus_specify_type_enter_text_drawable_padding_v20" android:layout_marginEnd="@dimen/galleryplus_specify_type_enter_text_padding_end_v20" />
+    </LinearLayout>
+    <com.miui.video.gallery.galleryvideo.widget.GalleryEditIcon android:layout_gravity="center|bottom" android:id="@id/gei_capsule_enter" android:background="@drawable/galleryplus_shape_gallery_edit_img_bg_miui12" android:layout_width="@dimen/galleryplus_dp_33_33" android:layout_height="@dimen/galleryplus_dp_33_33" />
+</FrameLayout>

@@ -1,0 +1,85 @@
+.class public Lmiuix/navigator/NavigationSubNavigator$1;
+.super Ljava/lang/Object;
+.source "NavigationSubNavigator.java"
+
+# interfaces
+.implements Lmiuix/navigator/NavigatorFragmentListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lmiuix/navigator/NavigationSubNavigator;-><init>(Lmiuix/navigator/NavigatorImpl;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic this$0:Lmiuix/navigator/NavigationSubNavigator;
+
+
+# direct methods
+.method public constructor <init>(Lmiuix/navigator/NavigationSubNavigator;)V
+    .locals 0
+
+    .line 11
+    iput-object p1, p0, Lmiuix/navigator/NavigationSubNavigator$1;->this$0:Lmiuix/navigator/NavigationSubNavigator;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onNavigatorModeChanged(Lmiuix/navigator/Navigator$Mode;Lmiuix/navigator/Navigator$Mode;)V
+    .locals 2
+
+    .line 14
+    sget-object p1, Lmiuix/navigator/Navigator$Mode;->NLC:Lmiuix/navigator/Navigator$Mode;
+
+    if-eq p2, p1, :cond_0
+
+    sget-object p1, Lmiuix/navigator/Navigator$Mode;->NC:Lmiuix/navigator/Navigator$Mode;
+
+    if-ne p2, p1, :cond_1
+
+    .line 15
+    :cond_0
+    iget-object p1, p0, Lmiuix/navigator/NavigationSubNavigator$1;->this$0:Lmiuix/navigator/NavigationSubNavigator;
+
+    invoke-virtual {p1, p0}, Lmiuix/navigator/SubNavigator;->removeNavigatorFragmentListener(Lmiuix/navigator/NavigatorFragmentListener;)V
+
+    .line 16
+    iget-object p0, p0, Lmiuix/navigator/NavigationSubNavigator$1;->this$0:Lmiuix/navigator/NavigationSubNavigator;
+
+    invoke-virtual {p0}, Lmiuix/navigator/SubNavigator;->getFragmentManager()Landroidx/fragment/app/FragmentManager;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/FragmentManager;->beginTransaction()Landroidx/fragment/app/FragmentTransaction;
+
+    move-result-object p0
+
+    sget p1, Lmiuix/navigator/R$id;->navigation_decor:I
+
+    const/4 p2, 0x0
+
+    const-string v0, "miuix.navigation"
+
+    .line 17
+    const-class v1, Lmiuix/navigator/NavigationFragment;
+
+    invoke-virtual {p0, p1, v1, p2, v0}, Landroidx/fragment/app/FragmentTransaction;->replace(ILjava/lang/Class;Landroid/os/Bundle;Ljava/lang/String;)Landroidx/fragment/app/FragmentTransaction;
+
+    move-result-object p0
+
+    .line 19
+    invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNowAllowingStateLoss()V
+
+    :cond_1
+    return-void
+.end method

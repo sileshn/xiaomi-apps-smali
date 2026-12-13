@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:gravity="center" android:layout_gravity="center" android:id="@id/empty_view" android:layout="@layout/people_page_empty_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <miuix.springback.view.SpringBackLayout android:id="@id/people_lyt" android:background="@android:color/transparent" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/grid">
+        <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/grid" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" style="@style/Gallery.Widget.GridView.People" />
+    </miuix.springback.view.SpringBackLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_people_empty_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_pic_empty_photos" />
+        <TextView android:textSize="@dimen/featured_empty_title_size" android:textColor="@color/featured_empty_title_color" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.439972dp" android:text="@string/no_characters_or_pets" android:textAlignment="center" />
+        <TextView android:textSize="@dimen/featured_empty_des_size" android:textColor="@color/featured_empty_sub_title_color" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/featured_people_and_pets" android:textAlignment="center" android:layout_marginHorizontal="@dimen/featured_empty_margin" />
+    </LinearLayout>
+</FrameLayout>

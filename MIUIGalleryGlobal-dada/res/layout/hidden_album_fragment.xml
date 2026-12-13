@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:id="@id/spring_back_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical" app:scrollableView="@id/recyclerViewList">
+        <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/recyclerViewList" android:paddingBottom="@dimen/rubbish_album_item_placeholder_height" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </miuix.springback.view.SpringBackLayout>
+    <com.miui.gallery.widget.EmptyPage android:id="@android:id/empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:emptyIcon="@drawable/ic_pic_empty_albums" app:emptyTitle="@string/empty_album_hidden_list_title" app:showActionButton="false" />
+</androidx.constraintlayout.widget.ConstraintLayout>

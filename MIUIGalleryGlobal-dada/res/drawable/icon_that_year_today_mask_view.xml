@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="221.0dp" android:width="383.0dp" android:viewportWidth="383.0" android:viewportHeight="221.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$icon_that_year_today_mask_view__0" android:pathData="M0.22,220.5l392,-0l0,-220.5l-392,-0z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+</vector>

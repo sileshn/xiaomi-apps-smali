@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activities_title">
+        <item>ସ୍ୱତନ୍ତ୍ର ଦିନ</item>
+        <item>ମନେରଖିବାକୁ ଦିନ</item>
+        <item>ଜୀବନ୍ତ ମୁହୂର୍ତ୍ତ</item>
+    </string-array>
+    <string-array name="annual_foods_title">
+        <item>ଏକ ସ୍ୱାଦିଷ୍ଟ ବର୍ଷ</item>
+        <item>ତିନୋଟି କୋର୍ସ। ଚାରି ଋତୁ।</item>
+    </string-array>
+    <string-array name="annual_travel_title">
+        <item>ନମସ୍କାର!</item>
+        <item>ରାସ୍ତାରେ</item>
+        <item>ସ୍ଥାନଗୁଡ଼ିକର କଲାଇଡୋସ୍କୋପ୍</item>
+    </string-array>
+    <string-array name="autumn_season_title">
+        <item>ସୁନ୍ଦର ଶରତ</item>
+        <item>ଚମତ୍କାର ପତ୍ରଝଡ଼ା</item>
+    </string-array>
+    <string-array name="baby_sexy">
+        <item>ବାଳକ</item>
+        <item>ବାଳିକା</item>
+    </string-array>
+    <string-array name="backup_automatically_key_words">
+        <item>ଫଟୋଗୁଡ଼ିକୁ ବ୍ୟାକଅପ୍ କରନ୍ତୁ</item>
+        <item>Cloud ସହିତ ଫଟୋଗୁଡ଼ିକ ସିଙ୍କ୍ କରନ୍ତୁ</item>
+    </string-array>
+    <string-array name="chinese_new_year_eve_title">
+        <item>ମନେରଖିବାକୁ ଗୋଟିଏ ରାତି</item>
+        <item>ନୂତନ ପୃଷ୍ଠା</item>
+        <item>ଆତସବାଜି</item>
+    </string-array>
+    <string-array name="chinese_new_year_title">
+        <item>ନୂତନ ବର୍ଷର ଅଭିନନ୍ଦନ!</item>
+        <item>ନୂତନ ବର୍ଷର ଆରମ୍ଭ</item>
+    </string-array>
+    <string-array name="chinese_zodiac_year">
+        <item>ମାଙ୍କଡ଼ର ବର୍ଷ</item>
+        <item>କୁକୁଡ଼ାର ବର୍ଷ</item>
+        <item>କୁକୁରର ବର୍ଷ</item>
+        <item>ଘୁଷୁରୀର ବର୍ଷ</item>
+        <item>ମୂଷାର ବର୍ଷ</item>
+        <item>ବଳଦର ବର୍ଷ</item>
+        <item>ବାଘର ବର୍ଷ</item>
+        <item>ଠେକୁଆର ବର୍ଷ</item>
+        <item>ଡ୍ରେଗନର ବର୍ଷ</item>
+        <item>ସାପର ବର୍ଷ</item>
+        <item>ଘୋଡ଼ାର ବର୍ଷ</item>
+        <item>ଛେଳିର ବର୍ଷ</item>
+    </string-array>
+    <string-array name="city_title">
+        <item>ସହରର ଦୃଶ୍ୟ</item>
+        <item>ଷ୍ଟ୍ରିଟ ଏବଂ କର୍ନର</item>
+    </string-array>
+    <string-array name="flowers_title">
+        <item>କୋମଳ ପାଖୁଡ଼ା</item>
+        <item>ସମ୍ପୂର୍ଣ୍ଣ ରୂପେ ପ୍ରସ୍ଫୁଟିତ</item>
+    </string-array>
+    <string-array name="forest_title">
+        <item>ଜଙ୍ଗଲରେ</item>
+        <item>ଜଙ୍ଗଲ ଏବଂ ମୁକ୍ତି</item>
+    </string-array>
+    <string-array name="global_backup_display_title">
+        <item>@string/backup_google_name</item>
+        <item>@string/backup_onedrive_single_name</item>
+    </string-array>
+    <string-array name="global_backup_display_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="group_people_title">
+        <item>ଆମର ଗେଟ-ଟୁଗେଦର</item>
+        <item>ସାଙ୍ଗଙ୍କ ସାଥିରେ</item>
+        <item>ବହୁଦିନ ହେଲା ଦେଖାନାହିଁ</item>
+    </string-array>
+    <string-array name="important_people_title">
+        <item>ଆପଣଙ୍କ ପସନ୍ଦର ବିଷୟ</item>
+        <item>ଦୟାଶୀଳ</item>
+        <item>ଜୀବନର ସୁବର୍ଣ୍ଣ ମୁହୂର୍ତ୍ତ</item>
+    </string-array>
+    <string-array name="last_some_day_babies_title">
+        <item>ବଡ଼ ହେବାରେ ବ୍ୟସ୍ତ</item>
+        <item>କ୍ୟୁଟର ଏବଂ କ୍ୟୁଟର</item>
+        <item>ଲିଟିଲ ଏକ୍ସପ୍ଲୋରର</item>
+    </string-array>
+    <string-array name="last_some_day_fit_title">
+        <item>ଫିଟନେସ ଡାଏରି</item>
+        <item>ଆହୁରି ଶକ୍ତିଶାଳୀ</item>
+    </string-array>
+    <string-array name="last_some_day_foods_title">
+        <item>ସ୍ୱାଦିଷ୍ଟ ଖାଇବା!</item>
+        <item>ଆଉ ଟିକେ?</item>
+        <item>ଖାଇବାର ମଜା ନିଅନ୍ତୁ!</item>
+    </string-array>
+    <string-array name="last_some_day_playground_title">
+        <item>ଟିକିଏ ହସନ୍ତୁ!</item>
+        <item>ପ୍ଲେଟାଇମ</item>
+    </string-array>
+    <string-array name="last_some_day_ski_title">
+        <item>ଦ ଗ୍ରେଟ ଆଉଟଡୋର</item>
+        <item>ବରଫରେ ଟ୍ରାକ</item>
+    </string-array>
+    <string-array name="last_some_day_sports_title">
+        <item>ଅନିୟନ୍ତ୍ରଣୀୟ</item>
+        <item>ଫିଟ ରହିବା</item>
+    </string-array>
+    <string-array name="last_some_day_wedding_title">
+        <item>ଗୋଟିଏ ବଡ଼ ଦିନ</item>
+        <item>ବିବାହ ମଣ୍ଡପ!</item>
+    </string-array>
+    <string-array name="last_week_baby_title">
+        <item>ଖେଳିବା ସମୟ</item>
+        <item>କିଡୋର ସାପ୍ତାହିକ ଶେଷଦିନ</item>
+        <item>ଛୋଟ ଛୁଆ</item>
+    </string-array>
+    <string-array name="last_weekend_title">
+        <item>ମୋର ସପ୍ତାହ ଶେଷଦିନଗୁଡ଼ିକ</item>
+        <item>ଜୀବନର ଛୋଟ ଛୋଟ ମୁହୂର୍ତ୍ତଗୁଡ଼ିକ</item>
+        <item>ସପ୍ତାହ ଶେଷ ସ୍ମୃତିଗୁଡ଼ିକ</item>
+    </string-array>
+    <string-array name="last_year_group_people">
+        <item>ନୂଆଁ ସାଙ୍ଗ ଓ ପୁରୁଣା ସାଙ୍ଗ</item>
+        <item>ଗତ ବର୍ଷର ଗେଟଟୁଗେଦର</item>
+    </string-array>
+    <string-array name="menu_copy_or_move">
+        <item>ସ୍ଥାନାନ୍ତରିତ କରନ୍ତୁ</item>
+        <item>କପି କରନ୍ତୁ</item>
+        <item>@string/cancel</item>
+    </string-array>
+    <string-array name="month">
+        <item>ଜାନୁଆରୀ</item>
+        <item>ଫେବୃଆରୀ</item>
+        <item>ମାର୍ଚ୍ଚ</item>
+        <item>ଏପ୍ରିଲ୍‌</item>
+        <item>ମେ</item>
+        <item>ଜୁନ</item>
+        <item>ଜୁଲାଇ</item>
+        <item>ଅଗଷ୍ଟ</item>
+        <item>ସେପ୍ଟେମ୍ବର</item>
+        <item>ଅକ୍ଟୋବର</item>
+        <item>ନଭେମ୍ବର୍‌</item>
+        <item>ଡିସେମ୍ବର</item>
+    </string-array>
+    <string-array name="monthly_babies_title">
+        <item>ଆପଣ ବଡ଼ ହୋଇଗଲେଣି!</item>
+        <item>ଆପଣ ପୁଣି ବଡ଼ ହୋଇଛନ୍ତି!</item>
+    </string-array>
+    <string-array name="monthly_foods_title">
+        <item>ମୋର ବ୍ୟକ୍ତିଗତ ମେନ୍ୟୁ</item>
+        <item>ମିଠା ସ୍ମୃତି</item>
+        <item>ଦୟାକରି, ଆଉ ଥରେ!</item>
+    </string-array>
+    <string-array name="mountain_title">
+        <item>ବିଶ୍ୱର ଉତ୍ତମ ଭ୍ୟୁ</item>
+        <item>ଚଢ଼ୁଥାଆନ୍ତୁ</item>
+    </string-array>
+    <string-array name="owner_relation">
+        <item>ବାପା</item>
+        <item>ମାଆ</item>
+        <item>ଜେଜେବାପା</item>
+        <item>ଜେଜେମା</item>
+        <item>ଅଜା</item>
+        <item>ଆଇ</item>
+    </string-array>
+    <string-array name="parties_title">
+        <item>ଏକାଠି</item>
+        <item>ଭଲ ସମୟ</item>
+        <item>ଗୋଟିଏ ସୁରରେ</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>ପୁରୁଷ</item>
+        <item>ମହିଳା</item>
+    </string-array>
+    <string-array name="people_travel_title">
+        <item>ଯେଉଁଠିକୁ ରାସ୍ତା ଆମକୁ ନେଇଯାଏ</item>
+        <item>ସାଥି ହୋଇଥିବା ଯାତ୍ରା</item>
+    </string-array>
+    <string-array name="quarterly_babies_title">
+        <item>ଆହ୍ଳାଦିତ ବସନ୍ତ</item>
+        <item>ଆନନ୍ଦମୟ ଗ୍ରୀଷ୍ମ</item>
+        <item>ଖୁସିର ଶରତ</item>
+        <item>ମଜାର ଶୀତ</item>
+    </string-array>
+    <string-array name="quarterly_foods_title">
+        <item>ବସନ୍ତ ଭୋଜନ</item>
+        <item>ଗ୍ରୀଷ୍ମର ବ୍ୟଞ୍ଜନ</item>
+        <item>ଶରତର ଭୋଜି</item>
+        <item>ଶୀତର ଟକ-ଇନ</item>
+    </string-array>
+    <string-array name="recent_group_people">
+        <item>ଏକାଠି</item>
+        <item>ବନ୍ଧନ ଓ ସମ୍ବନ୍ଧ</item>
+    </string-array>
+    <string-array name="relation_with_me">
+        <item>ମୁଁ</item>
+        <item>ଶିଶୁ</item>
+        <item>ପରିବାର</item>
+        <item>ସହକର୍ମୀଗଣ</item>
+        <item>ସହପାଠୀଗଣ</item>
+        <item>ବନ୍ଧୁଗଣ</item>
+        <item>ଅଣଗୋଷ୍ଠୀ ହୋଇଛି</item>
+    </string-array>
+    <string-array name="season">
+        <item>ବସନ୍ତ</item>
+        <item>ଗ୍ରୀଷ୍ମ</item>
+        <item>ଶରତ</item>
+        <item>ଶୀତ</item>
+    </string-array>
+    <string-array name="sharer_relation_addressive">
+        <item>ପିତା</item>
+        <item>ମାତା</item>
+        <item>ଜେଜେବାପା</item>
+        <item>ଜେଜେମା</item>
+        <item>ଅଜା</item>
+        <item>ଆଇ</item>
+    </string-array>
+    <string-array name="sports_title">
+        <item>ଆଗକୁ ବଢ଼ିବା</item>
+        <item>ଶକ୍ତିରେ ପୂର୍ଣ୍ଣ</item>
+    </string-array>
+    <string-array name="spring_season_title">
+        <item>ବସନ୍ତର ଫୁଲ</item>
+        <item>ପବନରେ ବସନ୍ତ ଆସିଛି</item>
+        <item>ହେଲୋ ବସନ୍ତ!</item>
+    </string-array>
+    <string-array name="summer_season_title">
+        <item>ଟିକିଏ ଗ୍ରୀଷ୍ମ</item>
+        <item>ଯେଉଁଠି ଗ୍ରୀଷ୍ମ ଶେଷ ହୁଏନାହିଁ</item>
+    </string-array>
+    <string-array name="sunrise_sunset_title">
+        <item>ସୁବର୍ଣ୍ଣ ସମୟ</item>
+        <item>ସୁନାର ରଶ୍ମୀ</item>
+    </string-array>
+    <string-array name="three_month_baby_title">
+        <item>ସେମାନେ ଶୀଘ୍ର ବଢ଼ନ୍ତି</item>
+        <item>କିଡୋର ଫଟୋ</item>
+    </string-array>
+    <string-array name="winter_season_title">
+        <item>ଶୀତ ଦିନ</item>
+        <item>ଶୀତର ଆଶ୍ଚର୍ଯ୍ୟ</item>
+    </string-array>
+</resources>

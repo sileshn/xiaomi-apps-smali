@@ -1,0 +1,97 @@
+.class public Lcom/xiaomi/mipush/sdk/FTOSPushHelper;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static a:J = 0x0L
+
+.field public static volatile a:Z = false
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public static a(Landroid/content/Context;)V
+    .locals 1
+
+    .line 51
+    invoke-static {p0}, Lcom/xiaomi/mipush/sdk/d;->a(Landroid/content/Context;)Lcom/xiaomi/mipush/sdk/d;
+
+    move-result-object p0
+
+    sget-object v0, Lcom/xiaomi/mipush/sdk/c;->d:Lcom/xiaomi/mipush/sdk/c;
+
+    invoke-virtual {p0, v0}, Lcom/xiaomi/mipush/sdk/d;->a(Lcom/xiaomi/mipush/sdk/c;)Lcom/xiaomi/mipush/sdk/AbstractPushManager;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    .line 53
+    const-string v0, "ASSEMBLE_PUSH :  register fun touch os when network change!"
+
+    invoke-static {v0}, Lcom/xiaomi/channel/commonutils/logger/b;->a(Ljava/lang/String;)V
+
+    .line 54
+    invoke-interface {p0}, Lcom/xiaomi/mipush/sdk/AbstractPushManager;->register()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static doInNetworkChange(Landroid/content/Context;)V
+    .locals 6
+
+    .line 43
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    .line 44
+    invoke-static {}, Lcom/xiaomi/mipush/sdk/FTOSPushHelper;->getNeedRegister()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    sget-wide v2, Lcom/xiaomi/mipush/sdk/FTOSPushHelper;->a:J
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v4, v2, v4
+
+    if-lez v4, :cond_0
+
+    const-wide/32 v4, 0x493e0
+
+    add-long/2addr v2, v4
+
+    cmp-long v2, v2, v0
+
+    if-gtz v2, :cond_1
+
+    .line 45
+    :cond_0
+    sput-wide v0, Lcom/xiaomi/mipush/sdk/FTOSPushHelper;->a:J
+
+    .line 46
+    invoke-static {p0}, Lcom/xiaomi/mipush/sdk/FTOSPushHelper;->a(Landroid/content/Context;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public static getNeedRegister()Z
+    .locals 1
+
+    .line 63
+    sget-boolean v0, Lcom/xiaomi/mipush/sdk/FTOSPushHelper;->a:Z
+
+    return v0
+.end method

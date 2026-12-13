@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_split_action_menu_group">
+        <item android:icon="?actionBarSendIcon" android:id="@id/action_send" android:orderInCategory="1" android:title="@string/operation_send" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_edit" android:id="@id/action_edit" android:orderInCategory="2" android:title="@string/operation_edit" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_item_action_favorite" android:id="@id/action_favorite" android:orderInCategory="3" android:title="@string/operation_favorites" android:checkable="true" android:showAsAction="always" />
+        <item android:icon="@drawable/action_button_down_selected" android:id="@id/action_download_original" android:orderInCategory="4" android:title="@string/download_tip" android:showAsAction="never" />
+        <item android:id="@id/action_google_lens" android:orderInCategory="5" android:title="@string/operation_google_lens" android:showAsAction="never" />
+        <item android:icon="@drawable/menu_item_action_details" android:id="@id/action_details" android:orderInCategory="6" android:title="@string/operation_detail" android:showAsAction="never" />
+        <item android:icon="@drawable/menu_item_action_more" android:id="@id/action_more" android:orderInCategory="7" android:title="@string/more" android:showAsAction="always" />
+    </group>
+    <item android:id="@id/miuix_hyper_split_parent_item" android:visible="true" android:title="bottomMenu">
+        <menu>
+            <group android:id="@id/group_1">
+                <item android:icon="@drawable/action_button_loop_unchecked" android:id="@id/action_video_loop" android:orderInCategory="19" android:title="@string/operation_video_loop" android:checkable="true" android:showAsAction="never" />
+                <item android:icon="@drawable/action_button_video_multiple" android:id="@id/action_video_multiple" android:orderInCategory="20" android:title="@string/operation_video_multiple" android:showAsAction="never">
+                    <menu>
+                        <item android:id="@id/speed_1" android:title="0.5x" android:checkable="true" />
+                        <item android:id="@id/speed_2" android:title="0.75x" android:checkable="true" />
+                        <item android:id="@id/speed_3" android:checked="true" android:title="1.0x" android:checkable="true" />
+                        <item android:id="@id/speed_4" android:title="1.25x" android:checkable="true" />
+                        <item android:id="@id/speed_5" android:title="1.5x" android:checkable="true" />
+                    </menu>
+                </item>
+            </group>
+        </menu>
+    </item>
+</menu>

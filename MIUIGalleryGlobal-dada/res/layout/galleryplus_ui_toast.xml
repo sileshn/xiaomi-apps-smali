@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:background="@drawable/galleryplus_shape_bg_toast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/galleryplus_sp_12_4" android:textColor="@color/galleryplus_toast_color_v10" android:gravity="center" android:id="@id/v_toast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/galleryplus_dp_11.33" android:layout_marginBottom="@dimen/galleryplus_dp_11.33" android:maxWidth="@dimen/galleryplus_dp_167_3" android:layout_marginStart="@dimen/galleryplus_dp_13_33" android:layout_marginEnd="@dimen/galleryplus_dp_13_33" />
+</LinearLayout>

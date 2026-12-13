@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="1.0dp" android:color="@color/gallery_widget_editor_seek_progress_boarder_color" />
+            <size android:height="28.0dp" />
+            <corners android:radius="37.649994dp" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress" android:left="1.0dp" android:top="1.0dp" android:right="1.0dp" android:bottom="1.0dp">
+        <shape android:shape="rectangle">
+            <gradient android:startColor="@color/black" android:endColor="@color/white" android:centerColor="@color/miuix_color_green_dark_level1" />
+            <size android:height="26.0dp" />
+            <corners android:radius="35.649994dp" />
+        </shape>
+    </item>
+</layer-list>

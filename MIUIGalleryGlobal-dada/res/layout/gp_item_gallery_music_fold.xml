@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/music_container" android:layout_width="@dimen/galleryplus_dp_70" android:layout_height="@dimen/galleryplus_dp_70" android:layout_marginStart="@dimen/galleryplus_dp_6_79"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/music_image_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/music_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/gp_music_item_online_bg_warm" />
+        <ImageView android:layout_gravity="center" android:id="@id/music_focus" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/gp_music_item_local_bg_none" />
+        <ImageView android:layout_gravity="center" android:id="@id/center_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" />
+        <com.miui.video.gallery.galleryvideo.widget.DownloadView android:layout_gravity="end|top" android:id="@id/music_download_status" android:background="@drawable/galleryplus_gallery_download_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:downloadedDrawable="@drawable/galleryplus_gallery_music_downloaded_v2" app:downloadingDrawable="@drawable/galleryplus_gallery_music_downloading_v2" app:toDownloadDrawable="@drawable/galleryplus_gallery_music_to_download_v2" />
+        <TextView android:textSize="@dimen/galleryplus_sp_12" android:textColor="#ffffff" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/music_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/galleryplus_dp_7_33" android:text="AAAAAAAA" android:singleLine="true" android:shadowColor="#40000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="0.0" android:marqueeRepeatLimit="marquee_forever" android:fontFamily="sans-serif-medium" />
+    </FrameLayout>
+</RelativeLayout>

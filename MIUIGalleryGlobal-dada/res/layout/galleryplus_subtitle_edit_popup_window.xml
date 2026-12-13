@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/galleryplus_c_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/status_bar_height_placeholder" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_alignParentBottom="true" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/status_bar_height_placeholder">
+            <TextView android:textSize="@dimen/galleryplus_subtitle_popup_tv_title_text_size" android:textColor="@color/galleryplus_subtitle_popup_title_tv_color" android:gravity="center_horizontal" android:id="@id/id_tv_subtitle_edit_popup_window" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/galleryplus_dp_46" android:text="@string/galleryplus_subtitle_edit_literal_edit" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+            <com.miui.video.gallery.galleryvideo.widget.MyEditText android:textSize="@dimen/galleryplus_subtitle_popup_edit_textsize" android:textColor="@color/galleryplus_subtitle_popup_text_color" android:gravity="center" android:id="@id/et_pop_window" android:background="@drawable/galleryplus_input_dialog_blue" android:paddingLeft="@dimen/galleryplus_dp_16" android:paddingRight="@dimen/galleryplus_dp_16" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_53_33" android:singleLine="true" android:layout_centerInParent="true" android:textCursorDrawable="@drawable/galleryplus_subtitle_edit_popup_cursor" android:layout_marginStart="@dimen/galleryplus_dp_28" android:layout_marginEnd="@dimen/galleryplus_dp_28" />
+            <TextView android:textSize="@dimen/galleryplus_reminder_textsize" android:textColor="@color/galleryplus_reminder_color" android:gravity="center_vertical" android:id="@id/reminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/et_pop_window" android:layout_marginStart="@dimen/galleryplus_dp_40" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_40">
+        <ImageView android:layout_gravity="start|center" android:id="@id/video_editor_btn_cancel" android:layout_width="@dimen/galleryplus_dp_40" android:layout_height="@dimen/galleryplus_dp_40" android:src="@drawable/galleryplus_gallery_btn_cancel_normal" android:scaleType="center" android:layout_centerVertical="true" android:layout_marginStart="@dimen/galleryplus_dp_16_67" android:layout_alignParentStart="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/galleryplus_subtitle_popup_tv_title_number_size" android:textColor="@color/galleryplus_subtitle_popup_title_remain_num_color" android:id="@id/id_tv_subtitle_remain_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/galleryplus_dp_3_3" android:text="30" android:layout_alignParentEnd="true" />
+        </LinearLayout>
+        <ImageView android:id="@id/video_editor_btn_ok" android:layout_width="@dimen/galleryplus_dp_40" android:layout_height="@dimen/galleryplus_dp_40" android:src="@drawable/galleryplus_gallery_btn_ok_normal" android:scaleType="center" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/galleryplus_dp_16_67" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/galleryplus_c_black_40" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="@dimen/galleryplus_sp_16_7" android:textColor="@color/galleryplus_white_no_night" android:id="@id/gallery_video_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0:19" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_toStartOf="@id/gallery_video_time_line" />
+        <RelativeLayout android:id="@id/gallery_video_time_line" android:layout_width="wrap_content" android:layout_height="@dimen/galleryplus_dp_42" android:layout_centerInParent="true">
+            <View android:background="@color/galleryplus_white_no_night" android:layout_width="@dimen/galleryplus_dp_1" android:layout_height="@dimen/galleryplus_dp_12.33" android:layout_centerVertical="true" android:layout_marginStart="0.0dp" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/galleryplus_sp_16_7" android:textColor="@color/galleryplus_white_no_night" android:id="@id/gallery_video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0:28" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_toEndOf="@id/gallery_video_time_line" />
+        <ProgressBar android:id="@id/gallery_video_progress" android:layout_width="@dimen/galleryplus_dp_72_7" android:layout_height="@dimen/galleryplus_dp_2" android:layout_marginTop="@dimen/galleryplus_dp_3.33" android:max="100" android:progressDrawable="@drawable/galleryplus_vertical_video_progress" android:layout_alignBottom="@id/gallery_video_time_line" android:layout_centerHorizontal="true" style="?android:progressBarStyleHorizontal" />
+    </RelativeLayout>
+</RelativeLayout>

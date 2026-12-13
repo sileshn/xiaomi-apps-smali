@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/data_view">
+        <com.miui.gallery.widget.recyclerview.GalleryRecyclerView android:id="@id/data_view" android:visibility="gone" android:scrollbars="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+    </miuix.springback.view.SpringBackLayout>
+    <include layout="@layout/full_screen_status_views" />
+    <ViewStub android:id="@id/recommend_stub" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout="@layout/search_recommendation_view" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+</FrameLayout>

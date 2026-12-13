@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/menu_item_action_new" android:id="@id/new_type_menu" android:orderInCategory="1" android:title="@string/menu_album_new_album" android:contentDescription="@string/menu_album_new_album" android:showAsAction="always" />
+        <item android:icon="@drawable/icon_home_more" android:id="@id/more_menu" android:orderInCategory="2" android:title="@string/more" android:contentDescription="@string/more" android:showAsAction="always" />
+    </group>
+</menu>

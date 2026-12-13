@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/galleryplus_sp_12" android:textColor="@color/galleryplus_subtitle_btn_display_hide_text_color" android:gravity="center" android:id="@id/tv_subtitle_capsule" android:background="@drawable/galleryplus_selector_gallery_subtitle_btn_switch_display_bg_new" android:paddingTop="@dimen/galleryplus_dp_6" android:paddingBottom="@dimen/galleryplus_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/galleryplus_subtitle_edit_display" android:paddingStart="@dimen/galleryplus_dp_12" android:paddingEnd="@dimen/galleryplus_dp_12" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/album_covers" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@null" layout="@layout/album_page_list_four_cover_item_new" />
+    <TextView android:id="@id/album_common_title" android:layout_width="match_parent" android:layout_marginTop="2.0dp" android:textDirection="locale" android:paddingStart="@dimen/dp_8" style="@style/Gallery.Widget.AlbumText.GridTitle2" />
+</LinearLayout>

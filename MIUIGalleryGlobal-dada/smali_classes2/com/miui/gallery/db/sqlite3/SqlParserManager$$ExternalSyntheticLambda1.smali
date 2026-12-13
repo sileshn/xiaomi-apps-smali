@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/miui/gallery/db/sqlite3/SqlParserManager$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/miui/gallery/db/sqlite3/SqlParserManager$$ExternalSyntheticLambda1;->f$0:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    .line 0
+    iget p0, p0, Lcom/miui/gallery/db/sqlite3/SqlParserManager$$ExternalSyntheticLambda1;->f$0:I
+
+    invoke-static {p0}, Lcom/miui/gallery/db/sqlite3/SqlParserManager;->$r8$lambda$lM-jV0UhoUXL-oC1n37fjt0hZ3c(I)V
+
+    return-void
+.end method

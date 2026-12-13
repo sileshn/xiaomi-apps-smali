@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.gallery.card.ui.detail.InterceptTouchRelativeLayout android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.miui.gallery.widget.SlideShowView android:id="@id/slide" android:layout_width="match_parent" android:layout_height="match_parent" app:scaleMode="fitView" />
+        <ImageView android:id="@id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <FrameLayout android:id="@id/fl_blend_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.miui.gallery.widget.BlendTextView android:textSize="@dimen/assistant_today_of_year_carousel_title_text_size" android:textColor="@color/white" android:id="@id/btv_that_year_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/assistant_today_of_year_carousel_title_margin_top" android:text="@string/today_of_year" android:fontFamily="misans-medium" android:layout_marginStart="@dimen/assistant_today_of_year_carousel_title_margin_start" android:textFontWeight="500" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.miui.gallery.widget.BlendTextView android:textSize="@dimen/assistant_today_of_year_carousel_sub_title_text_size" android:textColor="@color/white" android:id="@id/btv_date_of_year" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/assistant_today_of_year_carousel_sub_title_margin_top" android:text="04/28" android:fontFamily="misans-medium" android:layout_marginStart="@dimen/assistant_today_of_year_carousel_title_margin_start" android:fallbackLineSpacing="false" android:textFontWeight="300" />
+        </FrameLayout>
+        <ImageView android:id="@id/video_logo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/play_icon" android:layout_width="@dimen/story_play_icon_width" android:layout_height="@dimen/story_play_icon_width" android:layout_marginTop="@dimen/story_slide_header_play_icon_top_margin" android:src="@drawable/card_detail_play" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    </com.miui.gallery.card.ui.detail.InterceptTouchRelativeLayout>
+</merge>

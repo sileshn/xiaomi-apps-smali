@@ -1,0 +1,369 @@
+.class public Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;
+.super Ljava/lang/Object;
+.source "CheckDownloadOriginHelperForCollection.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckOriginTask;,
+        Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;,
+        Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$MediaItem;
+    }
+.end annotation
+
+
+# instance fields
+.field public final mContext:Landroid/content/Context;
+
+.field public final mFragmentManger:Landroidx/fragment/app/FragmentManager;
+
+.field public mListener:Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;
+
+.field public final mMediaIds:[J
+
+
+# direct methods
+.method public static synthetic $r8$lambda$7bSUMoqbwgJ2AY4KqkNn6joYZes(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;Ljava/util/List;ZZ)V
+    .locals 0
+
+    .line 0
+    invoke-virtual {p0, p1, p2, p3}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->lambda$doDownloadOrigin$0(Ljava/util/List;ZZ)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic -$$Nest$fgetmContext(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;)Landroid/content/Context;
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mContext:Landroid/content/Context;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic -$$Nest$fgetmListener(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;)Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mListener:Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic -$$Nest$fgetmMediaIds(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;)[J
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mMediaIds:[J
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic -$$Nest$mdoDownloadOrigin(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;Ljava/util/List;Z)V
+    .locals 0
+
+    .line 0
+    invoke-virtual {p0, p1, p2}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->doDownloadOrigin(Ljava/util/List;Z)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic -$$Nest$mstartDownloadOrigin(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 0
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->startDownloadOrigin(Ljava/util/ArrayList;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroidx/fragment/app/FragmentManager;[J)V
+    .locals 0
+
+    .line 39
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 40
+    iput-object p1, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mContext:Landroid/content/Context;
+
+    .line 41
+    iput-object p2, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mFragmentManger:Landroidx/fragment/app/FragmentManager;
+
+    .line 42
+    iput-object p3, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mMediaIds:[J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final doDownloadOrigin(Ljava/util/List;Z)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$MediaItem;",
+            ">;Z)V"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    .line 55
+    :cond_0
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    :goto_0
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    const-string v1, "CheckDownloadOriginHelperForCollection"
+
+    const-string v2, "doDownloadOrigin %s"
+
+    invoke-static {v1, v2, v0}, Lcom/miui/gallery/util/logger/DefaultLogger;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 56
+    invoke-static {}, Lcom/miui/gallery/util/BaseNetworkUtils;->isActiveNetworkMetered()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    if-nez p2, :cond_1
+
+    .line 57
+    iget-object p2, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mContext:Landroid/content/Context;
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    new-instance v1, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$$ExternalSyntheticLambda0;
+
+    invoke-direct {v1, p0, p1}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$$ExternalSyntheticLambda0;-><init>(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;Ljava/util/List;)V
+
+    invoke-static {p2, v0, v1}, Lcom/miui/gallery/ui/NetworkConsider;->consider(Landroid/content/Context;Ljava/lang/Boolean;Lcom/miui/gallery/ui/NetworkConsider$OnConfirmed;)V
+
+    goto :goto_3
+
+    :cond_1
+    if-eqz p1, :cond_4
+
+    .line 68
+    new-instance p2, Ljava/util/ArrayList;
+
+    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
+
+    .line 71
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$MediaItem;
+
+    .line 72
+    new-instance v1, Lcom/miui/gallery/util/BulkDownloadHelper$BulkDownloadItem;
+
+    iget-wide v2, v0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$MediaItem;->mId:J
+
+    .line 74
+    invoke-static {v2, v3}, Lcom/miui/gallery/util/cloudimageloader/CloudUriAdapter;->getDownloadUri(J)Landroid/net/Uri;
+
+    move-result-object v2
+
+    .line 77
+    iget-boolean v3, v0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$MediaItem;->mIsVideo:Z
+
+    if-eqz v3, :cond_2
+
+    sget-object v3, Lcom/miui/gallery/sdk/download/DownloadType;->ORIGIN_FORCE:Lcom/miui/gallery/sdk/download/DownloadType;
+
+    goto :goto_2
+
+    :cond_2
+    sget-object v3, Lcom/miui/gallery/sdk/download/DownloadType;->THUMBNAIL:Lcom/miui/gallery/sdk/download/DownloadType;
+
+    :goto_2
+    iget-wide v4, v0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$MediaItem;->mSize:J
+
+    invoke-direct {v1, v2, v3, v4, v5}, Lcom/miui/gallery/util/BulkDownloadHelper$BulkDownloadItem;-><init>(Landroid/net/Uri;Lcom/miui/gallery/sdk/download/DownloadType;J)V
+
+    .line 79
+    invoke-virtual {p2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_1
+
+    .line 82
+    :cond_3
+    invoke-virtual {p0, p2}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->startDownloadOrigin(Ljava/util/ArrayList;)V
+
+    :cond_4
+    :goto_3
+    return-void
+.end method
+
+.method public final synthetic lambda$doDownloadOrigin$0(Ljava/util/List;ZZ)V
+    .locals 0
+
+    if-eqz p2, :cond_0
+
+    const/4 p2, 0x1
+
+    .line 60
+    invoke-virtual {p0, p1, p2}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->doDownloadOrigin(Ljava/util/List;Z)V
+
+    goto :goto_0
+
+    .line 62
+    :cond_0
+    iget-object p0, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mListener:Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;
+
+    if-eqz p0, :cond_1
+
+    .line 63
+    invoke-interface {p0}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;->onCanceled()V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public setListener(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;)V
+    .locals 0
+
+    .line 51
+    iput-object p1, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mListener:Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckDownloadOriginListener;
+
+    return-void
+.end method
+
+.method public start()V
+    .locals 2
+
+    .line 46
+    const-string v0, "CheckDownloadOriginHelperForCollection"
+
+    const-string v1, "doCheckOrigin"
+
+    invoke-static {v0, v1}, Lcom/miui/gallery/util/logger/DefaultLogger;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 47
+    new-instance v0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckOriginTask;
+
+    iget-object v1, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mContext:Landroid/content/Context;
+
+    invoke-direct {v0, p0, v1}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$CheckOriginTask;-><init>(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;Landroid/content/Context;)V
+
+    sget-object p0, Landroid/os/AsyncTask;->THREAD_POOL_EXECUTOR:Ljava/util/concurrent/Executor;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Void;
+
+    invoke-virtual {v0, p0, v1}, Landroid/os/AsyncTask;->executeOnExecutor(Ljava/util/concurrent/Executor;[Ljava/lang/Object;)Landroid/os/AsyncTask;
+
+    return-void
+.end method
+
+.method public final startDownloadOrigin(Ljava/util/ArrayList;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/ArrayList<",
+            "Lcom/miui/gallery/util/BulkDownloadHelper$BulkDownloadItem;",
+            ">;)V"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    .line 88
+    :cond_0
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    :goto_0
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    const-string v1, "CheckDownloadOriginHelperForCollection"
+
+    const-string/jumbo v2, "startDownloadOrigin %s"
+
+    invoke-static {v1, v2, v0}, Lcom/miui/gallery/util/logger/DefaultLogger;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 89
+    new-instance v0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$1;
+
+    invoke-direct {v0, p0}, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection$1;-><init>(Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;)V
+
+    .line 134
+    iget-object v1, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mFragmentManger:Landroidx/fragment/app/FragmentManager;
+
+    const-string v2, "DownloadFragment"
+
+    invoke-virtual {v1, v2}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/miui/gallery/ui/DownloadFragment;
+
+    if-eqz v1, :cond_1
+
+    .line 136
+    iget-object v3, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mFragmentManger:Landroidx/fragment/app/FragmentManager;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/FragmentManager;->beginTransaction()Landroidx/fragment/app/FragmentTransaction;
+
+    move-result-object v3
+
+    .line 137
+    invoke-virtual {v3, v1}, Landroidx/fragment/app/FragmentTransaction;->remove(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/FragmentTransaction;
+
+    move-result-object v1
+
+    .line 138
+    invoke-virtual {v1}, Landroidx/fragment/app/FragmentTransaction;->commitNowAllowingStateLoss()V
+
+    .line 140
+    :cond_1
+    invoke-static {p1}, Lcom/miui/gallery/ui/DownloadFragment;->newInstance(Ljava/util/ArrayList;)Lcom/miui/gallery/ui/DownloadFragment;
+
+    move-result-object p1
+
+    .line 141
+    invoke-virtual {p1, v0}, Lcom/miui/gallery/ui/DownloadFragment;->setOnDownloadListener(Lcom/miui/gallery/ui/DownloadFragment$OnDownloadListener;)V
+
+    .line 142
+    iget-object p0, p0, Lcom/miui/gallery/util/CheckDownloadOriginHelperForCollection;->mFragmentManger:Landroidx/fragment/app/FragmentManager;
+
+    invoke-virtual {p1, p0, v2}, Lcom/miui/gallery/widget/GalleryDialogFragment;->showAllowingStateLoss(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)V
+
+    return-void
+.end method

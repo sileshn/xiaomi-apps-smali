@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="home_thumb_micro_columns">5</integer>
+    <integer name="thumb_large_columns">4</integer>
+    <integer name="thumb_large_columns_low">3</integer>
+    <integer name="thumb_micro_columns">5</integer>
+    <integer name="thumb_mini_columns">8</integer>
+    <integer name="thumb_tiny_columns">16</integer>
+    <integer name="thumbnail_columns_land">4</integer>
+</resources>

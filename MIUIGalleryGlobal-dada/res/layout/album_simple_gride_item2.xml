@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/album_cover" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@null" android:importantForAccessibility="no" layout="@layout/album_page_list_cover_item_new" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:paddingStart="@dimen/dp_8" android:paddingEnd="@dimen/dp_8">
+        <TextView android:id="@id/album_common_title" android:padding="0.0dp" android:includeFontPadding="false" android:textDirection="locale" style="@style/Gallery.Widget.AlbumText.GridTitle2" />
+        <TextView android:id="@id/album_common_sub_title" android:padding="0.0dp" android:includeFontPadding="false" android:textDirection="locale" style="@style/Gallery.Widget.AlbumText.LinearSubTitle2" />
+    </LinearLayout>
+</LinearLayout>

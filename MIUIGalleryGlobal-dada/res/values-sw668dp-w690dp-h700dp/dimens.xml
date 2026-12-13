@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="allcards_card_whRatio">0.815</dimen>
+    <dimen name="assistant_page_header_margin_horizontal_reverse">-38.0dp</dimen>
+</resources>

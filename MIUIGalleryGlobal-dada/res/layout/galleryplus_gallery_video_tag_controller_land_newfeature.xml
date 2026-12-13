@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.video.gallery.galleryvideo.widget.controller.views.taglist.TagListView android:id="@id/id_bottom_tag_controller_land" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.miui.video.gallery.galleryvideo.widget.RVScrollLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/id_rv_scroll_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/id_tag_fold_c">
+        <com.miui.video.gallery.galleryvideo.widget.GalleryRecyclerView android:id="@id/id_rv_tag_controller" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.miui.video.gallery.galleryvideo.widget.RVScrollLayout>
+    <FrameLayout android:layout_gravity="right" android:id="@id/id_tag_fold_c" android:visibility="gone" android:layout_width="@dimen/galleryplus_dp_60" android:layout_height="@dimen/galleryplus_dp_46_7" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+        <ImageView android:layout_gravity="center" android:id="@id/id_iv_tag_fold" android:tag="fold_btn" android:background="@drawable/galleryplus_selector_tag_fold_btn_bg" android:layout_width="34.0dp" android:layout_height="@dimen/galleryplus_dp_30" />
+    </FrameLayout>
+</com.miui.video.gallery.galleryvideo.widget.controller.views.taglist.TagListView>

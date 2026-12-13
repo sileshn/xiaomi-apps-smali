@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/controller_time" android:background="@drawable/galleryplus_shape_bg_gallery_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/galleryplus_dp_19" android:layout_marginBottom="@dimen/galleryplus_dp_4_33" android:paddingStart="@dimen/galleryplus_dp_7_63" android:paddingEnd="@dimen/galleryplus_dp_7_63">
+        <TextView android:textSize="@dimen/galleryplus_sp_10" android:textColor="@color/galleryplus_text_common_color" android:id="@id/text_cur" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:background="@color/galleryplus_text_common_color" android:layout_width="@dimen/galleryplus_dp_0_67" android:layout_height="@dimen/galleryplus_dp_7" android:layout_marginTop="@dimen/galleryplus_dp_0_5" android:layout_marginStart="@dimen/galleryplus_dp_2_9" android:layout_marginEnd="@dimen/galleryplus_dp_2_9" />
+        <TextView android:textSize="@dimen/galleryplus_sp_10" android:textColor="@color/galleryplus_text_common_color" android:id="@id/text_dur" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <FrameLayout android:background="@color/galleryplus_gallery_bottom_bar_bg" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_dp_1_3">
+        <View android:background="@color/galleryplus_gallery_bottom_bar_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    </FrameLayout>
+    <RelativeLayout android:layout_gravity="center" android:id="@id/frame_controller" android:background="@color/galleryplus_gallery_bottom_bar_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/transition_view" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.miui.video.gallery.galleryvideo.widget.ControllerRecyclerView android:id="@id/frame_controller_recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.miui.video.gallery.galleryvideo.widget.VideoTagsView android:id="@id/video_tags" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/galleryplus_video_tags_height" android:layout_marginTop="@dimen/galleryplus_dp_2_7" />
+        <View android:background="@drawable/galleryplus_seek_bar_pointer_bg" android:layout_width="8.25dp" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

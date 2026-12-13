@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/group1">
+        <item android:id="@id/menu_add_to_commonly_used" android:title="@string/card_license_add_to_commonly_used" android:checkable="true" />
+        <item android:id="@id/menu_delete_commonly_used" android:title="@string/card_license_delete_commonly_used" android:checkable="true" />
+        <item android:id="@id/menu_operation_sort" android:title="@string/card_license_operation_sort" android:checkable="true" />
+        <item android:id="@id/menu_operation_close" android:title="@string/card_license_operation_close" android:checkable="true" />
+    </group>
+</menu>

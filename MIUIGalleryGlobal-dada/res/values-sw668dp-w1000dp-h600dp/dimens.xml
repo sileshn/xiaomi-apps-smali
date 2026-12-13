@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="galleryplus_dp_9">19.559998dp</dimen>
+    <dimen name="video_action_bar_max_width">700.0dp</dimen>
+</resources>

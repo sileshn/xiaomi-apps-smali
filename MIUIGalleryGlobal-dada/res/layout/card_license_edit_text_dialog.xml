@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/card_license_edit_layout_horizontal_margin" android:paddingEnd="@dimen/card_license_edit_layout_horizontal_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.androidbasewidget.widget.TextInputLayout android:id="@id/textInputLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.miui.gallery.ui.EditTextPreIme android:id="@id/edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:imeOptions="actionDone">
+            <requestFocus />
+        </com.miui.gallery.ui.EditTextPreIme>
+    </miuix.androidbasewidget.widget.TextInputLayout>
+</FrameLayout>

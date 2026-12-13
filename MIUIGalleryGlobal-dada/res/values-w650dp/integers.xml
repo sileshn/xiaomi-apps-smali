@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="featured_journey_min_item_width">170</integer>
+    <integer name="featured_more_min_item_width">176</integer>
+    <integer name="featured_photo_album_min_item_width">170</integer>
+</resources>

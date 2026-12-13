@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/google_setting_account" android:key="account_category" />
+    <miuix.preference.PreferenceCategory android:key="storage_full_category" app:needDividerLine="false" />
+    <miuix.preference.PreferenceCategory android:key="storage_used_category" app:needDividerLine="false" />
+    <PreferenceCategory android:title="@string/google_setting_sync_set" android:key="recommend_category">
+        <CheckBoxPreference android:persistent="false" android:title="@string/google_setting_auto_downloader" android:key="auto_downloader_setting" android:summary="@string/google_setting_auto_downloader_des" android:defaultValue="true" />
+        <miuix.preference.TextPreference android:title="@string/google_setting_manager_sync_albums" android:key="manager_sync_albums" android:summary="@string/google_setting_manager_sync_albums_des" android:defaultValue="true" />
+        <miuix.preference.TextPreference android:title="@string/google_setting_backup_setting" android:key="google_backup_setting" />
+    </PreferenceCategory>
+</PreferenceScreen>

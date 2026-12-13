@@ -1,0 +1,51 @@
+.class public final synthetic Lcom/google/android/gms/measurement/internal/zzft;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-measurement-impl@@22.5.0"
+
+# interfaces
+.implements Lcom/google/android/gms/measurement/internal/zzbn;
+
+
+# static fields
+.field public static final synthetic zza:Lcom/google/android/gms/measurement/internal/zzft;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    .line 0
+    new-instance v0, Lcom/google/android/gms/measurement/internal/zzft;
+
+    invoke-direct {v0}, Lcom/google/android/gms/measurement/internal/zzft;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/measurement/internal/zzft;->zza:Lcom/google/android/gms/measurement/internal/zzft;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic zza()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    invoke-static {}, Lcom/google/android/gms/internal/measurement/zzqc;->zza()Z
+
+    move-result p0
+
+    new-instance v0, Ljava/lang/Boolean;
+
+    invoke-direct {v0, p0}, Ljava/lang/Boolean;-><init>(Z)V
+
+    return-object v0
+.end method

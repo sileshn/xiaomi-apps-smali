@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/album_common_main" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.gallery.ui.featured.view.FeaturedCardViewGroup android:id="@id/card_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:foreground="@null" android:shadowRadius="@dimen/featured_card_blur_radius" app:cardBackgroundColor="@color/featured_card_bg" app:cardCornerRadius="@dimen/featured_card_radius" style="@style/GalleryTheme.HyperCardView.NotSupportedShadow" />
+</androidx.constraintlayout.widget.ConstraintLayout>
