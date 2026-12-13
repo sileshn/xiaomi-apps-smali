@@ -5,6 +5,7 @@
     <style name="BaseTheme" parent="@style/Theme.DayNight">
         <item name="android:statusBarColor">@color/system_default_bg_color</item>
         <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarTitleEnableEllipsis">true</item>
         <item name="arrowRightFillColor">@color/miuix_appcompat_arrow_right_fill_color_dark</item>
@@ -66,6 +67,7 @@
     <style name="PlaybackActivityTheme" parent="@style/Theme.DayNight">
         <item name="android:statusBarColor">@color/system_default_bg_color</item>
         <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:textSelectHandleLeft">@drawable/miuix_appcompat_text_select_handle_left_dark</item>
         <item name="android:textSelectHandleRight">@drawable/miuix_appcompat_text_select_handle_right_dark</item>
         <item name="android:textSelectHandle">@drawable/miuix_appcompat_text_select_handle_middle_dark</item>
@@ -79,6 +81,7 @@
     <style name="PreviewActivityTheme" parent="@style/Theme.DayNight.Navigator">
         <item name="android:statusBarColor">@color/system_default_bg_color</item>
         <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:textSelectHandleLeft">@drawable/miuix_appcompat_text_select_handle_left_dark</item>
         <item name="android:textSelectHandleRight">@drawable/miuix_appcompat_text_select_handle_right_dark</item>
         <item name="android:textSelectHandle">@drawable/miuix_appcompat_text_select_handle_middle_dark</item>
@@ -163,6 +166,7 @@
     <style name="TrashBoxTheme" parent="@style/Theme.DayNight.FloatingWindow">
         <item name="android:statusBarColor">@color/system_default_bg_color</item>
         <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:windowLayoutInDisplayCutoutMode">default</item>
         <item name="actionBarTitleEnableEllipsis">true</item>
         <item name="windowActionBar">false</item>
