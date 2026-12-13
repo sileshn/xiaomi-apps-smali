@@ -1,0 +1,196 @@
+.class public final Lao0/m;
+.super Lts0/j;
+.source "SourceFile"
+
+# interfaces
+.implements Lct0/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lts0/j;",
+        "Lct0/p<",
+        "Lyv0/e0;",
+        "Lrs0/f<",
+        "-",
+        "Landroid/graphics/Bitmap;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lts0/f;
+    c = "com.miui.mediaeditor.video_generation.spring_festival.viewModel.SpringFestivalFunctionViewModel$init$bitmap$1"
+    f = "SpringFestivalFunctionViewModel.kt"
+    l = {}
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:Landroid/net/Uri;
+
+.field public final synthetic f:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Landroid/net/Uri;Ljava/lang/String;Lrs0/f;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/net/Uri;",
+            "Ljava/lang/String;",
+            "Lrs0/f<",
+            "-",
+            "Lao0/m;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lao0/m;->e:Landroid/net/Uri;
+
+    iput-object p2, p0, Lao0/m;->f:Ljava/lang/String;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p3}, Lts0/j;-><init>(ILrs0/f;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final o(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lyv0/e0;
+
+    check-cast p2, Lrs0/f;
+
+    invoke-virtual {p0, p1, p2}, Lao0/m;->q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+
+    move-result-object p0
+
+    check-cast p0, Lao0/m;
+
+    sget-object p1, Lns0/d0;->a:Lns0/d0;
+
+    invoke-virtual {p0, p1}, Lao0/m;->t(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lrs0/f<",
+            "*>;)",
+            "Lrs0/f<",
+            "Lns0/d0;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, Lao0/m;
+
+    iget-object v0, p0, Lao0/m;->e:Landroid/net/Uri;
+
+    iget-object p0, p0, Lao0/m;->f:Ljava/lang/String;
+
+    invoke-direct {p1, v0, p0, p2}, Lao0/m;-><init>(Landroid/net/Uri;Ljava/lang/String;Lrs0/f;)V
+
+    return-object p1
+.end method
+
+.method public final t(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    iget-object v0, p0, Lao0/m;->f:Ljava/lang/String;
+
+    sget-object v1, Lss0/a;->a:Lss0/a;
+
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+
+    :try_start_0
+    sget-object p1, Lon0/b;->a:Lns0/r;
+
+    iget-object p0, p0, Lao0/m;->e:Landroid/net/Uri;
+
+    invoke-static {p0}, Lon0/b;->a(Landroid/net/Uri;)Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    const/16 p1, 0x57
+
+    invoke-static {p0, v0, p1}, Lon0/b;->i(Landroid/graphics/Bitmap;Ljava/lang/String;I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Save bitmap to file failed"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Decode bitmap from uri failed"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :goto_0
+    new-instance p1, Ljava/io/File;
+
+    invoke-direct {p1, v0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/io/File;->delete()Z
+
+    move-result p1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "init uri fail, deleteResult: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "SpringFestivalFunctionViewModel"
+
+    invoke-static {v0, p1, p0}, Lqg0/f;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

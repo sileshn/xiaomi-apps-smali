@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.navigator.MiuixNavigationLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <miuix.navigator.NavigatorContentParent android:id="@id/content_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/content_decor_wrapper" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no">
+            <androidx.fragment.app.FragmentContainerView android:id="@id/content_decor" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <View android:id="@id/divider" android:background="?navigationColorDividerLine" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/secondary_content_decor_wrapper" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:layout_marginStart="@dimen/miuix_navigator_content_max_width_in_list_mode">
+            <androidx.fragment.app.FragmentContainerView android:id="@id/secondary_content_decor" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/bottom_navigation_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </miuix.navigator.NavigatorContentParent>
+    <FrameLayout android:id="@id/navigation_decor_wrapper" android:visibility="invisible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <miuix.navigator.NavigationOverlayMaskView android:id="@id/navigation_top_mask" android:layout_width="match_parent" android:layout_height="100.0dp" android:alpha="0.0" android:importantForAccessibility="no" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/navigation_decor" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/ghost_nav_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <miuix.navigator.GhostClipFrameLayout android:id="@id/ghost_clip_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <miuix.navigator.GhostFadingMaskView android:id="@id/ghost_fading_mask_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/navigation_divider" android:background="?navigationColorDividerLine" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="match_parent" />
+</miuix.navigator.MiuixNavigationLayout>

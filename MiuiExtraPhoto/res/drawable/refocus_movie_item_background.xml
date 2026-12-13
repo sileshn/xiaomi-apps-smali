@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <stroke android:width="@dimen/px_10" android:color="@android:color/black" />
+                    <corners android:radius="@dimen/px_13_5" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <stroke android:width="@dimen/px_6" android:color="@color/common_highlight_color" />
+                    <corners android:radius="@dimen/px_15" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

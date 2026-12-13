@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/on_surface_container_custom" />
+    <corners android:radius="@dimen/doc_photo_idcard_tabs_height" />
+</shape>

@@ -1,0 +1,52 @@
+.class public final Lma/x7;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ldd/d;
+
+
+# static fields
+.field public static final a:Lma/x7;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lma/x7;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lma/x7;->a:Lma/x7;
+
+    new-instance v0, Lma/o;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lma/o;-><init>(I)V
+
+    const-class v1, Lma/s;
+
+    invoke-static {v1, v0}, Lma/u;->a(Ljava/lang/Class;Lma/o;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lma/q1;->b(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Lma/de;
+
+    check-cast p2, Ldd/e;
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

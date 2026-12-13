@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.extraphoto.docphoto.widget.EnhancedConstraintLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/common_bottom_layout" />
+    <com.miui.extraphoto.docphoto.widget.AdjustRegionView android:id="@id/adjust_region" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginBottom="@dimen/doc_photo_camera_adjust_margin_vertical" app:layout_constraintBottom_toTopOf="@id/bottom_mix_action_bar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/tabs" />
+    <com.miui.extraphoto.docphoto.widget.IdCardTabView android:id="@id/tabs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/doc_photo_idcard_tabs_margin_top" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.miui.extraphoto.docphoto.widget.EnhancedConstraintLayout>

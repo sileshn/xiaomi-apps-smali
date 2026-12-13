@@ -1,0 +1,123 @@
+.class public abstract Lcom/miui/gallery/util/CheckEmptyDataSubscriber;
+.super Lio/reactivex/subscribers/a;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/miui/gallery/util/CheckEmptyDataSubscriber$OnCheckEmpty;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/subscribers/a;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final TAG:Ljava/lang/String; = "CheckEmptyDataSubscriber"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lio/reactivex/subscribers/a;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onComplete()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 0
+
+    const-string p0, "CheckEmptyDataSubscriber"
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Lcom/miui/gallery/util/logger/DefaultLogger;->e(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public abstract onEvent(Ljava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+.end method
+
+.method public onEventEmpty(Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    instance-of v0, p1, Ljava/util/Collection;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p1
+
+    check-cast v0, Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    :cond_0
+    instance-of v0, p1, Lcom/miui/gallery/util/CheckEmptyDataSubscriber$OnCheckEmpty;
+
+    if-eqz v0, :cond_2
+
+    move-object v0, p1
+
+    check-cast v0, Lcom/miui/gallery/util/CheckEmptyDataSubscriber$OnCheckEmpty;
+
+    invoke-interface {v0}, Lcom/miui/gallery/util/CheckEmptyDataSubscriber$OnCheckEmpty;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    :cond_1
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/util/CheckEmptyDataSubscriber;->onEventEmpty(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_2
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/util/CheckEmptyDataSubscriber;->onEvent(Ljava/lang/Object;)V
+
+    return-void
+.end method

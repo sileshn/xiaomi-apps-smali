@@ -1,0 +1,25 @@
+.class public interface abstract Lcom/miui/gallery/vlog/match/vlog/rule/g$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/miui/gallery/vlog/match/vlog/rule/c$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/miui/gallery/vlog/match/vlog/rule/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "a"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(I)V
+.end method
+
+.method public abstract j(Ljava/util/ArrayList;)V
+.end method

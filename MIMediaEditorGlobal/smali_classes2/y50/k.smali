@@ -1,0 +1,71 @@
+.class public final Ly50/k;
+.super Ly50/m;
+.source "SourceFile"
+
+
+# instance fields
+.field public d:La50/e;
+
+
+# virtual methods
+.method public final a()Lcom/miui/gallery/ui/CommonCenterLinearRecyclerView;
+    .locals 6
+
+    iget-object p0, p0, Ly50/k;->d:La50/e;
+
+    iget-object p0, p0, La50/e;->b:Lcom/miui/gallery/ui/CommonCenterLinearRecyclerView;
+
+    new-instance v0, Lnp/b;
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const v2, 0x7f070981
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v1
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    const v4, 0x7f070980
+
+    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    invoke-direct/range {v0 .. v5}, Lnp/b;-><init>(IIIII)V
+
+    invoke-virtual {p0, v0}, Lcom/miui/gallery/ui/CommonCenterLinearRecyclerView;->j(Landroidx/recyclerview/widget/RecyclerView$l;)V
+
+    return-object p0
+.end method
+
+.method public final b()Lmicamx/compat/ui/miuix/widget/HyperProgressSeekBar;
+    .locals 1
+
+    iget-object p0, p0, Ly50/k;->d:La50/e;
+
+    iget-object p0, p0, La50/e;->c:Lmicamx/compat/ui/miuix/widget/HyperProgressSeekBar;
+
+    const-string v0, "mosaicThicknessSeek"
+
+    invoke-static {p0, v0}, Ldt0/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+.end method

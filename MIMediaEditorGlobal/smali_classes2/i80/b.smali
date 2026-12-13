@@ -1,0 +1,454 @@
+.class public final Li80/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Li80/b;
+
+.field public static final b:Lft/c;
+
+.field public static final c:Lns0/r;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Li80/b;
+
+    invoke-direct {v0}, Li80/b;-><init>()V
+
+    sput-object v0, Li80/b;->a:Li80/b;
+
+    new-instance v0, Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;
+
+    invoke-direct {v0}, Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;-><init>()V
+
+    new-instance v1, Lcom/miui/mediaeditor/algo/glare/GlareAlgorithm;
+
+    invoke-direct {v1}, Lcom/miui/mediaeditor/algo/glare/GlareAlgorithm;-><init>()V
+
+    invoke-virtual {v0, v1}, Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;->setAlgorithm(Lft/c;)Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;->addDefaultMonitor()Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/miui/mediaeditor/algo/base/AlgorithmBuilder;->build()Lft/c;
+
+    move-result-object v0
+
+    sput-object v0, Li80/b;->b:Lft/c;
+
+    new-instance v0, Li80/a;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Li80/a;-><init>(I)V
+
+    invoke-static {v0}, Lns0/j;->c(Lct0/a;)Lns0/r;
+
+    move-result-object v0
+
+    sput-object v0, Li80/b;->c:Lns0/r;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a(Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;)Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "process failed, resultEnum="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;->b:Lju/b;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", outBitmap="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;->c:Lcom/miui/mediaeditor/algo/glare/ProcessResult;
+
+    invoke-virtual {p0}, Lcom/miui/mediaeditor/algo/glare/ProcessResult;->getOutBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    const-string p0, "null"
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "notNull"
+
+    :goto_0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static b()Z
+    .locals 3
+
+    invoke-static {}, Lcom/miui/gallery/preference/BaseGalleryPreferences$a;->a()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    sget-object v0, Li80/b;->a:Li80/b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, Li80/b;->c:Lns0/r;
+
+    invoke-virtual {v0}, Lns0/r;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lh80/a0;
+
+    invoke-virtual {v0}, Lhs/m;->d()Liq/n0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const/4 v1, 0x1
+
+    if-eq v0, v1, :cond_2
+
+    const/4 v2, 0x2
+
+    if-eq v0, v2, :cond_1
+
+    const/4 v2, 0x3
+
+    if-eq v0, v2, :cond_1
+
+    const/4 v2, 0x4
+
+    if-ne v0, v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lns0/l;
+
+    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw v0
+
+    :cond_1
+    :goto_0
+    return v1
+
+    :cond_2
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public static final c(Landroid/graphics/Bitmap;Lts0/d;)Ljava/lang/Object;
+    .locals 6
+
+    new-instance v0, Lrs0/k;
+
+    invoke-static {p1}, Lss0/b;->c(Lrs0/f;)Lrs0/f;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Lrs0/k;-><init>(Lrs0/f;)V
+
+    new-instance p1, Lcom/miui/mediaeditor/algo/glare/GlareInitParam;
+
+    sget-object v1, Li80/b;->a:Li80/b;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v1, Li80/b;->c:Lns0/r;
+
+    invoke-virtual {v1}, Lns0/r;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh80/a0;
+
+    invoke-virtual {v1}, Lhs/m;->j()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p1, v1}, Lcom/miui/mediaeditor/algo/glare/GlareInitParam;-><init>(Ljava/lang/String;)V
+
+    sget-object v1, Li80/b;->b:Lft/c;
+
+    invoke-interface {v1, p1}, Lft/c;->f(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/miui/mediaeditor/algo/base/BaseResult;->b()Z
+
+    move-result p1
+
+    const/4 v2, 0x2
+
+    const/16 v3, 0x10
+
+    const/4 v4, 0x0
+
+    if-nez p1, :cond_0
+
+    const p0, 0x36d6551e
+
+    const-string p1, "GlaretInitErrMsg"
+
+    const-string v1, "init failed"
+
+    invoke-static {p0, v4, v3, p1, v1}, Lrp/c;->b(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    new-instance p0, Lk80/a$a;
+
+    invoke-direct {p0, v2, v1, v4}, Lk80/a$a;-><init>(ILjava/lang/String;Ljava/lang/Throwable;)V
+
+    invoke-virtual {v0, p0}, Lrs0/k;->g(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_0
+    new-instance p1, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessParam;
+
+    invoke-static {}, Lrp/z;->c()Landroid/graphics/ColorSpace;
+
+    move-result-object v5
+
+    invoke-direct {p1, p0, v5}, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessParam;-><init>(Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;)V
+
+    invoke-interface {v1, p1}, Lft/c;->c(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/miui/mediaeditor/algo/glare/GlareReleaseParam;
+
+    invoke-direct {p1}, Lcom/miui/mediaeditor/algo/glare/GlareReleaseParam;-><init>()V
+
+    invoke-interface {v1, p1}, Lft/c;->i(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    check-cast p0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;
+
+    iget-object p1, p0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;->b:Lju/b;
+
+    iget-object v1, p0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;->c:Lcom/miui/mediaeditor/algo/glare/ProcessResult;
+
+    sget-object v5, Lju/b;->a:Lju/b;
+
+    if-ne p1, v5, :cond_2
+
+    invoke-virtual {v1}, Lcom/miui/mediaeditor/algo/glare/ProcessResult;->getOutBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object p1
+
+    if-nez p1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p0, Lk80/a$c;
+
+    new-instance p1, Lh80/b0;
+
+    invoke-virtual {v1}, Lcom/miui/mediaeditor/algo/glare/ProcessResult;->getOutBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ldt0/l;->d(Ljava/lang/Object;)V
+
+    invoke-direct {p1, v1}, Lh80/b0;-><init>(Landroid/graphics/Bitmap;)V
+
+    invoke-direct {p0, p1}, Lk80/a$c;-><init>(Ljava/lang/Object;)V
+
+    invoke-virtual {v0, p0}, Lrs0/k;->g(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_2
+    :goto_0
+    invoke-static {p0}, Li80/b;->a(Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const p1, 0x36d6551f
+
+    const-string v1, "GlareProcessErrMsg"
+
+    invoke-static {p1, v4, v3, v1, p0}, Lrp/c;->b(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    new-instance p0, Lk80/a$a;
+
+    const-string p1, "process failed"
+
+    invoke-direct {p0, v2, p1, v4}, Lk80/a$a;-><init>(ILjava/lang/String;Ljava/lang/Throwable;)V
+
+    invoke-virtual {v0, p0}, Lrs0/k;->g(Ljava/lang/Object;)V
+
+    :goto_1
+    invoke-virtual {v0}, Lrs0/k;->b()Ljava/lang/Object;
+
+    move-result-object p0
+
+    sget-object p1, Lss0/a;->a:Lss0/a;
+
+    return-object p0
+.end method
+
+.method public static final d(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
+    .locals 7
+
+    const-string v0, "displayBitmap"
+
+    invoke-static {p0, v0}, Ldt0/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Lcom/miui/mediaeditor/algo/glare/GlareInitParam;
+
+    sget-object v1, Li80/b;->a:Li80/b;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v1, Li80/b;->c:Lns0/r;
+
+    invoke-virtual {v1}, Lns0/r;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh80/a0;
+
+    invoke-virtual {v1}, Lhs/m;->j()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Lcom/miui/mediaeditor/algo/glare/GlareInitParam;-><init>(Ljava/lang/String;)V
+
+    sget-object v1, Li80/b;->b:Lft/c;
+
+    invoke-interface {v1, v0}, Lft/c;->f(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/miui/mediaeditor/algo/base/BaseResult;->b()Z
+
+    move-result v0
+
+    const/16 v2, 0x10
+
+    const/4 v3, 0x0
+
+    const-string v4, "GlareRenderHelper"
+
+    if-nez v0, :cond_0
+
+    const v0, 0x36d6551e
+
+    const-string v1, "GlaretInitErrMsg"
+
+    const-string v5, "init failed"
+
+    invoke-static {v0, v3, v2, v1, v5}, Lrp/c;->b(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "removeGlareSync: initRet failed"
+
+    invoke-static {v4, v0}, Lqg0/f;->l(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object p0
+
+    :cond_0
+    new-instance v0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessParam;
+
+    invoke-static {}, Lrp/z;->c()Landroid/graphics/ColorSpace;
+
+    move-result-object v5
+
+    invoke-direct {v0, p0, v5}, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessParam;-><init>(Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;)V
+
+    invoke-interface {v1, v0}, Lft/c;->c(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    move-result-object v0
+
+    new-instance v5, Lcom/miui/mediaeditor/algo/glare/GlareReleaseParam;
+
+    invoke-direct {v5}, Lcom/miui/mediaeditor/algo/glare/GlareReleaseParam;-><init>()V
+
+    invoke-interface {v1, v5}, Lft/c;->i(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    check-cast v0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;
+
+    iget-object v1, v0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;->b:Lju/b;
+
+    iget-object v5, v0, Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;->c:Lcom/miui/mediaeditor/algo/glare/ProcessResult;
+
+    sget-object v6, Lju/b;->a:Lju/b;
+
+    if-ne v1, v6, :cond_2
+
+    invoke-virtual {v5}, Lcom/miui/mediaeditor/algo/glare/ProcessResult;->getOutBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    if-nez v1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const-string p0, "removeGlareSync: process success"
+
+    invoke-static {v4, p0}, Lqg0/f;->l(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v5}, Lcom/miui/mediaeditor/algo/glare/ProcessResult;->getOutBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ldt0/l;->d(Ljava/lang/Object;)V
+
+    return-object p0
+
+    :cond_2
+    :goto_0
+    invoke-static {v0}, Li80/b;->a(Lcom/miui/mediaeditor/algo/glare/GlareResultProcessResult;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const v1, 0x36d6551f
+
+    const-string v5, "GlareProcessErrMsg"
+
+    invoke-static {v1, v3, v2, v5, v0}, Lrp/c;->b(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "removeGlareSync: process failed"
+
+    invoke-static {v4, v0}, Lqg0/f;->l(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object p0
+.end method

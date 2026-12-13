@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <service-array>
+        <service>
+            <name text="@string/app_name" />
+            <desc text="@string/ai_llm_service_desc" />
+            <api-array>
+                <item>vlm</item>
+            </api-array>
+        </service>
+    </service-array>
+</root>

@@ -1,0 +1,44 @@
+.class final Lcom/google/android/gms/internal/photos_backup/zzaet;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field final synthetic zza:Lcom/google/android/gms/internal/photos_backup/zzxw;
+
+.field final synthetic zzb:Lcom/google/android/gms/internal/photos_backup/zzaev;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/photos_backup/zzaev;Lcom/google/android/gms/internal/photos_backup/zzxw;)V
+    .locals 0
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/photos_backup/zzaet;->zza:Lcom/google/android/gms/internal/photos_backup/zzxw;
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/photos_backup/zzaet;->zzb:Lcom/google/android/gms/internal/photos_backup/zzaev;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/photos_backup/zzaet;->zzb:Lcom/google/android/gms/internal/photos_backup/zzaev;
+
+    invoke-static {v0}, Lcom/google/android/gms/internal/photos_backup/zzaev;->zza(Lcom/google/android/gms/internal/photos_backup/zzaev;)Lcom/google/android/gms/internal/photos_backup/zzacz;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/photos_backup/zzaet;->zza:Lcom/google/android/gms/internal/photos_backup/zzxw;
+
+    invoke-interface {v0, p0}, Lcom/google/android/gms/internal/photos_backup/zzacz;->zze(Lcom/google/android/gms/internal/photos_backup/zzxw;)V
+
+    return-void
+.end method

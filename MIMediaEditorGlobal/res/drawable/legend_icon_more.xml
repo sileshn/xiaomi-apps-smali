@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/editor_common_svg_icon_size" android:width="@dimen/editor_common_svg_icon_size" android:autoMirrored="true" android:viewportWidth="28.0" android:viewportHeight="28.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/white_12_transparent" android:pathData="M14,2.339L14,2.339A11.667,11.667 0,0 1,25.667 14.006L25.667,14.006A11.667,11.667 0,0 1,14 25.672L14,25.672A11.667,11.667 0,0 1,2.333 14.006L2.333,14.006A11.667,11.667 0,0 1,14 2.339z" />
+    <path android:fillColor="@color/white" android:pathData="M14,11.086C14.644,11.086 15.167,11.608 15.167,12.252V19.834C15.167,20.479 14.644,21.001 14,21.001C13.356,21.001 12.833,20.479 12.833,19.834V12.252C12.833,11.608 13.356,11.086 14,11.086Z" />
+    <path android:fillColor="@color/white" android:pathData="M14,7.002C14.708,7.002 15.283,7.577 15.283,8.285C15.283,8.994 14.709,9.569 14,9.569C13.291,9.569 12.716,8.994 12.716,8.285C12.716,7.577 13.291,7.002 14,7.002Z" />
+</vector>

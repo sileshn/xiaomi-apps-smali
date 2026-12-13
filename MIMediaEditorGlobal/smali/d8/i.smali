@@ -1,0 +1,235 @@
+.class public final Ld8/i;
+.super Ld8/r;
+.source "SourceFile"
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x1L
+
+
+# virtual methods
+.method public final b(Li7/j;Lr7/h;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Ld8/i;->p(Li7/j;Lr7/h;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final c(Li7/j;Lr7/h;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Ld8/i;->p(Li7/j;Lr7/h;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final d(Li7/j;Lr7/h;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Ld8/i;->p(Li7/j;Lr7/h;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final e(Li7/j;Lr7/h;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Ld8/i;->p(Li7/j;Lr7/h;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final f(Lr7/c;)Lc8/d;
+    .locals 1
+
+    iget-object v0, p0, Ld8/r;->c:Lr7/c;
+
+    if-ne p1, v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    new-instance v0, Ld8/i;
+
+    invoke-direct {v0, p0, p1}, Ld8/r;-><init>(Ld8/r;Lr7/c;)V
+
+    return-object v0
+.end method
+
+.method public final j()Lh7/e0$a;
+    .locals 0
+
+    sget-object p0, Lh7/e0$a;->b:Lh7/e0$a;
+
+    return-object p0
+.end method
+
+.method public final p(Li7/j;Lr7/h;)Ljava/lang/Object;
+    .locals 6
+
+    invoke-virtual {p1}, Li7/j;->d()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Li7/j;->q0()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, p1, p2, v0}, Ld8/r;->l(Li7/j;Lr7/h;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p1}, Li7/j;->h()Li7/m;
+
+    move-result-object v0
+
+    sget-object v1, Li7/m;->j:Li7/m;
+
+    iget-object v2, p0, Ld8/r;->b:Lr7/j;
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    if-ne v0, v1, :cond_2
+
+    invoke-virtual {p1}, Li7/j;->Y0()Li7/m;
+
+    move-result-object v0
+
+    sget-object v5, Li7/m;->n:Li7/m;
+
+    if-ne v0, v5, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p1, "need JSON String that contains type id (for subtype of "
+
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p1, v2, Lr7/j;->a:Ljava/lang/Class;
+
+    const-string v0, ")"
+
+    invoke-static {p1, p0, v0}, Lr7/d;->a(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v4, [Ljava/lang/Object;
+
+    invoke-virtual {p2, v5, p0, p1}, Lr7/h;->a0(Li7/m;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v3
+
+    :cond_2
+    sget-object v5, Li7/m;->n:Li7/m;
+
+    if-ne v0, v5, :cond_5
+
+    :goto_0
+    invoke-virtual {p1}, Li7/j;->g0()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0, p2}, Ld8/r;->o(Ljava/lang/String;Lr7/h;)Lr7/k;
+
+    move-result-object v2
+
+    invoke-virtual {p1}, Li7/j;->Y0()Li7/m;
+
+    iget-boolean v5, p0, Ld8/r;->f:Z
+
+    if-eqz v5, :cond_3
+
+    invoke-virtual {p1, v1}, Li7/j;->D0(Li7/m;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {p2, p1}, Lr7/h;->k(Li7/j;)Lj8/d0;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lj8/d0;->t0()V
+
+    iget-object p0, p0, Ld8/r;->e:Ljava/lang/String;
+
+    invoke-virtual {v1, p0}, Lj8/d0;->J(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Lj8/d0;->z0(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Li7/j;->e()V
+
+    invoke-virtual {v1, p1}, Lj8/d0;->Y0(Li7/j;)Lj8/d0$a;
+
+    move-result-object p0
+
+    invoke-static {p0, p1}, Lq7/k;->j1(Lj8/d0$a;Li7/j;)Lq7/k;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lq7/k;->Y0()Li7/m;
+
+    :cond_3
+    invoke-virtual {v2, p1, p2}, Lr7/k;->e(Li7/j;Lr7/h;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Li7/j;->Y0()Li7/m;
+
+    move-result-object p1
+
+    sget-object v0, Li7/m;->k:Li7/m;
+
+    if-ne p1, v0, :cond_4
+
+    return-object p0
+
+    :cond_4
+    const-string p0, "expected closing END_OBJECT after type information and deserialized value"
+
+    new-array p1, v4, [Ljava/lang/Object;
+
+    invoke-virtual {p2, v0, p0, p1}, Lr7/h;->a0(Li7/m;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v3
+
+    :cond_5
+    iget-object p0, v2, Lr7/j;->a:Ljava/lang/Class;
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "need JSON Object to contain As.WRAPPER_OBJECT type information for class "
+
+    invoke-virtual {p1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v4, [Ljava/lang/Object;
+
+    invoke-virtual {p2, v1, p0, p1}, Lr7/h;->a0(Li7/m;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v3
+.end method

@@ -1,0 +1,202 @@
+.class public final Ljw/s$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ltw/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ljw/s;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljw/s;
+
+
+# direct methods
+.method public constructor <init>(Ljw/s;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ljw/s$a;->a:Ljw/s;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    iget-object p0, p0, Ljw/s$a;->a:Ljw/s;
+
+    invoke-virtual {p0}, Ljw/s;->m0()Ltw/a;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lw10/a;->d:Landroidx/lifecycle/s0;
+
+    iget-object v2, v0, Ltw/a;->d:Ljava/util/LinkedList;
+
+    invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v2
+
+    xor-int/lit8 v2, v2, 0x1
+
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Landroidx/lifecycle/LiveData;->l(Ljava/lang/Object;)V
+
+    iget-object v1, p0, Lw10/a;->e:Landroidx/lifecycle/s0;
+
+    invoke-virtual {v0}, Ltw/a;->a()Z
+
+    move-result v2
+
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Landroidx/lifecycle/LiveData;->l(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Lw10/a;->f:Landroidx/lifecycle/s0;
+
+    invoke-virtual {v0}, Ltw/a;->a()Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Landroidx/lifecycle/LiveData;->l(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final b(Lnt/e;Z)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Lnt/g;",
+            "D:",
+            "Lnt/e<",
+            "TT;>;>(TD;Z)V"
+        }
+    .end annotation
+
+    iget-object p0, p0, Ljw/s$a;->a:Ljw/s;
+
+    iget-object v0, p0, Ljw/s;->K:Lft/c;
+
+    instance-of v1, p1, Ltt/b;
+
+    if-eqz v1, :cond_5
+
+    check-cast p1, Ltt/b;
+
+    iget-boolean v1, p1, Ltt/b;->d:Z
+
+    iget-object v2, p1, Ltt/b;->c:Ltt/c;
+
+    invoke-virtual {p0, v2}, Ljw/s;->k0(Ltt/c;)Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    iput-boolean v1, v2, Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;->i:Z
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v2, 0x0
+
+    :goto_0
+    if-eqz v1, :cond_2
+
+    if-eqz p2, :cond_1
+
+    sget-object p2, Lut/c;->a:Lut/c;
+
+    iget v1, p1, Lnt/e;->b:I
+
+    new-instance v3, Lcom/miui/mediaeditor/algo/beauty/face/processer/HandImageUndoRedoParam;
+
+    invoke-direct {v3, p2, v1}, Lcom/miui/mediaeditor/algo/beauty/face/processer/HandImageUndoRedoParam;-><init>(Lut/c;I)V
+
+    invoke-interface {v0, v3}, Lft/c;->c(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    goto :goto_1
+
+    :cond_1
+    sget-object p2, Lut/c;->b:Lut/c;
+
+    iget v1, p1, Lnt/e;->b:I
+
+    new-instance v3, Lcom/miui/mediaeditor/algo/beauty/face/processer/HandImageUndoRedoParam;
+
+    invoke-direct {v3, p2, v1}, Lcom/miui/mediaeditor/algo/beauty/face/processer/HandImageUndoRedoParam;-><init>(Lut/c;I)V
+
+    invoke-interface {v0, v3}, Lft/c;->c(Lcom/miui/mediaeditor/algo/base/BaseParam;)Lcom/miui/mediaeditor/algo/base/BaseResult;
+
+    :goto_1
+    const/4 p2, 0x0
+
+    invoke-virtual {p0, p1, p2}, Ljw/s;->s0(Ltt/b;Z)V
+
+    goto :goto_3
+
+    :cond_2
+    invoke-virtual {p0, p1, p2}, Ljw/s;->s0(Ltt/b;Z)V
+
+    if-eqz v2, :cond_4
+
+    iget-object v0, v2, Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;->g:Lkw/a;
+
+    if-eqz v0, :cond_4
+
+    if-eqz p2, :cond_3
+
+    iget-wide p1, p1, Ltt/b;->f:D
+
+    goto :goto_2
+
+    :cond_3
+    iget-wide p1, p1, Ltt/b;->e:D
+
+    :goto_2
+    double-to-int p1, p1
+
+    iput p1, v0, Lkw/a;->b:I
+
+    :cond_4
+    :goto_3
+    iget-object p1, p0, Ljw/s;->x:Landroidx/lifecycle/s0;
+
+    invoke-static {v2}, Ldt0/l;->d(Ljava/lang/Object;)V
+
+    invoke-virtual {p1, v2}, Landroidx/lifecycle/LiveData;->l(Ljava/lang/Object;)V
+
+    invoke-static {v2}, Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;->a(Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;)Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ljw/s;->q:Lcom/miui/mediaeditor/beauty/module/facebeauty/data/FaceBeautyMenuEntity;
+
+    :cond_5
+    return-void
+.end method

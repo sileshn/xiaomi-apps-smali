@@ -1,0 +1,78 @@
+.class public final Luu0/b$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Luu0/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Luu0/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final a:Luu0/b$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Luu0/b$a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Luu0/b$a;->a:Luu0/b$a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ltt0/h;Luu0/r;)Ljava/lang/String;
+    .locals 0
+
+    instance-of p0, p1, Ltt0/d1;
+
+    if-eqz p0, :cond_0
+
+    check-cast p1, Ltt0/d1;
+
+    invoke-interface {p1}, Ltt0/k;->getName()Lsu0/f;
+
+    move-result-object p0
+
+    const-string p1, "getName(...)"
+
+    invoke-static {p0, p1}, Ldt0/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p2, p0, p1}, Luu0/r;->P(Lsu0/f;Z)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    invoke-static {p1}, Lvu0/i;->g(Ltt0/k;)Lsu0/d;
+
+    move-result-object p0
+
+    const-string p1, "getFqName(...)"
+
+    invoke-static {p0, p1}, Ldt0/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p2, p0}, Luu0/r;->H(Lsu0/d;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

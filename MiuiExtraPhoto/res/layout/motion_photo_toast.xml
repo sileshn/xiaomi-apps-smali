@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/common_toast_text_size" android:textColor="@color/common_toast_text_color" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/text" android:background="@drawable/common_toast_background" android:layout_width="wrap_content" android:layout_height="@dimen/common_toast_height" android:layout_marginBottom="@dimen/motion_photo_toast_margin_bottom" android:fontFamily="mipro-medium" android:paddingStart="@dimen/common_toast_padding_horizontal" android:paddingEnd="@dimen/common_toast_padding_horizontal" />
+</FrameLayout>

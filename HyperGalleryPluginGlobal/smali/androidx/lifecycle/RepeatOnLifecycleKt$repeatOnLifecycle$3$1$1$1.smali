@@ -1,0 +1,51 @@
+.class final Landroidx/lifecycle/RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/r;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0014\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0007\u001a\u00020\u00042\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0002H\n\u00a2\u0006\u0004\u0008\u0005\u0010\u0006"
+    }
+    d2 = {
+        "Landroidx/lifecycle/t;",
+        "<anonymous parameter 0>",
+        "Landroidx/lifecycle/Lifecycle$Event;",
+        "event",
+        "Lp1/e;",
+        "onStateChanged",
+        "(Landroidx/lifecycle/t;Landroidx/lifecycle/Lifecycle$Event;)V",
+        "<anonymous>"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+
+# virtual methods
+.method public final onStateChanged(Landroidx/lifecycle/t;Landroidx/lifecycle/Lifecycle$Event;)V
+    .locals 0
+
+    sget-object p0, Landroidx/lifecycle/Lifecycle$Event;->ON_DESTROY:Landroidx/lifecycle/Lifecycle$Event;
+
+    if-eq p2, p0, :cond_0
+
+    return-void
+
+    :cond_0
+    sget-object p0, Lp1/e;->a:Lp1/e;
+
+    invoke-static {p0}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

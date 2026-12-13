@@ -1,0 +1,13 @@
+.class public final Ldd0/e;
+.super Lih/b;
+.source "SourceFile"
+
+
+# virtual methods
+.method public final c(Ljava/lang/Throwable;)V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

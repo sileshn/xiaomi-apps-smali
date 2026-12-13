@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/editor_common_icon_btn_size" android:width="@dimen/editor_common_icon_btn_size" android:autoMirrored="true" android:viewportWidth="44.0" android:viewportHeight="44.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/on_surface_right_button_bg" android:pathData="M22,34C28.627,34 34,28.627 34,22C34,15.373 28.627,10 22,10C15.373,10 10,15.373 10,22C10,28.627 15.373,34 22,34Z" />
+    <path android:fillColor="@color/on_surface_right_icon" android:pathData="M26.491,17.829C26.682,18.02 26.682,18.331 26.491,18.522L23.064,21.949L26.593,25.478C26.784,25.669 26.783,25.979 26.593,26.17L26.171,26.592C25.979,26.783 25.67,26.783 25.478,26.592L21.95,23.064L18.522,26.491C18.331,26.683 18.02,26.682 17.829,26.491L17.408,26.07C17.216,25.878 17.216,25.569 17.408,25.377L20.836,21.949L17.509,18.623C17.318,18.431 17.318,18.122 17.509,17.93L17.93,17.508C18.122,17.317 18.432,17.317 18.623,17.508L21.95,20.835L25.377,17.408C25.568,17.217 25.878,17.216 26.07,17.408L26.491,17.829Z" />
+</vector>

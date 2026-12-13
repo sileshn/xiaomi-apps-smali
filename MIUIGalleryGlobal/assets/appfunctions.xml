@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- Framework AppFunctionManager 索引用元数据文件 -->
+<!-- 通过 Manifest <property android:name="android.app.appfunctions" android:value="appfunctions.xml"/> 引用 -->
+<!-- 同时注册新旧两种 functionId 格式：旧格式供 OSBot AppFunction 协议使用，新格式供 Gemini 使用 -->
+<appfunctions>
+    <!-- === Gemini 格式（全限定类名#方法名） === -->
+    <appfunction>
+        <function_id>com.miui.gallery.appfunctions.GallerySearchFunctions#searchPhotos</function_id>
+        <schema_name>gallery_search</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery.appfunctions.GallerySearchFunctions#resolvePath</function_id>
+        <schema_name>gallery_resolve_path</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery.appfunctions.GallerySearchFunctions#sortMedia</function_id>
+        <schema_name>gallery_sort</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery.appfunctions.GallerySearchFunctions#listCollection</function_id>
+        <schema_name>gallery_list_collection</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <!-- === OSBot 旧格式（包名#Service短名#函数名） === -->
+    <appfunction>
+        <function_id>com.miui.gallery#GalleryAppFunctionService#gallery_search</function_id>
+        <schema_name>gallery_search</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery#GalleryAppFunctionService#gallery_resolve_path</function_id>
+        <schema_name>gallery_resolve_path</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery#GalleryAppFunctionService#gallery_sort</function_id>
+        <schema_name>gallery_sort</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery#GalleryAppFunctionService#gallery_list_collection</function_id>
+        <schema_name>gallery_list_collection</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>com.miui.gallery#GalleryAppFunctionService#gallery_getTopPicture</function_id>
+        <schema_name>gallery_getTopPicture</schema_name>
+        <schema_category>gallery</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+</appfunctions>

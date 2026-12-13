@@ -1,0 +1,244 @@
+.class Lcom/miui/gallery/net/download/DownloadTask$CoreTask;
+.super Landroid/os/AsyncTask;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/miui/gallery/net/download/DownloadTask;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "CoreTask"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroid/os/AsyncTask<",
+        "Ljava/lang/Void;",
+        "Ljava/lang/Integer;",
+        "Ljava/lang/Integer;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field mRequest:Lcom/miui/gallery/net/download/Request;
+
+.field final synthetic this$0:Lcom/miui/gallery/net/download/DownloadTask;
+
+
+# direct methods
+.method public constructor <init>(Lcom/miui/gallery/net/download/DownloadTask;Lcom/miui/gallery/net/download/Request;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->this$0:Lcom/miui/gallery/net/download/DownloadTask;
+
+    invoke-direct {p0}, Landroid/os/AsyncTask;-><init>()V
+
+    iput-object p2, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    return-void
+.end method
+
+.method private onComplete(I)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/miui/gallery/net/download/Request;->getListener()Lcom/miui/gallery/net/download/Request$Listener;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1}, Lcom/miui/gallery/net/download/Request$Listener;->onComplete(I)V
+
+    :cond_0
+    iget-object p1, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Lcom/miui/gallery/net/download/Request;->setListener(Lcom/miui/gallery/net/download/Request$Listener;)V
+
+    iput-object v0, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    :cond_1
+    return-void
+.end method
+
+
+# virtual methods
+.method public varargs doInBackground([Ljava/lang/Void;)Ljava/lang/Integer;
+    .locals 0
+
+    .line 2
+    iget-object p1, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->this$0:Lcom/miui/gallery/net/download/DownloadTask;
+
+    iget-object p0, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    invoke-static {p1, p0}, Lcom/miui/gallery/net/download/DownloadTask;->access$100(Lcom/miui/gallery/net/download/DownloadTask;Lcom/miui/gallery/net/download/Request;)I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic doInBackground([Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, [Ljava/lang/Void;
+
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->doInBackground([Ljava/lang/Void;)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public onCancelled(Ljava/lang/Integer;)V
+    .locals 3
+
+    if-eqz p1, :cond_0
+
+    .line 2
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, -0x2
+
+    .line 3
+    :goto_0
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    const-string v1, "DownloadTask"
+
+    const-string v2, "process download cancelled %d"
+
+    invoke-static {v1, v2, v0}, Lcom/miui/gallery/util/logger/DefaultLogger;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 4
+    invoke-direct {p0, p1}, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->onComplete(I)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onCancelled(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->onCancelled(Ljava/lang/Integer;)V
+
+    return-void
+.end method
+
+.method public onPostExecute(Ljava/lang/Integer;)V
+    .locals 2
+
+    .line 2
+    const-string v0, "DownloadTask"
+
+    const-string v1, "process download finish %d"
+
+    invoke-static {v0, v1, p1}, Lcom/miui/gallery/util/logger/DefaultLogger;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-direct {p0, p1}, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->onComplete(I)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onPostExecute(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->onPostExecute(Ljava/lang/Integer;)V
+
+    return-void
+.end method
+
+.method public varargs onProgressUpdate([Ljava/lang/Integer;)V
+    .locals 1
+
+    .line 2
+    iget-object p0, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    invoke-virtual {p0}, Lcom/miui/gallery/net/download/Request;->getListener()Lcom/miui/gallery/net/download/Request$Listener;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/4 v0, 0x0
+
+    .line 3
+    aget-object p1, p1, v0
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lcom/miui/gallery/net/download/Request$Listener;->onProgressUpdate(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public bridge synthetic onProgressUpdate([Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, [Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1}, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->onProgressUpdate([Ljava/lang/Integer;)V
+
+    return-void
+.end method
+
+.method public publishProgress(I)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/miui/gallery/net/download/DownloadTask$CoreTask;->mRequest:Lcom/miui/gallery/net/download/Request;
+
+    invoke-virtual {v0}, Lcom/miui/gallery/net/download/Request;->getListener()Lcom/miui/gallery/net/download/Request$Listener;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    filled-new-array {p1}, [Ljava/lang/Integer;
+
+    move-result-object p1
+
+    invoke-super {p0, p1}, Landroid/os/AsyncTask;->publishProgress([Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,90 @@
+.class Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager$MyResultReceiver;
+.super Landroid/os/ResultReceiver;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "MyResultReceiver"
+.end annotation
+
+
+# instance fields
+.field private mSignDataLatch:Ljava/util/concurrent/CountDownLatch;
+
+.field private mSignedData:[B
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Handler;)V
+    .locals 1
+
+    invoke-direct {p0, p1}, Landroid/os/ResultReceiver;-><init>(Landroid/os/Handler;)V
+
+    new-instance p1, Ljava/util/concurrent/CountDownLatch;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, v0}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+
+    iput-object p1, p0, Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager$MyResultReceiver;->mSignDataLatch:Ljava/util/concurrent/CountDownLatch;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getSignedData()[B
+    .locals 0
+
+    iget-object p0, p0, Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager$MyResultReceiver;->mSignedData:[B
+
+    return-object p0
+.end method
+
+.method public onReceiveResult(ILandroid/os/Bundle;)V
+    .locals 0
+
+    if-nez p1, :cond_0
+
+    const-string p1, "extra_signed_data"
+
+    invoke-virtual {p2, p1}, Landroid/os/Bundle;->getByteArray(Ljava/lang/String;)[B
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager$MyResultReceiver;->mSignedData:[B
+
+    :cond_0
+    iget-object p0, p0, Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager$MyResultReceiver;->mSignDataLatch:Ljava/util/concurrent/CountDownLatch;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+
+    return-void
+.end method
+
+.method public waitForResult()Z
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/miui/gallery/net/hardwareauth/DeviceCredentialManager$MyResultReceiver;->mSignDataLatch:Ljava/util/concurrent/CountDownLatch;
+
+    const-wide/16 v0, 0x3e8
+
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {p0, v0, v1, v2}, Ljava/util/concurrent/CountDownLatch;->await(JLjava/util/concurrent/TimeUnit;)Z
+
+    const/4 p0, 0x1
+
+    return p0
+.end method

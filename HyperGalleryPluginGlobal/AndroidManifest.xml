@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.hyper.gallery.plugin" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <queries>
+        <package android:name="com.google.android.apps.photos"/>
+        <package android:name="com.miui.gallery.storagetest"/>
+        <package android:name="com.android.contacts"/>
+        <package android:name="com.google.android.dialer"/>
+        <package android:name="com.miui.securitycenter"/>
+        <package android:name="com.miui.cloudservice"/>
+        <package android:name="com.miui.gallery"/>
+    </queries>
+    <uses-permission android:name="android.permission.GET_INTENT_SENDER_INTENT"/>
+    <uses-feature android:glEsVersion="0x20000"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="miui.permission.EXTRA_NETWORK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND"/>
+    <permission android:name="com.hyper.gallery.permission.GEO_CODER" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hyper.gallery.plugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.hyper.gallery.plugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="true" android:allowClearUserData="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="true" android:fullBackupContent="@xml/backup_rules" android:fullBackupOnly="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.miui.gallery.GalleryApp" android:networkSecurityConfig="@xml/network_security_config" android:resizeableActivity="true" android:roundIcon="@mipmap/ic_launcher" android:supportsRtl="true" android:theme="@style/Theme.HyperGalleryPlugin">
+        <activity android:exported="false" android:label="@string/app_name" android:name="com.hyper.gallery.plugin.MainActivity" android:theme="@style/Theme.HyperGalleryPlugin"/>
+        <provider android:authorities="com.hyper.gallery.plugin.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <service android:enabled="true" android:exported="true" android:name="com.miui.gallery.sync.google.service.GoogleSyncService">
+            <intent-filter>
+                <action android:name="com.miui.gallery.sync.google.BIND_SERVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="android.max_aspect" android:value="2.4"/>
+        <meta-data android:name="notch.config" android:value="portrait"/>
+        <meta-data android:name="core_api_for_gallery_version_code" android:value="2"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.miui.gallery.activity.MapActivity" android:theme="@style/GalleryTheme.MapActivity"/>
+        <provider android:authorities="com.hyper.gallery.geocoder.provider" android:exported="true" android:name="com.miui.gallery.data.GeoCoderProvider"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/detail_title" android:name="com.miui.gallery.activity.PhotoDetailActivity" android:theme="@style/GalleryTheme.PhotoDetail"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|fontScale" android:exported="true" android:hardwareAccelerated="true" android:label="" android:name="com.miui.gallery.hybrid.GalleryHybridActivity" android:theme="@style/GalleryTheme.Hybrid"/>
+        <service android:exported="true" android:name="com.miui.gallery2transcode.service.VideoCompressService" android:process=":video_compress">
+            <meta-data android:name="service_type" android:value="aidl"/>
+        </service>
+        <provider android:authorities="com.hyper.gallery.plugin.crypto" android:enabled="true" android:exported="true" android:name="com.hyper.gallery.crypto.CryptoContentProvider"/>
+        <meta-data android:name="navigator" android:value="1.0"/>
+        <meta-data android:name="os_private_label" android:value="PRIVATE_OS040"/>
+        <meta-data android:name="bottomsheet" android:value="3.0"/>
+        <meta-data android:name="recyclerview.layoutmanager" android:value="2.0"/>
+        <meta-data android:name="miuixpreference" android:value="3.1"/>
+        <meta-data android:name="hybrid" android:value="1.0"/>
+        <meta-data android:name="appcompat" android:value="3.1"/>
+        <meta-data android:name="popupwidget" android:value="1.0"/>
+        <meta-data android:name="miuixstretchablewidget" android:value="1.0"/>
+        <meta-data android:name="slidingwidget" android:value="1.0"/>
+        <meta-data android:name="pickerwidget" android:value="1.0"/>
+        <meta-data android:name="topnavigation" android:value="1.0"/>
+        <meta-data android:name="tablayout" android:value="1.0"/>
+        <meta-data android:name="androidbasewidget" android:value="1.0"/>
+        <meta-data android:name="flexible" android:value="1.0"/>
+        <meta-data android:name="miuixbasewidget" android:value="1.0"/>
+        <meta-data android:name="bottomnavigation" android:value="3.1"/>
+        <meta-data android:name="navigation" android:value="1.0"/>
+        <meta-data android:name="viewpager2" android:value="2.0"/>
+        <meta-data android:name="transition" android:value="1.0"/>
+        <meta-data android:name="viewpager" android:value="2.0"/>
+        <meta-data android:name="textutilities" android:value="2.0"/>
+        <meta-data android:name="recyclerview_card" android:value="1.0"/>
+        <meta-data android:name="cardview" android:value="1.0"/>
+        <meta-data android:name="smooth" android:value="1.0"/>
+        <meta-data android:name="graphics" android:value="2.0"/>
+        <meta-data android:name="recyclerview" android:value="2.0"/>
+        <meta-data android:name="springback" android:value="3.1"/>
+        <meta-data android:name="nest" android:value="2.0"/>
+        <meta-data android:name="haptic" android:value="1.0"/>
+        <meta-data android:name="core" android:value="2.0"/>
+        <meta-data android:name="theme" android:value="1.0"/>
+        <meta-data android:name="recyclerview_animator" android:value="2.0"/>
+        <provider android:authorities="com.hyper.gallery.plugin.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <meta-data android:name="spring" android:value="1.0"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="dynamicoverscroller" android:value="2.0"/>
+        <meta-data android:name="folme" android:value="2.0"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="animation" android:value="1.0"/>
+        <meta-data android:name="com.xiaomi.marketsdk.featuredelivery.sdkversion" android:value="1.2.0-SNAPSHOT"/>
+        <meta-data android:name="devicebaseinfo" android:value="1.0"/>
+    </application>
+</manifest>

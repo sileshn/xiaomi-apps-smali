@@ -1,0 +1,135 @@
+.class public final Lr0/g;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:[B
+
+.field public final c:Ljava/util/Map;
+
+.field public final d:Ljava/util/List;
+
+.field public final e:Z
+
+
+# direct methods
+.method public constructor <init>(I[BLjava/util/Map;Ljava/util/List;Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput p1, p0, Lr0/g;->a:I
+
+    .line 3
+    iput-object p2, p0, Lr0/g;->b:[B
+
+    .line 4
+    iput-object p3, p0, Lr0/g;->c:Ljava/util/Map;
+
+    if-nez p4, :cond_0
+
+    const/4 p1, 0x0
+
+    .line 5
+    iput-object p1, p0, Lr0/g;->d:Ljava/util/List;
+
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    invoke-static {p4}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lr0/g;->d:Ljava/util/List;
+
+    .line 7
+    :goto_0
+    iput-boolean p5, p0, Lr0/g;->e:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(I[BZLjava/util/List;)V
+    .locals 10
+
+    if-nez p4, :cond_1
+
+    const/4 v0, 0x0
+
+    :cond_0
+    :goto_0
+    move-object v4, p0
+
+    move v5, p1
+
+    move-object v6, p2
+
+    move v9, p3
+
+    move-object v8, p4
+
+    move-object v7, v0
+
+    goto :goto_2
+
+    .line 8
+    :cond_1
+    invoke-interface {p4}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    .line 9
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
+
+    goto :goto_0
+
+    .line 10
+    :cond_2
+    new-instance v0, Ljava/util/TreeMap;
+
+    sget-object v1, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
+
+    invoke-direct {v0, v1}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    .line 11
+    invoke-interface {p4}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lr0/d;
+
+    .line 12
+    iget-object v3, v2, Lr0/d;->a:Ljava/lang/String;
+
+    .line 13
+    iget-object v2, v2, Lr0/d;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v3, v2}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_1
+
+    .line 14
+    :goto_2
+    invoke-direct/range {v4 .. v9}, Lr0/g;-><init>(I[BLjava/util/Map;Ljava/util/List;Z)V
+
+    return-void
+.end method

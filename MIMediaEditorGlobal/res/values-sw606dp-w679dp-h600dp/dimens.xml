@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="magic_galery_top">18.289978dp</dimen>
+    <dimen name="magic_id_photo_guide_text_margin_left">97.78dp</dimen>
+    <dimen name="magic_idp_guide_btn1h">84.03998dp</dimen>
+    <dimen name="magic_idp_guide_btn1w">136.4dp</dimen>
+    <dimen name="magic_idp_guide_photo_height">196.44dp</dimen>
+    <dimen name="magic_idp_guide_photo_width">271.10938dp</dimen>
+    <dimen name="magic_px_160">58.439972dp</dimen>
+    <dimen name="magic_status_bar_height">0.0dp</dimen>
+    <dimen name="text_edit_dialog_options_style_item_width">@dimen/px_210</dimen>
+    <dimen name="text_edit_dialog_options_style_panel_rl_seek_bar_margin_right">15.109985dp</dimen>
+</resources>

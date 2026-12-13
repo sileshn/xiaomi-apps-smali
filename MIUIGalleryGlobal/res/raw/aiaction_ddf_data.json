@@ -1,0 +1,854 @@
+{
+  "type": "urn:aiot-spec-v3:com.mi.phones:device:phones:0:1.0",
+  "description": "",
+  "protocol-version": "3.0",
+  "class": "MiPhone",
+  "dynamic": 0,
+  "ddfid": 6684675,
+  "modules": {
+    "iid": 1,
+    "type": "urn:aiot-spec-v3:com.mi.phones:module:[com.miui.gallery]:0:1.0",
+    "description": "gallery service",
+    "name": "com.miui.gallery",
+    "services": {
+      "iid": 1,
+      "type": "urn:aiot-spec-v3:com.mi.phones:service:[com.miui.gallery/gallery]:0:1.0",
+      "description": "gallery service",
+      "name": "gallery",
+      "actions": [
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/search]:0:1.0",
+          "description": "搜索xx照片/视频/相册/时光",
+          "in": [
+            {
+              "name": "query",
+              "value": "搜索关键字",
+              "description": "搜索关键字",
+              "format": "string"
+            },
+            {
+              "name": "queryHint",
+              "value": "",
+              "description": "搜索关键字hint",
+              "format": "string"
+            },
+            {
+              "name": "enableShortcut",
+              "value": "false",
+              "description": "是否搜索截图",
+              "format": "string"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "CTA未同意"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/photo_page_delete]:0:1.0",
+          "description": "在大图页时，删除当前照片/视频",
+          "in": [
+            {
+              "format": "int32",
+              "name": "type",
+              "value": "删除类型",
+              "description": "删除类型",
+              "valueList": [
+                {
+                  "value": 0,
+                  "description": "删除当前照片/视频"
+                },
+                {
+                  "value": 1,
+                  "description": "删除相册/时光"
+                }
+              ]
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": -3,
+                  "description": "不在目标页面"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/photo_page_edit]:0:1.0",
+          "description": "在大图页时，进入照片/视频的相册编辑页",
+          "in": [
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": -3,
+                  "description": "不在目标页面"
+                },
+                {
+                  "value": -6,
+                  "description": "视频功能暂不支持"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/photo_page_get]:0:1.0",
+          "description": "小爱获取当前数据路径",
+          "in": [
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -3,
+                  "description": "不在目标页面"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                }
+              ]
+            },
+            {
+              "name": "extra_photo_page_uri",
+              "format-list": [
+                "uri"
+              ],
+              "description": "图片uri"
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/privacy_watermark]:0:1.0",
+          "description": "在大图页时，进入照片/视频的相册隐私水印页",
+          "in": [
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": -3,
+                  "description": "不在目标页面"
+                },
+                {
+                  "value": -6,
+                  "description": "视频功能暂不支持"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/photo_page_view]:0:1.0",
+          "description": "小爱打开相册虚拟相册大图页",
+          "in": [
+            {
+              "format": "string",
+              "name": "extra_photo_page_from",
+              "value": "com.xiaomi.asr",
+              "description": "调用来源"
+            },
+            {
+              "format": "string",
+              "name": "intent_data",
+              "value": "content://xxxxxxx",
+              "description": "预览的第一张uri"
+            },
+            {
+              "format": "string",
+              "name": "client_input_image_uri_show_type",
+              "value": "image/*",
+              "description": "预览的第一张图片类型"
+            },
+            {
+              "name": "com.miui.gallery.extra.photo_items",
+              "format-list": [
+                "string"
+              ],
+              "description": "传入图片/视频uris"
+            },
+            {
+              "name": "photo_page_enter_type",
+              "format": "string",
+              "value": "FROM_NOTE",
+              "description": "大图页样式"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/pick_gallery_activity]:0:1.0",
+          "description": "用于增加/减少选中图片",
+          "in": [
+            {
+              "format": "string",
+              "name": "intent_type",
+              "value": "*/*",
+              "description": "pick图片类型：图片/视频/图片+视频",
+              "value-list": [
+                {
+                  "value": "*/*",
+                  "description": "ALL(图片+视频)"
+                },
+                {
+                  "value": "image/*",
+                  "description": "图片"
+                },
+                {
+                  "value": "video/*",
+                  "description": "视频"
+                }
+              ]
+            },
+            {
+              "format": "int32",
+              "name": "pick-upper-bound",
+              "value": "100",
+              "description": "最大选择照片数量"
+            },
+            {
+              "format": "int32",
+              "name": "pick-upper-bound",
+              "value": "100",
+              "description": "最大选择照片数量"
+            },
+            {
+              "format": "int32",
+              "name": "pick-lower-bound",
+              "value": "1",
+              "description": "最少选择照片数量"
+            },
+            {
+              "format": "int32",
+              "name": "extra_pick_total_duration_limit",
+              "value": "360000",
+              "description": "选择视频累计最大时长"
+            },
+            {
+              "format": "int32",
+              "name": "extra_pick_media_info_type",
+              "value": "1",
+              "description": "选择媒体类型",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "NONE"
+                },
+                {
+                  "value": 1,
+                  "description": "SIMPLE"
+                },
+                {
+                  "value": 2,
+                  "description": "DETAIL"
+                }
+              ]
+            },
+            {
+              "format": "boolean",
+              "name": "pick-need-origin",
+              "value": "1",
+              "description": "是否返回原图url"
+            },
+            {
+              "name": "extra_pick_pre_selected_data",
+              "format": "string",
+              "value": "132,443,55",
+              "description": "选中图片id"
+            },
+            {
+              "name": "intent_action",
+              "format": "string",
+              "value": "com.miui.gallery.AI_SEARCH_PICKER",
+              "description": "pick action 类型(非必须)"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -4,
+                  "description": "用户取消"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                }
+              ]
+            },
+            {
+              "name": "extra_pick_media_id",
+              "format": "iids",
+              "description": "编辑后的图片id列表"
+            },
+            {
+              "name": "pick_sha1",
+              "format": "iids",
+              "description": "编辑后的图片id list"
+            },
+            {
+              "name": "pick-result-data",
+              "format-list": [
+                "Uri"
+              ],
+              "description": "编辑后的图片uri list"
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/album_detail_preview]:0:1.0",
+          "description": "在虚拟相册中查看全部图片/视频",
+          "in": [
+            {
+              "format": "string",
+              "name": "extra_photo_page_from",
+              "value": "com.xiaomi.asr",
+              "description": "调用来源"
+            },
+            {
+              "name": "media_ids",
+              "format": "string",
+              "value": "1,2,3,5454,5443",
+              "description": "选中图片id列表"
+            },
+            {
+              "name": "album_id",
+              "format": "long",
+              "value": "34343",
+              "description": "相册类型"
+            },
+            {
+              "name": "album_name",
+              "format": "string",
+              "value": "风景照片",
+              "description": "相册名称"
+            },
+            {
+              "name": "photo_preview_mode",
+              "format": "boolean",
+              "value": "true",
+              "description": "是否是预览模式(不可以编辑)"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "CTA未同意"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/album_create]:0:1.0",
+          "description": "新建相册",
+          "in": [
+            {
+              "format": "int32",
+              "name": "type",
+              "value": "新建相册类型",
+              "description": "新建相册类型",
+              "valueList": [
+                {
+                  "value": 0,
+                  "description": "新建相册"
+                },
+                {
+                  "value": 1,
+                  "description": "新建共享相册"
+                }
+              ]
+            },
+            {
+              "name": "albumName",
+              "value": "相册名称",
+              "description": "相册名称",
+              "format": "string"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "入参错误"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": -7,
+                  "description": "不支持创建共享相册"
+                },
+                {
+                  "value": -8,
+                  "description": "共享相册数量超限"
+                },
+                {
+                  "value": -9,
+                  "description": "相册已存在"
+                },
+                {
+                  "value": -10,
+                  "description": "相册冲突"
+                },
+                {
+                  "value": -11,
+                  "description": "相册名字不合法"
+                }
+              ]
+            },
+            {
+              "name": "albumId",
+              "value": "相册id",
+              "description": "新建相册的id",
+              "format": "string"
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/move_medias_to_album]:0:1.0",
+          "description": "移动照片、视频到相册",
+          "in": [
+            {
+              "format": "string",
+              "name": "albumId",
+              "value": "1",
+              "description": "目标相册id"
+            },
+            {
+              "name": "mediaIds",
+              "format-list": [
+                "string"
+              ],
+              "description": "传入图片/视频ids"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": -12,
+                  "description": "媒体文件中有未下载的文件"
+                },
+                {
+                  "value": -13,
+                  "description": "没有存储权限"
+                },
+                {
+                  "value": -14,
+                  "description": "移动照片、视频失败"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/album_match]:0:1.0",
+          "description":"匹配相册",
+          "in":[
+            {
+              "format": "string",
+              "name": "album_name",
+              "value": "风景照片",
+              "description": "相册名称"
+            }
+          ],
+          "out":[
+            {
+              "name": "albumName",
+              "format": "string",
+              "value": "风景照片",
+              "description":"相册名称"
+            },
+            {
+              "name": "albumId",
+              "format":"int64",
+              "value": "相册id",
+              "description":"相册id，匹配不到为-1"
+            },
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "入参错误"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": 200,
+                  "description": "相册匹配成功"
+                },
+                {
+                  "value": -200,
+                  "description": "相册匹配失败"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/album_pick]:0:1.0",
+          "description": "打开\"添加到\"页面，选择或新建相册",
+          "in": [
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                }
+              ]
+            },
+            {
+              "name": "album_name",
+              "value": "相册名称",
+              "description": "相册名称",
+              "format": "string"
+            },
+            {
+              "name": "album_id",
+              "value": "123",
+              "description": "相册id",
+              "format": "string"
+            },
+            {
+              "name": "album_cover",
+              "value": "file://xxx",
+              "description": "封面路径",
+              "format": "string"
+            },
+            {
+              "format": "int32",
+              "name": "type",
+              "value": "相册类型",
+              "description": "相册类型",
+              "valueList": [
+                {
+                  "value": 0,
+                  "description": "普通相册"
+                },
+                {
+                  "value": 1,
+                  "description": "共享相册"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/album_match_fuzzy]:0:1.0",
+          "description":"模糊匹配相册，并返回封面、相似度、相册类型",
+          "data_type_defs": {
+            "album-info":{
+              "data-type": "struct",
+              "fields": {
+                "albumName" : {
+                  "format": "string",
+                  "description": "相册名称"
+                },
+                "albumId": {
+                  "format": "int64",
+                  "description": "相册id"
+                },
+                "albumType": {
+                  "format": "int32",
+                  "description": "相册类型"
+                },
+                "albumCover": {
+                  "format": "string",
+                  "description": "封面路径"
+                },
+                "similarity": {
+                  "format": "float ",
+                  "description": "相似度"
+                }
+              }
+            },
+            "album-list": {
+              "data-type": "array",
+              "items": {
+                "item":{
+                  "format":"$ref/data-type-defs/album-info"
+                }
+              }
+            }
+          },
+          "in":[
+            {
+              "format": "string",
+              "name": "album_name",
+              "value": "风景照片",
+              "description": "相册名称"
+            }
+          ],
+          "out":[
+            {
+              "name": "albumInfoList",
+              "format": "$ref/data-type-defs/album-list",
+              "description":"相册信息list"
+            },
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -2,
+                  "description": "入参错误"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                },
+                {
+                  "value": 200,
+                  "description": "相册匹配成功"
+                },
+                {
+                  "value": -200,
+                  "description": "相册匹配失败"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.gallery/gallery/album_detail_move_success]:0:1.0",
+          "description": "用于在移动照片到相册成功后，跳转到对应的相册详情",
+          "in": [
+            {
+              "name": "album_id",
+              "format": "long",
+              "value": "34343",
+              "description": "相册id"
+            },
+            {
+              "name": "album_name",
+              "format": "string",
+              "value": "风景照片",
+              "description": "相册名称"
+            }
+          ],
+          "out": [
+            {
+              "name": "status",
+              "value": "执行状态",
+              "description": "执行状态",
+              "format": "int32",
+              "value-list": [
+                {
+                  "value": 0,
+                  "description": "执行成功"
+                },
+                {
+                  "value": -1,
+                  "description": "执行失败"
+                },
+                {
+                  "value": -103,
+                  "description": "CTA未同意"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

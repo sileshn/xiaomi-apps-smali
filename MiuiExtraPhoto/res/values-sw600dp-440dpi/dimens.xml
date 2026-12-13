@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="doc_photo_idcard_white_panel_margin_horizontal">130.91dp</dimen>
+    <dimen name="dynamic_menu_item_start">49.089996dp</dimen>
+</resources>

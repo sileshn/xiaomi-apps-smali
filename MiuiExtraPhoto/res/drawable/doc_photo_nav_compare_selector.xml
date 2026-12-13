@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="32.0dp" android:width="32.0dp" android:viewportWidth="32.0" android:viewportHeight="32.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/doc_photo_revert_revoke_compare_color" android:pathData="M16.34,5C16.649,5 16.9,5.25 16.9,5.56V26.44C16.9,26.75 16.649,27 16.34,27H15.66C15.351,27 15.1,26.75 15.1,26.44V23H10L9.794,22.995C7.749,22.891 6.109,21.251 6.005,19.206L6,19V13C6,10.791 7.791,9 10,9H15.1V5.56C15.1,5.25 15.351,5 15.66,5H16.34ZM10,10.8C8.785,10.8 7.8,11.785 7.8,13V19C7.8,20.215 8.785,21.2 10,21.2H15.1V10.8H10Z" android:fillAlpha="0.95" android:fillType="evenOdd" />
+    <path android:fillColor="@color/doc_photo_revert_revoke_compare_color" android:pathData="M22,9C24.209,9 26,10.791 26,13V19C26,21.14 24.319,22.888 22.206,22.995L22,23H19.56C19.251,23 19,22.749 19,22.44V21.76C19,21.451 19.251,21.2 19.56,21.2H22C23.215,21.2 24.2,20.215 24.2,19V13C24.2,11.785 23.215,10.8 22,10.8H19.56C19.251,10.8 19,10.549 19,10.24V9.56C19,9.251 19.251,9 19.56,9H22Z" android:strokeAlpha="0.6" android:fillAlpha="0.57" />
+</vector>

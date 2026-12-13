@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/title_zone" android:layout_width="match_parent" android:layout_height="@dimen/title_zone_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/title_size" android:textColor="@color/white_95_transparent" android:gravity="center" android:layout_gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="524.0px" android:fontFamily="mipro-medium" />
+</FrameLayout>

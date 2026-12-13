@@ -1,0 +1,106 @@
+.class public final synthetic Lee0/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lct0/a;
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lee0/d;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d()Ljava/lang/Object;
+    .locals 5
+
+    iget p0, p0, Lee0/d;->a:I
+
+    packed-switch p0, :pswitch_data_0
+
+    invoke-static {}, Lp10/c;->e()Lf90/h;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    invoke-static {}, Lgy/b;->d()Lps0/b;
+
+    move-result-object p0
+
+    new-instance v0, Lye0/n;
+
+    sget-object v1, Lye0/m;->b:Lye0/m;
+
+    const v2, 0x7f080fba
+
+    const v3, 0x7f140f6e
+
+    const/16 v4, 0xf8
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lye0/n;-><init>(Lye0/m;III)V
+
+    invoke-virtual {p0, v0}, Lps0/b;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Lye0/n;
+
+    sget-object v1, Lye0/m;->c:Lye0/m;
+
+    const v2, 0x7f080fab
+
+    const v3, 0x7f1401fa
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lye0/n;-><init>(Lye0/m;III)V
+
+    invoke-virtual {p0, v0}, Lps0/b;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Lye0/n;
+
+    sget-object v1, Lye0/m;->d:Lye0/m;
+
+    const v2, 0x7f080fa7
+
+    const v3, 0x7f140f06
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lye0/n;-><init>(Lye0/m;III)V
+
+    invoke-virtual {p0, v0}, Lps0/b;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Lye0/n;
+
+    sget-object v1, Lye0/m;->e:Lye0/m;
+
+    const v2, 0x7f080fd9
+
+    const v3, 0x7f1401fb
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lye0/n;-><init>(Lye0/m;III)V
+
+    invoke-virtual {p0, v0}, Lps0/b;->add(Ljava/lang/Object;)Z
+
+    invoke-static {p0}, Lgy/b;->b(Ljava/util/List;)Lps0/b;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

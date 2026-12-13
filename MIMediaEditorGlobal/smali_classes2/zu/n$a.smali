@@ -1,0 +1,635 @@
+.class public final Lzu/n$a;
+.super Lts0/j;
+.source "SourceFile"
+
+# interfaces
+.implements Lct0/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lzu/n;->f(Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;)Lbw0/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lts0/j;",
+        "Lct0/p<",
+        "Lbw0/h<",
+        "-",
+        "Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;",
+        ">;",
+        "Lrs0/f<",
+        "-",
+        "Lns0/d0;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lts0/f;
+    c = "com.miui.mediaeditor.alog.video_generation.camera_movement.processor.CameraMovementUploadProcessor$flowProcess$1"
+    f = "CameraMovementUploadProcessor.kt"
+    l = {
+        0x3b,
+        0x47,
+        0x4d,
+        0x55,
+        0x65,
+        0x70,
+        0x7b,
+        0x86,
+        0x91,
+        0x9a
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public e:I
+
+.field public synthetic f:Ljava/lang/Object;
+
+.field public final synthetic g:Lzu/n;
+
+.field public final synthetic h:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;
+
+.field public final synthetic i:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lzu/n;Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;Ljava/lang/String;Lrs0/f;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lzu/n;",
+            "Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;",
+            "Ljava/lang/String;",
+            "Lrs0/f<",
+            "-",
+            "Lzu/n$a;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lzu/n$a;->g:Lzu/n;
+
+    iput-object p2, p0, Lzu/n$a;->h:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;
+
+    iput-object p3, p0, Lzu/n$a;->i:Ljava/lang/String;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p4}, Lts0/j;-><init>(ILrs0/f;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final o(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lbw0/h;
+
+    check-cast p2, Lrs0/f;
+
+    invoke-virtual {p0, p1, p2}, Lzu/n$a;->q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+
+    move-result-object p0
+
+    check-cast p0, Lzu/n$a;
+
+    sget-object p1, Lns0/d0;->a:Lns0/d0;
+
+    invoke-virtual {p0, p1}, Lzu/n$a;->t(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lrs0/f<",
+            "*>;)",
+            "Lrs0/f<",
+            "Lns0/d0;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Lzu/n$a;
+
+    iget-object v1, p0, Lzu/n$a;->h:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;
+
+    iget-object v2, p0, Lzu/n$a;->i:Ljava/lang/String;
+
+    iget-object p0, p0, Lzu/n$a;->g:Lzu/n;
+
+    invoke-direct {v0, p0, v1, v2, p2}, Lzu/n$a;-><init>(Lzu/n;Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;Ljava/lang/String;Lrs0/f;)V
+
+    iput-object p1, v0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final t(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+
+    sget-object v0, Lss0/a;->a:Lss0/a;
+
+    iget v1, p0, Lzu/n$a;->e:I
+
+    const/4 v2, 0x1
+
+    iget-object v3, p0, Lzu/n$a;->g:Lzu/n;
+
+    packed-switch v1, :pswitch_data_0
+
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_0
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+
+    goto/16 :goto_4
+
+    :pswitch_1
+    iget-object v1, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    check-cast v1, Lbw0/h;
+
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :pswitch_2
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    move-object v1, p1
+
+    check-cast v1, Lbw0/h;
+
+    iget-object p1, v3, Lzu/n;->b:Luq/n;
+
+    iget-object v4, p0, Lzu/n$a;->h:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;
+
+    iget-object v4, v4, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessParam;->a:Ljava/lang/String;
+
+    sget-object v5, Luq/n$a;->g:Luq/n$a;
+
+    sget-object v6, Luq/n$b;->a:Luq/n$b;
+
+    iput-object v1, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    iput v2, p0, Lzu/n$a;->e:I
+
+    iget-object v6, p0, Lzu/n$a;->i:Ljava/lang/String;
+
+    invoke-static {p1, v4, v5, v6, p0}, Luq/n;->j(Luq/n;Ljava/lang/String;Luq/n$a;Ljava/lang/String;Lts0/d;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_0
+
+    goto/16 :goto_3
+
+    :cond_0
+    :goto_0
+    check-cast p1, Lwq/a;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "uploadFile: result = "
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "CameraMovementUploadProcessor"
+
+    invoke-static {v5, v4}, Lqg0/f;->a(Ljava/lang/String;Ljava/lang/String;)V
+
+    instance-of v4, p1, Lwq/a$d;
+
+    sget-object v6, Lnq/b$c0;->b:Lnq/b$c0;
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    if-eqz v4, :cond_3
+
+    check-cast p1, Lwq/a$d;
+
+    iget-object p1, p1, Lwq/a$d;->a:Ljava/lang/Object;
+
+    move-object v4, p1
+
+    check-cast v4, Ljava/lang/CharSequence;
+
+    if-eqz v4, :cond_2
+
+    invoke-static {v4}, Lvv0/s;->H(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    new-instance v3, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    check-cast p1, Ljava/lang/String;
+
+    const/16 v4, 0xc
+
+    invoke-direct {v3, v2, p1, v8, v4}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;I)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x3
+
+    iput p1, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v3, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto/16 :goto_3
+
+    :cond_2
+    :goto_1
+    const-string p1, "result url is null"
+
+    invoke-static {v3, p1}, Lzu/n;->e(Lzu/n;Ljava/lang/String;)V
+
+    new-instance v2, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    invoke-direct {v2, v7, v8, v6, p1}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;Ljava/lang/String;)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x2
+
+    iput p1, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v2, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto/16 :goto_3
+
+    :cond_3
+    instance-of v2, p1, Lwq/a$b;
+
+    if-eqz v2, :cond_5
+
+    check-cast p1, Lwq/a$b;
+
+    iget-object p1, p1, Lwq/a$b;->a:Ljava/lang/Throwable;
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "NetworkError:"
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v3, v2}, Lzu/n;->e(Lzu/n;Ljava/lang/String;)V
+
+    new-instance v2, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    if-nez p1, :cond_4
+
+    const-string p1, ""
+
+    :cond_4
+    sget-object v3, Lnq/b$v;->b:Lnq/b$v;
+
+    invoke-direct {v2, v7, v8, v3, p1}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;Ljava/lang/String;)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x4
+
+    iput p1, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v2, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto/16 :goto_3
+
+    :cond_5
+    instance-of v2, p1, Lwq/a$c;
+
+    const/16 v4, 0x8
+
+    if-eqz v2, :cond_a
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v9, "ServerError: "
+
+    invoke-direct {v2, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v5, v2}, Lqg0/f;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v5, "ServerError:"
+
+    invoke-direct {v2, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v3, v2}, Lzu/n;->e(Lzu/n;Ljava/lang/String;)V
+
+    check-cast p1, Lwq/a$c;
+
+    iget-object v2, p1, Lwq/a$c;->a:Lnq/b;
+
+    iget-object p1, p1, Lwq/a$c;->b:Ljava/lang/String;
+
+    invoke-virtual {v2}, Lnq/b;->a()I
+
+    move-result v3
+
+    const/16 v5, 0x31
+
+    if-ne v3, v5, :cond_6
+
+    new-instance v2, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    sget-object v3, Lnq/b$p;->b:Lnq/b$p;
+
+    invoke-direct {v2, v7, v8, v3, p1}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;Ljava/lang/String;)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x5
+
+    iput p1, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v2, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto/16 :goto_3
+
+    :cond_6
+    const/16 v5, 0x28
+
+    if-gt v5, v3, :cond_7
+
+    const/16 v5, 0x32
+
+    if-ge v3, v5, :cond_7
+
+    new-instance v2, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    sget-object v3, Lnq/b$k;->b:Lnq/b$k;
+
+    invoke-direct {v2, v7, v8, v3, p1}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;Ljava/lang/String;)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x6
+
+    iput p1, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v2, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto/16 :goto_3
+
+    :cond_7
+    sget-object v5, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->EXCEED_TASK_COUNT_LIMIT:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;
+
+    invoke-virtual {v5}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->getCode()I
+
+    move-result v5
+
+    if-eq v3, v5, :cond_9
+
+    sget-object v5, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->UNSUPPORTED_IMAGE_TYPE:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;
+
+    invoke-virtual {v5}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->getCode()I
+
+    move-result v5
+
+    if-eq v3, v5, :cond_9
+
+    sget-object v5, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->EXCEED_SINGLE_TASK_LIMIT:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;
+
+    invoke-virtual {v5}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->getCode()I
+
+    move-result v5
+
+    if-eq v3, v5, :cond_9
+
+    sget-object v5, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->INVALID_INPUT_IMAGE:Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;
+
+    invoke-virtual {v5}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/CameraMovementServerError;->getCode()I
+
+    move-result v5
+
+    if-ne v3, v5, :cond_8
+
+    goto :goto_2
+
+    :cond_8
+    new-instance v2, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    invoke-direct {v2, v7, v8, v6, p1}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;Ljava/lang/String;)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    iput v4, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v2, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto :goto_3
+
+    :cond_9
+    :goto_2
+    new-instance v3, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    new-instance v4, Lnq/b$l0;
+
+    invoke-virtual {v2}, Lnq/b;->a()I
+
+    move-result v2
+
+    invoke-direct {v4, v2}, Lnq/b$l0;-><init>(I)V
+
+    invoke-direct {v3, v7, v8, v4, p1}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;Ljava/lang/String;)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x7
+
+    iput p1, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, v3, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto :goto_3
+
+    :cond_a
+    instance-of v2, p1, Lwq/a$a;
+
+    if-eqz v2, :cond_b
+
+    check-cast p1, Lwq/a$a;
+
+    iget-object p1, p1, Lwq/a$a;->a:Lwq/b$a;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string p1, "LocalError:1000"
+
+    invoke-static {v3, p1}, Lzu/n;->e(Lzu/n;Ljava/lang/String;)V
+
+    new-instance p1, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    new-instance v2, Lnq/b$l0;
+
+    const/16 v3, 0x3e8
+
+    invoke-direct {v2, v3}, Lnq/b$l0;-><init>(I)V
+
+    invoke-direct {p1, v7, v8, v2, v4}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;I)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/16 v2, 0x9
+
+    iput v2, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, p1, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    goto :goto_3
+
+    :cond_b
+    const-string p1, "UnknownError"
+
+    invoke-static {v3, p1}, Lzu/n;->e(Lzu/n;Ljava/lang/String;)V
+
+    new-instance p1, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;
+
+    new-instance v2, Lnq/b$l0;
+
+    const/4 v3, -0x1
+
+    invoke-direct {v2, v3}, Lnq/b$l0;-><init>(I)V
+
+    invoke-direct {p1, v7, v8, v2, v4}, Lcom/miui/mediaeditor/alog/video_generation/camera_movement/processor/CameraMovementUploadProcessResult;-><init>(ZLjava/lang/String;Lnq/b;I)V
+
+    iput-object v8, p0, Lzu/n$a;->f:Ljava/lang/Object;
+
+    const/16 v2, 0xa
+
+    iput v2, p0, Lzu/n$a;->e:I
+
+    invoke-interface {v1, p1, p0}, Lbw0/h;->b(Ljava/lang/Object;Lrs0/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_c
+
+    :goto_3
+    return-object v0
+
+    :cond_c
+    :goto_4
+    sget-object p0, Lns0/d0;->a:Lns0/d0;
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method

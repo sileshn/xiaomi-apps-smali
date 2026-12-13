@@ -1,0 +1,41 @@
+.class public final synthetic Lql0/j;
+.super Ldt0/v;
+.source "SourceFile"
+
+
+# static fields
+.field public static final h:Lql0/j;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 5
+
+    new-instance v0, Lql0/j;
+
+    const-string v1, "getItems()Ljava/util/List;"
+
+    const/4 v2, 0x0
+
+    const-class v3, Lql0/m;
+
+    const-string v4, "items"
+
+    invoke-direct {v0, v3, v4, v1, v2}, Ldt0/v;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    sput-object v0, Lql0/j;->h:Lql0/j;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lql0/m;
+
+    iget-object p0, p1, Lql0/m;->a:Ljava/util/List;
+
+    return-object p0
+.end method

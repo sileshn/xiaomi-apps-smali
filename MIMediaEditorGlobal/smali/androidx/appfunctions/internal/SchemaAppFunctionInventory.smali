@@ -1,0 +1,145 @@
+.class public abstract Landroidx/appfunctions/internal/SchemaAppFunctionInventory;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lo/b;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0006\u0008\'\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003R\'\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00060\u00048FX\u0086\u0084\u0002\u00a2\u0006\u000c\n\u0004\u0008\u0007\u0010\u0008\u001a\u0004\u0008\t\u0010\n\u00a8\u0006\u000c"
+    }
+    d2 = {
+        "Landroidx/appfunctions/internal/SchemaAppFunctionInventory;",
+        "Lo/b;",
+        "<init>",
+        "()V",
+        "",
+        "Lq/v;",
+        "Lq/z;",
+        "schemaFunctionsMap$delegate",
+        "Lns0/i;",
+        "getSchemaFunctionsMap",
+        "()Ljava/util/Map;",
+        "schemaFunctionsMap",
+        "appfunctions"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field private final schemaFunctionsMap$delegate:Lns0/i;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Lo/w;
+
+    invoke-direct {v0, p0}, Lo/w;-><init>(Landroidx/appfunctions/internal/SchemaAppFunctionInventory;)V
+
+    invoke-static {v0}, Lns0/j;->c(Lct0/a;)Lns0/r;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroidx/appfunctions/internal/SchemaAppFunctionInventory;->schemaFunctionsMap$delegate:Lns0/i;
+
+    return-void
+.end method
+
+.method public static synthetic a(Landroidx/appfunctions/internal/SchemaAppFunctionInventory;)Ljava/util/Map;
+    .locals 0
+
+    invoke-static {p0}, Landroidx/appfunctions/internal/SchemaAppFunctionInventory;->schemaFunctionsMap_delegate$lambda$0(Landroidx/appfunctions/internal/SchemaAppFunctionInventory;)Ljava/util/Map;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static final schemaFunctionsMap_delegate$lambda$0(Landroidx/appfunctions/internal/SchemaAppFunctionInventory;)Ljava/util/Map;
+    .locals 2
+
+    new-instance v0, Lps0/d;
+
+    invoke-direct {v0}, Lps0/d;-><init>()V
+
+    invoke-virtual {p0}, Landroidx/appfunctions/internal/SchemaAppFunctionInventory;->getFunctionIdToMetadataMap()Ljava/util/Map;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Map;->values()Ljava/util/Collection;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lq/z;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, Lps0/d;->b()Lps0/d;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public abstract synthetic getComponentsMetadata()Lq/e;
+.end method
+
+.method public abstract synthetic getFunctionIdToMetadataMap()Ljava/util/Map;
+.end method
+
+.method public final getSchemaFunctionsMap()Ljava/util/Map;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Lq/v;",
+            "Lq/z;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Landroidx/appfunctions/internal/SchemaAppFunctionInventory;->schemaFunctionsMap$delegate:Lns0/i;
+
+    invoke-interface {p0}, Lns0/i;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/Map;
+
+    return-object p0
+.end method

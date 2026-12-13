@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="photo_page_anim_pivot_x">1530</integer>
+    <integer name="photo_page_anim_pivot_y">1510</integer>
+    <integer name="photo_page_anim_support_height">1672</integer>
+    <integer name="photo_page_anim_support_width">2364</integer>
+</resources>

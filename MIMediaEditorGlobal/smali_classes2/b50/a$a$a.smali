@@ -1,0 +1,229 @@
+.class public final Lb50/a$a$a;
+.super Lts0/j;
+.source "SourceFile"
+
+# interfaces
+.implements Lct0/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lb50/a$a;->t(Ljava/lang/Object;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lts0/j;",
+        "Lct0/p<",
+        "Lyv0/e0;",
+        "Lrs0/f<",
+        "-",
+        "Lcom/miui/gallery/editor_common/font/typeface/TextStyle;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lts0/f;
+    c = "com.miui.mediaeditor.photo.mark.editdialog.DialogFontMenuViewModel$downloadTextResource$1$result$1"
+    f = "DialogFontMenuViewModel.kt"
+    l = {
+        0x42
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public e:I
+
+.field public final synthetic f:Lb50/a;
+
+.field public final synthetic g:Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;
+
+.field public final synthetic h:Ljava/lang/String;
+
+.field public final synthetic i:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lb50/a;Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;Ljava/lang/String;Ljava/lang/String;Lrs0/f;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lb50/a;",
+            "Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lrs0/f<",
+            "-",
+            "Lb50/a$a$a;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lb50/a$a$a;->f:Lb50/a;
+
+    iput-object p2, p0, Lb50/a$a$a;->g:Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;
+
+    iput-object p3, p0, Lb50/a$a$a;->h:Ljava/lang/String;
+
+    iput-object p4, p0, Lb50/a$a$a;->i:Ljava/lang/String;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p5}, Lts0/j;-><init>(ILrs0/f;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final o(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lyv0/e0;
+
+    check-cast p2, Lrs0/f;
+
+    invoke-virtual {p0, p1, p2}, Lb50/a$a$a;->q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+
+    move-result-object p0
+
+    check-cast p0, Lb50/a$a$a;
+
+    sget-object p1, Lns0/d0;->a:Lns0/d0;
+
+    invoke-virtual {p0, p1}, Lb50/a$a$a;->t(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lrs0/f<",
+            "*>;)",
+            "Lrs0/f<",
+            "Lns0/d0;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Lb50/a$a$a;
+
+    iget-object v3, p0, Lb50/a$a$a;->h:Ljava/lang/String;
+
+    iget-object v4, p0, Lb50/a$a$a;->i:Ljava/lang/String;
+
+    iget-object v1, p0, Lb50/a$a$a;->f:Lb50/a;
+
+    iget-object v2, p0, Lb50/a$a$a;->g:Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;
+
+    move-object v5, p2
+
+    invoke-direct/range {v0 .. v5}, Lb50/a$a$a;-><init>(Lb50/a;Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;Ljava/lang/String;Ljava/lang/String;Lrs0/f;)V
+
+    return-object v0
+.end method
+
+.method public final t(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    sget-object v0, Lss0/a;->a:Lss0/a;
+
+    iget v1, p0, Lb50/a$a$a;->e:I
+
+    iget-object v2, p0, Lb50/a$a$a;->g:Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;
+
+    const/4 v3, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v3, :cond_0
+
+    :try_start_0
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+
+    :try_start_1
+    iget-object p1, p0, Lb50/a$a$a;->h:Ljava/lang/String;
+
+    iget-object v1, p0, Lb50/a$a$a;->i:Ljava/lang/String;
+
+    iput v3, p0, Lb50/a$a$a;->e:I
+
+    new-instance v4, Lyv0/j;
+
+    invoke-static {p0}, Lss0/b;->c(Lrs0/f;)Lrs0/f;
+
+    move-result-object p0
+
+    invoke-direct {v4, v3, p0}, Lyv0/j;-><init>(ILrs0/f;)V
+
+    invoke-virtual {v4}, Lyv0/j;->v()V
+
+    new-instance p0, Lb50/b;
+
+    invoke-direct {p0, v2, v4}, Lb50/b;-><init>(Lcom/miui/gallery/editor_common/font/market/model/MarketTextStyle;Lyv0/j;)V
+
+    invoke-static {p1, v1, p0}, Lcom/miui/gallery/editor_common/font/api/a;->a(Ljava/lang/String;Ljava/lang/String;Lpj/b;)V
+
+    invoke-virtual {v4}, Lyv0/j;->t()Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    move-object p0, p1
+
+    check-cast p0, Lcom/miui/gallery/editor_common/font/typeface/TextStyle;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/miui/gallery/editor_common/font/typeface/TextStyle;->c:I
+
+    check-cast p1, Lcom/miui/gallery/editor_common/font/typeface/TextStyle;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    return-object p1
+
+    :catchall_0
+    const/16 p0, 0x15
+
+    iput p0, v2, Lcom/miui/gallery/editor_common/font/typeface/TextStyle;->c:I
+
+    return-object v2
+.end method

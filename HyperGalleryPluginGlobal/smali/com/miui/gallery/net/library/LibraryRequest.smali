@@ -1,0 +1,183 @@
+.class public Lcom/miui/gallery/net/library/LibraryRequest;
+.super Lcom/miui/gallery/net/BaseGalleryRequest;
+.source "SourceFile"
+
+
+# instance fields
+.field private final mLibraryId:J
+
+
+# direct methods
+.method public constructor <init>(J)V
+    .locals 4
+
+    const-string v0, "https://i.mi.com/gallery/public/resource/info/v2"
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v1, v0}, Lcom/miui/gallery/net/BaseGalleryRequest;-><init>(ILjava/lang/String;)V
+
+    iput-wide p1, p0, Lcom/miui/gallery/net/library/LibraryRequest;->mLibraryId:J
+
+    const-string v0, "nameSpace"
+
+    const-string v2, "miui_assistant"
+
+    invoke-virtual {p0, v0, v2}, Lcom/miui/gallery/net/base/BaseRequest;->addParam(Ljava/lang/String;Ljava/lang/String;)Lcom/miui/gallery/net/base/BaseRequest;
+
+    const-string v0, "group"
+
+    invoke-static {p1, p2}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v0, v2}, Lcom/miui/gallery/net/base/BaseRequest;->addParam(Ljava/lang/String;Ljava/lang/String;)Lcom/miui/gallery/net/base/BaseRequest;
+
+    sget-object v0, Lcom/miui/gallery/assistant/library/LibraryConstantsHelper;->CURRENT_ABI:Ljava/lang/String;
+
+    const-string v2, "key"
+
+    invoke-virtual {p0, v2, v0}, Lcom/miui/gallery/net/base/BaseRequest;->addParam(Ljava/lang/String;Ljava/lang/String;)Lcom/miui/gallery/net/base/BaseRequest;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "request id="
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ",key="
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p2, "LibraryRequest"
+
+    invoke-static {p2, p1}, Lcom/miui/gallery/util/logger/DefaultLogger;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v1}, Lcom/miui/gallery/net/base/BaseRequest;->setUseCache(Z)Lcom/miui/gallery/net/base/BaseRequest;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onRequestSuccess(Lorg/json/JSONObject;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    const-string v0, "response data:"
+
+    :try_start_0
+    invoke-virtual {p1}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Lcom/miui/gallery/net/library/LibraryRequest$1;
+
+    invoke-direct {v2, p0}, Lcom/miui/gallery/net/library/LibraryRequest$1;-><init>(Lcom/miui/gallery/net/library/LibraryRequest;)V
+
+    invoke-virtual {v2}, Lcom/google/gson/reflect/TypeToken;->getType()Ljava/lang/reflect/Type;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Lcom/miui/gallery/net/json/BaseJsonRequest;->fromJson(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/miui/gallery/assistant/library/Library;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Lcom/miui/gallery/assistant/library/Library;->getLibraryItems()Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lcom/miui/gallery/util/BaseMiscUtil;->isValid(Ljava/util/Collection;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    iget-wide v2, p0, Lcom/miui/gallery/net/library/LibraryRequest;->mLibraryId:J
+
+    invoke-virtual {v1, v2, v3}, Lcom/miui/gallery/assistant/library/Library;->setLibraryId(J)V
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v0
+
+    goto :goto_1
+
+    :catch_1
+    move-exception v0
+
+    goto :goto_2
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    const-string v2, "LibraryRequest"
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Lcom/miui/gallery/util/logger/DefaultLogger;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/miui/gallery/net/base/BaseRequest;->deliverResponse([Ljava/lang/Object;)V
+    :try_end_0
+    .catch Lcom/google/gson/JsonParseException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :goto_1
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    sget-object v1, Lcom/miui/gallery/net/base/ErrorCode;->HANDLE_ERROR:Lcom/miui/gallery/net/base/ErrorCode;
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0, p1}, Lcom/miui/gallery/net/base/BaseRequest;->deliverError(Lcom/miui/gallery/net/base/ErrorCode;Ljava/lang/String;Ljava/lang/Object;)V
+
+    goto :goto_3
+
+    :goto_2
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    sget-object v1, Lcom/miui/gallery/net/base/ErrorCode;->PARSE_ERROR:Lcom/miui/gallery/net/base/ErrorCode;
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0, p1}, Lcom/miui/gallery/net/base/BaseRequest;->deliverError(Lcom/miui/gallery/net/base/ErrorCode;Ljava/lang/String;Ljava/lang/Object;)V
+
+    :goto_3
+    return-void
+.end method

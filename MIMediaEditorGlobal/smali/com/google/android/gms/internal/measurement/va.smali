@@ -1,0 +1,17 @@
+.class public interface abstract Lcom/google/android/gms/internal/measurement/va;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/measurement/wa;
+
+
+# virtual methods
+.method public abstract a()I
+.end method
+
+.method public abstract b(Lcom/google/android/gms/internal/measurement/y8;)V
+.end method
+
+.method public abstract c()Lcom/google/android/gms/internal/measurement/ua;
+.end method

@@ -1,0 +1,139 @@
+.class public final Lzj0/m;
+.super Lts0/j;
+.source "SourceFile"
+
+# interfaces
+.implements Lct0/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lts0/j;",
+        "Lct0/p<",
+        "Lyv0/e0;",
+        "Lrs0/f<",
+        "-",
+        "Lns0/d0;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lts0/f;
+    c = "com.miui.mediaeditor.video.sort.menu.ui.VideoSortMenuViewModel$exitMenuFragmentEvent$1"
+    f = "VideoSortMenuViewModel.kt"
+    l = {}
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:Lzj0/k;
+
+
+# direct methods
+.method public constructor <init>(Lzj0/k;Lrs0/f;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lzj0/k;",
+            "Lrs0/f<",
+            "-",
+            "Lzj0/m;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lzj0/m;->e:Lzj0/k;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, Lts0/j;-><init>(ILrs0/f;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final o(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lyv0/e0;
+
+    check-cast p2, Lrs0/f;
+
+    invoke-virtual {p0, p1, p2}, Lzj0/m;->q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+
+    move-result-object p0
+
+    check-cast p0, Lzj0/m;
+
+    sget-object p1, Lns0/d0;->a:Lns0/d0;
+
+    invoke-virtual {p0, p1}, Lzj0/m;->t(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final q(Ljava/lang/Object;Lrs0/f;)Lrs0/f;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lrs0/f<",
+            "*>;)",
+            "Lrs0/f<",
+            "Lns0/d0;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, Lzj0/m;
+
+    iget-object p0, p0, Lzj0/m;->e:Lzj0/k;
+
+    invoke-direct {p1, p0, p2}, Lzj0/m;-><init>(Lzj0/k;Lrs0/f;)V
+
+    return-object p1
+.end method
+
+.method public final t(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    sget-object v0, Lss0/a;->a:Lss0/a;
+
+    invoke-static {p1}, Lns0/p;->b(Ljava/lang/Object;)V
+
+    sget-object p1, Lpf0/t$c0;->a:Lpf0/t$c0;
+
+    iget-object p0, p0, Lzj0/m;->e:Lzj0/k;
+
+    invoke-virtual {p0, p1}, Lvf0/g;->d0(Lmg0/a;)V
+
+    new-instance p1, Lpf0/t$k;
+
+    sget-object v0, Lpf0/m$b;->a:Lpf0/m$b;
+
+    invoke-direct {p1, v0}, Lpf0/t$k;-><init>(Lpf0/m;)V
+
+    invoke-virtual {p0, p1}, Lvf0/g;->d0(Lmg0/a;)V
+
+    iget-boolean p1, p0, Lzj0/k;->m:Z
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    invoke-virtual {p0, p1}, Lrf0/b;->f0(Z)V
+
+    :cond_0
+    sget-object p0, Lns0/d0;->a:Lns0/d0;
+
+    return-object p0
+.end method

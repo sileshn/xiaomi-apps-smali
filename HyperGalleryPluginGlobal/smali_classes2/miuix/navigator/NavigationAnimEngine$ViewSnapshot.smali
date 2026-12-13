@@ -1,0 +1,270 @@
+.class Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmiuix/animation/FolmeObject;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmiuix/navigator/NavigationAnimEngine;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "ViewSnapshot"
+.end annotation
+
+
+# instance fields
+.field final fromToAnimConfig:Lmiuix/animation/base/AnimConfig;
+
+.field final gravity:I
+
+.field final isEllipsized:Z
+
+.field final isTextViewPair:Z
+
+.field private mImpl:Lmiuix/animation/Folme$ObjectFolmeImpl;
+
+.field final textAlignment:I
+
+.field final toAnimConfig:Lmiuix/animation/base/AnimConfig;
+
+.field final weight:F
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;Landroid/view/View;)V
+    .locals 11
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    instance-of v1, p1, Landroid/widget/TextView;
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_0
+
+    instance-of p2, p2, Landroid/widget/TextView;
+
+    if-eqz p2, :cond_0
+
+    const/4 p2, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    move p2, v2
+
+    :goto_0
+    iput-boolean p2, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->isTextViewPair:Z
+
+    const/high16 v1, -0x40800000    # -1.0f
+
+    if-eqz p2, :cond_2
+
+    move-object p2, p1
+
+    check-cast p2, Landroid/widget/TextView;
+
+    invoke-virtual {p2}, Landroid/widget/TextView;->getGravity()I
+
+    move-result v3
+
+    iput v3, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->gravity:I
+
+    invoke-virtual {p1}, Landroid/view/View;->getTextAlignment()I
+
+    move-result v3
+
+    iput v3, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->textAlignment:I
+
+    invoke-static {p2}, Lmiuix/navigator/NavigationAnimEngine;->access$1300(Landroid/widget/TextView;)Z
+
+    move-result p2
+
+    iput-boolean p2, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->isEllipsized:Z
+
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p1
+
+    instance-of p2, p1, Landroid/widget/LinearLayout$LayoutParams;
+
+    if-eqz p2, :cond_1
+
+    check-cast p1, Landroid/widget/LinearLayout$LayoutParams;
+
+    iget v1, p1, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    :cond_1
+    iput v1, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->weight:F
+
+    goto :goto_1
+
+    :cond_2
+    iput v2, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->gravity:I
+
+    iput v2, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->textAlignment:I
+
+    iput-boolean v2, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->isEllipsized:Z
+
+    iput v1, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->weight:F
+
+    :goto_1
+    new-instance p1, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {p1}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    new-array p2, v0, [F
+
+    fill-array-data p2, :array_0
+
+    const/4 v1, -0x2
+
+    invoke-static {v1, p2}, Lmiuix/animation/utils/EaseManager;->getStyle(I[F)Lmiuix/animation/utils/EaseManager$EaseStyle;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Lmiuix/animation/base/AnimConfig;->setEase(Lmiuix/animation/utils/EaseManager$EaseStyle;)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v3
+
+    iput-object v3, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->toAnimConfig:Lmiuix/animation/base/AnimConfig;
+
+    sget-object v4, Lmiuix/navigator/NavigationAnimEngine;->ALPHA:Lmiuix/animation/property/ValueProperty;
+
+    const-wide/16 p1, 0x50
+
+    invoke-static {p1, p2}, Lmiuix/animation/FolmeEase;->linear(J)Lmiuix/animation/utils/EaseManager$EaseStyle;
+
+    move-result-object v5
+
+    const-wide/16 v6, 0x32
+
+    new-array v8, v2, [F
+
+    invoke-virtual/range {v3 .. v8}, Lmiuix/animation/base/AnimConfig;->setSpecial(Lmiuix/animation/property/FloatProperty;Lmiuix/animation/utils/EaseManager$EaseStyle;J[F)Lmiuix/animation/base/AnimConfig;
+
+    sget-object v10, Lmiuix/navigator/NavigationAnimEngine;->PROGRESS_Y:Lmiuix/animation/property/ValueProperty;
+
+    new-array v5, v0, [F
+
+    fill-array-data v5, :array_1
+
+    invoke-static {v1, v5}, Lmiuix/animation/utils/EaseManager;->getStyle(I[F)Lmiuix/animation/utils/EaseManager$EaseStyle;
+
+    move-result-object v5
+
+    new-array v6, v2, [F
+
+    invoke-virtual {v3, v10, v5, v6}, Lmiuix/animation/base/AnimConfig;->setSpecial(Lmiuix/animation/property/FloatProperty;Lmiuix/animation/utils/EaseManager$EaseStyle;[F)Lmiuix/animation/base/AnimConfig;
+
+    new-instance v3, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v3}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    new-array v5, v0, [F
+
+    fill-array-data v5, :array_2
+
+    invoke-static {v1, v5}, Lmiuix/animation/utils/EaseManager;->getStyle(I[F)Lmiuix/animation/utils/EaseManager$EaseStyle;
+
+    move-result-object v5
+
+    invoke-virtual {v3, v5}, Lmiuix/animation/base/AnimConfig;->setEase(Lmiuix/animation/utils/EaseManager$EaseStyle;)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v3
+
+    iput-object v3, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->fromToAnimConfig:Lmiuix/animation/base/AnimConfig;
+
+    invoke-static {p1, p2}, Lmiuix/animation/FolmeEase;->linear(J)Lmiuix/animation/utils/EaseManager$EaseStyle;
+
+    move-result-object v6
+
+    const-wide/16 v7, 0x32
+
+    new-array v9, v2, [F
+
+    move-object v5, v4
+
+    move-object v4, v3
+
+    invoke-virtual/range {v4 .. v9}, Lmiuix/animation/base/AnimConfig;->setSpecial(Lmiuix/animation/property/FloatProperty;Lmiuix/animation/utils/EaseManager$EaseStyle;J[F)Lmiuix/animation/base/AnimConfig;
+
+    new-array p0, v0, [F
+
+    fill-array-data p0, :array_3
+
+    invoke-static {v1, p0}, Lmiuix/animation/utils/EaseManager;->getStyle(I[F)Lmiuix/animation/utils/EaseManager$EaseStyle;
+
+    move-result-object p0
+
+    new-array p1, v2, [F
+
+    invoke-virtual {v4, v10, p0, p1}, Lmiuix/animation/base/AnimConfig;->setSpecial(Lmiuix/animation/property/FloatProperty;Lmiuix/animation/utils/EaseManager$EaseStyle;[F)Lmiuix/animation/base/AnimConfig;
+
+    return-void
+
+    :array_0
+    .array-data 4
+        0x3f7851ec    # 0.97f
+        0x3e4ccccd    # 0.2f
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x3f51eb85    # 0.82f
+        0x3ecccccd    # 0.4f
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x3f51eb85    # 0.82f
+        0x3ecccccd    # 0.4f
+    .end array-data
+
+    :array_3
+    .array-data 4
+        0x3f7851ec    # 0.97f
+        0x3e4ccccd    # 0.2f
+    .end array-data
+.end method
+
+
+# virtual methods
+.method public folme()Lmiuix/animation/Folme$ObjectFolmeImpl;
+    .locals 0
+
+    iget-object p0, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->mImpl:Lmiuix/animation/Folme$ObjectFolmeImpl;
+
+    return-object p0
+.end method
+
+.method public getFromToAnimConfig()Lmiuix/animation/base/AnimConfig;
+    .locals 0
+
+    iget-object p0, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->fromToAnimConfig:Lmiuix/animation/base/AnimConfig;
+
+    return-object p0
+.end method
+
+.method public getToAnimConfig()Lmiuix/animation/base/AnimConfig;
+    .locals 0
+
+    iget-object p0, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->toAnimConfig:Lmiuix/animation/base/AnimConfig;
+
+    return-object p0
+.end method
+
+.method public setFolmeImpl(Lmiuix/animation/Folme$ObjectFolmeImpl;)V
+    .locals 0
+
+    iput-object p1, p0, Lmiuix/navigator/NavigationAnimEngine$ViewSnapshot;->mImpl:Lmiuix/animation/Folme$ObjectFolmeImpl;
+
+    return-void
+.end method

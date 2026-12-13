@@ -1,0 +1,74 @@
+.class Lmiuix/tab/TabLayout$AdapterChangeListener;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/viewpager/widget/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmiuix/tab/TabLayout;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "AdapterChangeListener"
+.end annotation
+
+
+# instance fields
+.field private autoRefresh:Z
+
+.field final synthetic this$0:Lmiuix/tab/TabLayout;
+
+
+# direct methods
+.method public constructor <init>(Lmiuix/tab/TabLayout;)V
+    .locals 0
+
+    iput-object p1, p0, Lmiuix/tab/TabLayout$AdapterChangeListener;->this$0:Lmiuix/tab/TabLayout;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAdapterChanged(Landroidx/viewpager/widget/ViewPager;Landroidx/viewpager/widget/j;Landroidx/viewpager/widget/j;)V
+    .locals 1
+    .param p1    # Landroidx/viewpager/widget/ViewPager;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Landroidx/viewpager/widget/j;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .param p3    # Landroidx/viewpager/widget/j;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    iget-object p2, p0, Lmiuix/tab/TabLayout$AdapterChangeListener;->this$0:Lmiuix/tab/TabLayout;
+
+    iget-object v0, p2, Lmiuix/tab/TabLayout;->viewPager:Landroidx/viewpager/widget/ViewPager;
+
+    if-ne v0, p1, :cond_0
+
+    iget-boolean p0, p0, Lmiuix/tab/TabLayout$AdapterChangeListener;->autoRefresh:Z
+
+    invoke-virtual {p2, p3, p0}, Lmiuix/tab/TabLayout;->setPagerAdapter(Landroidx/viewpager/widget/j;Z)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setAutoRefresh(Z)V
+    .locals 0
+
+    iput-boolean p1, p0, Lmiuix/tab/TabLayout$AdapterChangeListener;->autoRefresh:Z
+
+    return-void
+.end method

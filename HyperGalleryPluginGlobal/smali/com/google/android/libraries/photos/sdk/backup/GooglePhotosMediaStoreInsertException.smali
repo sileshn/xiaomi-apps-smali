@@ -1,0 +1,20 @@
+.class public final Lcom/google/android/libraries/photos/sdk/backup/GooglePhotosMediaStoreInsertException;
+.super Lcom/google/android/libraries/photos/sdk/backup/GooglePhotosBackupApiException;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "Google Photos was unable to or insert media into MediaStore"
+
+    invoke-direct {p0, v0}, Lcom/google/android/libraries/photos/sdk/backup/GooglePhotosBackupApiException;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

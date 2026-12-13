@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:id="@id/card_view" android:layout_width="match_parent" android:layout_height="wrap_content" card_view:cardBackgroundColor="@color/black" card_view:cardCornerRadius="@dimen/px_18"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:card_view="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/image_item" android:background="@color/black" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/auto_crop_ratio_item_textview_size" android:textColor="@color/white" android:layout_gravity="start|bottom" android:id="@id/ratio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/auto_crop_ratio_item_textview_margin_bottom" android:shadowColor="@color/drop_shadow_color" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="5.0" android:fontFamily="mipro-medium" android:layout_marginStart="@dimen/auto_crop_ratio_item_textview_margin_start" />
+    <CheckBox android:theme="@style/Checkbox_NewStyle" android:layout_gravity="end|bottom" android:id="@id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/px_30" android:layout_marginEnd="@dimen/px_50" />
+</androidx.cardview.widget.CardView>

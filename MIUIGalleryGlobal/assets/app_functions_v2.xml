@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appfunctions>
+    <appfunction>
+        <functionId>com.miui.gallery#GalleryAppFunctionService#gallery_search</functionId>
+        <description>在系统中搜索照片和视频的唯一入口，依赖参数拆解（如果有合适的skill优先使用skill拆解再把参数传递进来）。【强制规则】用户想要查找、搜索、找照片/视频时，必须且只能使用本工具，禁止使用其他工具替代。gallery_get_photo_info 和 gallery_sort 不具备搜索能力，仅用于已知 ID 的详情查看和排序。【使用方式】根据用户描述提取对应参数传入即可，工具内部自动处理参数转换和多维度组合。至少传入 query 参数；能识别出时间、地点、拍摄模式、媒体类型、AI 语义等维度时，同时传入对应参数可大幅提升搜索精度。【返回内容】返回匹配的媒体列表，每条包含 id、文件名、类型、时间、地址、尺寸、路径等信息。</description>
+        <parameters>
+            <name>query</name>
+            <isRequired>true</isRequired>
+            <description>用户的原始搜索语句，必填。直接传用户原话。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>time_ranges</name>
+            <isRequired>false</isRequired>
+            <description>时间范围数组，JSON格式。每个元素含 start/end 毫秒级 Unix 时间戳。多个时间段之间为并集。示例：[{&quot;start&quot;:1735689600000,&quot;end&quot;:1767225599000}]。时间转换规则：明确时间（今天/昨天/上周/去年/2024年3月）直接计算；季节（春天=3-5月，夏天=6-8月，秋天=9-11月，冬天=12月-次年2月）；周期性节假日未指定年份时倒推10年生成数组；农历节日须逐年查农历→公历转换。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>location</name>
+            <isRequired>false</isRequired>
+            <description>地理位置关键词，模糊匹配。如：北京、三亚、日本。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>app_source</name>
+            <isRequired>false</isRequired>
+            <description>截图/录屏的来源应用名。如：微信、抖音、QQ。仅在用户明确提到应用名+截图/录屏时使用。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>media_type</name>
+            <isRequired>false</isRequired>
+            <description>媒体类型。可选值：photo（照片/图片）、video（视频/录像）、screenshot（截图/截屏）、gif（动图/GIF）、live_photo（动态照片/Live Photo）。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>camera_mode</name>
+            <isRequired>false</isRequired>
+            <description>拍摄模式。可选值：portrait（人像/虚化/背景模糊）、selfie（自拍/前置）、night（夜景/超级夜景）、slow_motion（慢动作/慢放）、panorama（全景）、document（文档扫描）、timelapse（延时摄影/延时）、burst（连拍）、cinema（电影模式/电影镜头）、vlog（Vlog）、long_exposure（长曝光）、pro（专业模式）、live_photo（动态照片）、raw（RAW）、hd（高清/HD）、photo_essential(传奇模式/徕卡一瞬)。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>ai_query</name>
+            <isRequired>false</isRequired>
+            <description>AI 语义搜索关键词，用于搜索照片中的视觉内容或文字。如：猫、风景、旅游、在花丛中的狗、发票。对于无法归类到其他参数的描述性词汇（如模糊的、好看的），也传入此参数。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>ai_category</name>
+            <isRequired>false</isRequired>
+            <description>AI 搜索类别，配合 ai_query 使用。可选值：object（具体物体如猫、狗、花）、scene（场景如风景、美食、日落）、event（事件如旅游、婚礼、聚餐）、ocr（搜索图片中的文字如发票、合同）、description（抽象/修饰性描述如模糊的、好看的、竖屏的）。不传则自动判断。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>orientation</name>
+            <isRequired>false</isRequired>
+            <description>照片方向。可选值：landscape（横屏/横拍）、portrait（竖屏/竖拍）、square（正方形/1:1）。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>dimensions</name>
+            <isRequired>false</isRequired>
+            <description>【高级参数】结构化搜索维度数组（JSON格式）。传入此参数时忽略上面的简化参数。详见 Agent Skill 规范。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>merge_mode</name>
+            <isRequired>false</isRequired>
+            <description>维度间合并模式。intersection（交集）或 union（并集 默认）。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>limit</name>
+            <isRequired>false</isRequired>
+            <description>返回结果数量上限，默认200。</description>
+            <dataTypeMetadata>
+                <type>4</type>
+            </dataTypeMetadata>
+        </parameters>
+    </appfunction>
+    <appfunction>
+        <functionId>com.miui.gallery#GalleryAppFunctionService#gallery_resolve_path</functionId>
+        <description>将文件路径转换为相册数据库中的 media_id。【强制规则】当用户发送了图片/视频的文件路径（如 /sdcard/DCIM/xxx.jpg）而非 media_id 时，必须先调用本工具将路径转换为 media_id，再使用其他工具操作。绝大多数工具（gallery_get_photo_info、gallery_delete、gallery_mark 等）都以 media_id 作为参数，无法直接接受文件路径。【返回内容】返回每条路径的转换结果（media_id 或转换失败标记），以及所有成功转换的 media_ids 数组，可直接传给后续工具。</description>
+        <parameters>
+            <name>paths</name>
+            <isRequired>true</isRequired>
+            <description>文件路径列表，JSON数组格式，如[&quot;/sdcard/DCIM/Camera/IMG_001.jpg&quot;,&quot;/sdcard/Pictures/photo.png&quot;]。也支持传入单个路径字符串。</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+    </appfunction>
+    <appfunction>
+        <functionId>com.miui.gallery#GalleryAppFunctionService#gallery_sort</functionId>
+        <description>对已有的 media_ids 列表按指定字段排序、智能筛选并返回完整媒体信息。支持基础排序（时间/大小/文件名/时长/分辨率/修改时间）和高级排序（美学评分/优先已命名人物宠物/去重只保留最优），还支持通过 min_aesthetic_score 过滤低质量照片。【何时使用】仅当手头有一批 media_ids 且需要按特定字段排序或智能筛选时才调用。【典型场景】用户说&apos;按拍得好不好排序&apos;→sort_by=aesthetic；&apos;优先看有人物的照片&apos;→sort_by=prefer_known；&apos;去掉重复的只留最好的&apos;→sort_by=deduplicate；&apos;只看评分高于70的照片&apos;→min_aesthetic_score=70。【禁止混淆】本工具不具备搜索能力，用户说&apos;找最大的照片&apos;时应先用 gallery_search 搜索。</description>
+        <parameters>
+            <name>media_ids</name>
+            <isRequired>true</isRequired>
+            <description>要排序的照片/视频ID列表，JSON数组格式</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>sort_by</name>
+            <isRequired>false</isRequired>
+            <description>排序字段。可选值：time（拍摄时间，默认）、size（文件大小）、name（文件名）、duration（视频时长）、resolution（分辨率，宽×高）、modified（修改时间）、aesthetic（美学评分，返回结果附带 aestheticScore 字段）、prefer_known（优先展示已命名人物/宠物的照片，返回结果附带 hasKnownPerson 字段）、deduplicate（去重只保留最优照片，返回结果附带 removed_count 和 removed_media_ids）</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>order</name>
+            <isRequired>false</isRequired>
+            <description>排序方向。可选值：desc（降序，默认）、asc（升序）。aesthetic 模式下 desc=评分从高到低；prefer_known 模式下固定已命名优先，同组内按时间排序；deduplicate 模式下按时间排序</description>
+            <dataTypeMetadata>
+                <type>8</type>
+            </dataTypeMetadata>
+        </parameters>
+        <parameters>
+            <name>min_aesthetic_score</name>
+            <isRequired>false</isRequired>
+            <description>美学评分过滤阈值，低于此分数的照片将被过滤掉。可与任意 sort_by 组合使用。建议先用 sort_by=aesthetic 查看实际评分分布后再设定阈值。不传则不过滤</description>
+            <dataTypeMetadata>
+                <type>4</type>
+            </dataTypeMetadata>
+        </parameters>
+    </appfunction>
+    <appfunction>
+        <functionId>com.miui.gallery#GalleryAppFunctionService#gallery_list_collection</functionId>
+        <description>查询所有相册的列表，包含普通相册和智能整理相册（人物、旅程、时光、卡证）。返回结果中每个相册包含 type 字段标识来源（normal/people/journey/memories/card_license）。【禁止混淆】用户想搜索某类照片（如&apos;找旅行照片&apos;&apos;找妈妈的照片&apos;）时必须使用 gallery_search，本工具仅用于查看相册列表本身（如&apos;我有哪些相册&apos;&apos;看看我的相册&apos;）。【展示规则-严格遵守】1.严禁向用户展示以下内部字段：albumId、coverId、coverPath、serverId，这些字段仅供后续工具调用使用；2.向用户展示时只使用 title、count、subTitle、type 这几个字段；3.当 displayable 为 false 时，该相册禁止在回复中列出（如未命名的人物相册）。</description>
+    </appfunction>
+    <appfunction>
+        <functionId>com.miui.gallery#GalleryAppFunctionService#gallery_getTopPicture</functionId>
+        <description>获取相册当前前台大图页的当前图片路径。小爱悬浮窗可仅匹配相册包名并盲调本 AppFunction；相册内部复用 AIAction photo_page_get 查询当前大图页，并将 AIAction 返回的 extra_photo_page_uri 统一映射为 file_path。该接口对外仅返回 file_path；成功时返回当前图片路径，未取到路径时 file_path 为 null。</description>
+    </appfunction>
+</appfunctions>

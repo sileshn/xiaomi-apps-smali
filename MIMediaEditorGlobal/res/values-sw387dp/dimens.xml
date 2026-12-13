@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="editor_menu_text_radio_button_bubble_width">66.909dp</dimen>
+    <dimen name="magic_galery_top">19.27298dp</dimen>
+    <dimen name="magic_id_photo_guide_text_margin_left">52.539978dp</dimen>
+    <dimen name="magic_id_photo_guide_text_size">16.363983dp</dimen>
+    <dimen name="magic_id_photo_guide_text_title_size">23.635986dp</dimen>
+    <dimen name="magic_idp_guide_btn1h">94.54999dp</dimen>
+    <dimen name="magic_idp_guide_btn1w">153.44998dp</dimen>
+    <dimen name="magic_idp_guide_btn_halfGap">10.908997dp</dimen>
+    <dimen name="magic_idp_guide_photo_height">189.44998dp</dimen>
+    <dimen name="magic_idp_guide_photo_width">262.1797dp</dimen>
+    <dimen name="magic_idp_icon">32.72699dp</dimen>
+    <dimen name="magic_idp_make_search_height_left">24.0dp</dimen>
+    <dimen name="magic_idp_make_search_look_max_width">270.0dp</dimen>
+    <dimen name="magic_idp_make_tab_width">65.119995dp</dimen>
+    <dimen name="magic_idp_search_edit_font">14.544983dp</dimen>
+    <dimen name="magic_search_edit_width">341.8125dp</dimen>
+    <dimen name="magic_search_list_width">345.4453dp</dimen>
+    <dimen name="magic_status_bar_height">32.0dp</dimen>
+    <dimen name="magic_text_top">3.6359863dp</dimen>
+</resources>

@@ -1,0 +1,74 @@
+version: 3.0.3
+apkFileName: MIMediaEditorGlobal.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 33
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 210994304
+  versionName: 2.10.43.0.4-global
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- m4a
+- mp4
+- ogg
+- png
+- so
+- webp
+- META-INF/com/android/build/gradle/app-metadata.properties
+- META-INF/services/ew0.q
+- META-INF/services/i7.e
+- META-INF/services/i7.n
+- META-INF/services/qt0.b
+- META-INF/services/yv0.c0
+- META-INF/version-control-info.textproto
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/fccache.zip
+- assets/graphics/image_beauty_basic.bundle
+- assets/graphics/image_beauty_bodyslim.bundle
+- assets/graphics/image_beauty_facebeauty.bundle
+- assets/graphics/image_beauty_facewarp.bundle
+- assets/graphics/image_editor_enhance.bundle
+- assets/graphics/image_editor_scenebeauty.bundle
+- assets/makeup/item_bundle/jingdian.bundle
+- assets/makeup/item_bundle/jingfu.bundle
+- assets/makeup/item_bundle/liti.bundle
+- assets/makeup/item_bundle/nanshi.bundle
+- assets/makeup/item_bundle/oumei.bundle
+- assets/makeup/item_bundle/wenrou.bundle
+- assets/mcfg/.tag
+- assets/model/ai_beauty_type_processor.bundle
+- assets/model/ai_face_attribute_processor.bundle
+- assets/model/ai_face_beauty_processor.bundle
+- assets/model/ai_face_bindi_seg_processor.bundle
+- assets/model/ai_face_emoji_editing_processor.bundle
+- assets/model/ai_face_processor_detect_landmark.bundle
+- assets/model/ai_human_processor_beautybody_mb.bundle
+- assets/model/ai_photo_editing_processor_scene_recog.bundle
+- assets/movieAssetsNormal/AA21846C-AF51-4768-945C-B716ABB92641.4.theme
+- assets/movieAssetsNormal/E529874A-3C60-4494-BFBC-D50B2FB34C2B.animatedsticker
+- assets/movieAssetsNormal/E71F9B1C-C71B-4E23-8ED0-AEA511E82925.4.theme
+- assets/prompt/autumn.txt
+- assets/prompt/spring.txt
+- assets/stickers.zip
+- assets/video_watermarks/version
+- assets/watermarks/version
+- res/raw/camera_movement_guide_cover_dolly_zoom.avif
+- res/raw/camera_movement_guide_cover_image_to_video.avif
+- res/raw/camera_movement_guide_cover_three_dimension.avif
+- res/raw/camera_movement_guide_cover_time_lapse.avif
+- res/raw/desc_guide_animation_ai_agent.avif
+- res/raw/desc_guide_animation_ai_camera_movement.avif
+- res/raw/desc_guide_animation_ai_composition.avif
+- res/raw/desc_guide_animation_filter_new.avif
+- res/raw/desc_guide_animation_image_enhance.avif
+- res/raw/description_ai_camera_movement.avif
+- res/raw/loading_v2.avif
+- res/raw/save_option_cover_origin.avif
+- res/raw/save_option_save_as_copy.avif

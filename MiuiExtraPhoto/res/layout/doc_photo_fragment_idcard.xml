@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/common_bottom_layout" />
+    <com.miui.extraphoto.docphoto.widget.IdCardPreviewView android:id="@id/id_card_preview" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginBottom="@dimen/doc_photo_camera_adjust_margin_vertical" android:layout_marginStart="@dimen/doc_photo_idcard_white_panel_margin_horizontal" android:layout_marginEnd="@dimen/doc_photo_idcard_white_panel_margin_horizontal" app:layout_constraintBottom_toTopOf="@id/bottom_mix_action_bar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/adjust_icon" android:layout_width="@dimen/doc_photo_adjust_icon_size" android:layout_height="@dimen/doc_photo_adjust_icon_size" android:src="@drawable/doc_photo_camera_adjust_region" android:scaleType="centerCrop" android:contentDescription="@string/doc_photo_adjust_section_talkback" app:layout_constraintBottom_toBottomOf="@id/id_card_preview" app:layout_constraintEnd_toEndOf="@id/id_card_preview" />
+</androidx.constraintlayout.widget.ConstraintLayout>

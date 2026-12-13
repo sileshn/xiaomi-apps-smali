@@ -1,0 +1,58 @@
+.class public final synthetic Lpb0/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lsr0/d;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lct0/l;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILct0/l;)V
+    .locals 0
+
+    iput p1, p0, Lpb0/d;->a:I
+
+    iput-object p2, p0, Lpb0/d;->b:Lct0/l;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
+
+    iget v0, p0, Lpb0/d;->a:I
+
+    iget-object p0, p0, Lpb0/d;->b:Lct0/l;
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p0, Lc00/q;
+
+    invoke-virtual {p0, p1}, Lc00/q;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :pswitch_0
+    check-cast p0, Lpb0/c;
+
+    invoke-virtual {p0, p1}, Lpb0/c;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

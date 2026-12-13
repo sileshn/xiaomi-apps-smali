@@ -1,0 +1,3 @@
+.class public Lkc/p;
+.super Ljava/lang/RuntimeException;
+.source "SourceFile"

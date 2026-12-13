@@ -1,0 +1,2 @@
+HyperGallery current commit hash: aeef9b97d47d8b006844335c8d2123f6b099fbdf
+HyperGalleryUI current commit hash: 9e1a4b4f3d958c01abb049b4c9ca83123367be26

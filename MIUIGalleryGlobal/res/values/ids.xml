@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <id name="image_view" />
+    <id name="image_widget_segment" />
+    <id name="image_widget_text" />
+    <id name="layout_root" />
+    <id name="text_desc" />
+    <id name="text_title" />
+</resources>

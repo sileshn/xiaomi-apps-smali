@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="download_retry_message">
+        <item quantity="one">ගොනු %1$d ක් බාගත කරන්නට නොහැකි විය. ඔබේ ජාල සැකසුම් පරීක්ෂා කර නැවත උත්සාහ කරන්න.</item>
+        <item quantity="other">ගොනු %1$d ක් බාගත කරන්නට නොහැකි විය. ඔබේ ජාල සැකසුම් පරීක්ෂා කර නැවත උත්සාහ කරන්න.</item>
+    </plurals>
+</resources>

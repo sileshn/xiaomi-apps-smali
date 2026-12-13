@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/refocus_fragment_adjust_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.extraphoto.refocus.function.adjuest.widget.HorizontalFNumberSlideView android:id="@id/seek_bar" android:focusable="true" android:layout_width="0.0dp" android:layout_height="@dimen/refocus_adjust_seek_bar_height" android:layout_marginBottom="@dimen/refocus_adjust_seek_bar_margin_bottom" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <FrameLayout android:layout_width="@dimen/refocus_number_background_width" android:layout_height="@dimen/refocus_number_background_height" android:layout_marginBottom="@dimen/refocus_adjust_indicator_margin_bottom" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <TextView android:textSize="@dimen/refocus_adjust_seek_bar_f_number_size" android:textColor="@color/refocus_adjust_seek_bar_popup_text_color" android:layout_gravity="center" android:id="@id/f_number" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+.class public abstract Lcom/miui/extraphoto/motionphoto/R$drawable;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static motion_photo_shape_menu_selector:I = 0x7f0804d4

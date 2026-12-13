@@ -1,0 +1,97 @@
+.class public final synthetic Lba0/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lnr0/i;
+.implements Lsr0/e;
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
+    .locals 0
+
+    iput-object p1, p0, Lba0/a;->a:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iget-object p0, p0, Lba0/a;->a:Ljava/lang/Object;
+
+    check-cast p0, Lec0/l;
+
+    const-string v0, "p0"
+
+    invoke-static {p1, v0}, Ldt0/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Lec0/l;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lnr0/j;
+
+    return-object p0
+.end method
+
+.method public d(Lzr0/d$a;)V
+    .locals 2
+
+    iget-object p0, p0, Lba0/a;->a:Ljava/lang/Object;
+
+    check-cast p0, Lcom/miui/mediaeditor/photo/text/widgets/TextEditorView;
+
+    iget-object v0, p0, Lcom/miui/mediaeditor/photo/text/widgets/TextEditorView;->S:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 p0, 0x0
+
+    invoke-virtual {p1, p0}, Lzr0/d$a;->c(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/miui/mediaeditor/photo/text/widgets/TextEditorView;->S:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/graphics/BitmapFactory;->decodeFile(Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Laa0/a;->a(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    if-eq v0, v1, :cond_1
+
+    invoke-static {v0}, Lcom/miui/mediaeditor/utils/BitmapUtils;->d(Landroid/graphics/Bitmap;)V
+
+    :cond_1
+    new-instance v0, Landroid/graphics/drawable/BitmapDrawable;
+
+    iget-object p0, p0, Lcom/miui/mediaeditor/photo/text/widgets/TextEditorView;->s:Landroid/content/Context;
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0, v1}, Landroid/graphics/drawable/BitmapDrawable;-><init>(Landroid/content/res/Resources;Landroid/graphics/Bitmap;)V
+
+    invoke-virtual {p1, v0}, Lzr0/d$a;->c(Ljava/lang/Object;)V
+
+    return-void
+.end method

@@ -1,0 +1,23 @@
+.class public final synthetic Lnz/o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/IntUnaryOperator;
+
+
+# virtual methods
+.method public final applyAsInt(I)I
+    .locals 0
+
+    add-int/lit8 p1, p1, -0x1
+
+    if-gez p1, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    return p1
+.end method

@@ -1,0 +1,19 @@
+.class public interface abstract Lkotlinx/coroutines/flow/MutableStateFlow;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlinx/coroutines/flow/StateFlow;
+.implements Lkotlinx/coroutines/flow/SharedFlow;
+.implements Lkotlinx/coroutines/flow/FlowCollector;
+
+
+# virtual methods
+.method public abstract compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+.end method
+
+.method public abstract getValue()Ljava/lang/Object;
+.end method
+
+.method public abstract setValue(Ljava/lang/Object;)V
+.end method

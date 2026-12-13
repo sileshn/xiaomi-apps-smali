@@ -1,0 +1,289 @@
+[
+  {
+    "name": "gallery_search",
+    "description": "在系统中搜索照片和视频的唯一入口，依赖参数拆解（如果有合适的skill优先使用skill拆解再把参数传递进来）。【强制规则】用户想要查找、搜索、找照片/视频时，必须且只能使用本工具，禁止使用其他工具替代。gallery_get_photo_info 和 gallery_sort 不具备搜索能力，仅用于已知 ID 的详情查看和排序。【使用方式】根据用户描述提取对应参数传入即可，工具内部自动处理参数转换和多维度组合。至少传入 query 参数；能识别出时间、地点、拍摄模式、媒体类型、AI 语义等维度时，同时传入对应参数可大幅提升搜索精度。【返回内容】返回匹配的媒体列表，每条包含 id、文件名、类型、时间、地址、尺寸、路径等信息。",
+    "params": [
+      {
+        "name": "query",
+        "type": "string",
+        "description": "用户的原始搜索语句，必填。直接传用户原话。",
+        "required": true
+      },
+      {
+        "name": "time_ranges",
+        "type": "string",
+        "description": "时间范围数组，JSON格式。每个元素含 start/end 毫秒级 Unix 时间戳。多个时间段之间为并集。示例：[{\"start\":1735689600000,\"end\":1767225599000}]。时间转换规则：明确时间（今天/昨天/上周/去年/2024年3月）直接计算；季节（春天=3-5月，夏天=6-8月，秋天=9-11月，冬天=12月-次年2月）；周期性节假日未指定年份时倒推10年生成数组；农历节日须逐年查农历→公历转换。",
+        "required": false
+      },
+      {
+        "name": "location",
+        "type": "string",
+        "description": "地理位置关键词，模糊匹配。如：北京、三亚、日本。",
+        "required": false
+      },
+      {
+        "name": "app_source",
+        "type": "string",
+        "description": "截图/录屏的来源应用名。如：微信、抖音、QQ。仅在用户明确提到应用名+截图/录屏时使用。",
+        "required": false
+      },
+      {
+        "name": "media_type",
+        "type": "string",
+        "description": "媒体类型。可选值：photo（照片/图片）、video（视频/录像）、screenshot（截图/截屏）、gif（动图/GIF）。",
+        "required": false
+      },
+      {
+        "name": "camera_mode",
+        "type": "string",
+        "description": "拍摄模式。可选值：portrait（人像/虚化/背景模糊）、selfie（自拍/前置）、night（夜景/超级夜景）、slow_motion（慢动作/慢放）、panorama（全景）、document（文档扫描）、timelapse（延时摄影/延时）、burst（连拍）、cinema（电影模式/电影镜头）、vlog（Vlog）、pro（专业模式）、live_photo（动态照片）、raw（RAW）、hd（高清/HD）、photo_essential(传奇模式/徕卡一瞬)。",
+        "required": false
+      },
+      {
+        "name": "ai_query",
+        "type": "string",
+        "description": "AI 语义搜索关键词，用于搜索照片中的视觉内容或文字。如：猫、风景、旅游、在花丛中的狗、发票。对于无法归类到其他参数的描述性词汇（如模糊的、好看的），也传入此参数。",
+        "required": false
+      },
+      {
+        "name": "ai_category",
+        "type": "string",
+        "description": "AI 搜索类别，配合 ai_query 使用。可选值：object（具体物体如猫、狗、花）、scene（场景如风景、美食、日落）、event（事件如旅游、婚礼、聚餐）、ocr（搜索图片中的文字如发票、合同）、description（抽象/修饰性描述如模糊的、好看的、竖屏的）。不传则自动判断。",
+        "required": false
+      },
+      {
+        "name": "orientation",
+        "type": "string",
+        "description": "照片方向。可选值：landscape（宽 > 高）、portrait（宽 < 高）、square（正方形/1:1）; 如果没有明确说明要查询视频，默认带media_type为photo的参数",
+        "required": false
+      },
+      {
+        "name": "dimensions",
+        "type": "string",
+        "description": "【高级参数】结构化搜索维度数组（JSON格式）。传入此参数时忽略上面的简化参数。详见 Agent Skill 规范。",
+        "required": false
+      },
+      {
+        "name": "merge_mode",
+        "type": "string",
+        "description": "维度间合并模式。intersection（交集）或 union（并集 默认）。",
+        "required": false
+      },
+      {
+        "name": "limit",
+        "type": "number",
+        "description": "返回结果数量上限，默认200。",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "gallery_resolve_path",
+    "description": "将文件路径转换为相册数据库中的 media_id。【强制规则】当用户发送了图片/视频的文件路径（如 /sdcard/DCIM/xxx.jpg）而非 media_id 时，必须先调用本工具将路径转换为 media_id，再使用其他工具操作。绝大多数工具（gallery_get_photo_info、gallery_mark 等）都以 media_id 作为参数，无法直接接受文件路径。【返回内容】返回每条路径的转换结果（media_id 或转换失败标记），以及所有成功转换的 media_ids 数组，可直接传给后续工具。",
+    "params": [
+      {
+        "name": "paths",
+        "type": "string",
+        "description": "文件路径列表，JSON数组格式，如[\"/sdcard/DCIM/Camera/IMG_001.jpg\",\"/sdcard/Pictures/photo.png\"]。也支持传入单个路径字符串。",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "gallery_get_photo_info",
+    "description": "查看已知照片或视频的详细信息，支持通过 fields 参数按需获取不同维度的信息。适用场景：用户说'这张照片什么时候拍的''照片在哪拍的''文件多大'→fields=basic；'这张照片是什么类型''是截图还是发票'→fields=type；'照片里是谁''和我什么关系'→fields=person；'告诉我这张照片的所有信息'→fields=all。【禁止混淆】用户想「查找/搜索」照片时必须使用 gallery_search，本工具仅在已有 media_ids 且需要查看详细信息时使用；用户想搜索某类照片（如'找所有发票'）或搜索某人的照片（如'找妈妈的照片'）时必须使用 gallery_search。【前置条件】media_ids 需已知，可通过 gallery_search 搜索获取。",
+    "params": [
+      {
+        "name": "media_ids",
+        "type": "string",
+        "description": "照片/视频ID列表，JSON数组格式",
+        "required": true
+      },
+      {
+        "name": "fields",
+        "type": "string",
+        "description": "返回信息维度。可选值：basic（基础属性：拍摄时间、修改时间、拍摄地点、媒体类型、分辨率、文件大小、文件路径等）、type（类型识别：截图、票据、名片、证件等场景标签及置信度）、person（人物关系：照片中出现的人物名称、ID及与用户的关系）、caption（图像语义描述：AI 引擎对画面内容生成的一句话描述）、all（返回全部维度，默认值）。支持逗号分隔组合多个维度，如 \"type,person\" 表示同时返回类型识别和人物关系。",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "gallery_sort",
+    "description": "对已有的 media_ids 列表按指定字段排序、智能筛选并返回完整媒体信息。支持基础排序（时间/大小/文件名/时长/分辨率/修改时间）和高级排序（美学评分/优先已命名人物宠物/去重只保留最优），还支持通过 min_aesthetic_score 过滤低质量照片。【何时使用】仅当手头有一批 media_ids 且需要按特定字段排序或智能筛选时才调用。【典型场景】用户说'按拍得好不好排序'→sort_by=aesthetic；'优先看有人物的照片'→sort_by=prefer_known；'去掉重复的只留最好的'→sort_by=deduplicate；'只看评分高于70的照片'→min_aesthetic_score=70。【禁止混淆】本工具不具备搜索能力，用户说'找最大的照片'时应先用 gallery_search 搜索。",
+    "params": [
+      {
+        "name": "media_ids",
+        "type": "string",
+        "description": "要排序的照片/视频ID列表，JSON数组格式",
+        "required": true
+      },
+      {
+        "name": "sort_by",
+        "type": "string",
+        "description": "排序字段。可选值：time（拍摄时间，默认）、size（文件大小）、name（文件名）、duration（视频时长）、resolution（分辨率，宽×高）、modified（修改时间）、aesthetic（美学评分，返回结果附带 aestheticScore 字段）、prefer_known（优先展示已命名人物/宠物的照片，返回结果附带 hasKnownPerson 字段）、deduplicate（去重只保留最优照片，返回结果附带 removed_count 和 removed_media_ids）",
+        "required": false
+      },
+      {
+        "name": "order",
+        "type": "string",
+        "description": "排序方向。可选值：desc（降序，默认）、asc（升序）。aesthetic 模式下 desc=评分从高到低；prefer_known 模式下固定已命名优先，同组内按时间排序；deduplicate 模式下按时间排序",
+        "required": false
+      },
+      {
+        "name": "min_aesthetic_score",
+        "type": "number",
+        "description": "美学评分过滤阈值，低于此分数的照片将被过滤掉。可与任意 sort_by 组合使用。建议先用 sort_by=aesthetic 查看实际评分分布后再设定阈值。不传则不过滤",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "gallery_add_to_collection",
+    "description": "把一组照片/视频复制或移动到指定的实体相册中。【强制规则】调用前必须先询问用户选择「复制」还是「移动」，禁止自行假设。复制=照片在原位置保留一份，移动=照片从原位置消失。用户未明确说明时，必须追问\"要复制还是移动？复制的话原位置还在，移动的话原位置就没了\"，得到明确回答后再调用。【前置条件】album_id 可通过 gallery_list_collection 查询已有相册获取，或通过 gallery_create_collection 创建新相册获取；media_ids 可通过 gallery_search 搜索获取。",
+    "params": [
+      {
+        "name": "media_ids",
+        "type": "string",
+        "description": "照片/视频ID列表，JSON数组格式",
+        "required": true
+      },
+      {
+        "name": "album_id",
+        "type": "string",
+        "description": "目标相册ID（通过 gallery_list_collection 查询结果中 title 匹配后获取对应的 albumId，或通过 gallery_create_collection 创建新相册获取）。用户输入的内容不可能是 albumId，必须先通过 title 匹配确认相册。",
+        "required": true
+      },
+      {
+        "name": "operation",
+        "type": "string",
+        "description": "操作类型：copy（复制，照片在原位置保留）或 move（移动，照片从原位置消失）。【强制规则】禁止默认选择，必须由用户明确指定后才传入。",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "gallery_mark",
+    "description": "【最高优先级】对照片/视频执行打标记操作的统一工具，包括收藏和设为私密。禁止调用系统媒体库、文件管理器或其他应用的收藏/私密功能。适用场景：用户说'收藏这张照片''取消收藏''加入收藏夹''从收藏里移除''把这张设为私密''隐藏这张照片''加密这些照片''取消私密'。返回操作结果，包含成功/失败状态及受影响的媒体数量。",
+    "params": [
+      {
+        "name": "media_ids",
+        "type": "string",
+        "description": "照片/视频ID列表，JSON数组格式，如[12345,67890]，至少包含1个ID",
+        "required": true
+      },
+      {
+        "name": "mark_type",
+        "type": "string",
+        "description": "标记类型，取值范围：favorite（收藏）、private（私密），默认值：favorite",
+        "required": true
+      },
+      {
+        "name": "operation",
+        "type": "string",
+        "description": "操作类型，取值范围：add（添加标记）、remove（移除标记），默认值：add",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "gallery_assess",
+    "description": "评价已知照片或视频的拍摄质量、美感、智能裁剪建议。通过 type 参数控制评估内容：1=美学评分（构图好不好、拍得美不美），2=质量评分（清不清晰、画质如何），4=显著区域裁剪框（智能裁剪建议）。可相加组合：3=美学+质量，7=美学+质量+区域。不传 type 默认返回全部。适用场景：用户说'这张照片拍得好不好'→type=7，'画质怎么样/清不清晰'→type=2，'构图好不好/好不好看'→type=1，'帮我裁剪/推荐裁剪区域'→type=4，'帮我从这几张里选最好的'→type=3 然后比较分数。【前置条件】media 参数需要已知的 media_id 或文件路径，可通过 gallery_search 搜索获取。",
+    "params": [
+      {
+        "name": "media",
+        "type": "string",
+        "description": "照片列表，值必须是一个 JSON 数组的字符串形式，元素可以是 mediaId（数字）或文件路径（字符串），支持混合。注意：传入的是字符串类型，不是原生数组。正确示例：\"[12345, 67890]\" 或 \"[12345, \\\"/sdcard/DCIM/photo.jpg\\\"]\"。错误示例：[12345, 67890]（不要传原生数组）。",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "number",
+        "description": "评估类型位掩码：1=美学评分，2=质量评分，4=显著区域。可相加组合，如3=美学+质量，7=美学+质量+区域(全部)。默认7（全部）。",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "gallery_assess_trash",
+    "description": "帮用户整理、清理、去重照片。从一组照片中识别出杂图（截屏、低画质、无意义图片）和重复图（相似内容只保留最佳），返回建议保留和建议移除的照片ID列表。本工具只做评估筛选不执行删除。适用场景：用户说'帮我清理照片''整理一下相册''去掉重复的''删掉没用的照片'。",
+    "params": [
+      {
+        "name": "media_ids",
+        "type": "string",
+        "description": "待筛选的照片ID列表，JSON数组格式，建议传入同一相册或同一时间段的照片",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "gallery_list_collection",
+    "description": "查询所有相册的列表，包含普通相册和智能整理相册（人物、旅程、时光、卡证）。返回结果中每个相册包含 type 字段标识来源（normal/people/journey/memories/card_license）。【禁止混淆】用户想搜索某类照片（如'找旅行照片''找妈妈的照片'）时必须使用 gallery_search，本工具仅用于查看相册列表本身（如'我有哪些相册''看看我的相册'）。【展示规则-严格遵守】1.严禁向用户展示以下内部字段：albumId、coverId、coverPath、serverId，这些字段仅供后续工具调用使用；2.向用户展示时只使用 title、count、subTitle、type 这几个字段；3.当 displayable 为 false 时，该相册禁止在回复中列出（如未命名的人物相册）。【相册匹配规则-严格遵守】albumId 是系统内部自增ID，用户完全不可见也不可能知道，用户输入的任何内容（包括数字）都不可能是 albumId。定位相册时必须且只能通过 title 字段进行文本匹配，匹配成功后再取对应的 albumId 供后续工具使用。例如用户说'打开相册2024'，应匹配 title 为'2024'的相册，而不是 albumId 为 2024 的相册。",
+    "params": []
+  },
+  {
+    "name": "gallery_create_collection",
+    "description": "创建一个新相册。当前仅支持创建实体相册。【常见组合】用户说'创建相册并把照片放进去'时，需依次调用：①本工具创建相册（返回 album_id）→ ②gallery_search 搜索目标照片 → ③gallery_add_to_collection 将照片添加到新相册。",
+    "params": [
+      {
+        "name": "album_name",
+        "type": "string",
+        "description": "相册名称",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "gallery_manage_story",
+    "description": "时光卡片（也叫回忆、故事、影集）的统一管理工具。通过 type 参数指定操作类型：create（创建时光卡片）、list（查询时光卡片列表）、parse_id（解析场景ID含义）。【type=create】创建一张时光卡片，需要提供标题、图片列表，可选副标题和封面列表。创建成功后返回 card_id 和 deep_link，可用于构建通知跳转。适用场景：用户说'帮我做个旅行回忆''创建一个故事''生成影集'。【type=list】查询时光卡片的基础信息列表，返回每张卡片的标题、副标题、场景ID、创建时间、展示状态和媒体数量。不传时间参数则返回全部。适用场景：用户说'看看我的回忆''有哪些故事''我的时光卡片'。【type=parse_id】根据时光卡片的 scenarioId 解析其生成逻辑，返回时间类型、主题类型和中文描述。例如 scenarioId=1402 会返回「季节 + 美食」。适用场景：需要理解某张时光卡片是如何生成的。",
+    "params": [
+      {
+        "name": "type",
+        "type": "string",
+        "description": "操作类型，必填。可选值：create（创建时光卡片）、list（查询时光卡片列表）、parse_id（解析场景ID含义）。",
+        "required": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "description": "【type=create 时必填】时光卡片标题，用于概括性描述整个事件，不要包含时间信息。如「春日野餐」「海边旅行」「年度美食」等，不得超过8个字。",
+        "required": false
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "description": "【type=create 时可选】时光卡片副标题，只描述时间范围，不描述事件内容。如「2025年」「2025年1月」「2025年1月-2月」「2025年中秋节」等，不得超过12个字。",
+        "required": false
+      },
+      {
+        "name": "media_list",
+        "type": "string",
+        "description": "【type=create 时必填】图片/视频列表，JSON数组格式，元素可以是 mediaId（数字）或文件路径（字符串），支持混合。如 [12345, \"/sdcard/DCIM/photo.jpg\", 67890]",
+        "required": false
+      },
+      {
+        "name": "cover_list",
+        "type": "string",
+        "description": "【type=create 时可选】封面图片列表，JSON数组格式，格式同 media_list，最多取前5张。不传则默认从 media_list 中取前5张。",
+        "required": false
+      },
+      {
+        "name": "start_time",
+        "type": "number",
+        "description": "【type=list 时可选】起始时间戳（毫秒），查询 createTime >= start_time 的卡片。",
+        "required": false
+      },
+      {
+        "name": "end_time",
+        "type": "number",
+        "description": "【type=list 时可选】结束时间戳（毫秒），查询 createTime <= end_time 的卡片。",
+        "required": false
+      },
+      {
+        "name": "scenario_id",
+        "type": "number",
+        "description": "【type=parse_id 时必填】时光卡片的场景ID（scenarioId字段）。",
+        "required": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,121 @@
+.class public final Lc00/w1$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljm0/d$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lc00/w1;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lc00/w1;
+
+
+# direct methods
+.method public constructor <init>(Lc00/w1;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lc00/w1$a;->a:Lc00/w1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFail()V
+    .locals 2
+
+    iget-object p0, p0, Lc00/w1$a;->a:Lc00/w1;
+
+    iget-object v0, p0, Lc00/w1;->d:Ljava/lang/String;
+
+    const-string v1, "bounce failed!"
+
+    invoke-static {v0, v1}, Lqg0/f;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lc00/w1;->k0:Ltm0/h;
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ltm0/h;->i(Lfw/m;)V
+
+    :cond_0
+    iget-object p0, p0, Lc00/w1;->f:Ljm0/d;
+
+    invoke-static {p0}, Ldt0/l;->d(Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Ljm0/d;->J()V
+
+    return-void
+.end method
+
+.method public final onSuccess()V
+    .locals 2
+
+    iget-object p0, p0, Lc00/w1$a;->a:Lc00/w1;
+
+    iget-object v0, p0, Lc00/w1;->d:Ljava/lang/String;
+
+    const-string v1, "bounce success"
+
+    invoke-static {v0, v1}, Lqg0/f;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lc00/w1;->k0:Ltm0/h;
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ltm0/h;->i(Lfw/m;)V
+
+    :cond_0
+    iget-boolean v0, p0, Lc00/w1;->n:Z
+
+    if-eqz v0, :cond_1
+
+    iget-boolean v0, p0, Lc00/w1;->e0:Z
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p0}, Lc00/w1;->r0()V
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lc00/w1;->f:Ljm0/d;
+
+    invoke-static {v0}, Ldt0/l;->d(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Ljm0/d;->J()V
+
+    :goto_0
+    iget-boolean v0, p0, Lc00/w1;->g0:Z
+
+    xor-int/lit8 v0, v0, 0x1
+
+    iput-boolean v0, p0, Lc00/w1;->g0:Z
+
+    iget-object p0, p0, Lc00/w1;->Y:Lwh/d;
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lwh/d;->l(Ljava/lang/Object;)V
+
+    return-void
+.end method

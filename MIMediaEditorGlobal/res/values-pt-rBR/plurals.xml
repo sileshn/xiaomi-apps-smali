@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="filter_images_ratio_unsupport_v2">
+        <item quantity="one">%d item sem suporte removido</item>
+        <item quantity="other">%d itens sem suporte removidos</item>
+    </plurals>
+    <plurals name="filter_images_unsupport_v2">
+        <item quantity="one">%d item sem suporte removido</item>
+        <item quantity="other">%d itens sem suporte removidos</item>
+    </plurals>
+    <plurals name="legendary_render_notice_v2">
+        <item quantity="one">"O processamento levará cerca de %1$d s. Aguardar em segundo plano não afetará o processamento.
+Verifique o status em \"Tarefas recentes\"."</item>
+        <item quantity="other">"O processamento levará cerca de %1$d s. Aguardar em segundo plano não afetará o processamento.
+Verifique o status em \"Tarefas recentes\"."</item>
+    </plurals>
+    <plurals name="live_photo_remover_over_limit_2">
+        <item quantity="one">Você pode processar até %d tarefa ao mesmo tempo. Aguarde até a sua conclusão antes de adicionar mais.</item>
+        <item quantity="other">Você pode processar até %d tarefas ao mesmo tempo. Aguarde até a sua conclusão antes de adicionar mais.</item>
+    </plurals>
+    <plurals name="live_photo_remover_over_limit_3">
+        <item quantity="one">Somente momentos vivos dentro de %d segundo são suportados. Selecione outra foto e tente novamente.</item>
+        <item quantity="other">Somente momentos vivos dentro de %d segundos são suportados. Selecione outra foto e tente novamente.</item>
+    </plurals>
+    <plurals name="mark_doodle_max_node">
+        <item quantity="one">Você pode adicionar até %d adesivo</item>
+        <item quantity="other">Você pode adicionar até %d adesivos</item>
+    </plurals>
+    <plurals name="mark_shape_max_node">
+        <item quantity="one">Adicione até %d forma</item>
+        <item quantity="other">Adicione até %d formas</item>
+    </plurals>
+    <plurals name="mark_signature_max_node">
+        <item quantity="one">Você pode adicionar até %d assinatura</item>
+        <item quantity="other">Você pode adicionar até %d assinaturas</item>
+    </plurals>
+    <plurals name="mark_text_max_node">
+        <item quantity="one">Você pode adicionar até %d caixa de texto</item>
+        <item quantity="other">Você pode adicionar até %d caixas de texto</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_cancel_dialog_notice">
+        <item quantity="one">Você usou %d vez gratuitamente. Parar mesmo assim?</item>
+        <item quantity="other">Você usou %d vezes gratuitamente. Parar mesmo assim?</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_cancel_dialog_notice_2">
+        <item quantity="one">Você usou %d ponto. Parar mesmo assim?</item>
+        <item quantity="other">Você usou %d pontos. Parar mesmo assim?</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_point_cost_hint">
+        <item quantity="one">Isto custará %d ponto</item>
+        <item quantity="other">Isto custará %d pontos</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_remaining_count">
+        <item quantity="one">%d vez</item>
+        <item quantity="other">%d vezes</item>
+    </plurals>
+    <plurals name="photo_agent_ai_points_total_count">
+        <item quantity="one">%d vez</item>
+        <item quantity="other">%d vezes</item>
+    </plurals>
+    <plurals name="photo_crop_talkback_px">
+        <item quantity="one">%d pixel</item>
+        <item quantity="other">%d pixels</item>
+    </plurals>
+    <plurals name="photo_editor_livephoto_enhance_notification_complete_msg">
+        <item quantity="one">%d tarefa concluída. Toque para ver</item>
+        <item quantity="other">%d tarefas concluídas. Toque para ver.</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_distortion_value">
+        <item quantity="one">Distorção: %d</item>
+        <item quantity="other">Distorção: %d</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_horizontal_value">
+        <item quantity="one">Horizontal: %d grau</item>
+        <item quantity="other">Horizontal: %d graus</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_scale_value">
+        <item quantity="one">Rotação: %d grau</item>
+        <item quantity="other">Rotação: %d graus</item>
+    </plurals>
+    <plurals name="photo_editor_talkback_crop_vertical_value">
+        <item quantity="one">Vertical: %d grau</item>
+        <item quantity="other">Vertical: %d graus</item>
+    </plurals>
+    <plurals name="photo_editor_video_generation_loading_page_msg">
+        <item quantity="one">A geração do efeito pode levar %d segundo. Sair do app não afetará o progresso. Você receberá uma notificação quando estiver pronto.</item>
+        <item quantity="other">A geração do efeito pode levar %d segundos. Sair do app não afetará o progresso. Você receberá uma notificação quando estiver pronto.</item>
+    </plurals>
+    <plurals name="photo_editor_video_generation_loading_page_msg_v2">
+        <item quantity="one">Isso leva cerca de %d segundo. Toque em \"Aguardar\" para continuar em segundo plano. Você receberá uma notificação quando essa tarefa for concluída.</item>
+        <item quantity="other">Isso leva cerca de %d segundos. Toque em \"Aguardar\" para continuar em segundo plano. Você receberá uma notificação quando essa tarefa for concluída.</item>
+    </plurals>
+    <plurals name="video_ai_auto_limit1">
+        <item quantity="one">Não é possível processar mais de %d clipe por vez</item>
+        <item quantity="other">Não é possível processar mais de %d clipes por vez</item>
+    </plurals>
+    <plurals name="video_ai_auto_limit2">
+        <item quantity="one">Não é possível processar clipes com mais de %d minuto</item>
+        <item quantity="other">Não é possível processar clipes com mais de %d minutos</item>
+    </plurals>
+    <plurals name="video_editor_tip_track_limit">
+        <item quantity="one">Você pode adicionar até %d faixa</item>
+        <item quantity="other">Você pode adicionar até %d faixas</item>
+    </plurals>
+    <plurals name="video_tuning_audio_limit">
+        <item quantity="one">Você pode processar até %1$d min por vez, ou corte o vídeo e tente novamente</item>
+        <item quantity="other">Você pode processar até %1$d min por vez, ou corte o vídeo e tente novamente</item>
+    </plurals>
+    <plurals name="vlog_audio_origin_sound">
+        <item quantity="one">Áudio original %1$d</item>
+        <item quantity="other">Áudio original %1$d</item>
+    </plurals>
+    <plurals name="vlog_clip_cut_fail_min_time">
+        <item quantity="one">Os clipes devem ter ao menos %1$s segundo</item>
+        <item quantity="other">Os clipes devem ter ao menos %1$s segundos</item>
+    </plurals>
+    <plurals name="vlog_filter_audio_unsupport_audio_file">
+        <item quantity="one">%d arquivo de áudio não suportado foi filtrado</item>
+        <item quantity="other">%d arquivos de áudio não suportados foram filtrados</item>
+    </plurals>
+    <plurals name="vlog_filter_diy_lut_import_success_toast">
+        <item quantity="one">%1$d filtro importado com sucesso</item>
+        <item quantity="other">%1$d filtros importados com sucesso</item>
+    </plurals>
+    <plurals name="vlog_filter_no_support_nums">
+        <item quantity="one">%d item sem suporte removido</item>
+        <item quantity="other">%d itens sem suporte removidos</item>
+    </plurals>
+    <plurals name="vlog_generate_loading_notice2">
+        <item quantity="one">Cerca de %s min restante. Você pode continuar usando outros recursos enquanto isso.</item>
+        <item quantity="other">Cerca de %s min restantes. Você pode continuar usando outros recursos enquanto isso.</item>
+    </plurals>
+    <plurals name="vlog_import_minutes_limit">
+        <item quantity="one">"A duração excede %d min agora. "</item>
+        <item quantity="other">"A duração excede %d min agora. "</item>
+    </plurals>
+    <plurals name="vlog_import_minutes_no_support_nums">
+        <item quantity="one">%d item sem suporte removido</item>
+        <item quantity="other">%d itens sem suporte removidos</item>
+    </plurals>
+    <plurals name="vlog_no_support_duration">
+        <item quantity="one">Não foi possível importar. A duração excede %d min.</item>
+        <item quantity="other">Não foi possível importar. A duração excede %d min.</item>
+    </plurals>
+    <plurals name="vlog_talkback_crop_scale_value">
+        <item quantity="one">Girar %d grau</item>
+        <item quantity="other">Girar %d graus</item>
+    </plurals>
+    <plurals name="vlog_template_support_count_desc">
+        <item quantity="one">%d clipe</item>
+        <item quantity="other">%d clipes</item>
+    </plurals>
+</resources>

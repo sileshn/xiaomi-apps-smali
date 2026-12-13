@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="magic_id_photo_guide_text_margin_left">@dimen/px_120</dimen>
+    <dimen name="magic_idp_guide_photo_height">170.91dp</dimen>
+    <dimen name="magic_idp_guide_photo_width">235.63998dp</dimen>
+    <dimen name="magic_idp_make_search_height_left">@dimen/px_57</dimen>
+    <dimen name="magic_idp_make_tab_width">56.72dp</dimen>
+    <dimen name="magic_search_edit_width">@dimen/px_880</dimen>
+    <dimen name="magic_search_list_width">@dimen/px_880</dimen>
+    <dimen name="magic_status_bar_height">29.819977dp</dimen>
+</resources>

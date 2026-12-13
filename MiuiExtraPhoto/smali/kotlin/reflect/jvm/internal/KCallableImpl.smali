@@ -1,0 +1,408 @@
+.class public abstract Lkotlin/reflect/jvm/internal/KCallableImpl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/reflect/KCallable;
+.implements Lkotlin/reflect/jvm/internal/KTypeParameterOwnerImpl;
+
+
+# instance fields
+.field private final _absentArguments:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+.field private final _annotations:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+.field private final _parameters:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+.field private final _returnType:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+.field private final _typeParameters:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 22
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 35
+    new-instance v0, Lkotlin/reflect/jvm/internal/KCallableImpl$_annotations$1;
+
+    invoke-direct {v0, p0}, Lkotlin/reflect/jvm/internal/KCallableImpl$_annotations$1;-><init>(Lkotlin/reflect/jvm/internal/KCallableImpl;)V
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/ReflectProperties;->lazySoft(Lkotlin/jvm/functions/Function0;)Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    move-result-object v0
+
+    const-string v1, "lazySoft { descriptor.computeAnnotations() }"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v0, p0, Lkotlin/reflect/jvm/internal/KCallableImpl;->_annotations:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    .line 39
+    new-instance v0, Lkotlin/reflect/jvm/internal/KCallableImpl$_parameters$1;
+
+    invoke-direct {v0, p0}, Lkotlin/reflect/jvm/internal/KCallableImpl$_parameters$1;-><init>(Lkotlin/reflect/jvm/internal/KCallableImpl;)V
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/ReflectProperties;->lazySoft(Lkotlin/jvm/functions/Function0;)Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    move-result-object v0
+
+    const-string v1, "lazySoft {\n        val d\u2026ze()\n        result\n    }"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v0, p0, Lkotlin/reflect/jvm/internal/KCallableImpl;->_parameters:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    .line 74
+    new-instance v0, Lkotlin/reflect/jvm/internal/KCallableImpl$_returnType$1;
+
+    invoke-direct {v0, p0}, Lkotlin/reflect/jvm/internal/KCallableImpl$_returnType$1;-><init>(Lkotlin/reflect/jvm/internal/KCallableImpl;)V
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/ReflectProperties;->lazySoft(Lkotlin/jvm/functions/Function0;)Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    move-result-object v0
+
+    const-string v1, "lazySoft {\n        KType\u2026eturnType\n        }\n    }"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v0, p0, Lkotlin/reflect/jvm/internal/KCallableImpl;->_returnType:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    .line 83
+    new-instance v0, Lkotlin/reflect/jvm/internal/KCallableImpl$_typeParameters$1;
+
+    invoke-direct {v0, p0}, Lkotlin/reflect/jvm/internal/KCallableImpl$_typeParameters$1;-><init>(Lkotlin/reflect/jvm/internal/KCallableImpl;)V
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/ReflectProperties;->lazySoft(Lkotlin/jvm/functions/Function0;)Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    move-result-object v0
+
+    const-string v1, "lazySoft {\n        descr\u2026this, descriptor) }\n    }"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v0, p0, Lkotlin/reflect/jvm/internal/KCallableImpl;->_typeParameters:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    .line 114
+    new-instance v0, Lkotlin/reflect/jvm/internal/KCallableImpl$_absentArguments$1;
+
+    invoke-direct {v0, p0}, Lkotlin/reflect/jvm/internal/KCallableImpl$_absentArguments$1;-><init>(Lkotlin/reflect/jvm/internal/KCallableImpl;)V
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/ReflectProperties;->lazySoft(Lkotlin/jvm/functions/Function0;)Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    move-result-object v0
+
+    const-string v1, "lazySoft {\n        val p\u2026\n\n        arguments\n    }"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v0, p0, Lkotlin/reflect/jvm/internal/KCallableImpl;->_absentArguments:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    return-void
+.end method
+
+.method public static final synthetic access$defaultEmptyArray(Lkotlin/reflect/jvm/internal/KCallableImpl;Lkotlin/reflect/KType;)Ljava/lang/Object;
+    .locals 0
+
+    .line 22
+    invoke-direct {p0, p1}, Lkotlin/reflect/jvm/internal/KCallableImpl;->defaultEmptyArray(Lkotlin/reflect/KType;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$extractContinuationArgument(Lkotlin/reflect/jvm/internal/KCallableImpl;)Ljava/lang/reflect/Type;
+    .locals 0
+
+    .line 22
+    invoke-direct {p0}, Lkotlin/reflect/jvm/internal/KCallableImpl;->extractContinuationArgument()Ljava/lang/reflect/Type;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private final defaultEmptyArray(Lkotlin/reflect/KType;)Ljava/lang/Object;
+    .locals 2
+
+    .line 221
+    invoke-static {p1}, Lkotlin/reflect/jvm/KTypesJvm;->getJvmErasure(Lkotlin/reflect/KType;)Lkotlin/reflect/KClass;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lkotlin/jvm/JvmClassMappingKt;->getJavaClass(Lkotlin/reflect/KClass;)Ljava/lang/Class;
+
+    move-result-object p0
+
+    .line 222
+    invoke-virtual {p0}, Ljava/lang/Class;->isArray()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    invoke-static {p0, p1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    .line 221
+    const-string p1, "type.jvmErasure.java.run\u2026\"\n            )\n        }"
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+
+    .line 223
+    :cond_0
+    new-instance p1, Lkotlin/reflect/jvm/internal/KotlinReflectionInternalError;
+
+    .line 224
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "Cannot instantiate the default empty array of type "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ", because it is not an array type"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 223
+    invoke-direct {p1, p0}, Lkotlin/reflect/jvm/internal/KotlinReflectionInternalError;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private final extractContinuationArgument()Ljava/lang/reflect/Type;
+    .locals 3
+
+    .line 229
+    invoke-interface {p0}, Lkotlin/reflect/KCallable;->isSuspend()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_3
+
+    .line 231
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/KCallableImpl;->getCaller()Lkotlin/reflect/jvm/internal/calls/Caller;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lkotlin/reflect/jvm/internal/calls/Caller;->getParameterTypes()Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lkotlin/collections/CollectionsKt;->lastOrNull(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    instance-of v0, p0, Ljava/lang/reflect/ParameterizedType;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Ljava/lang/reflect/ParameterizedType;
+
+    goto :goto_0
+
+    :cond_0
+    move-object p0, v1
+
+    :goto_0
+    if-eqz p0, :cond_1
+
+    .line 232
+    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getRawType()Ljava/lang/reflect/Type;
+
+    move-result-object v0
+
+    goto :goto_1
+
+    :cond_1
+    move-object v0, v1
+
+    :goto_1
+    const-class v2, Lkotlin/coroutines/Continuation;
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    .line 234
+    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
+
+    move-result-object p0
+
+    const-string v0, "continuationType.actualTypeArguments"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p0}, Lkotlin/collections/ArraysKt;->single([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    instance-of v0, p0, Ljava/lang/reflect/WildcardType;
+
+    if-eqz v0, :cond_2
+
+    check-cast p0, Ljava/lang/reflect/WildcardType;
+
+    goto :goto_2
+
+    :cond_2
+    move-object p0, v1
+
+    :goto_2
+    if-eqz p0, :cond_3
+
+    .line 236
+    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getLowerBounds()[Ljava/lang/reflect/Type;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_3
+
+    invoke-static {p0}, Lkotlin/collections/ArraysKt;->first([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/reflect/Type;
+
+    return-object p0
+
+    :cond_3
+    return-object v1
+.end method
+
+
+# virtual methods
+.method public varargs call([Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    const-string v0, "args"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 107
+    :try_start_0
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/KCallableImpl;->getCaller()Lkotlin/reflect/jvm/internal/calls/Caller;
+
+    move-result-object p0
+
+    invoke-interface {p0, p1}, Lkotlin/reflect/jvm/internal/calls/Caller;->call([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    move-exception p0
+
+    .line 247
+    new-instance p1, Lkotlin/reflect/full/IllegalCallableAccessException;
+
+    invoke-direct {p1, p0}, Lkotlin/reflect/full/IllegalCallableAccessException;-><init>(Ljava/lang/IllegalAccessException;)V
+
+    throw p1
+.end method
+
+.method public abstract getCaller()Lkotlin/reflect/jvm/internal/calls/Caller;
+.end method
+
+.method public abstract getContainer()Lkotlin/reflect/jvm/internal/KDeclarationContainerImpl;
+.end method
+
+.method public abstract getDefaultCaller()Lkotlin/reflect/jvm/internal/calls/Caller;
+.end method
+
+.method public abstract getDescriptor()Lkotlin/reflect/jvm/internal/impl/descriptors/CallableMemberDescriptor;
+.end method
+
+.method public getParameters()Ljava/util/List;
+    .locals 1
+
+    .line 72
+    iget-object p0, p0, Lkotlin/reflect/jvm/internal/KCallableImpl;->_parameters:Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;
+
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal;->invoke()Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string v0, "_parameters()"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p0, Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method protected final isAnnotationConstructor()Z
+    .locals 2
+
+    .line 103
+    invoke-interface {p0}, Lkotlin/reflect/KCallable;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "<init>"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/KCallableImpl;->getContainer()Lkotlin/reflect/jvm/internal/KDeclarationContainerImpl;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lkotlin/jvm/internal/ClassBasedDeclarationContainer;->getJClass()Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Class;->isAnnotation()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public abstract isBound()Z
+.end method

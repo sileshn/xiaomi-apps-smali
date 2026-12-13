@@ -1,0 +1,7 @@
+.class public interface abstract Ll1/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ll1/c;
+.implements Lh1/b;

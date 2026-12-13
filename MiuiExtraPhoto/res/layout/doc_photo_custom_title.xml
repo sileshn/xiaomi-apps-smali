@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.appcompat.widget.TextView android:textSize="@dimen/doc_photo_custom_actionbar_title_size" android:textColor="@color/on_surface_custom_light" android:id="@id/custom_actionbar_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/doc_photo_doc_photo_title" />
+    <ImageView android:id="@id/guide_icon" android:visibility="gone" android:layout_width="@dimen/doc_photo_guide_icon_size" android:layout_height="@dimen/doc_photo_guide_icon_size" android:src="@drawable/doc_photo_guide_icon" android:scaleType="center" android:contentDescription="@null" android:layout_marginStart="@dimen/doc_photo_guide_icon_margin_start" />
+</LinearLayout>

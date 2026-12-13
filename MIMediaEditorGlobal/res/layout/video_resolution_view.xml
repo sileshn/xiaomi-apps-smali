@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="@dimen/video_resolution_view_width" android:layout_height="@dimen/video_resolution_view_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:gravity="center_horizontal" android:layout_gravity="start|center" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="@dimen/video_resolution_text_height" android:text="@string/vlog_quality_resolution_1080p" style="@style/video_common_floating_button_text_style" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/arrow" android:layout_width="@dimen/video_resolution_arrow_size" android:layout_height="@dimen/video_resolution_arrow_size" android:src="@drawable/editor_ic_arrow_down" android:importantForAccessibility="no" android:layout_marginStart="@dimen/video_resolution_arrow_margin_start" />
+    </LinearLayout>
+</merge>

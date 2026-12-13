@@ -1,0 +1,15 @@
+.class public final Lcom/google/android/libraries/photos/sdk/backup/GooglePhotosWritePermissionException;
+.super Lcom/google/android/libraries/photos/sdk/backup/GooglePhotosBackupApiException;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "Google Photos does not have the WRITE_EXTERNAL_STORAGE permission to modify files. Please grant this permission to Photos"
+
+    invoke-direct {p0, v0}, Lcom/google/android/libraries/photos/sdk/backup/GooglePhotosBackupApiException;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

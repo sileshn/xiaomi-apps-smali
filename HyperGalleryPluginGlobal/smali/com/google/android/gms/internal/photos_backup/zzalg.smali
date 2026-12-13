@@ -1,0 +1,80 @@
+.class final Lcom/google/android/gms/internal/photos_backup/zzalg;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field final synthetic zza:Lcom/google/android/gms/internal/photos_backup/zzalk;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/photos_backup/zzalk;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/photos_backup/zzalg;->zza:Lcom/google/android/gms/internal/photos_backup/zzalk;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/photos_backup/zzalg;->zza:Lcom/google/android/gms/internal/photos_backup/zzalk;
+
+    iget-object v0, v0, Lcom/google/android/gms/internal/photos_backup/zzalk;->zzb:Lcom/google/android/gms/internal/photos_backup/zzaln;
+
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/photos_backup/zzaln;->zzP(Lcom/google/android/gms/internal/photos_backup/zzaln;Z)V
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/photos_backup/zzalg;->zza:Lcom/google/android/gms/internal/photos_backup/zzalk;
+
+    iget-object v0, v0, Lcom/google/android/gms/internal/photos_backup/zzalk;->zzb:Lcom/google/android/gms/internal/photos_backup/zzaln;
+
+    invoke-static {v0}, Lcom/google/android/gms/internal/photos_backup/zzaln;->zzx(Lcom/google/android/gms/internal/photos_backup/zzaln;)Lcom/google/android/gms/internal/photos_backup/zzacz;
+
+    move-result-object v1
+
+    invoke-static {v0}, Lcom/google/android/gms/internal/photos_backup/zzaln;->zzB(Lcom/google/android/gms/internal/photos_backup/zzaln;)Lcom/google/android/gms/internal/photos_backup/zzala;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/google/android/gms/internal/photos_backup/zzala;->zzb(Lcom/google/android/gms/internal/photos_backup/zzala;)Lcom/google/android/gms/internal/photos_backup/zzzd;
+
+    move-result-object v0
+
+    iget-object v2, p0, Lcom/google/android/gms/internal/photos_backup/zzalg;->zza:Lcom/google/android/gms/internal/photos_backup/zzalk;
+
+    iget-object v2, v2, Lcom/google/android/gms/internal/photos_backup/zzalk;->zzb:Lcom/google/android/gms/internal/photos_backup/zzaln;
+
+    invoke-static {v2}, Lcom/google/android/gms/internal/photos_backup/zzaln;->zzB(Lcom/google/android/gms/internal/photos_backup/zzaln;)Lcom/google/android/gms/internal/photos_backup/zzala;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lcom/google/android/gms/internal/photos_backup/zzala;->zzc(Lcom/google/android/gms/internal/photos_backup/zzala;)Lcom/google/android/gms/internal/photos_backup/zzacy;
+
+    move-result-object v2
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/photos_backup/zzalg;->zza:Lcom/google/android/gms/internal/photos_backup/zzalk;
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/photos_backup/zzalk;->zzb:Lcom/google/android/gms/internal/photos_backup/zzaln;
+
+    invoke-static {p0}, Lcom/google/android/gms/internal/photos_backup/zzaln;->zzB(Lcom/google/android/gms/internal/photos_backup/zzaln;)Lcom/google/android/gms/internal/photos_backup/zzala;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/google/android/gms/internal/photos_backup/zzala;->zza(Lcom/google/android/gms/internal/photos_backup/zzala;)Lcom/google/android/gms/internal/photos_backup/zzxw;
+
+    move-result-object p0
+
+    invoke-interface {v1, v0, v2, p0}, Lcom/google/android/gms/internal/photos_backup/zzacz;->zzd(Lcom/google/android/gms/internal/photos_backup/zzzd;Lcom/google/android/gms/internal/photos_backup/zzacy;Lcom/google/android/gms/internal/photos_backup/zzxw;)V
+
+    return-void
+.end method

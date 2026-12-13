@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/common_window_bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.miui.extraphoto.autocrop.imagezoom.ImageViewTouch android:id="@id/fragment_item_image_view" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/transition" android:background="@color/miuix_appcompat_transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" />
+</FrameLayout>
