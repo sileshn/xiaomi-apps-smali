@@ -365,6 +365,11 @@
 
     packed-switch v6, :pswitch_data_0
 
+    # Only the default synthetic variant is the app APK update request.
+    # Preserve all explicit database/mark-point task variants.
+    const/4 v0, 0x0
+    return-object v0
+
     move-object/from16 v6, p1
 
     check-cast v6, [Ljava/lang/String;
