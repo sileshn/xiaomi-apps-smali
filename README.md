@@ -1,7 +1,8 @@
 # xiaomi-nezha-smali
 
-Decoded Xiaomi apps from the nezha dump (OS4.0.0.10.XPAMIXM), with the
-changes needed to run them on AOSP/LineageOS as one commit per change. The
+Decoded Xiaomi apps, with the changes needed to run them on AOSP/LineageOS as
+one commit per change. The apps come from the nezha dump (OS4.0.0.10.XPAMIXM),
+except the Gallery, which comes from the dada dump (OS3.0.305.0.WOCEUXM). The
 patches are used by the redwood (Poco X5 Pro 5G) vendor repos.
 
 Each app lives in its own directory and is an `apktool d` decode of the stock
@@ -11,12 +12,12 @@ a directory shows every change made to the stock app.
 | Directory | Package | Version | Used by |
 | --- | --- | --- | --- |
 | `MiuiCamera-6.7.000280.0` | `com.android.camera` | 6.7.000280.0 | previous camera base |
-| `MiuiCamera-6.7.000500.0` | `com.android.camera` | 6.7.000500.0 | [vendor_xiaomi_redwood-miuicamera](https://github.com/sileshn/vendor_xiaomi_redwood-miuicamera) |
-| `MiuiScanner` | `com.xiaomi.scanner` | 13.2204.30 | [vendor_xiaomi_redwood_xiaomiapps](https://github.com/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `MiuiSoundRecorder` | `com.android.soundrecorder` | 8.1.6-056aff0d5 | [vendor_xiaomi_redwood_xiaomiapps](https://github.com/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `MIMediaEditorGlobal` | `com.miui.mediaeditor` | 2.10.43.0.4-global | not yet in a vendor repo |
-| `MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | not yet in a vendor repo |
-| `MIUIGalleryGlobal-dada` | `com.miui.gallery` | 4.3.1.16-global (dada) | not yet in a vendor repo |
+| `MiuiCamera-6.7.000500.0` | `com.android.camera` | 6.7.000500.0 | [vendor_xiaomi_redwood-miuicamera](https://codeberg.org/sileshn/vendor_xiaomi_redwood-miuicamera) |
+| `MiuiScanner` | `com.xiaomi.scanner` | 13.2204.30 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `MiuiSoundRecorder` | `com.android.soundrecorder` | 8.1.6-056aff0d5 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `MIMediaEditorGlobal` | `com.miui.mediaeditor` | 2.10.43.0.4-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `MIUIGalleryGlobal-dada` | `com.miui.gallery` | 4.3.1.16-global (dada) | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
 | `HyperGalleryPluginGlobal` | `com.hyper.gallery.plugin` | 5.4.2.6-global | stock decode only |
 
 Stock APK checksums, so a decode can be checked against a dump:
@@ -41,10 +42,10 @@ Stock APK checksums, so a decode can be checked against a dump:
   here.
 - `HyperGalleryPluginGlobal` is the plugin that goes with that Gallery and is
   kept as a stock decode only.
-- The MediaEditor and ExtraPhoto patches are the renoir ones minus four that
-  only make sense on renoir: the Mi 11 Lite 5G watermark identifiers
-  (MediaEditor 0004 and 0005) and the renoir refocus libraries (ExtraPhoto
-  0007 and 0008).
+- The MediaEditor and ExtraPhoto patches are the ones of the renoir repo minus
+  four that only make sense on renoir: the Mi 11 Lite 5G watermark identifiers
+  (patches 0004 and 0005 of its MediaEditor) and the renoir refocus libraries
+  (patches 0007 and 0008 of its ExtraPhoto).
 
 ## Rules
 
@@ -55,8 +56,9 @@ Stock APK checksums, so a decode can be checked against a dump:
 
 ## Building an app
 
-Decode and rebuild with apktool and the MIUI system framework
-(`miuisystem-h4.apk`, installed as an apktool framework):
+Decode and rebuild with apktool and the MIUI system framework of the dump the
+app comes from, installed as an apktool framework: `miuisystem-h4.apk` for the
+nezha apps and the dada `miuisystem.apk` (package 18) for the dada Gallery:
 
 ```sh
 apktool b MiuiScanner -p <framework dir> -o MiuiScanner.apk
@@ -77,8 +79,10 @@ and apply them to the stock APK during `extract-files.py`:
 2. Export it with `git show --format= <commit> > NNNN-subject.patch`, with the
    paths relative to the app directory, and add the file to the app's `patches/`
    directory in the vendor repo.
-3. Rebuild the APK, replace it in the vendor repo and update the fixup hash
-   in `proprietary-files.txt` to the new APK's sha1.
+3. For the Scanner and the Recorder, rebuild the APK, replace it in the vendor
+   repo and update the fixup hash in `proprietary-files.txt` to the new APK's
+   sha1. The Gallery, MediaEditor and ExtraPhoto APKs are not committed, they
+   are extracted from the dumps again, see the README of the vendor repo.
 
 To send a change as a mail style patch instead, use `git format-patch` and
 apply it with `git am`.
