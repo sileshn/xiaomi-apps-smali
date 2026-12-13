@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="flv">
+        <item quantity="other">Difokus. %d wajah dikesan</item>
+    </plurals>
+    <plurals name="flw">
+        <item quantity="other">%d gambar dalam tangkapan berganda</item>
+    </plurals>
+    <plurals name="flx">
+        <item quantity="other">Selang: %d saat</item>
+    </plurals>
+    <plurals name="fly">
+        <item quantity="other">Tempoh: %d minit</item>
+    </plurals>
+    <plurals name="flz">
+        <item quantity="other">Kelajuan: %dX</item>
+    </plurals>
+    <plurals name="fm0">
+        <item quantity="other">Durasi: %d saat</item>
+    </plurals>
+    <plurals name="fm1">
+        <item quantity="other">Memasukkan %d karakter.</item>
+    </plurals>
+    <plurals name="fm2">
+        <item quantity="other">Masukkan sehingga %d karakter.</item>
+    </plurals>
+    <plurals name="fm3">
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="fm4">
+        <item quantity="other">Anda boleh menyambung sehingga %d kamera ke rangkaian yang sama</item>
+    </plurals>
+    <plurals name="fm5">
+        <item quantity="other">Anda boleh menyambung sehingga %d monitor ke rangkaian yang sama</item>
+    </plurals>
+    <plurals name="fm6">
+        <item quantity="other">Anda boleh mencipta sehingga %d klon dalam satu masa.</item>
+    </plurals>
+    <plurals name="fm7">
+        <item quantity="other"><Data>Tidak dapat menyambung ke kamera.&lt;br>Apl ini akan ditutup dalam &lt;font color=#FFCE16>&lt;b>%1$d saat &lt;/b>&lt;/font>. Selepas ini, tunggu satu atau dua minit dan cuba lagi.</Data></item>
+    </plurals>
+    <plurals name="fm8">
+        <item quantity="other"><Data>Peranti ini terlalu panas sekarang.&lt;br>Apl ini akan ditutup dalam &lt;font color=#FFCE16>&lt;b>%1$d saat&lt;/b>&lt;/font>. Perkembangan semasa disimpan secara automatik.</Data></item>
+    </plurals>
+    <plurals name="fm9">
+        <item quantity="other"><Data>Versi Kamera yang anda gunakan tidak serasi dengan model peranti anda.&lt;br>Apl akan ditutup dalam &lt;font color=#FFCE16>&lt;b>%1$d saat&lt;/b>&lt;/font>. Nyahpasang kemas kini Kamera dan cuba lagi.</Data></item>
+    </plurals>
+    <plurals name="fm_">
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="fma">
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="fmb">
+        <item quantity="other">Pemasa dihidupkan (%1$d saat). Gambar akan dipindahkan ke peranti ini.</item>
+    </plurals>
+    <plurals name="fmc">
+        <item quantity="other">Padam %1$d draf?</item>
+    </plurals>
+    <plurals name="fmd">
+        <item quantity="other">Tambahkan sehingga %d pratetap</item>
+    </plurals>
+    <plurals name="fme">
+        <item quantity="other">Padam %d pratetap sekarang?</item>
+    </plurals>
+    <plurals name="fmf">
+        <item quantity="other">%d pratetap dipadamkan</item>
+    </plurals>
+    <plurals name="fmg">
+        <item quantity="other">%d pratetap diimport</item>
+    </plurals>
+    <plurals name="fmi">
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="fmj">
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="fmk">
+        <item quantity="other">Merakam detik langsung, sehingga %d saat</item>
+    </plurals>
+    <plurals name="fml">
+        <item quantity="other">Rakam %d saat</item>
+    </plurals>
+    <plurals name="fmm">
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="fmn">
+        <item quantity="other">Anda boleh merakam video beku masa sehingga %d subjek.</item>
+    </plurals>
+    <plurals name="fmo">
+        <item quantity="other">%1$s gambar</item>
+    </plurals>
+    <plurals name="fmp">
+        <item quantity="other">%d pratetap diimport</item>
+    </plurals>
+</resources>

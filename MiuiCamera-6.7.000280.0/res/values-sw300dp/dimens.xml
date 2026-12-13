@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eam">16.0dp</dimen>
+    <dimen name="eap">24.0dp</dimen>
+    <dimen name="eaq">20.0dp</dimen>
+    <dimen name="ear">15.5dp</dimen>
+    <dimen name="eat">260.0dp</dimen>
+    <dimen name="eaw">14.0sp</dimen>
+    <dimen name="eax">0.0dp</dimen>
+    <dimen name="eaz">102.0dp</dimen>
+</resources>

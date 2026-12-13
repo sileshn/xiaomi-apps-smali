@@ -1,0 +1,32 @@
+.class public final LRq/a$d;
+.super LRq/a;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LRq/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "d"
+.end annotation
+
+
+# static fields
+.field public static final a:LRq/a$d;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LRq/a$d;
+
+    invoke-direct {v0}, LRq/a;-><init>()V
+
+    sput-object v0, LRq/a$d;->a:LRq/a$d;
+
+    return-void
+.end method

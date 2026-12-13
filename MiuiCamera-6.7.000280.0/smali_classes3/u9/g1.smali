@@ -1,0 +1,76 @@
+.class public final Lu9/g1;
+.super Lu9/L0;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lu9/L0<",
+        "Lxj/e;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final f()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "MiCamera2ShotSimplePreview"
+
+    return-object p0
+.end method
+
+.method public final k(Landroid/media/Image;I)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    return-void
+.end method
+
+.method public final l()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final n()V
+    .locals 7
+
+    iget-object v0, p0, Lu9/L0;->h:Lu9/a$j;
+
+    if-eqz v0, :cond_0
+
+    new-instance v1, Lu9/D1;
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    invoke-direct/range {v1 .. v6}, Lu9/D1;-><init>(ZZZZLTi/a;)V
+
+    invoke-interface {v0, v1}, Lu9/a$j;->onCaptureShutter(Lu9/D1;)V
+
+    return-void
+
+    :cond_0
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    iget-object p0, p0, Lu9/L0;->a:Ljava/lang/String;
+
+    const-string/jumbo v1, "startSessionCapture: null picture callback"
+
+    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method

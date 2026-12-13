@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/equip_street_container" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr">
+        <com.android.camera.ui.EquipStreetBgView android:id="@id/equip_street_bg_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="@dimen/c5u" android:textColor="@color/white_alpha_30" android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c5v" android:text="@string/gkq" android:rotation="90.0" android:layout_marginEnd="@dimen/c5t" />
+        <com.android.camera.ui.EquipStreetThumbnailView android:gravity="center" android:layout_gravity="end" android:id="@id/equip_street_thumbnail_image" android:layout_width="@dimen/c5s" android:layout_height="@dimen/c5s" android:layout_marginTop="@dimen/c5m" android:scaleType="centerCrop" android:contentDescription="@string/frm" android:rotation="90.0" android:layout_marginEnd="@dimen/c5r" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/c5z" android:layout_marginTop="@dimen/c62" android:layoutDirection="ltr">
+            <TextView android:textSize="@dimen/c65" android:textColor="@color/white" android:gravity="center" android:id="@id/equip_street_top_menu" android:background="@drawable/bg_equip_street_top_menu" android:layout_width="@dimen/c5z" android:layout_height="@dimen/c5z" android:text="MENU" android:rotation="90.0" android:layout_marginStart="@dimen/c60" />
+            <TextView android:textSize="@dimen/c65" android:textColor="@color/white" android:gravity="center" android:id="@id/equip_street_top_ev" android:background="@drawable/bg_equip_street_top_menu" android:layout_width="@dimen/c5z" android:layout_height="@dimen/c5z" android:text="EV" android:rotation="90.0" android:layout_marginStart="20.0dp" />
+            <TextView android:textSize="@dimen/c65" android:textColor="@color/white" android:gravity="center" android:id="@id/equip_street_top_focus" android:background="@drawable/bg_equip_street_top_menu" android:layout_width="@dimen/c5z" android:layout_height="@dimen/c5z" android:text="AF" android:rotation="90.0" android:layout_marginStart="20.0dp" />
+            <ImageView android:gravity="center" android:id="@id/equip_street_top_close" android:background="@drawable/bg_equip_street_top_close" android:layout_width="@dimen/c5z" android:layout_height="@dimen/c5y" android:src="@drawable/ic_equip_street_top_close" android:scaleType="centerInside" android:contentDescription="@string/ggz" android:rotation="90.0" android:layout_marginStart="@dimen/c65" />
+        </LinearLayout>
+        <ImageView android:id="@id/equip_street_filter_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_filter_input_mm" android:contentDescription="@string/fp2" android:rotation="90.0" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/equip_street_bottom_action" android:layout_width="match_parent" android:layout_height="@dimen/c5p" android:layout_marginBottom="@dimen/c59" android:layoutDirection="ltr" android:layout_marginEnd="61.0dp">
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="28.0dp">
+                <TextView android:textSize="@dimen/c65" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/equip_street_bottom_filter" android:background="@drawable/bg_equip_street_bottom_button" android:layout_width="@dimen/c5b" android:layout_height="@dimen/c5b" android:text="Filter" android:rotation="90.0" />
+            </FrameLayout>
+            <com.android.camera.ui.CameraSnapView android:layout_gravity="center" android:id="@id/equip_street_bottom_shutter_button" android:focusable="false" android:clickable="true" android:layout_width="@dimen/c5p" android:layout_height="@dimen/c5p" android:contentDescription="@string/fru" />
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="23.0dp">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/equip_street_bottom_cvtype" android:background="@drawable/bg_equip_street_bottom_button" android:layout_width="@dimen/c5b" android:layout_height="@dimen/c5b" android:rotation="90.0">
+                    <TextView android:textSize="@dimen/c5f" android:textColor="@color/white" android:id="@id/equip_street_bottom_cvtype_key" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LEICA" />
+                    <TextView android:textSize="@dimen/c5g" android:textColor="@color/white" android:gravity="center" android:id="@id/equip_street_cvtype_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gko" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <include layout="@layout/f94" />
+    </FrameLayout>
+    <include android:id="@id/layout_enter_or_exit_animation" android:visibility="gone" layout="@layout/fb8" />
+</FrameLayout>

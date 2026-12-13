@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bla">70.5dp</dimen>
+    <dimen name="bmt">24.0dp</dimen>
+    <dimen name="bmx">174.66699dp</dimen>
+    <dimen name="bmy">116.444dp</dimen>
+    <dimen name="bna">4.4439697dp</dimen>
+    <dimen name="buk">20.0dp</dimen>
+    <dimen name="bul">16.0dp</dimen>
+    <dimen name="c6f">13.869995dp</dimen>
+    <dimen name="c6g">20.799988dp</dimen>
+    <dimen name="c6h">146.6dp</dimen>
+    <dimen name="c6i">90.29999dp</dimen>
+    <dimen name="c6j">85.79999dp</dimen>
+    <dimen name="c8p">58.625dp</dimen>
+    <dimen name="cny">27.639984dp</dimen>
+    <dimen name="dbh">58.22dp</dimen>
+    <dimen name="dbu">16.699982sp</dimen>
+    <dimen name="dbx">34.049988dp</dimen>
+    <dimen name="dcg">15.299988sp</dimen>
+    <dimen name="dlh">0.0dp</dimen>
+    <dimen name="dli">0.0dp</dimen>
+    <dimen name="dvs">13.454498dp</dimen>
+    <dimen name="dyh">666.0dp</dimen>
+    <dimen name="epe">78.0dp</dimen>
+</resources>

@@ -1,0 +1,52 @@
+.class public final LH4/s0;
+.super LH4/b;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LH4/s0$a;
+    }
+.end annotation
+
+
+# instance fields
+.field public e:I
+
+
+# virtual methods
+.method public final c(Landroid/content/Context;IZ)Landroid/widget/RelativeLayout$LayoutParams;
+    .locals 0
+
+    iget-boolean p0, p0, LH4/b;->b:Z
+
+    invoke-static {p1, p2, p0}, LH4/f;->b(Landroid/content/Context;IZ)Landroid/widget/RelativeLayout$LayoutParams;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final d(Landroid/content/Context;)F
+    .locals 0
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    const p1, 0x7f071a5c
+
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result p0
+
+    neg-int p0, p0
+
+    int-to-float p0, p0
+
+    return p0
+.end method

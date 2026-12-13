@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="iw9" parent="@style/ihz">
+        <item name="b4g">center</item>
+        <item name="b4z">fixed</item>
+    </style>
+</resources>

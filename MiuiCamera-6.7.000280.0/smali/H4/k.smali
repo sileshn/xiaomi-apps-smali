@@ -1,0 +1,116 @@
+.class public final synthetic LH4/k;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:LH4/s;
+
+
+# direct methods
+.method public synthetic constructor <init>(LH4/s;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LH4/k;->a:LH4/s;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 6
+
+    iget-object p0, p0, LH4/k;->a:LH4/s;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    const-string v4, "config click index "
+
+    const-string v5, "CinemasterExtraConfigContainer"
+
+    if-eqz v2, :cond_0
+
+    sget-object p0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, " skip ,view is invisible."
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v3, [Ljava/lang/Object;
+
+    invoke-static {v5, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_0
+    invoke-static {}, Le7/a;->b()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return-void
+
+    :cond_1
+    invoke-static {v4, v1}, LDc/q;->b(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v2, v3, [Ljava/lang/Object;
+
+    invoke-static {v5, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, LH4/s;->b:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lj5/g;
+
+    iget-object v1, v0, Lj5/g;->i:Landroid/view/View$OnClickListener;
+
+    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LH4/p;
+
+    invoke-direct {v2, p0, v0, p1}, LH4/p;-><init>(LH4/s;Lj5/g;Landroid/view/View;)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="crd">52.0dp</dimen>
+    <dimen name="cry">14.549988dp</dimen>
+    <dimen name="cvu">10.909973dp</dimen>
+    <dimen name="dlu">56.72dp</dimen>
+    <dimen name="dny">325.39844dp</dimen>
+    <dimen name="ehh">12.0dp</dimen>
+</resources>

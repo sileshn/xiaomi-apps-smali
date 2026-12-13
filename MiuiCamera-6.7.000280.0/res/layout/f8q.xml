@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/bg_custom_shutter_view" android:layout_width="@dimen/bxr" android:layout_height="@dimen/bxs" android:layout_marginTop="@dimen/bxn">
+        <ImageView android:layout_gravity="start" android:id="@id/style_review_gallery" android:layout_width="@dimen/by4" android:layout_height="@dimen/by4" android:layout_marginTop="@dimen/by5" android:src="@drawable/custom_shutter_gallery" android:contentDescription="@null" android:layout_marginStart="@dimen/by3" />
+        <ImageView android:id="@id/style_review_shutter_button" android:layout_width="@dimen/by6" android:layout_height="@dimen/by6" android:layout_marginTop="@dimen/by2" android:src="@drawable/custom_shutter_default" android:contentDescription="@null" android:layout_marginStart="@dimen/by1" />
+        <ImageView android:id="@id/style_review_camera_switch" android:layout_width="@dimen/by4" android:layout_height="@dimen/by4" android:layout_marginTop="@dimen/by5" android:src="@drawable/custom_shutter_switch" android:contentDescription="@null" android:layout_marginStart="@dimen/by7" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/by_" android:textColor="@color/ic_custom_shutter_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/by9" android:text="@string/ho5" android:layout_marginStart="@dimen/by8" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/bg_custom_shutter_list" android:layout_width="@dimen/bxr" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bxq">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/shutter_button_style_list" android:layout_width="@dimen/bxr" android:layout_height="wrap_content" android:layout_marginStart="@dimen/bxp" />
+    </FrameLayout>
+</LinearLayout>

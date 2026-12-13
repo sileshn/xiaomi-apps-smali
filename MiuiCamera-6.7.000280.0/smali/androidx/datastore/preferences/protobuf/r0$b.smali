@@ -1,0 +1,27 @@
+.class public abstract Landroidx/datastore/preferences/protobuf/r0$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/datastore/preferences/protobuf/r0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "b"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(II[B)Ljava/lang/String;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/datastore/preferences/protobuf/B;
+        }
+    .end annotation
+.end method
+
+.method public abstract b(IILjava/lang/String;[B)I
+.end method

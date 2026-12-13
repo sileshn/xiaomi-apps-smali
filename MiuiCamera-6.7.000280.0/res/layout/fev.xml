@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.appcompat.app.CalendarFlexibleLayout android:id="@id/header_root" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/czs" android:importantForAccessibility="yes" android:paddingHorizontal="@dimen/czm" android:paddingVertical="@dimen/czo">
+        <TextView android:id="@id/header_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="viewStart" style="@style/ipy" />
+        <TextView android:id="@id/header_calendar" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ipx" />
+        <TextView android:id="@id/header_time" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ipx" />
+    </miuix.appcompat.app.CalendarFlexibleLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/calendar_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/line" android:background="@drawable/miuix_appcompat_calendar_date_time_picker_panel_line_bg" android:layout_width="match_parent" android:layout_height="@dimen/czp" android:layout_marginBottom="@dimen/czr" android:layout_marginStart="@dimen/czq" android:layout_marginEnd="@dimen/czq" />
+        <miuix.pickerwidget.widget.Calendar.CalendarDatePicker android:id="@id/calendar_date_picker" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:background="@drawable/miuix_appcompat_calendar_date_time_picker_panel_line_bg" android:layout_width="match_parent" android:layout_height="@dimen/czp" android:layout_marginTop="8.0dp" android:layout_marginStart="@dimen/czq" android:layout_marginEnd="@dimen/czq" />
+        <RelativeLayout android:id="@id/lunar_switch_container" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/czs" android:importantForAccessibility="yes" android:paddingHorizontal="@dimen/czt">
+            <TextView android:textSize="@dimen/d8k" android:textColor="?android:textColorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ggd" android:layout_centerVertical="true" android:importantForAccessibility="no" android:fontFamily="@string/h4r" android:textDirection="locale" android:layout_toStartOf="@id/slidingButton" android:layout_alignParentStart="true" />
+            <miuix.slidingwidget.widget.SlidingButton android:id="@id/slidingButton" android:saveEnabled="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:contentDescription="@string/ggd" android:importantForAccessibility="no" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/time_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/line_time" android:background="@drawable/miuix_appcompat_calendar_date_time_picker_panel_line_bg" android:layout_width="match_parent" android:layout_height="@dimen/czp" android:layout_marginStart="@dimen/czq" android:layout_marginEnd="@dimen/czq" />
+        <miuix.pickerwidget.widget.TimePicker android:layout_gravity="center_horizontal" android:id="@id/time_picker" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</merge>

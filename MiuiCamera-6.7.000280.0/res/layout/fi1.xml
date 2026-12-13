@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.internal.CheckableImageButton android:id="@id/fi1" android:layout_width="@dimen/dib" android:layout_height="@dimen/dib" android:layout_marginTop="@dimen/dgx" android:layout_marginBottom="@dimen/dgw" style="?afo"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

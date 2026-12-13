@@ -1,0 +1,137 @@
+.class public final LWb/c$h;
+.super Ljava/util/concurrent/atomic/AtomicReference;
+.source "SourceFile"
+
+# interfaces
+.implements LWb/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LWb/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "h"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/util/concurrent/atomic/AtomicReference<",
+        "LWb/c$m<",
+        "TV;>;>;",
+        "LWb/a<",
+        "LWb/c$h<",
+        "TK;TV;>;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TK;"
+        }
+    .end annotation
+.end field
+
+.field public b:LWb/c$h;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LWb/c$h<",
+            "TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field public c:LWb/c$h;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LWb/c$h<",
+            "TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;LWb/c$m;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TK;",
+            "LWb/c$m<",
+            "TV;>;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p2}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object p1, p0, LWb/c$h;->a:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(LWb/a;)V
+    .locals 0
+
+    check-cast p1, LWb/c$h;
+
+    iput-object p1, p0, LWb/c$h;->c:LWb/c$h;
+
+    return-void
+.end method
+
+.method public final b()LWb/c$h;
+    .locals 0
+
+    iget-object p0, p0, LWb/c$h;->b:LWb/c$h;
+
+    return-object p0
+.end method
+
+.method public final c()LWb/c$h;
+    .locals 0
+
+    iget-object p0, p0, LWb/c$h;->c:LWb/c$h;
+
+    return-object p0
+.end method
+
+.method public final d(LWb/a;)V
+    .locals 0
+
+    check-cast p1, LWb/c$h;
+
+    iput-object p1, p0, LWb/c$h;->b:LWb/c$h;
+
+    return-void
+.end method
+
+.method public final e()Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TV;"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LWb/c$m;
+
+    iget-object p0, p0, LWb/c$m;->b:Ljava/lang/Object;
+
+    return-object p0
+.end method

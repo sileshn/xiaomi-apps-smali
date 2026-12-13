@@ -1,0 +1,182 @@
+.class public final Lrk/a;
+.super Lmicamx/compat/ui/widget/seekbar/d;
+.source "SourceFile"
+
+
+# instance fields
+.field public final g:LMy/c;
+
+.field public final h:I
+
+.field public i:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public j:I
+
+.field public k:I
+
+.field public final l:Lxw/n;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;LMy/c;)V
+    .locals 3
+
+    invoke-direct {p0}, Lmicamx/compat/ui/widget/seekbar/d;-><init>()V
+
+    iput-object p2, p0, Lrk/a;->g:LMy/c;
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    sget v0, Lhk/c;->beauty_seekbar_tick_height:I
+
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result p1
+
+    iput p1, p0, Lrk/a;->h:I
+
+    new-instance p1, LTw/f;
+
+    iget v0, p2, LMy/c;->a:I
+
+    iget v1, p2, LMy/c;->b:I
+
+    const/4 v2, 0x1
+
+    invoke-direct {p1, v0, v1, v2}, LTw/d;-><init>(III)V
+
+    invoke-static {p1}, Lyw/t;->P0(Ljava/lang/Iterable;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lrk/a;->i:Ljava/util/List;
+
+    iget v0, p2, LMy/c;->c:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
+    move-result p1
+
+    iput p1, p0, Lrk/a;->j:I
+
+    iput p1, p0, Lrk/a;->k:I
+
+    new-instance p1, LLn/a;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, p0, v0}, LLn/a;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {p1}, LFt/a;->h(LMw/a;)Lxw/n;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lrk/a;->l:Lxw/n;
+
+    iput-object p2, p0, Lmicamx/compat/ui/widget/seekbar/e$a;->a:LMy/c;
+
+    new-instance p1, Lrk/a$a;
+
+    invoke-direct {p1, p0}, Lrk/a$a;-><init>(Lrk/a;)V
+
+    iput-object p1, p0, Lmicamx/compat/ui/widget/seekbar/d;->d:Lmicamx/compat/ui/widget/seekbar/d$a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final l()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "LMy/a;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lrk/a;->l:Lxw/n;
+
+    invoke-virtual {p0}, Lxw/n;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method public final n(I)V
+    .locals 2
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lrk/a;->i:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    add-int/lit8 v1, v1, -0x1
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-static {p1, v0, v1}, LI3/d;->b(Ljava/lang/Comparable;Ljava/lang/Comparable;Ljava/lang/Comparable;)Ljava/lang/Comparable;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    iput p1, p0, Lrk/a;->k:I
+
+    iget-object p1, p0, Lmicamx/compat/ui/widget/seekbar/e$a;->c:Lmicamx/compat/ui/widget/seekbar/e;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Lmicamx/compat/ui/widget/seekbar/e;->getMSelectDrawData()LMy/a;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    iget p0, p0, Lrk/a;->k:I
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    iput-object p0, p1, LMy/a;->b:Ljava/lang/String;
+
+    :cond_0
+    return-void
+.end method

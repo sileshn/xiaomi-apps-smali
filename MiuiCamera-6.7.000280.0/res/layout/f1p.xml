@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xiaomi.camera.ui.blur.BlurBackgroundView android:layout_gravity="center_horizontal" android:id="@id/cine_popup_blur_background" android:padding="@dimen/edx" android:layout_width="match_parent" android:layout_height="wrap_content" app:a5t="true" app:asx="@dimen/ef0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/rl_connect_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/dde" android:paddingEnd="@dimen/ddd">
+        <FrameLayout android:gravity="center_vertical" android:id="@id/rv_top_navigation_layout" android:layout_width="match_parent" android:layout_height="@dimen/dva" android:layoutDirection="ltr">
+            <ImageView android:layout_gravity="start|center" android:id="@id/iv_pop_up_back" android:layout_width="@dimen/e_z" android:layout_height="@dimen/e_z" android:src="@drawable/ic_vector_config_back" android:contentDescription="@string/h0f" />
+            <TextView android:textSize="@dimen/ee9" android:textColor="@color/white" android:ellipsize="marquee" android:layout_gravity="center" android:id="@id/tv_connect_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gf9" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:contentDescription="@string/i42" android:contextClickable="true" android:fallbackLineSpacing="false" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dva" android:layout_marginBottom="90.0dp">
+            <TextView android:textSize="@dimen/dda" android:textColor="#99ffffff" android:id="@id/tv_device_ip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ScrollView android:scrollbarThumbVertical="@drawable/video_prompter_scroll_bar_style" android:paddingTop="@dimen/dd_" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/dda" android:textColor="@color/white_alpha_60" android:id="@id/tv_connect_sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:fallbackLineSpacing="true" />
+            </ScrollView>
+            <include layout="@layout/f1r" />
+            <include layout="@layout/f1q" />
+            <miuix.androidbasewidget.widget.ProgressBar android:layout_gravity="center" android:id="@id/loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dd9" android:layout_marginBottom="@dimen/dd9" android:indeterminateTint="@color/miuix_appcompat_white" style="?android:progressBarStyleLarge" />
+        </LinearLayout>
+        <Button android:textSize="@dimen/btz" android:layout_gravity="bottom" android:id="@id/btn_connect_start" android:background="@drawable/shape_btn_connect_start_un_press" android:layout_marginBottom="@dimen/dd8" android:text="@string/gf0" android:alpha="1.0" android:layout_marginHorizontal="0.0dp" style="@style/iii" />
+    </FrameLayout>
+</com.xiaomi.camera.ui.blur.BlurBackgroundView>

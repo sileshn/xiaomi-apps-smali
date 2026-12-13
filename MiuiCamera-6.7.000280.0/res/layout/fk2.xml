@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.JustifiedTextView android:textSize="@dimen/bin" android:textColor="#ffffff" android:layout_gravity="center_horizontal" android:background="@drawable/bg_common_operation_tip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bih" android:layout_centerHorizontal="true" android:textDirection="locale" android:paddingStart="@dimen/bil" android:paddingEnd="@dimen/bij" android:layout_marginStart="@dimen/eh8" android:layout_marginEnd="@dimen/eh8"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

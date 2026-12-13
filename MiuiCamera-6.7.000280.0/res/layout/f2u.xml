@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/second_screen_video_prompter_parent_layout" android:background="@color/alpha60_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/video_prompter_blur_background" android:layout_width="match_parent" android:layout_height="match_parent" app:asx="@dimen/ef0" />
+    <com.xiaomi.camera.ui.base.halo.ShapeBackGroundView android:id="@id/video_prompter_background" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:orientation="vertical" android:id="@id/waiting_video_prompter_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/second_screen_video_prompter" android:layout_width="@dimen/e02" android:layout_height="@dimen/e02" android:layout_marginTop="@dimen/e00" android:src="@drawable/icon_flip_waiting_authorize" android:scaleType="centerInside" android:contentDescription="@null" />
+        <ScrollView android:layout_gravity="center_horizontal" android:layout_width="@dimen/bnw" android:layout_height="@dimen/dz5" android:layout_marginTop="@dimen/dz6">
+            <TextView android:textSize="@dimen/dz7" android:textColor="#e6ffffff" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/b5l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/dz3" android:text="@string/hss" />
+        </ScrollView>
+        <TextView android:textSize="@dimen/e1a" android:textColor="#e6ffffff" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/waiting_second_screen_video_prompter_exit_view" android:background="@drawable/bg_secondscreen_authorize_button_exit" android:focusable="true" android:layout_width="@dimen/bnw" android:layout_height="@dimen/bnu" android:layout_marginBottom="@dimen/e1_" android:text="@string/hst" android:contentDescription="@string/hst" />
+    </FrameLayout>
+</FrameLayout>

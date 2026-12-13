@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bpn">14.0dp</dimen>
+    <dimen name="bpt">52.5dp</dimen>
+    <dimen name="bq7">7.0dp</dimen>
+    <dimen name="c1v">369.14844dp</dimen>
+    <dimen name="c1x">25.0dp</dimen>
+    <dimen name="c21">120.0dp</dimen>
+    <dimen name="c25">0.0dp</dimen>
+    <dimen name="c8p">76.48999dp</dimen>
+    <dimen name="cbe">60.0dp</dimen>
+    <dimen name="crr">72.95999dp</dimen>
+    <dimen name="cuk">28.0dp</dimen>
+    <dimen name="dlg">119.76999dp</dimen>
+    <dimen name="dno">85.79999dp</dimen>
+    <dimen name="dyh">568.0dp</dimen>
+</resources>

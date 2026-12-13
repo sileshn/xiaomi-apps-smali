@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.TopAlertSlideSwitchButton android:layout_gravity="center_horizontal" android:id="@id/switch_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/e_0" android:layout_marginTop="@dimen/biq" app:q7="@dimen/e9w" app:a98="#ffffff" app:a9y="true" app:b89="@dimen/e_2" />
+</FrameLayout>
