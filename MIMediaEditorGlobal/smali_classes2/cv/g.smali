@@ -110,40 +110,9 @@
 
 # virtual methods
 .method public final a(Landroid/content/Context;Lcv/i;)V
-    .locals 2
+    .locals 0
 
-    sget-object v0, Lcv/g;->c:Lcom/xiaomi/onetrack/Configuration;
-
-    invoke-static {p1, v0}, Lcom/xiaomi/onetrack/OneTrack;->createInstance(Landroid/content/Context;Lcom/xiaomi/onetrack/Configuration;)Lcom/xiaomi/onetrack/OneTrack;
-
-    move-result-object v0
-
-    sput-object v0, Lcv/g;->b:Lcom/xiaomi/onetrack/OneTrack;
-
-    const/4 v0, 0x0
-
-    invoke-static {v0}, Lcom/xiaomi/onetrack/OneTrack;->setDebugMode(Z)V
-
-    invoke-static {v0}, Lcom/xiaomi/onetrack/OneTrack;->setTestMode(Z)V
-
-    invoke-static {}, Lcom/miui/gallery/preference/BaseGalleryPreferences$a;->a()Z
-
-    move-result v0
-
-    invoke-static {p1, v0}, Lcom/xiaomi/onetrack/OneTrack;->setAccessNetworkEnable(Landroid/content/Context;Z)V
-
-    sget-object v0, Lcv/g;->b:Lcom/xiaomi/onetrack/OneTrack;
-
-    new-instance v1, Lcv/f;
-
-    invoke-direct {v1, p2}, Lcv/f;-><init>(Ljava/lang/Object;)V
-
-    invoke-virtual {v0, v1}, Lcom/xiaomi/onetrack/OneTrack;->setDynamicCommonProperty(Lcom/xiaomi/onetrack/OneTrack$ICommonPropertyProvider;)V
-
-    iget-object p0, p0, Lcv/g;->a:Lcv/d;
-
-    invoke-virtual {p0, p1, p2}, Lcv/d;->a(Landroid/content/Context;Lcv/i;)V
-
+    # OneTrack telemetry is disabled on this port; never create an instance.
     return-void
 .end method
 
@@ -160,9 +129,6 @@
         }
     .end annotation
 
-    sget-object p0, Lcv/g;->b:Lcom/xiaomi/onetrack/OneTrack;
-
-    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/onetrack/OneTrack;->track(Ljava/lang/String;Ljava/util/Map;)V
-
+    # OneTrack telemetry is disabled on this port; drop every event.
     return-void
 .end method
