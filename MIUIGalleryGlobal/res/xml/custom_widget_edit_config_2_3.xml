@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<WidgetConfig
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <EditConfig deeplink="custom://com.miui.gallery/preEdit?gallery_app_widget_size=4" displayTitle="@string/btn_gallery_widget_pre_edit" name="select_photo" providerName="com.miui.gallery.gallerywidget.CustomWidgetProvider2_3" type="intentConfig" />
-</WidgetConfig>

@@ -18,7 +18,6 @@ a directory shows every change made to the stock app.
 | `MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | not yet in a vendor repo |
 | `MIUIGalleryGlobal-dada` | `com.miui.gallery` | 4.3.1.16-global (dada) | not yet in a vendor repo |
 | `HyperGalleryPluginGlobal` | `com.hyper.gallery.plugin` | 5.4.2.6-global | stock decode only |
-| `MIUIGalleryGlobal` | `com.miui.gallery` | 5.4.2.23-0920-global | stock resources only, see below |
 
 Stock APK checksums, so a decode can be checked against a dump:
 
@@ -37,9 +36,9 @@ Stock APK checksums, so a decode can be checked against a dump:
   three from nezha (OS4.0.0.10.XPAMIXM). The dada Gallery is decoded with the
   dada `miuisystem.apk` (sha1 `a0ac9c308b7d1b7357d749cdcd2699c57990db30`, package
   18), the nezha apps with `miuisystem-h4.apk`.
-- The nezha Gallery 5.4.2.23 (`MIUIGalleryGlobal`) cannot be ported: its
-  manifest sets `hasCode="false"` and the dump has no dex or oat for it, so
-  the directory holds only resources.
+- The nezha Gallery 5.4.2.23 cannot be ported: its manifest sets
+  `hasCode="false"` and the dump has no dex or oat for it, so it is not kept
+  here.
 - `HyperGalleryPluginGlobal` is the plugin that goes with that Gallery and is
   kept as a stock decode only.
 - The MediaEditor and ExtraPhoto patches are the renoir ones minus four that

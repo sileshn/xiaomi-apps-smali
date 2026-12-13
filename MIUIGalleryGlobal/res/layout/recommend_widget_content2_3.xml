@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout style="@style/DesktopWidgetRootBackground"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <RelativeLayout android:id="@id/layout_root" android:layout_width="match_parent" android:layout_height="match_parent">
-        <ImageView android:id="@id/image_view" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_recommend_preview_right_2x3" android:scaleType="centerCrop" android:contentDescription="@string/widget_talkback_recommend" />
-        <ImageView android:id="@id/image_widget_text" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
-        <ImageView android:id="@id/image_widget_segment" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
-    </RelativeLayout>
-</FrameLayout>

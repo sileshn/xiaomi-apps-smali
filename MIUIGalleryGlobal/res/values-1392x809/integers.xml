@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <integer name="photo_page_anim_pivot_x">695</integer>
-    <integer name="photo_page_anim_pivot_x_reverse">151</integer>
-    <integer name="photo_page_anim_pivot_y">1256</integer>
-    <integer name="photo_page_anim_pivot_y_reverse">136</integer>
-    <integer name="photo_page_anim_support_height">1392</integer>
-    <integer name="photo_page_anim_support_width">809</integer>
-</resources>

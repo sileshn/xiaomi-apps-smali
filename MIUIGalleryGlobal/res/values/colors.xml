@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="black_6_transparent">#0f000000</color>
-    <color name="gallery_widget_recommend_desc_color">#99ffffff</color>
-    <color name="gallery_widget_recommend_title_color">#e0ecff</color>
-    <color name="shortcut_favorite_icon_bg_color">@color/black_6_transparent</color>
-    <color name="white_12_transparent">#1fffffff</color>
-</resources>
