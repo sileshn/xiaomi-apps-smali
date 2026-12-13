@@ -136,11 +136,8 @@
 
     invoke-static {v1, v0}, Lj1/c;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string v0, "persist.sys.muiltdisplay_type"
-
-    invoke-static {v0, v3}, Lmiui/cloud/os/SystemProperties;->getInt(Ljava/lang/String;I)I
-
-    move-result v0
+    # PixelOS does not provide miui.cloud.os.SystemProperties.
+    const/4 v0, 0x0
 
     const/4 v4, 0x1
 
