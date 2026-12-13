@@ -25641,7 +25641,8 @@
 
     if-eqz v6, :cond_29
 
-    sget-boolean v6, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # MIUI build flag is absent on this ROM; use the global-build (international) behavior.
+    const/4 v6, 0x1
 
     if-nez v6, :cond_29
 
