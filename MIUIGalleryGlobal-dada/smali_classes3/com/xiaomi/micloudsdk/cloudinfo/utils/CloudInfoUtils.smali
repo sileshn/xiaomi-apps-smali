@@ -495,7 +495,7 @@
     .line 40
     const-string/jumbo v1, "ro.product.mod_device"
 
-    invoke-static {v1}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lmiuix/core/util/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -545,7 +545,7 @@
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 54
-    sget-boolean v1, Lmiui/os/Build;->IS_ALPHA_BUILD:Z
+    const/16 v1, 0x0
 
     const-string v2, "null"
 
@@ -560,7 +560,7 @@
 
     .line 56
     :cond_1
-    sget-boolean v1, Lmiui/os/Build;->IS_DEVELOPMENT_VERSION:Z
+    const/16 v1, 0x0
 
     if-eqz v1, :cond_2
 
@@ -573,7 +573,7 @@
 
     .line 58
     :cond_2
-    sget-boolean v1, Lmiui/os/Build;->IS_STABLE_VERSION:Z
+    const/16 v1, 0x1
 
     if-eqz v1, :cond_3
 
@@ -648,7 +648,7 @@
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 82
-    invoke-static {}, Lmiui/os/Build;->getRegion()Ljava/lang/String;
+    invoke-static {}, Lcom/miui/settings/Settings;->getRegion()Ljava/lang/String;
 
     move-result-object v1
 

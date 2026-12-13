@@ -361,7 +361,7 @@
 
     if-nez p1, :cond_6
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    sget-boolean p1, Lmiuix/os/Build;->IS_TABLET:Z
 
     if-nez p1, :cond_6
 

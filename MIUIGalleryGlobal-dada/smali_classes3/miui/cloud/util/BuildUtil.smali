@@ -8,7 +8,7 @@
     .locals 1
 
     .line 23
-    sget-boolean v0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean v0, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     return v0
 .end method

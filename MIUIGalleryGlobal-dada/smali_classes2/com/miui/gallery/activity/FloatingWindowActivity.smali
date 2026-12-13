@@ -55,7 +55,7 @@
 
     .line 77
     :goto_0
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    sget-boolean v0, Lmiuix/os/Build;->IS_TABLET:Z
 
     if-nez v0, :cond_1
 

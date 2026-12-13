@@ -1123,7 +1123,7 @@
     .locals 2
 
     .line 514
-    sget-boolean p0, Lmiui/os/Build;->IS_GLOBAL_BUILD:Z
+    const/16 p0, 0x1
 
     if-eqz p0, :cond_0
 

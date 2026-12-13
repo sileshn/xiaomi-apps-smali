@@ -36,7 +36,7 @@
     if-eqz v0, :cond_0
 
     .line 11
-    sget-boolean v3, Lmiui/os/Build;->IS_DEVELOPMENT_VERSION:Z
+    const/16 v3, 0x0
 
     if-eqz v3, :cond_0
 
@@ -53,7 +53,7 @@
     if-eqz v0, :cond_2
 
     .line 12
-    sget-boolean v3, Lmiui/os/Build;->IS_STABLE_VERSION:Z
+    const/16 v3, 0x1
 
     if-eqz v3, :cond_1
 

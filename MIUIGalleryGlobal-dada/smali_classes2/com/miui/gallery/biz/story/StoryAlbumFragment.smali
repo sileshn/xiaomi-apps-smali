@@ -3412,7 +3412,7 @@
 
     if-nez p3, :cond_5
 
-    sget-boolean p3, Lmiui/os/Build;->IS_TABLET:Z
+    sget-boolean p3, Lmiuix/os/Build;->IS_TABLET:Z
 
     if-eqz p3, :cond_7
 

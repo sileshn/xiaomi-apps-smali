@@ -46,7 +46,7 @@
     invoke-super {p0, p1}, Lcom/miui/gallery/gallerywidget/CustomWidgetProviderBase;->onEnabled(Landroid/content/Context;)V
 
     .line 28
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    sget-boolean p1, Lmiuix/os/Build;->IS_TABLET:Z
 
     if-nez p1, :cond_0
 

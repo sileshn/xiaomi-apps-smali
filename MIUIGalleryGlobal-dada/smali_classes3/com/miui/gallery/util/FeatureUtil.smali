@@ -218,7 +218,7 @@
     .locals 2
 
     .line 30
-    sget-object v0, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     const-string v1, "elish"
 
@@ -323,7 +323,7 @@
     .locals 1
 
     .line 49
-    sget-boolean v0, Lmiui/os/Build;->IS_GLOBAL_BUILD:Z
+    const/16 v0, 0x1
 
     xor-int/lit8 v0, v0, 0x1
 

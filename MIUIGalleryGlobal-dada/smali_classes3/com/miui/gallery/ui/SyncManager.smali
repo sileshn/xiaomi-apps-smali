@@ -417,7 +417,7 @@
     move-result-object v0
 
     .line 182
-    sget-boolean v1, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean v1, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     if-eqz v1, :cond_0
 
@@ -446,7 +446,7 @@
 
     if-nez p0, :cond_0
 
-    sget-boolean p0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean p0, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     if-eqz p0, :cond_1
 
@@ -488,7 +488,7 @@
 
     if-nez p0, :cond_0
 
-    sget-boolean p0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean p0, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     if-eqz p0, :cond_1
 

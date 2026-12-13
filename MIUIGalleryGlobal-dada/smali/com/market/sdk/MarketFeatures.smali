@@ -238,7 +238,7 @@
 
     .line 43
     :try_start_0
-    sget-boolean v0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean v0, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     if-eqz v0, :cond_2
 
@@ -281,7 +281,7 @@
 
     .line 46
     :cond_2
-    sget-boolean v0, Lmiui/os/Build;->IS_MIPAD:Z
+    sget-boolean v0, Lmiuix/os/Build;->IS_TABLET:Z
 
     if-eqz v0, :cond_3
 

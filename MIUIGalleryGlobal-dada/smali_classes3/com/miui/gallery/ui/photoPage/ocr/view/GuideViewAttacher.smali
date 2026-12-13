@@ -90,7 +90,7 @@
     .end annotation
 
     .line 114
-    sget-boolean p0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean p0, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     if-eqz p0, :cond_0
 

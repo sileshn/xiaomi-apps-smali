@@ -136,7 +136,7 @@
     .locals 1
 
     .line 77
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    sget-boolean v0, Lmiuix/os/Build;->IS_TABLET:Z
 
     if-eqz v0, :cond_0
 

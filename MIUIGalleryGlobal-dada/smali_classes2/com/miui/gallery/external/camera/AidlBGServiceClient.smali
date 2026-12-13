@@ -169,7 +169,7 @@
     .line 135
     const-string/jumbo v0, "vendor.xiaomi.hardware.aidlbgservice.IBGService/default"
 
-    invoke-static {v0}, Lmiui/cloud/os/ServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
+    invoke-static {v0}, Landroid/os/ServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
 
     move-result-object v0
 

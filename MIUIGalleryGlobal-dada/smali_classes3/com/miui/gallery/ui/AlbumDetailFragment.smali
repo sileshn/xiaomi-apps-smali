@@ -628,7 +628,7 @@
 
     if-eqz v1, :cond_1
 
-    sget-boolean v1, Lmiui/os/Build;->IS_GLOBAL_BUILD:Z
+    const/16 v1, 0x1
 
     if-nez v1, :cond_1
 

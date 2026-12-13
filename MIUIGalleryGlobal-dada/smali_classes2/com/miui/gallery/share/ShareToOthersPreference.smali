@@ -406,7 +406,7 @@
     invoke-interface {v3, v4, v5}, Lmiuix/animation/ITouchStyle;->handleTouchOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
 
     .line 59
-    sget-boolean v3, Lmiui/os/Build;->IS_GLOBAL_BUILD:Z
+    const/16 v3, 0x1
 
     const/16 v5, 0x8
 

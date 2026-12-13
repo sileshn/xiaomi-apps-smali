@@ -43,7 +43,7 @@
     .locals 2
 
     .line 30
-    invoke-static {}, Lmiui/os/Build;->getRegion()Ljava/lang/String;
+    invoke-static {}, Lcom/miui/settings/Settings;->getRegion()Ljava/lang/String;
 
     move-result-object v0
 
@@ -60,7 +60,7 @@
     .locals 3
 
     .line 22
-    sget-boolean v0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    sget-boolean v0, Lmiuix/os/Build;->IS_INTERNATIONAL_BUILD:Z
 
     const/4 v1, 0x1
 
