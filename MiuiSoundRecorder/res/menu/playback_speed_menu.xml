@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/playback_speed_group_speed" app:hyperMenuItemGroupId="1">
+        <item android:id="@id/menu_speed_05x" android:title="@string/playback_speed_05x" android:checkable="true" />
+        <item android:id="@id/menu_speed_10x" android:title="@string/playback_speed_10x" android:checkable="true" />
+        <item android:id="@id/menu_speed_15x" android:title="@string/playback_speed_15x" android:checkable="true" />
+        <item android:id="@id/menu_speed_20x" android:title="@string/playback_speed_20x" android:checkable="true" />
+    </group>
+    <group android:id="@id/playback_speed_group_toggles" app:hyperMenuItemGroupId="2" app:hyperMenuItemMultiSelect="true">
+        <item android:id="@id/menu_voice_enhance" android:title="@string/open_voice_enhancement" android:checkable="true" app:hyperMenuItemSubtitle="@string/voice_enhance_subtitle" />
+        <item android:id="@id/menu_skip_silence" android:title="@string/skip_silence" android:checkable="true" />
+    </group>
+    <group android:id="@id/playback_speed_group_test" app:hyperMenuItemGroupId="3">
+        <item android:id="@id/menu_test_outline_summary" android:title="@string/test_request_outline_summary" />
+        <item android:id="@id/menu_test_mark_summary" android:title="@string/test_request_mark_summary" />
+    </group>
+</menu>

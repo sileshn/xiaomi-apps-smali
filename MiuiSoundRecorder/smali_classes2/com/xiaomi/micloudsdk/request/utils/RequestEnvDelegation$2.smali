@@ -1,0 +1,139 @@
+.class Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/xiaomi/micloudsdk/request/utils/RequestContext$RequestEnv;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation;->toRequestContext_RequestEnv(Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;)Lcom/xiaomi/micloudsdk/request/utils/RequestContext$RequestEnv;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+
+# direct methods
+.method public constructor <init>(Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAccountName()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->getAccountName()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getAutoRetryInterval()J
+    .locals 2
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->getAutoRetryInterval()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public getMaxRetryCount()I
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->getMaxRetryCount()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public getUserAgent()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->getUserAgent()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public invalidateAuthToken()V
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->invalidateAuthToken()V
+
+    return-void
+.end method
+
+.method public queryAuthToken()Lcom/xiaomi/micloudsdk/data/IAuthToken;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lmicloud/compat/independent/request/QueryAuthTokenException;
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->queryAuthToken()Lcom/xiaomi/micloudsdk/data/IAuthToken;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public queryEncryptedAccountName()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->queryEncryptedAccountName()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public shouldUpdateHost()Z
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/micloudsdk/request/utils/RequestEnvDelegation$2;->val$env:Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;
+
+    invoke-interface {p0}, Lcom/xiaomi/micloudsdk/request/utils/Request$RequestEnv;->shouldUpdateHost()Z
+
+    move-result p0
+
+    return p0
+.end method

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Azerski</item>
+        <item>Malajski</item>
+        <item>Češki</item>
+        <item>Njemački</item>
+        <item>Engleski</item>
+        <item>Španjolski</item>
+        <item>Francuski</item>
+        <item>Indonezijski</item>
+        <item>Talijanski</item>
+        <item>Mađarski</item>
+        <item>Nizozemski</item>
+        <item>Uzbečki</item>
+        <item>Poljski</item>
+        <item>Portugalski</item>
+        <item>Rumunjski</item>
+        <item>Slovački</item>
+        <item>Vijetnamski</item>
+        <item>Turski</item>
+        <item>Grčki</item>
+        <item>Kazaški</item>
+        <item>Ruski</item>
+        <item>Arapski</item>
+        <item>Hindi</item>
+        <item>Tajlandski</item>
+        <item>Burmanski</item>
+        <item>Korejski</item>
+        <item>Japanski</item>
+        <item>Pojednostavljeni kineski jezik</item>
+        <item>Tradicionalni kineski jezik (regija Tajvana)</item>
+        <item>Tradicionalni kineski jezik (Hong Kong SAR)</item>
+        <item>Filipinski jezik</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>azerski</item>
+        <item>Malajski</item>
+        <item>Češki</item>
+        <item>Njemački</item>
+        <item>Engleski</item>
+        <item>Španjolski</item>
+        <item>Francuski</item>
+        <item>Indonezijski</item>
+        <item>Talijanski</item>
+        <item>Nizozemski</item>
+        <item>uzbečki</item>
+        <item>Poljski</item>
+        <item>Portugalski</item>
+        <item>Rumunjski</item>
+        <item>Slovački</item>
+        <item>Vijetnamski</item>
+        <item>Turski</item>
+        <item>Grčki</item>
+        <item>kazaški</item>
+        <item>Ruski</item>
+        <item>arapski</item>
+        <item>Hindi</item>
+        <item>Tajlandski</item>
+        <item>Burmanski</item>
+        <item>Korejski</item>
+        <item>Japanski</item>
+        <item>kineski (mandarinski)</item>
+        <item>kineski (kantonski)</item>
+        <item>filipino</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Glazba</item>
+        <item>Glas</item>
+        <item>Intervju</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Glazba</item>
+        <item>Glas</item>
+        <item>Intervju</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Muško</item>
+        <item>Žensko</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Kineski</item>
+        <item>Engleski</item>
+        <item>Njemački</item>
+        <item>Ruski</item>
+        <item>Francuski</item>
+        <item>Korejski</item>
+        <item>Portugalski</item>
+        <item>Japanski</item>
+        <item>Španjolski</item>
+        <item>Talijanski</item>
+        <item>Hindi</item>
+        <item>Indonezijski</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Visoka</item>
+        <item>Standardna</item>
+        <item>Niska</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Glazba</item>
+        <item>Glas</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Dijeljenje zvuka</item>
+        <item>Podijeli tekst</item>
+    </string-array>
+</resources>

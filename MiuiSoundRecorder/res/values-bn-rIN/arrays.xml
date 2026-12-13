@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>আজারবাইজান</item>
+        <item>মালয়</item>
+        <item>চেক</item>
+        <item>জাৰ্মান</item>
+        <item>ইংরেজি</item>
+        <item>স্প্যানিশ</item>
+        <item>ফরাসি</item>
+        <item>ইন্দোনেশিয়ান</item>
+        <item>ইতালিয়ান</item>
+        <item>হাঙ্গেরিয়ান</item>
+        <item>ডাচ</item>
+        <item>উজবেক</item>
+        <item>পোলিশ</item>
+        <item>পোর্তুগিজ</item>
+        <item>রোমেনিয়ান</item>
+        <item>স্লোভাক</item>
+        <item>ভিয়েতনামিজ</item>
+        <item>টার্কিশ</item>
+        <item>গ্রিক</item>
+        <item>কাজাক</item>
+        <item>রাশিয়ান</item>
+        <item>আরবি</item>
+        <item>হিন্দি</item>
+        <item>থাই</item>
+        <item>বার্মিজ</item>
+        <item>কোরিয়ান</item>
+        <item>জাপানি</item>
+        <item>সরলীকৃত চাইনিজ</item>
+        <item>ঐতিহ্যগত চাইনিজ (তাইওয়ান অঞ্চল)</item>
+        <item>ঐতিহ্যগত চাইনিজ (হংকং SAR)</item>
+        <item>ফিলিপিনো</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>আজারবাইজান</item>
+        <item>মালয়</item>
+        <item>চেক</item>
+        <item>জাৰ্মান</item>
+        <item>ইংরেজি</item>
+        <item>স্প্যানিশ</item>
+        <item>ফরাসি</item>
+        <item>ইন্দোনেশিয়ান</item>
+        <item>ইতালিয়ান</item>
+        <item>ডাচ</item>
+        <item>উজবেক</item>
+        <item>পোলিশ</item>
+        <item>পোর্তুগিজ</item>
+        <item>রোমেনিয়ান</item>
+        <item>স্লোভাক</item>
+        <item>ভিয়েতনামিজ</item>
+        <item>টার্কিশ</item>
+        <item>গ্রিক</item>
+        <item>কাজাক</item>
+        <item>রাশিয়ান</item>
+        <item>আরবি</item>
+        <item>হিন্দি</item>
+        <item>থাই</item>
+        <item>বার্মিজ</item>
+        <item>কোরিয়ান</item>
+        <item>জাপানি</item>
+        <item>চাইনিজ (ম্য়ান্ডারিন)</item>
+        <item>চাইনিজ (ক্য়ান্টনিজ)</item>
+        <item>ফিলিপিনো</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>মিউজিক</item>
+        <item>কণ্ঠস্বর</item>
+        <item>সাক্ষাৎকার</item>
+        <item>এইচ ডি</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>মিউজিক</item>
+        <item>কণ্ঠস্বর</item>
+        <item>সাক্ষাৎকার</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>পুরুষ</item>
+        <item>মহিলা</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>চিনা</item>
+        <item>ইংরেজি</item>
+        <item>জাৰ্মান</item>
+        <item>রাশিয়ান</item>
+        <item>ফরাসি</item>
+        <item>কোরিয়ান</item>
+        <item>পোর্তুগিজ</item>
+        <item>জাপানি</item>
+        <item>স্প্যানিশ</item>
+        <item>ইতালিয়ান</item>
+        <item>হিন্দি</item>
+        <item>ইন্দোনেশিয়ান</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>উচ্চ</item>
+        <item>সাধারণ</item>
+        <item>নিম্ন</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>মিউজিক</item>
+        <item>কণ্ঠস্বর</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>অডিও শেয়ার করুন</item>
+        <item>টেকস্ট শেয়ার করুন</item>
+    </string-array>
+</resources>

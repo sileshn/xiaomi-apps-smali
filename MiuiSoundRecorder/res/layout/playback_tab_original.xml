@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ai_content" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="12.0dp" app:scrollableView="@id/ai_recognition_list">
+        <com.android.soundrecorder.view.recyclerview.header.HeaderRecyclerView android:id="@id/ai_recognition_list" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </miuix.springback.view.SpringBackLayout>
+    <ImageView android:layout_gravity="end|bottom" android:id="@id/back_playback" android:visibility="gone" android:layout_width="54.0dp" android:layout_height="46.0dp" android:src="@drawable/img_location" android:contentDescription="@string/talkback_return_playback_location" android:layout_marginEnd="@dimen/img_location_margin_end_playback_fragment" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="60.0dp" android:width="60.0dp" android:viewportWidth="21.0" android:viewportHeight="21.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/bottom_sheet_recorder_color" android:pathData="M10,10m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="@color/recorder_main_line_color_component" android:pathData="M10,10m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="#787e96" android:pathData="M8.891,4.987C8.377,4.474 7.5,4.838 7.5,5.564L7.5,10.914C7.5,10.92 7.5,10.926 7.5,10.932V14.639C7.5,14.978 7.775,15.253 8.114,15.253C8.453,15.253 8.728,14.978 8.728,14.639V11.73H13.683C14.41,11.73 14.774,10.85 14.259,10.337L8.891,4.987Z" android:fillType="evenOdd" />
+</vector>

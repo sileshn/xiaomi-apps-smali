@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory>
+        <miuix.preference.TextPreference android:title="@string/permission_record" android:key="key_record_audio" android:summary="@string/permission_record_description" />
+        <miuix.preference.TextPreference android:key="key_storage" android:summary="@string/permission_storage_description" app:title="@string/permission_storage" />
+        <miuix.preference.TextPreference android:title="@string/permission_read_phone_state" android:key="key_read_phone_state" android:summary="@string/permission_read_phone_state_description" />
+        <miuix.preference.TextPreference android:title="@string/permission_bluetooth" android:key="key_bluetooth_connect" android:summary="@string/permission_bluetooth_dialog_description" />
+    </PreferenceCategory>
+</PreferenceScreen>

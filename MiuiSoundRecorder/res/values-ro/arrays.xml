@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Azeră</item>
+        <item>Malaeză</item>
+        <item>Cehă</item>
+        <item>Germană</item>
+        <item>Engleză</item>
+        <item>Spaniolă</item>
+        <item>Franceză</item>
+        <item>Indoneziană</item>
+        <item>Italiană</item>
+        <item>Maghiară</item>
+        <item>Olandeză</item>
+        <item>Uzbecă</item>
+        <item>Poloneză</item>
+        <item>Portugheză</item>
+        <item>Română</item>
+        <item>Slovacă</item>
+        <item>Vietnameză</item>
+        <item>Turcă</item>
+        <item>Greacă</item>
+        <item>Kazahă</item>
+        <item>Rusă</item>
+        <item>Arabă</item>
+        <item>Hindi</item>
+        <item>Thailandeză</item>
+        <item>Birmană</item>
+        <item>Coreeană</item>
+        <item>Japoneză</item>
+        <item>Chineză simplificată</item>
+        <item>Chineză tradițională (regiunea Taiwan)</item>
+        <item>Chineză tradițională (Hong Kong SAR)</item>
+        <item>Filipineză</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Azeră</item>
+        <item>Malaeză</item>
+        <item>Cehă</item>
+        <item>Germană</item>
+        <item>Engleză</item>
+        <item>Spaniolă</item>
+        <item>Franceză</item>
+        <item>Indoneziană</item>
+        <item>Italiană</item>
+        <item>Olandeză</item>
+        <item>Uzbecă</item>
+        <item>Poloneză</item>
+        <item>Portugheză</item>
+        <item>Română</item>
+        <item>Slovacă</item>
+        <item>Vietnameză</item>
+        <item>Turcă</item>
+        <item>Greacă</item>
+        <item>Kazahă</item>
+        <item>Rusă</item>
+        <item>Arabă</item>
+        <item>Hindi</item>
+        <item>Thailandeză</item>
+        <item>Birmană</item>
+        <item>Coreeană</item>
+        <item>Japoneză</item>
+        <item>Chineză (Mandarină)</item>
+        <item>Chineza (Cantoneză)</item>
+        <item>Filipineză</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Muzică</item>
+        <item>Voce</item>
+        <item>Interviu</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Muzică</item>
+        <item>Voce</item>
+        <item>Interviu</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Bărbat</item>
+        <item>Femeie</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Chineză</item>
+        <item>Engleză</item>
+        <item>Germană</item>
+        <item>Rusă</item>
+        <item>Franceză</item>
+        <item>Coreeană</item>
+        <item>Portugheză</item>
+        <item>Japoneză</item>
+        <item>Spaniolă</item>
+        <item>Italiană</item>
+        <item>Hindi</item>
+        <item>Indoneziană</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Înalt</item>
+        <item>Standard</item>
+        <item>Joasă</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Muzică</item>
+        <item>Voce</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Partajează audio</item>
+        <item>Partajează text</item>
+    </string-array>
+</resources>

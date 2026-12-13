@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:miuix="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/sticky_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <miuix.miuixbasewidget.widget.FilterSortView2 android:id="@id/record_tabs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/playback_tabs_margin_start_or_end" android:layout_marginEnd="@dimen/playback_tabs_margin_start_or_end" miuix:layoutConfig="compact">
+            <view android:id="@id/tab_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_all" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+            <view android:id="@id/tab_record" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_record" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+            <view android:id="@id/tab_call" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_call" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+            <view android:id="@id/tab_apps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_apps" miuix:indicatorVisibility="gone" class="miuix.miuixbasewidget.widget.FilterSortView2$TabView" />
+        </miuix.miuixbasewidget.widget.FilterSortView2>
+        <TextView android:textSize="14.0sp" android:textColor="@color/grey_level1" android:gravity="start" android:layout_gravity="start" android:id="@id/search_result_count" android:background="@color/preview_activity_list_content_bg" android:paddingTop="20.0dp" android:paddingBottom="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAlignment="viewStart" android:paddingStart="@dimen/record_list_item_margin" android:paddingEnd="@dimen/record_list_item_margin" />
+    </LinearLayout>
+</FrameLayout>

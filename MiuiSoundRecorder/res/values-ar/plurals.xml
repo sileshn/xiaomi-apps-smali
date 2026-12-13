@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="zero">%d عنصر</item>
+        <item quantity="one">%d عنصر</item>
+        <item quantity="two">%d عناصر</item>
+        <item quantity="few">%d عناصر</item>
+        <item quantity="many">%d عنصر</item>
+        <item quantity="other">%d عنصر</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="zero">حذف %d تسجيل من Cloud؟</item>
+        <item quantity="one">حذف %d تسجيل من Cloud؟</item>
+        <item quantity="two">حذف %d تسجيلات من Cloud؟</item>
+        <item quantity="few">حذف %d تسجيلات من Cloud؟</item>
+        <item quantity="many">حذف %d تسجيل من Cloud؟</item>
+        <item quantity="other">حذف %d تسجيل من Cloud؟</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="zero">حذف %d تسجيل؟</item>
+        <item quantity="one">حذف %d تسجيل؟</item>
+        <item quantity="two">حذف %d تسجيلات؟</item>
+        <item quantity="few">حذف %d تسجيلات؟</item>
+        <item quantity="many">حذف %d تسجيل؟</item>
+        <item quantity="other">حذف %d تسجيل؟</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="zero">خلال ١ ساعة</item>
+        <item quantity="one">خلال ١ ساعة</item>
+        <item quantity="two">خلال ١ ساعة</item>
+        <item quantity="few">خلال ١ ساعة</item>
+        <item quantity="many">خلال ١ ساعة</item>
+        <item quantity="other">خلال ١ ساعة</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="zero">في نصف ساعة</item>
+        <item quantity="one">في نصف ساعة</item>
+        <item quantity="two">في نصف ساعة</item>
+        <item quantity="few">في نصف ساعة</item>
+        <item quantity="many">في نصف ساعة</item>
+        <item quantity="other">في نصف ساعة</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="zero">فوراً</item>
+        <item quantity="one">فوراً</item>
+        <item quantity="two">فوراً</item>
+        <item quantity="few">فوراً</item>
+        <item quantity="many">فوراً</item>
+        <item quantity="other">فوراً</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="zero">في %d دقيقة</item>
+        <item quantity="one">في دقيقة</item>
+        <item quantity="two">في %d دقائق</item>
+        <item quantity="few">في %d دقائق</item>
+        <item quantity="many">في %d دقيقة</item>
+        <item quantity="other">في %d دقيقة</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="zero">%d عنصر</item>
+        <item quantity="one">%d عنصر</item>
+        <item quantity="two">%d عناصر</item>
+        <item quantity="few">%d عناصر</item>
+        <item quantity="many">%d عنصر</item>
+        <item quantity="other">%d عنصر</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="zero">%d عنصر محدد</item>
+        <item quantity="one">%d عنصر محدد</item>
+        <item quantity="two">%d عناصر محددة</item>
+        <item quantity="few">%d عناصر محددة</item>
+        <item quantity="many">%d عنصر محدد</item>
+        <item quantity="other">%d عنصر محدد</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="zero">المساحة منخفضة (أقل من %d دقيقة)</item>
+        <item quantity="one">المساحة منخفضة (أقل من %d دقيقة)</item>
+        <item quantity="two">المساحة منخفضة (أقل من %d دقائق)</item>
+        <item quantity="few">المساحة منخفضة (أقل من %d دقائق)</item>
+        <item quantity="many">المساحة منخفضة (أقل من %d دقيقة)</item>
+        <item quantity="other">المساحة منخفضة (أقل من %d دقيقة)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="zero">منذ %d دق</item>
+        <item quantity="one">منذ دقيقة</item>
+        <item quantity="two">منذ %d دق</item>
+        <item quantity="few">منذ %d دق</item>
+        <item quantity="many">منذ %d دق</item>
+        <item quantity="other">منذ %d دق</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="zero">يمكن استرداد السجلات المحذوفة خلال %d يوم</item>
+        <item quantity="one">يمكن استرداد السجلات المحذوفة خلال %d يوم</item>
+        <item quantity="two">يمكن استرداد السجلات المحذوفة خلال %d أيام</item>
+        <item quantity="few">يمكن استرداد السجلات المحذوفة خلال %d أيام</item>
+        <item quantity="many">يمكن استرداد السجلات المحذوفة خلال %d يوم</item>
+        <item quantity="other">يمكن استرداد السجلات المحذوفة خلال %d يوم</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="zero">تم تنزيل %d تسجيل</item>
+        <item quantity="one">تم تنزيل %d تسجيل</item>
+        <item quantity="two">تم تنزيل %d تسجيلات</item>
+        <item quantity="few">تم تنزيل %d تسجيلات</item>
+        <item quantity="many">تم تنزيل %d تسجيل</item>
+        <item quantity="other">تم تنزيل %d تسجيل</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="zero">تعذر إنشاء %d مجلد بسبب خطأ غير معروف.</item>
+        <item quantity="one">تعذر إنشاء %d مجلد بسبب خطأ غير معروف.</item>
+        <item quantity="two">تعذر إنشاء %d مجلدات بسبب خطأ غير معروف.</item>
+        <item quantity="few">تعذر إنشاء %d مجلدات بسبب خطأ غير معروف.</item>
+        <item quantity="many">تعذر إنشاء %d مجلد بسبب خطأ غير معروف.</item>
+        <item quantity="other">تعذر إنشاء %d مجلد بسبب خطأ غير معروف.</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="zero">%d تسجيل</item>
+        <item quantity="one">%d تسجيل</item>
+        <item quantity="two">%d تسجيلات</item>
+        <item quantity="few">%d تسجيلات</item>
+        <item quantity="many">%d تسجيل</item>
+        <item quantity="other">%d تسجيل</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="zero">%d تسجيل</item>
+        <item quantity="one">%d تسجيل</item>
+        <item quantity="two">%d تسجيلات</item>
+        <item quantity="few">%d تسجيلات</item>
+        <item quantity="many">%d تسجيل</item>
+        <item quantity="other">%d تسجيل</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="zero">%d تسجيل مكالمة</item>
+        <item quantity="one">%d تسجيل مكالمة</item>
+        <item quantity="two">%d تسجيلات مكالمات</item>
+        <item quantity="few">%d تسجيلات مكالمات</item>
+        <item quantity="many">%d تسجيل مكالمة</item>
+        <item quantity="other">%d تسجيل مكالمة</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="zero">%d تسجيل راديو</item>
+        <item quantity="one">%d تسجيل راديو</item>
+        <item quantity="two">%d تسجيلات راديو</item>
+        <item quantity="few">%d تسجيلات راديو</item>
+        <item quantity="many">%d تسجيل راديو</item>
+        <item quantity="other">%d تسجيل راديو</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="zero">%d تسجيل صوتي</item>
+        <item quantity="one">%d تسجيل صوتي</item>
+        <item quantity="two">%d تسجيلات صوتية</item>
+        <item quantity="few">%d تسجيلات صوتية</item>
+        <item quantity="many">%d تسجيل صوتي</item>
+        <item quantity="other">%d تسجيل صوتي</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="zero">تم العثور على %d تسجيل</item>
+        <item quantity="one">تم العثور على %d تسجيل</item>
+        <item quantity="two">تم العثور على %d تسجيلات</item>
+        <item quantity="few">حذف %d تسجيلات</item>
+        <item quantity="many">تم العثور على %d تسجيل</item>
+        <item quantity="other">تم العثور على %d تسجيل</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="zero">تبقى %d يوم</item>
+        <item quantity="one">تبقى %d يوم</item>
+        <item quantity="two">تبقى %d أيام</item>
+        <item quantity="few">تبقى %d أيام</item>
+        <item quantity="many">تبقى %d يوم</item>
+        <item quantity="other">تبقى %d يوم</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="zero">هل تريد حذف %d تسجيل محدد نهائيًا؟</item>
+        <item quantity="one">هل تريد حذف %d تسجيل محدد نهائيًا؟</item>
+        <item quantity="two">هل تريد حذف %d تسجيلات محددة نهائيًا؟</item>
+        <item quantity="few">هل تريد حذف %d تسجيلات محددة نهائيًا؟</item>
+        <item quantity="many">هل تريد حذف %d تسجيل محدد نهائيًا؟</item>
+        <item quantity="other">هل تريد حذف %d تسجيل محدد نهائيًا؟</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="zero">لم تتم مزامنة %d</item>
+        <item quantity="one">لم تتم مزامنة %d</item>
+        <item quantity="two">لم تتم مزامنة %d</item>
+        <item quantity="few">لم تتم مزامنة %d</item>
+        <item quantity="many">لم تتم مزامنة %d</item>
+        <item quantity="other">لم تتم مزامنة %d</item>
+    </plurals>
+</resources>

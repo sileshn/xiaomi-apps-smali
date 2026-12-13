@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="one">%d உருப்படி</item>
+        <item quantity="other">%d உருப்படிகள்</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="one">கிளவுடிலிருந்து%d ரெக்கார்டிங்கை நீக்க வேண்டுமா?</item>
+        <item quantity="other">கிளவுடிலிருந்து %d ரெக்கார்டிங்குகளை நீக்க வேண்டுமா?</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="one">%d பதிவை நீக்கவா?</item>
+        <item quantity="other">%d பதிவுகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 மணி நேரத்தில்</item>
+        <item quantity="other">1 மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">அரை மணி நேரத்தில்</item>
+        <item quantity="other">அரை மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">உடனடியாக</item>
+        <item quantity="other">உடனடியாக</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 நிமிடத்தில்</item>
+        <item quantity="other">%d நிமிடங்களில்</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="one">%d உருப்படி</item>
+        <item quantity="other">%d உருப்படிகள்</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d உருப்படி தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="other">%d உருப்படிகள் தேர்ந்தெடுக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="one">சேமிப்பிடம் குறைவு (%d நிமிடத்தை விடக் குறைவு)</item>
+        <item quantity="other">குறைந்த சேமிப்பு (%d ஐ விடக் குறைவான நிமிடங்கள்)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 நிமிடம் முன்பு</item>
+        <item quantity="other">%d நிமிடங்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="one">நீக்கப்பட்ட பதிவுகளை %d நாளுக்குள் மீட்டெடுக்க முடியும்</item>
+        <item quantity="other">நீக்கப்பட்ட பதிவுகளை %d நாட்களுக்குள் மீட்டெடுக்க முடியும்</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="one">%d பதிவு பதிவிறக்கப்பட்டது</item>
+        <item quantity="other">%d பதிவுகள் பதிவிறக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="one">தெரியாத பிழையின் காரணமாக %d உருப்படியை மீட்டெடுக்க முடியவில்லை.</item>
+        <item quantity="other">தெரியாத பிழையின் காரணமாக %d உருப்படிகளை மீட்டெடுக்க முடியவில்லை.</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="one">%d ரெக்கார்டிங்</item>
+        <item quantity="other">%d ரெக்கார்டிங்குகள்</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="one">%d ரெக்கார்டிங்</item>
+        <item quantity="other">%d ரெக்கார்டிங்குகள்</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="one">%d அழைப்பு பதிவு</item>
+        <item quantity="other">%d அழைப்பு பதிவுகள்</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="one">%d ரேடியோ ரெக்கார்டிங்</item>
+        <item quantity="other">%d ரேடியோ ரெக்கார்டிங்குகள்</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="one">%d ஆடியோ ரெக்கார்டிங்</item>
+        <item quantity="other">%d ஆடியோ ரெக்கார்டிங்குகள்</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="one">%d ரெக்கார்டிங் கிடைத்தது</item>
+        <item quantity="other">%d ரெக்கார்டிங்குகள் கிடைத்தன</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="one">%d நாள் மீதமுள்ளது</item>
+        <item quantity="other">%d நாட்கள் மீதமுள்ளன</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="one">தேர்ந்தெடுத்த %d ரெக்கார்டிங்குகளை நிரந்தரமாக நீக்கவா?</item>
+        <item quantity="other">தேர்ந்தெடுத்த %d ரெக்கார்டிங்குகளை நிரந்தரமாக நீக்கவா?</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="one">%d ஒத்திசைக்கப்படவில்லை</item>
+        <item quantity="other">%d ஒத்திசைக்கப்படவில்லை</item>
+    </plurals>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="one">%d élément</item>
+        <item quantity="other">%d éléments</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="one">Supprimer %d enregistrement depuis the cloud?</item>
+        <item quantity="other">Supprimer %d enregistrements depuis the cloud?</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="one">Supprimer %d enregistrement?</item>
+        <item quantity="other">Supprimer %d enregistrements?</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Dans 1 heure</item>
+        <item quantity="other">Dans 1 heure</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Dans une demi-heure</item>
+        <item quantity="other">Dans une demi-heure</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Immédiatement</item>
+        <item quantity="other">Immédiatement</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">dans 1 minute</item>
+        <item quantity="other">dans %d minutes</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="one">%d élément</item>
+        <item quantity="other">%d éléments</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d élément sélectionné</item>
+        <item quantity="other">%d éléments sélectionnés</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="one">Stockage insuffisant (moins de %d minute)</item>
+        <item quantity="other">Stockage insuffisant (moins de %d minutes)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Il y a 1 minute</item>
+        <item quantity="other">Il y a %d minutes</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="one">Les enregistrements supprimés peuvent être restaurés dans %d jour</item>
+        <item quantity="other">Les enregistrements supprimés peuvent être restaurés dans %d jours</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="one">%d enregistrement téléchargé</item>
+        <item quantity="other">%d enregistrements téléchargés</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="one">"Impossible de restaurer %d élément en raison d'une erreur inconnue."</item>
+        <item quantity="other">"Impossible de restaurer %d éléments en raison d'une erreur inconnue."</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="one">%d enregistrement</item>
+        <item quantity="other">%d enregistrements</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="one">%d enregistrement</item>
+        <item quantity="other">%d enregistrements</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="one">"%d enregistrements d'appel"</item>
+        <item quantity="other">"%d enregistrement d'appels"</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="one">%d enregistrement radio</item>
+        <item quantity="other">%d enregistrements radio</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="one">%d enregistrement audio</item>
+        <item quantity="other">%d enregistrements audio</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="one">%d enregistrement trouvé</item>
+        <item quantity="other">%d enregistrements trouvés</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="one">%d jour restant</item>
+        <item quantity="other">%d jours restants</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="one">Supprimer %d enregistrement sélectionné définitivement?</item>
+        <item quantity="other">Supprimer %d enregistrements sélectionnés définitivement?</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="one">%d non synchronisé</item>
+        <item quantity="other">%d non synchronisés</item>
+    </plurals>
+</resources>

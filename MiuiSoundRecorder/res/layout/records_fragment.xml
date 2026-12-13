@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingTop="@dimen/record_fragment_padding_top" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/recycle_view">
+        <com.android.soundrecorder.view.BaseRecyclerView android:id="@id/recycle_view" android:paddingTop="4.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:overScrollMode="ifContentScrolls" />
+    </miuix.springback.view.SpringBackLayout>
+    <miuix.springback.view.SpringBackLayout android:id="@id/records_search_spring_back_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" app:scrollableView="@id/empty_nsv">
+        <androidx.core.widget.NestedScrollView android:id="@id/empty_nsv" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ViewStub android:layout_gravity="center_horizontal" android:id="@id/view_stub_empty_records" android:layout="@layout/layout_empty_records" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/layout_empty_records_margin_bottom" />
+                <RelativeLayout android:orientation="vertical" android:id="@id/ll_search_empty" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include layout="@layout/layout_build_db_tips" />
+                    <TextView android:textSize="13.799988sp" android:textColor="@color/empty_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/search_empty_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/record_list_item_margin" android:text="@string/search_empty" android:layout_centerInParent="true" />
+                </RelativeLayout>
+            </FrameLayout>
+        </androidx.core.widget.NestedScrollView>
+    </miuix.springback.view.SpringBackLayout>
+</FrameLayout>

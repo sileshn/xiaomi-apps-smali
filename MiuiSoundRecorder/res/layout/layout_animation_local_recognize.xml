@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_animation_recognize" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.androidbasewidget.widget.ProgressBar android:id="@id/miui_progressbar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/recognize_btn_text_size" android:textColor="@color/offline_recognize_color" android:id="@id/recognize_state_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.4499817dp" android:layout_below="@id/miui_progressbar" />
+</LinearLayout>

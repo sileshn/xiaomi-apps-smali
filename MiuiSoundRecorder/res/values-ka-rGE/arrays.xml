@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>აზერბაიჯანული</item>
+        <item>მალაიზიური</item>
+        <item>ჩეხური</item>
+        <item>გერმანული</item>
+        <item>ინგლისური</item>
+        <item>ესპანური</item>
+        <item>ფრანგული</item>
+        <item>ინდონეზიური</item>
+        <item>იტალიური</item>
+        <item>უნგრული</item>
+        <item>ჰოლანდიური</item>
+        <item>უზბეკური</item>
+        <item>პოლონური</item>
+        <item>პორტუგალიური</item>
+        <item>რუმინული</item>
+        <item>სლოვაკური</item>
+        <item>ვიეტნამური</item>
+        <item>თურქული</item>
+        <item>ბერძნული</item>
+        <item>ყაზახური</item>
+        <item>რუსული</item>
+        <item>არაბული</item>
+        <item>ჰინდი</item>
+        <item>ტაილანდური</item>
+        <item>ბირმული</item>
+        <item>კორეული</item>
+        <item>იაპონური</item>
+        <item>გამარტივებული ჩინური</item>
+        <item>ტრადიციული ჩინური (თაივანის რეგიონი)</item>
+        <item>ტრადიციული ჩინური (ჰონგ-კონგის ადმინისტრაციული რეგიონი)</item>
+        <item>ფილიპინური</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>აზერბაიჯანული</item>
+        <item>მალაიზიური</item>
+        <item>ჩეხური</item>
+        <item>გერმანული</item>
+        <item>ინგლისური</item>
+        <item>ესპანური</item>
+        <item>ფრანგული</item>
+        <item>ინდონეზიური</item>
+        <item>იტალიური</item>
+        <item>ჰოლანდიური</item>
+        <item>უზბეკური</item>
+        <item>პოლონური</item>
+        <item>პორტუგალიური</item>
+        <item>რუმინული</item>
+        <item>სლოვაკური</item>
+        <item>ვიეტნამური</item>
+        <item>თურქული</item>
+        <item>ბერძნული</item>
+        <item>ყაზახური</item>
+        <item>რუსული</item>
+        <item>არაბული</item>
+        <item>ჰინდი</item>
+        <item>ტაილანდური</item>
+        <item>ბირმული</item>
+        <item>კორეული</item>
+        <item>იაპონური</item>
+        <item>ჩინური (მანდარინი)</item>
+        <item>ჩინური (კანტონური)</item>
+        <item>ფილიპინური</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>მუსიკა</item>
+        <item>ხმა</item>
+        <item>ინტერვიუ</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>მუსიკა</item>
+        <item>ხმა</item>
+        <item>ინტერვიუ</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>მამრობითი</item>
+        <item>მდედრობითი</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>ჩინური</item>
+        <item>ინგლისური</item>
+        <item>გერმანული</item>
+        <item>რუსული</item>
+        <item>ფრანგული</item>
+        <item>კორეული</item>
+        <item>პორტუგალიური</item>
+        <item>იაპონური</item>
+        <item>ესპანური</item>
+        <item>იტალიური</item>
+        <item>ჰინდი</item>
+        <item>ინდონეზიური</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>მაღალი</item>
+        <item>სტანდარტული</item>
+        <item>დაბალი</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>მუსიკა</item>
+        <item>ხმა</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>აუდიოს გაზიარება</item>
+        <item>ტექსტის გაზიარება</item>
+    </string-array>
+</resources>

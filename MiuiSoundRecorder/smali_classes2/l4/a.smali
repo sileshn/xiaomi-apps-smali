@@ -1,0 +1,80 @@
+.class public abstract Ll4/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmiuix/appcompat/app/floatingactivity/h;
+
+
+# direct methods
+.method public static h(Landroid/content/Context;)Z
+    .locals 1
+
+    instance-of v0, p0, Lmiuix/appcompat/app/AppCompatActivity;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lmiuix/appcompat/app/AppCompatActivity;
+
+    iget-object p0, p0, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/t;
+
+    invoke-virtual {p0}, Lmiuix/appcompat/app/t;->K()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+
+# virtual methods
+.method public abstract a()Z
+.end method
+
+.method public abstract b()Landroid/view/View;
+.end method
+
+.method public abstract c()Landroid/view/ViewGroup$LayoutParams;
+.end method
+
+.method public abstract d()V
+.end method
+
+.method public abstract e()V
+.end method
+
+.method public abstract f(Landroid/view/View;Z)V
+.end method
+
+.method public abstract g()Z
+.end method
+
+.method public abstract i()V
+.end method
+
+.method public abstract j(Landroid/view/View;Z)Landroid/view/ViewGroup;
+.end method
+
+.method public abstract k(Z)V
+.end method
+
+.method public abstract l(Z)V
+.end method
+
+.method public abstract m(Lmiuix/appcompat/app/floatingactivity/i;)V
+.end method
+
+.method public abstract n()Z
+.end method
+
+.method public abstract o()V
+.end method

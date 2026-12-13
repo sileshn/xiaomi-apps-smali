@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/load_more_group" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/load_more_iv" android:layout_width="12.799988dp" android:layout_height="12.799988dp" android:src="@drawable/ic_load_more" />
+    <TextView android:textSize="12.399994sp" android:textColor="@color/list_item_primary_color" android:id="@id/load_more_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading_more" android:includeFontPadding="false" android:layout_marginStart="7.299988dp" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory>
+        <Preference android:title="@string/view_privacy" android:key="key_view_privacy" />
+        <Preference android:title="@string/user_agreement" android:key="user_agreement" />
+        <Preference android:title="@string/permission_desc" android:key="key_permission_desc" />
+        <Preference android:title="@string/privacy_withdraw" android:key="withdraw_privacy" />
+    </PreferenceCategory>
+    <com.android.soundrecorder.ICPInfoPreference android:persistent="false" android:key="icp_info" />
+</PreferenceScreen>

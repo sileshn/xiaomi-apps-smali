@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.cardview.HyperCardView android:id="@id/outline_summary_container" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:importantForAccessibility="no" app:miuix_shadowDispersion="0.13" style="@style/HyperCardView.DayNight"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/hypercard_bg_color" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="yes" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_summary_unit" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_summary_unit" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_summary" android:importantForAccessibility="no" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/summary_header" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_summary_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/outline_summary_title" android:fontFamily="sans-serif-medium" android:textDirection="locale" android:paddingHorizontal="8.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/playback_duration_color" android:id="@id/outline_information_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/summary_information_tip_below" android:fontFamily="sans-serif" />
+        <LinearLayout android:orientation="vertical" android:id="@id/summary_list" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <miuix.appcompat.widget.Button android:textSize="13.0sp" android:textColor="@color/eighty_percent_black_color" android:layout_gravity="center_horizontal" android:id="@id/btn_summary_more" android:background="@drawable/btn_ai_unit_more_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/outline_summary_expend" android:fontFamily="sans-serif-medium" android:paddingHorizontal="12.0dp" android:paddingVertical="5.5dp" />
+    </LinearLayout>
+</miuix.cardview.HyperCardView>

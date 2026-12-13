@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>अज़रबैजानी</item>
+        <item>मलय</item>
+        <item>चेक</item>
+        <item>जर्मन</item>
+        <item>अंग्रेज़ी</item>
+        <item>स्पैनिश</item>
+        <item>फ़्रेंच</item>
+        <item>इंडोनेशियाई</item>
+        <item>इटालियन</item>
+        <item>हंगरी</item>
+        <item>डच</item>
+        <item>उज़्बेक</item>
+        <item>पोलिश</item>
+        <item>पुर्तगाली</item>
+        <item>रोमानियन</item>
+        <item>स्लोवाक</item>
+        <item>वियतनामी</item>
+        <item>तुर्की</item>
+        <item>यूनानी</item>
+        <item>कज़ाख</item>
+        <item>रूसी</item>
+        <item>अरबी</item>
+        <item>हिन्दी</item>
+        <item>थाई</item>
+        <item>बर्मी</item>
+        <item>कोरियाई</item>
+        <item>जापानी</item>
+        <item>सरलीकृत चीनी</item>
+        <item>पारंपरिक चीनी (ताइवान क्षेत्र)</item>
+        <item>पारंपरिक चीनी (हांग-कांग SAR)</item>
+        <item>फिलिपिनो</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>अज़रबैजानी</item>
+        <item>मलय</item>
+        <item>चेक</item>
+        <item>जर्मन</item>
+        <item>अंग्रेज़ी</item>
+        <item>स्पैनिश</item>
+        <item>फ़्रेंच</item>
+        <item>इंडोनेशियाई</item>
+        <item>इटालियन</item>
+        <item>डच</item>
+        <item>उज़्बेक</item>
+        <item>पोलिश</item>
+        <item>पुर्तगाली</item>
+        <item>रोमानियन</item>
+        <item>स्लोवाक</item>
+        <item>वियतनामी</item>
+        <item>तुर्की</item>
+        <item>यूनानी</item>
+        <item>कज़ाख</item>
+        <item>रूसी</item>
+        <item>अरबी</item>
+        <item>हिन्दी</item>
+        <item>थाई</item>
+        <item>बर्मी</item>
+        <item>कोरियाई</item>
+        <item>जापानी</item>
+        <item>चीनी (मैंडरिन)</item>
+        <item>चीनी (कैंटोनीज़)</item>
+        <item>फिलिपिनो</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>संगीत</item>
+        <item>आवाज़</item>
+        <item>साक्षात्कार</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>संगीत</item>
+        <item>आवाज़</item>
+        <item>साक्षात्कार</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>पुरुष</item>
+        <item>महिला</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>चीनी</item>
+        <item>अंग्रेज़ी</item>
+        <item>जर्मन</item>
+        <item>रूसी</item>
+        <item>फ़्रेंच</item>
+        <item>कोरियाई</item>
+        <item>पुर्तगाली</item>
+        <item>जापानी</item>
+        <item>स्पैनिश</item>
+        <item>इटालियन</item>
+        <item>हिन्दी</item>
+        <item>इंडोनेशियाई</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>उच्च</item>
+        <item>मानक</item>
+        <item>निम्न</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>संगीत</item>
+        <item>आवाज़</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>ऑडियो शेयर करें</item>
+        <item>टेक्स्ट शेयर करें</item>
+    </string-array>
+</resources>

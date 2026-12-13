@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="choose_call_records_count">
+        <item quantity="one">%d елемент</item>
+        <item quantity="other">%d елемента</item>
+    </plurals>
+    <plurals name="confirm_delete_cloud_records">
+        <item quantity="one">Изтриване на %d запис от облака?</item>
+        <item quantity="other">Изтриване на %d записа от облака?</item>
+    </plurals>
+    <plurals name="confirm_delete_records">
+        <item quantity="one">Изтриване на %d запис?</item>
+        <item quantity="other">Изтриване на %d записа?</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">След 1 час</item>
+        <item quantity="other">След 1 час</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">След половин час</item>
+        <item quantity="other">След половин час</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Всеки момент</item>
+        <item quantity="other">Всеки момент</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">след 1 минута</item>
+        <item quantity="other">след %d минути</item>
+    </plurals>
+    <plurals name="local_records_count">
+        <item quantity="one">%d елементи</item>
+        <item quantity="other">%d елементи</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Избран е %d елемент</item>
+        <item quantity="other">Избрани са %d елемента</item>
+    </plurals>
+    <plurals name="notification_warning">
+        <item quantity="one">Малко място (по-малко от %d минута)</item>
+        <item quantity="other">Малко място (по-малко от %d минути)</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Преди 1 минута</item>
+        <item quantity="other">Преди %d минути</item>
+    </plurals>
+    <plurals name="recent_delete_tip">
+        <item quantity="one">Изтритите записи могат да бъдат възстановени в рамките на %d ден</item>
+        <item quantity="other">Изтритите записи могат да бъдат възстановени в рамките на %d дни</item>
+    </plurals>
+    <plurals name="record_downloading_complete_count">
+        <item quantity="one">%d изтеглен запис</item>
+        <item quantity="other">Изтеглени записи: %d</item>
+    </plurals>
+    <plurals name="recovery_failed_dialog_message">
+        <item quantity="one">Неуспешно възстановяване на %d елемент поради неизвестна грешка.</item>
+        <item quantity="other">Неуспешно възстановяване на %d елемента поради неизвестна грешка.</item>
+    </plurals>
+    <plurals name="search_all_records_hint">
+        <item quantity="one">%d запис</item>
+        <item quantity="other">%d записа</item>
+    </plurals>
+    <plurals name="search_app_records_hint">
+        <item quantity="one">%d запис</item>
+        <item quantity="other">%d записа</item>
+    </plurals>
+    <plurals name="search_call_records_hint">
+        <item quantity="one">%d запис на разговор</item>
+        <item quantity="other">%d записа на разговор</item>
+    </plurals>
+    <plurals name="search_fm_records_hint">
+        <item quantity="one">%d радио запис</item>
+        <item quantity="other">%d радио записа</item>
+    </plurals>
+    <plurals name="search_recorder_records_hint">
+        <item quantity="one">%d аудио запис</item>
+        <item quantity="other">%d аудио записа</item>
+    </plurals>
+    <plurals name="search_result">
+        <item quantity="one">Открит е %d запис</item>
+        <item quantity="other">Открити са %d записа</item>
+    </plurals>
+    <plurals name="time_left_for_clear_file">
+        <item quantity="one">Остава %d ден</item>
+        <item quantity="other">Остават %d дни</item>
+    </plurals>
+    <plurals name="trash_box_delete_items">
+        <item quantity="one">Изтриване на %d избран запис завинаги?</item>
+        <item quantity="other">Изтриване на %d избрани записа завинаги?</item>
+    </plurals>
+    <plurals name="unsynced_records_count">
+        <item quantity="one">%d несинхронизиран</item>
+        <item quantity="other">%d несинхронизирани</item>
+    </plurals>
+</resources>

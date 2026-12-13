@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="24.0dp" android:viewportWidth="74.0" android:viewportHeight="74.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffccddff" android:pathData="M37,37m-37,0a37,37 0,1 1,74 0a37,37 0,1 1,-74 0" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.06" android:fillAlpha="0.2" android:fillType="nonZero" />
+    <path android:fillColor="#00000000" android:pathData="M25.5,22.5L48.5,22.5A3,3 0,0 1,51.5 25.5L51.5,47.5A3,3 0,0 1,48.5 50.5L25.5,50.5A3,3 0,0 1,22.5 47.5L22.5,25.5A3,3 0,0 1,25.5 22.5z" android:strokeColor="#ffffffff" android:strokeWidth="3.0" android:strokeAlpha="1.0" android:fillAlpha="0.8" android:fillType="nonZero" />
+    <path android:fillColor="#ffffffff" android:pathData="M31.5,29L42.5,29A1.5,1.5 0,0 1,44 30.5L44,30.5A1.5,1.5 0,0 1,42.5 32L31.5,32A1.5,1.5 0,0 1,30 30.5L30,30.5A1.5,1.5 0,0 1,31.5 29z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ffffffff" android:pathData="M31.5,35L42.5,35A1.5,1.5 0,0 1,44 36.5L44,36.5A1.5,1.5 0,0 1,42.5 38L31.5,38A1.5,1.5 0,0 1,30 36.5L30,36.5A1.5,1.5 0,0 1,31.5 35z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ffffffff" android:pathData="M31.5,41L42.5,41A1.5,1.5 0,0 1,44 42.5L44,42.5A1.5,1.5 0,0 1,42.5 44L31.5,44A1.5,1.5 0,0 1,30 42.5L30,42.5A1.5,1.5 0,0 1,31.5 41z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="1.0" android:fillType="nonZero" />
+</vector>

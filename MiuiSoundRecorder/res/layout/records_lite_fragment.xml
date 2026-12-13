@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/preview_activity_list_content_bg" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header_lite" android:layout_width="match_parent" android:layout_height="match_parent" app:headerView="@id/search_view_lite" app:rangeOffset="0.0px" app:scrollableView="@id/scroll_view" app:stickyView="@id/sticky_view_lite" app:triggerView="@id/id_micloud_state_view">
+        <include android:id="@id/id_micloud_state_view" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/miuix_appcompat_micloud_state_view" />
+        <FrameLayout android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent">
+            <miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/recycle_view">
+                <com.android.soundrecorder.view.BaseRecyclerView android:id="@id/recycle_view" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:overScrollMode="ifContentScrolls" />
+            </miuix.springback.view.SpringBackLayout>
+            <ViewStub android:id="@id/view_stub_empty_records" android:layout="@layout/layout_empty_records" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/layout_empty_records_margin_bottom" />
+            <TextView android:textSize="13.799988sp" android:textColor="@color/empty_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/search_empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/record_list_item_margin" android:text="@string/search_empty" />
+        </FrameLayout>
+        <include android:id="@id/search_view_lite" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/miuix_appcompat_search_stub" />
+        <FrameLayout android:id="@id/sticky_view_lite" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/grey_level1" android:gravity="start" android:layout_gravity="start" android:id="@id/search_result_count_lite" android:background="@color/preview_activity_list_content_bg" android:paddingTop="14.0dp" android:paddingBottom="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAlignment="viewStart" android:paddingStart="@dimen/record_list_item_margin" android:paddingEnd="@dimen/record_list_item_margin" />
+        </FrameLayout>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <FrameLayout android:id="@id/bottom_btn_record" android:background="@color/miuix_appcompat_transparent" android:layout_width="match_parent" android:layout_height="@dimen/record_button_layout_height" app:layout_constraintBottom_toBottomOf="parent">
+        <miuix.miuixbasewidget.widget.FloatingActionButton android:layout_gravity="center" android:id="@id/btn_preview_record" android:layout_width="@dimen/recorder_btn_width" android:layout_height="@dimen/recorder_btn_height" android:src="@drawable/start_record_btn" android:hapticFeedbackEnabled="false" android:contentDescription="@string/text_btn_recording" app:fabColor="@color/miuix_appcompat_transparent" app:fabShadowEnabled="false" style="@style/Widget.FloatingActionButton" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

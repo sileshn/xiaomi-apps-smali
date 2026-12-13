@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Bahasa Azerbaijani</item>
+        <item>Bahasa Melayu</item>
+        <item>Bahasa Czech</item>
+        <item>Bahasa Jerman</item>
+        <item>Bahasa Inggeris</item>
+        <item>Bahasa Sepanyol</item>
+        <item>Bahasa Perancis</item>
+        <item>Bahasa Indonesia</item>
+        <item>Bahasa Itali</item>
+        <item>Bahasa Hungary</item>
+        <item>Bahasa Belanda</item>
+        <item>Bahasa Uzbek</item>
+        <item>Bahasa Poland</item>
+        <item>Bahasa Portugis</item>
+        <item>Bahasa Romania</item>
+        <item>Bahasa Slovak</item>
+        <item>Bahasa Vietnam</item>
+        <item>Bahasa Turki</item>
+        <item>Bahasa Yunani</item>
+        <item>Bahasa Kazakh</item>
+        <item>Bahasa Rusia</item>
+        <item>Bahasa Arab</item>
+        <item>Bahasa Hindi</item>
+        <item>Bahasa Thai</item>
+        <item>Bahasa Burma</item>
+        <item>Bahasa Korea</item>
+        <item>Bahasa Jepun</item>
+        <item>Bahasa Cina Ringkas</item>
+        <item>Cina Tradisional (Wilayah Taiwan)</item>
+        <item>Cina Tradisional (Hong Kong SAR)</item>
+        <item>Bahasa Filipina</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Bahasa Azerbaijani</item>
+        <item>Bahasa Melayu</item>
+        <item>Bahasa Czech</item>
+        <item>Bahasa Jerman</item>
+        <item>Bahasa Inggeris</item>
+        <item>Bahasa Sepanyol</item>
+        <item>Bahasa Perancis</item>
+        <item>Bahasa Indonesia</item>
+        <item>Bahasa Itali</item>
+        <item>Bahasa Belanda</item>
+        <item>Bahasa Uzbek</item>
+        <item>Bahasa Poland</item>
+        <item>Bahasa Portugis</item>
+        <item>Bahasa Romania</item>
+        <item>Bahasa Slovak</item>
+        <item>Bahasa Vietnam</item>
+        <item>Bahasa Turki</item>
+        <item>Bahasa Yunani</item>
+        <item>Bahasa Kazakh</item>
+        <item>Bahasa Rusia</item>
+        <item>Bahasa Arab</item>
+        <item>Bahasa Hindi</item>
+        <item>Bahasa Thai</item>
+        <item>Bahasa Burma</item>
+        <item>Bahasa Korea</item>
+        <item>Bahasa Jepun</item>
+        <item>Cina (Mandarin)</item>
+        <item>Cina (Kantonis)</item>
+        <item>Bahasa Filipina</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Muzik</item>
+        <item>Suara</item>
+        <item>Temuduga</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Muzik</item>
+        <item>Suara</item>
+        <item>Temu bual</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Lelaki</item>
+        <item>Perempuan</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Bahasa Cina</item>
+        <item>Bahasa Inggeris</item>
+        <item>Bahasa Jerman</item>
+        <item>Bahasa Rusia</item>
+        <item>Bahasa Perancis</item>
+        <item>Bahasa Korea</item>
+        <item>Bahasa Portugis</item>
+        <item>Bahasa Jepun</item>
+        <item>Bahasa Sepanyol</item>
+        <item>Bahasa Itali</item>
+        <item>Bahasa Hindi</item>
+        <item>Bahasa Indonesia</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Tinggi</item>
+        <item>Biasa</item>
+        <item>Rendah</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Muzik</item>
+        <item>Suara</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Kongsi audio</item>
+        <item>Kongsi teks</item>
+    </string-array>
+</resources>

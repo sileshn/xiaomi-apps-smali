@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.springback.view.SpringBackLayout android:id="@id/spring_back_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/list"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.soundrecorder.view.BaseRecyclerView android:id="@id/list" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.core.widget.NestedScrollView android:id="@id/empty_view_container_sv" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <include layout="@layout/layout_empty_records" />
+    </androidx.core.widget.NestedScrollView>
+</miuix.springback.view.SpringBackLayout>

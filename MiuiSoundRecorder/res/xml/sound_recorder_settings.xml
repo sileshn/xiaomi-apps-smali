@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/preference_category_ai_function" android:key="pref_category_key_is_ai_recognize" app:isPreferenceVisible="false">
+        <Preference android:title="@string/preference_key_ai_recognize" android:key="pref_key_is_ai_recognize" app:isPreferenceVisible="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/preference_category_recorder_client" android:key="pref_category_key_other_caller" app:isPreferenceVisible="false">
+        <Preference android:title="@string/app_record_preference_title" android:key="pref_key_app_records" app:isPreferenceVisible="false" />
+        <Preference android:title="@string/call_record" android:key="pref_key_call_records" app:isPreferenceVisible="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/preference_group_title_for_normal_setting">
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_enable_earpiece_title" android:key="pref_key_enable_earpiece" android:summary="@string/preference_enable_earpiece_summary" app:isPreferenceVisible="true" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_led_indicator" android:key="pref_key_enable_led_indicator" android:summary="@string/preference_led_indicator_prompt" android:defaultValue="false" app:isPreferenceVisible="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_record_desktop_indicator_title" android:key="pref_key_enable_desktop_indicator" android:summary="@string/preference_record_desktop_indicator_summary" android:defaultValue="true" app:isPreferenceVisible="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_silent_mode" android:key="pref_key_enable_recording_silent_mode" app:isPreferenceVisible="true" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_tip_rename" android:key="pref_key_tip_rename_stop_recording" app:isPreferenceVisible="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

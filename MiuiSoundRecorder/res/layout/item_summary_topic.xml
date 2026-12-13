@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="@dimen/summary_component_padding_horizontal" android:layout_marginEnd="@dimen/summary_component_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="12.0sp" android:textColor="@color/summary_topic_index_text_color" android:id="@id/summary_topic_index" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/summary_content_text_color2" android:id="@id/summary_topic_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textIsSelectable="true" android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/summary_timestamp_text_color" android:gravity="center" android:id="@id/summary_topic_timestamp" android:background="@drawable/bg_summary_topic_timestamp" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="46.0dp" android:fontFamily="sans-serif-medium" android:paddingStart="6.0dp" android:paddingEnd="6.0dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/summary_content_text_color" android:id="@id/summary_topic_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:textIsSelectable="true" />
+</LinearLayout>

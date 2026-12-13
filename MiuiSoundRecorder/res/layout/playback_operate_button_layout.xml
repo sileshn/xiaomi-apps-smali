@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/button_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/playback_button_area_padding_start_end" android:paddingVertical="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/text_btn" android:background="@drawable/btn_flag_bg" android:layout_width="56.0dp" android:layout_height="56.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_gravity="center" android:id="@id/text_btn_icon" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/text_btn" android:contentDescription="@string/show_text" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/audio_btn" android:background="@drawable/btn_flag_bg" android:visibility="gone" android:layout_width="56.0dp" android:layout_height="56.0dp" app:layout_constraintStart_toEndOf="@id/text_btn" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_gravity="center" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/wave_btn" android:contentDescription="@string/show_wave" />
+    </FrameLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/rl_play_pause" android:background="@drawable/btn_flag_bg" android:layout_width="168.0dp" android:layout_height="56.0dp" android:paddingHorizontal="14.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_gravity="center" android:id="@id/btn_back_3_seconds" android:duplicateParentState="false" android:layout_centerVertical="true" style="@style/playback_operate_icon" />
+        <FrameLayout android:id="@id/btn_play" android:layout_width="56.0dp" android:layout_height="match_parent" android:layout_centerInParent="true" android:contentDescription="@string/text_btn_play" style="@style/CtrlBtnHorizontalCenter">
+            <com.android.soundrecorder.view.AntiAliasImageView android:layout_gravity="center" android:id="@id/btn_play_icon" android:clickable="false" android:duplicateParentState="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_record_continued" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/btn_play_pause" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" android:contentDescription="@string/text_btn_pause" style="@style/CtrlBtnHorizontalCenter">
+            <com.android.soundrecorder.view.AntiAliasImageView android:layout_gravity="center" android:id="@id/btn_play_pause_icon" android:clickable="false" android:duplicateParentState="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_playback_paused" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/btn_forward_3_seconds" android:duplicateParentState="false" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/playback_operate_icon" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/btn_change_speed_container" android:background="@drawable/btn_flag_bg" android:layout_width="56.0dp" android:layout_height="56.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_gravity="center" android:id="@id/btn_change_speed" android:duplicateParentState="true" android:src="@drawable/speed_control" android:contentDescription="@string/play_settings" style="@style/playback_operate_icon" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

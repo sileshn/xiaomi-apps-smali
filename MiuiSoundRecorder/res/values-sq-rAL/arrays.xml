@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Azerbadhanisht</item>
+        <item>Malazjen</item>
+        <item>Çeki</item>
+        <item>Gjermanisht</item>
+        <item>Anglisht</item>
+        <item>Spanjisht</item>
+        <item>Frëngjisht</item>
+        <item>Indonezisht</item>
+        <item>Italisht</item>
+        <item>Hungarisht</item>
+        <item>Hollandeze</item>
+        <item>Uzbekistanisht</item>
+        <item>Polonisht</item>
+        <item>Portugalisht</item>
+        <item>Rumanisht</item>
+        <item>Sllovakisht</item>
+        <item>Vietnameze</item>
+        <item>Turqisht</item>
+        <item>Greqisht</item>
+        <item>Kazakistanshe</item>
+        <item>Rusisht</item>
+        <item>Arabisht</item>
+        <item>Indishte</item>
+        <item>Thai</item>
+        <item>Birmaneze</item>
+        <item>Koreanisht</item>
+        <item>Japonisht</item>
+        <item>Kinezishte e thjeshtuar</item>
+        <item>Kinezisht tradicionale (rajoni i Tajvanit)</item>
+        <item>Kineze tradicionale (SAR e Hong Kongut)</item>
+        <item>Filipinisht</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Azerbadhanisht</item>
+        <item>Malazjen</item>
+        <item>Çeki</item>
+        <item>Gjermanisht</item>
+        <item>Anglisht</item>
+        <item>Spanjisht</item>
+        <item>Frëngjisht</item>
+        <item>Indonezisht</item>
+        <item>Italisht</item>
+        <item>Hollandeze</item>
+        <item>Uzbekistanisht</item>
+        <item>Polonisht</item>
+        <item>Portugalisht</item>
+        <item>Rumanisht</item>
+        <item>Sllovakisht</item>
+        <item>Vietnameze</item>
+        <item>Turqisht</item>
+        <item>Greqisht</item>
+        <item>Kazakistanshe</item>
+        <item>Rusisht</item>
+        <item>Arabisht</item>
+        <item>Indishte</item>
+        <item>Thai</item>
+        <item>Birmaneze</item>
+        <item>Koreanisht</item>
+        <item>Japonisht</item>
+        <item>Kinezçe (mandarinisht)</item>
+        <item>Kinezçe (kantonisht)</item>
+        <item>Filipinisht</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Muzikë</item>
+        <item>Zëri</item>
+        <item>Intervistë</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Muzikë</item>
+        <item>Zëri</item>
+        <item>Intervistë</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Mashkull</item>
+        <item>Femër</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Kinezisht</item>
+        <item>Anglisht</item>
+        <item>Gjermanisht</item>
+        <item>Rusisht</item>
+        <item>Frëngjisht</item>
+        <item>Koreanisht</item>
+        <item>Portugalisht</item>
+        <item>Japonisht</item>
+        <item>Spanjisht</item>
+        <item>Italisht</item>
+        <item>Indishte</item>
+        <item>Indonezisht</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>I lartë</item>
+        <item>Standard</item>
+        <item>I ulët</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Muzikë</item>
+        <item>Zëri</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Ndaj audion</item>
+        <item>Ndani tekstin</item>
+    </string-array>
+</resources>

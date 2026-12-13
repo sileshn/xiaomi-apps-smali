@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alphabet_table">
+        <item>ا</item>
+        <item>ب</item>
+        <item>پ</item>
+        <item>ت</item>
+        <item>ث</item>
+        <item>ج</item>
+        <item>چ</item>
+        <item>ح</item>
+        <item>خ</item>
+        <item>د</item>
+        <item>ز</item>
+        <item>ذ</item>
+        <item>ر</item>
+        <item>ز</item>
+        <item>ژ</item>
+        <item>س</item>
+        <item>ش</item>
+        <item>ص</item>
+        <item>ض</item>
+        <item>ط</item>
+        <item>ظ</item>
+        <item>ع</item>
+        <item>غ</item>
+        <item>ف</item>
+        <item>ق</item>
+        <item>ک</item>
+        <item>گ</item>
+        <item>ل</item>
+        <item>م</item>
+        <item>ن</item>
+        <item>و</item>
+        <item>ه</item>
+        <item>ی</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="alphabet_table_with_starred">
+        <item>!</item>
+        <item>ا</item>
+        <item>ب</item>
+        <item>پ</item>
+        <item>ت</item>
+        <item>ث</item>
+        <item>ج</item>
+        <item>چ</item>
+        <item>ح</item>
+        <item>خ</item>
+        <item>د</item>
+        <item>ز</item>
+        <item>ذ</item>
+        <item>ر</item>
+        <item>ز</item>
+        <item>ژ</item>
+        <item>س</item>
+        <item>ش</item>
+        <item>ص</item>
+        <item>ض</item>
+        <item>ط</item>
+        <item>ظ</item>
+        <item>ع</item>
+        <item>غ</item>
+        <item>ف</item>
+        <item>ق</item>
+        <item>ک</item>
+        <item>گ</item>
+        <item>ل</item>
+        <item>م</item>
+        <item>ن</item>
+        <item>و</item>
+        <item>ه</item>
+        <item>ی</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="global_recognize_language_array">
+        <item>آذری</item>
+        <item>مالایی</item>
+        <item>چک</item>
+        <item>آلمانی</item>
+        <item>انگلیسی</item>
+        <item>اسپانیایی</item>
+        <item>فرانسوی</item>
+        <item>اندونزیایی</item>
+        <item>ایتالیایی</item>
+        <item>مجارستانی</item>
+        <item>هلندی</item>
+        <item>ازبک</item>
+        <item>لهستانی</item>
+        <item>پرتغالی</item>
+        <item>رومانیایی</item>
+        <item>اسلواکی</item>
+        <item>ویتنامی</item>
+        <item>ترکی</item>
+        <item>یونانی</item>
+        <item>قزاق</item>
+        <item>روسی</item>
+        <item>عربی</item>
+        <item>هندی</item>
+        <item>تایلندی</item>
+        <item>برمه‌ای</item>
+        <item>کره‌ای</item>
+        <item>ژاپنی</item>
+        <item>چینی ساده‌شده</item>
+        <item>چینی سنتی (منطقه تایوان)</item>
+        <item>چینی سنتی (منطقه اداری ویژه هنگ‌کنگ)</item>
+        <item>فیلیپینی</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>آذری</item>
+        <item>مالایی</item>
+        <item>چک</item>
+        <item>آلمانی</item>
+        <item>انگلیسی</item>
+        <item>اسپانیایی</item>
+        <item>فرانسوی</item>
+        <item>اندونزیایی</item>
+        <item>ایتالیایی</item>
+        <item>هلندی</item>
+        <item>ازبک</item>
+        <item>لهستانی</item>
+        <item>پرتغالی</item>
+        <item>رومانیایی</item>
+        <item>اسلواکی</item>
+        <item>ویتنامی</item>
+        <item>ترکی</item>
+        <item>یونانی</item>
+        <item>قزاق</item>
+        <item>روسی</item>
+        <item>عربی</item>
+        <item>هندی</item>
+        <item>تایلندی</item>
+        <item>برمه‌ای</item>
+        <item>کره‌ای</item>
+        <item>ژاپنی</item>
+        <item>چینی (ماندارین)</item>
+        <item>چینی (کانتونی)</item>
+        <item>فیلیپینی</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>موسیقی</item>
+        <item>صدا</item>
+        <item>مصاحبه</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>موسیقی</item>
+        <item>صدا</item>
+        <item>مصاحبه</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>مرد</item>
+        <item>زن</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>چینی</item>
+        <item>انگلیسی</item>
+        <item>آلمانی</item>
+        <item>روسی</item>
+        <item>فرانسوی</item>
+        <item>کره‌ای</item>
+        <item>پرتغالی</item>
+        <item>ژاپنی</item>
+        <item>اسپانیایی</item>
+        <item>ایتالیایی</item>
+        <item>هندی</item>
+        <item>اندونزیایی</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>زیاد</item>
+        <item>عادی</item>
+        <item>کم</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>موسیقی</item>
+        <item>صدا</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>تقسیم صدا</item>
+        <item>هم‌رسانی متن</item>
+    </string-array>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minWidth="@dimen/outline_popup_window_width" android:paddingHorizontal="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.androidbasewidget.widget.CheckedTextView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/outline_popup_window_item_margin" android:layout_marginBottom="@dimen/outline_popup_window_item_margin" android:minHeight="@dimen/outline_popup_window_item_min_heigh" android:maxLines="3" app:checkMarkCompat="?android:listChoiceIndicatorSingle" style="@style/Widget.PopupMenu.MenuItem.Title" />
+</FrameLayout>

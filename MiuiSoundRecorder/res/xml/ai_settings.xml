@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="pref_category_key_ai_recognize_enable">
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_key_ai_recognize" android:key="pref_key_ai_recognize_enable" android:summary="@string/preference_ai_recognize_summary" app:isPreferenceVisible="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/preference_category_service_scene" android:key="pref_category_key_ai_recognize_scene" app:isPreferenceVisible="false">
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/app_name" android:key="pref_key_ai_recognize_soundrecorder" android:summary="@string/preference_category_service_scene_summary" app:isPreferenceVisible="true" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/app_record_preference_title" android:key="pref_key_ai_recognize_audio_monitor" android:summary="@string/preference_category_service_scene_summary" app:isPreferenceVisible="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/call_record" android:key="pref_key_ai_recognize_call" android:summary="@string/preference_category_service_scene_summary" app:isPreferenceVisible="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/preference_category_model_settings" android:key="pref_category_key_ai_recognize_model" app:isPreferenceVisible="false">
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_key_intelligent_polishing" android:key="pref_key_is_intelligent_polishing" android:summary="@string/intelligent_polishing_preference_summary" app:isPreferenceVisible="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="pref_category_key_ai_recognize_local_model" app:isPreferenceVisible="false">
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/preference_data_recognize_warning_title" android:key="pref_key_is_local_asr" app:isPreferenceVisible="false" />
+        <Preference android:title="@string/offline_model_manage" android:key="pref_key_is_local_model" app:isPreferenceVisible="false" />
+    </PreferenceCategory>
+</androidx.preference.PreferenceScreen>

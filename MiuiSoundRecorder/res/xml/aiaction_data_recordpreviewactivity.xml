@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actions>
+    <action deploy-property="static" execution="foreground" sync-flag="0" sync-timeout="-1" type="urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/soundsearch]:0:1.0" />
+    <action deploy-property="static" execution="foreground" sync-flag="0" sync-timeout="-1" type="urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/soundplay]:0:1.0" />
+    <action deploy-property="static" execution="foreground" sync-flag="0" sync-timeout="-1" type="urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/sounddelete]:0:1.0" />
+    <action deploy-property="static" execution="foreground" sync-flag="0" sync-timeout="-1" type="urn:aiot-spec-v3:com.mi.phones:action:[com.android.soundrecorder/soundrecorder/sounddeleteverified]:0:1.0" />
+</actions>

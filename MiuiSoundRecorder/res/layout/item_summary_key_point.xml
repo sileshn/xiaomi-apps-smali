@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_summary_key_point_card" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/summary_component_padding_horizontal" android:layout_marginEnd="@dimen/summary_component_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/summary_timestamp_text_color" android:gravity="center" android:id="@id/summary_key_point_timestamp" android:background="@drawable/bg_summary_topic_timestamp" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="46.0dp" android:fontFamily="sans-serif-medium" android:paddingStart="6.0dp" android:paddingEnd="6.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/summary_content_text_color2" android:id="@id/summary_key_point_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:textIsSelectable="true" android:fontFamily="sans-serif-medium" />
+</LinearLayout>

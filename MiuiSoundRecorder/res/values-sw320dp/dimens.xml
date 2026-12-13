@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="flagSpaceRatio">0.0047</dimen>
+    <dimen name="markPointspaceRatio">0.025</dimen>
+    <dimen name="operateButtonSpaceRatio">0.05993</dimen>
+    <dimen name="playback_bottom_layout_height">108.0dp</dimen>
+    <dimen name="playback_middle_line_height">221.0dp</dimen>
+    <dimen name="recorder_control_view_padding_end">40.0dp</dimen>
+    <dimen name="recorder_control_view_padding_start">40.0dp</dimen>
+    <dimen name="recorder_main_width">100.0dp</dimen>
+    <dimen name="sound_recorder_bottom_button_width">56.0dp</dimen>
+    <dimen name="sound_wave_middle_line_margin_top">81.0dp</dimen>
+    <dimen name="sound_wave_playing_time_text_margin_top">5.0dp</dimen>
+    <dimen name="sound_wave_view_height">252.0dp</dimen>
+    <dimen name="spectrumSpaceRatio">0.0282</dimen>
+    <dimen name="timeSpaceRatioNormal">0.1323</dimen>
+    <dimen name="txt_timer_size">54.0dp</dimen>
+</resources>

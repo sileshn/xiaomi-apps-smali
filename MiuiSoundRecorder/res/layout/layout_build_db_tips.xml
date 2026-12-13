@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_for_build_db" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_top_for_build_db_layout" android:paddingHorizontal="@dimen/horizontal_padding_for_build_db_layout" android:paddingVertical="@dimen/vertical_padding_for_build_db_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.soundrecorder.view.FollowRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/size_for_build_db_text" android:textColor="@color/color_for_build_db_text" android:gravity="center" android:id="@id/tv_for_build_db" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/img_for_build_db_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bg_for_build_db_tips" android:contentDescription="@string/notice_for_ai_search_tips" />
+    </com.android.soundrecorder.view.FollowRelativeLayout>
+</LinearLayout>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="global_recognize_language_array">
+        <item>Азербайджанская</item>
+        <item>Малайская</item>
+        <item>Чэшская</item>
+        <item>Нямецкая</item>
+        <item>Англійская</item>
+        <item>Іспанская</item>
+        <item>Французская</item>
+        <item>Інданезійская</item>
+        <item>Італьянская</item>
+        <item>Вугорская</item>
+        <item>Галандская</item>
+        <item>Узбецкая</item>
+        <item>Польская</item>
+        <item>Партугальская</item>
+        <item>Румынская</item>
+        <item>Славацкая</item>
+        <item>"В'етнамская"</item>
+        <item>Турэцкая</item>
+        <item>Грэцкая</item>
+        <item>Казахская</item>
+        <item>Руская</item>
+        <item>Арабская</item>
+        <item>Хіндзі</item>
+        <item>Тайская</item>
+        <item>Бірманская</item>
+        <item>Карэйская</item>
+        <item>Японская</item>
+        <item>Кітайская (спрошчаная)</item>
+        <item>Традыцыйная кітайская (рэгіён Тайвань)</item>
+        <item>Традыцыйная кітайская (САР Ганконг)</item>
+        <item>Філіпінская</item>
+    </string-array>
+    <string-array name="global_recognize_language_list">
+        <item>Азербайджанская</item>
+        <item>Малайская</item>
+        <item>Чэшская</item>
+        <item>Нямецкая</item>
+        <item>Англійская</item>
+        <item>Іспанская</item>
+        <item>Французская</item>
+        <item>Інданезійская</item>
+        <item>Італьянская</item>
+        <item>Галандская</item>
+        <item>Узбецкая</item>
+        <item>Польская</item>
+        <item>Партугальская</item>
+        <item>Румынская</item>
+        <item>Славацкая</item>
+        <item>"В'етнамская"</item>
+        <item>Турэцкая</item>
+        <item>Грэцкая</item>
+        <item>Казахская</item>
+        <item>Руская</item>
+        <item>Арабская</item>
+        <item>Хіндзі</item>
+        <item>Тайская</item>
+        <item>Бірманская</item>
+        <item>Карэйская</item>
+        <item>Японская</item>
+        <item>Кітайскі (мандарынскі)</item>
+        <item>Кітайскі (кантонскі)</item>
+        <item>Філіпінская</item>
+    </string-array>
+    <string-array name="hd_record_scenes_entries">
+        <item>Музыка</item>
+        <item>Голас</item>
+        <item>"Інтэрв'ю"</item>
+        <item>HD</item>
+    </string-array>
+    <string-array name="interview_record_scenes_entries">
+        <item>Музыка</item>
+        <item>Голас</item>
+        <item>Інтэрвью</item>
+    </string-array>
+    <string-array name="passport_account_user_gender_name">
+        <item>Мужчынскі</item>
+        <item>Жаночы</item>
+    </string-array>
+    <string-array name="recognition_language_list">
+        <item>Кітайская</item>
+        <item>Англійская</item>
+        <item>Нямецкая</item>
+        <item>Руская</item>
+        <item>Французская</item>
+        <item>Карэйская</item>
+        <item>Партугальская</item>
+        <item>Японская</item>
+        <item>Іспанская</item>
+        <item>Італьянская</item>
+        <item>Хіндзі</item>
+        <item>Інданезійская</item>
+    </string-array>
+    <string-array name="record_quality_entries">
+        <item>Высокая</item>
+        <item>Стандартная</item>
+        <item>Нізкая</item>
+    </string-array>
+    <string-array name="record_scenes_entries">
+        <item>Музыка</item>
+        <item>Голас</item>
+    </string-array>
+    <string-array name="share_category">
+        <item>Падзяліцца аўдыё</item>
+        <item>Падзяліцца тэкстам</item>
+    </string-array>
+</resources>
