@@ -20,16 +20,8 @@
 .end method
 
 .method public static getRegion()Ljava/lang/String;
-    .locals 2
-
-    .line 30
-    const-string/jumbo v0, "ro.miui.region"
-
-    const-string v1, "CN"
-
-    invoke-static {v0, v1}, Lcom/android/internal/SystemPropertiesCompat;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
+    .locals 1
+    invoke-static {}, Lcom/miui/compat/AospCompat;->region()Ljava/lang/String;
     move-result-object v0
-
     return-object v0
 .end method

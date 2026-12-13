@@ -5247,7 +5247,7 @@
 
     if-nez v0, :cond_5
 
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

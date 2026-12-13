@@ -1413,7 +1413,7 @@
     .line 404
     sget-object v0, Lcom/miui/gallery/util/BaseFileMimeUtil;->unsupportedImageTypesSet:Ljava/util/Set;
 
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

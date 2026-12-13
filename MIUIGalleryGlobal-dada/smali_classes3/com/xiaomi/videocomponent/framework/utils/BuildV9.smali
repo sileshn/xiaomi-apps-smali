@@ -2147,14 +2147,8 @@
 
 .method public static getRegion()Ljava/lang/String;
     .locals 1
-
-    .line 530
-    const-string/jumbo v0, "ro.miui.region"
-
-    invoke-static {v0}, Lcom/xiaomi/videocomponent/framework/utils/WLReflect;->getSystemProperties(Ljava/lang/String;)Ljava/lang/String;
-
+    invoke-static {}, Lcom/miui/compat/AospCompat;->region()Ljava/lang/String;
     move-result-object v0
-
     return-object v0
 .end method
 

@@ -39,13 +39,13 @@
     aget-object v4, v0, v3
 
     .line 45
-    invoke-virtual {p0}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->upperRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
     iget-object v4, v4, Lcom/xiaomi/videocomponent/galleryvideo/gallery/VideoFormat$OnlySupportPlay;->format:Ljava/lang/String;
 
-    invoke-virtual {v4}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
+    invoke-static {v4}, Lcom/miui/compat/AospCompat;->upperRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
