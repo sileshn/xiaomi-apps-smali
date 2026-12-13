@@ -745,4 +745,5 @@
     <color name="widget_editor_text_position_cell_bg_color">#1fffffff</color>
     <color name="window_background">@color/black_100_transparent</color>
     <color name="window_background_card_style">@color/black_100_transparent</color>
+    <color name="redwood_status_bar_bg">@color/miuix_default_color_surface_dark</color>
 </resources>

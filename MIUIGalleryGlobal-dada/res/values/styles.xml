@@ -2804,7 +2804,7 @@
     </style>
     <style name="GalleryTheme" parent="@style/GalleryTheme.Light">
         <item name="actionBarTitleEnableEllipsis">true</item>
-        <item name="android:statusBarColor">?android:attr/colorBackground</item>
+        <item name="android:statusBarColor">@color/redwood_status_bar_bg</item>
         <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
         <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
     </style>
@@ -2819,6 +2819,7 @@
         <item name="bottomSheetStyle">@style/AddAlbum.BottomSheet</item>
     </style>
     <style name="GalleryTheme.AlbumActivity" parent="@style/GalleryTheme.SplitActionBar.Blur">
+        <item name="android:statusBarColor">@color/pinned_gallery_bg_color_surface_low</item>
         <item name="android:windowBackground">@color/pinned_gallery_bg_color_surface_low</item>
         <item name="android:actionBarStyle">@style/Gallery.Widget.ActionBar.Album</item>
         <item name="actionBarBackground">@color/pinned_gallery_bg_color_surface_low</item>
@@ -3002,6 +3003,7 @@
         <item name="android:fastScrollThumbDrawable">@drawable/fast_scroll_thumb</item>
     </style>
     <style name="GalleryTheme.HomePage" parent="@style/Theme.DayNight.Navigator">
+        <item name="android:statusBarColor">@color/gallery_content_bg</item>
         <item name="android:windowBackground">@color/gallery_content_bg</item>
         <item name="android:actionBarStyle">@style/Gallery.Widget.ActionBar.NoDisplay.CustomBackground</item>
         <item name="android:fastScrollThumbDrawable">@drawable/fast_scroll_thumb</item>
@@ -5223,6 +5225,8 @@
         <item name="windowNoTitle">true</item>
     </style>
     <style name="Theme.Dark" parent="@style/Theme">
+        <item name="android:statusBarColor">@color/miuix_default_color_surface_dark</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:textColorPrimary">@color/miuix_appcompat_text_color_primary_dark</item>
         <item name="android:textColorSecondary">@color/miuix_appcompat_secondary_text_dark</item>
         <item name="android:textColorHintInverse">@color/miuix_appcompat_hint_edit_text_color_light</item>
@@ -5791,6 +5795,9 @@
         <item name="windowNoTitle">true</item>
     </style>
     <style name="Theme.Light" parent="@style/Theme">
+        <item name="android:statusBarColor">@color/miuix_default_color_surface_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:textColorPrimary">@color/miuix_appcompat_text_color_primary_light</item>
         <item name="android:textColorSecondary">@color/miuix_appcompat_secondary_text_light</item>
         <item name="android:textColorHintInverse">@color/miuix_appcompat_hint_edit_text_color_dark</item>

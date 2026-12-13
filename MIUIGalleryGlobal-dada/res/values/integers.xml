@@ -218,5 +218,5 @@
     <integer name="trash_thumbnail_columns_land">8</integer>
     <integer name="widget_alpha_anim_enter_duration">200</integer>
     <integer name="widget_alpha_anim_exit_duration">200</integer>
-    <integer name="window_translucent_status">100</integer>
+    <integer name="window_translucent_status">0</integer>
 </resources>

@@ -116,10 +116,6 @@
     invoke-virtual {p1, v2}, Landroid/view/Window;->addFlags(I)V
 
     :goto_0
-    const/high16 p0, 0x4000000
-
-    .line 64
-    invoke-virtual {p1, p0}, Landroid/view/Window;->addFlags(I)V
-
+    # Do not set the translucent status bar flag, it hides the status bar color
     return-void
 .end method

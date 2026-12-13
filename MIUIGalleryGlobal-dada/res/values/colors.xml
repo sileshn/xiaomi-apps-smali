@@ -2603,4 +2603,5 @@
     <color name="window_background_card_style">#f7f7f7</color>
     <color name="word_photo_color">#f4ffffff</color>
     <color name="word_photo_color_dark">#66ffffff</color>
+    <color name="redwood_status_bar_bg">@color/miuix_default_color_surface_light</color>
 </resources>
