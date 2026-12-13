@@ -836,7 +836,7 @@
     move-result-object p0
 
     .line 97
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1317,7 +1317,7 @@
 
     move-result-object p2
 
-    invoke-virtual {p2}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
+    invoke-static {p2}, Lcom/miui/compat/AospCompat;->upperRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1494,7 +1494,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v1}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
+    invoke-static {v1}, Lcom/miui/compat/AospCompat;->upperRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 

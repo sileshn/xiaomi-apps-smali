@@ -78,7 +78,7 @@
 
     .line 31
     :cond_0
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -120,7 +120,7 @@
 
     .line 41
     :cond_2
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
