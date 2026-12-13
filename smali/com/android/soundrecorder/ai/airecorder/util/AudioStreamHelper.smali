@@ -137,7 +137,9 @@
 .method public static getsSettingVibrateInSilentDefault()Z
     .locals 3
 
-    const-class v0, Landroid/provider/MiuiSettings$System;
+    # PixelOS has no MiuiSettings; use a class whose field lookup always fails
+    # so the NoSuchFieldException path returns the AOSP default below.
+    const-class v0, Ljava/lang/Object;
 
     :try_start_0
     const-string v1, "VIBRATE_IN_SILENT_DEFAULT"
