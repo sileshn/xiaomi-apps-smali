@@ -34,7 +34,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
+    invoke-static {v0}, Lcom/miui/compat/AospCompat;->xiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
 
     move-result-object p0
 
@@ -119,7 +119,7 @@
 
     const-string v1, "ro.product.marketname"
 
-    invoke-static {v1}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Landroid/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -726,7 +726,7 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
+    invoke-static {v0}, Lcom/miui/compat/AospCompat;->xiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
 
     move-result-object v0
 

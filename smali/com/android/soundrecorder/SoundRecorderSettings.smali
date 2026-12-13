@@ -1619,7 +1619,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {v4, v3}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v4, v3}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -1637,7 +1637,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v4, v3}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v4, v3}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -2061,7 +2061,7 @@
     :try_start_0
     const-string v1, "support_record_param"
 
-    invoke-static {v1, v0}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v1, v0}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v0
     :try_end_0

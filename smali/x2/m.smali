@@ -1383,7 +1383,7 @@
     :try_start_0
     const-string v10, "support_stereo_record"
 
-    invoke-static {v10, v5}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v10, v5}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v10
 
@@ -1448,7 +1448,7 @@
 
     if-eqz v9, :cond_2
 
-    invoke-static {v12, v5}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v12, v5}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v9
 
@@ -1471,7 +1471,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {v12, v5}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v12, v5}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v9
 

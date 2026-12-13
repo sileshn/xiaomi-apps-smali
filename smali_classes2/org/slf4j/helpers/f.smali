@@ -686,7 +686,7 @@
     .locals 5
 
     :try_start_0
-    sget-boolean v0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    const/16 v0, 0x1
 
     const/high16 v1, 0x10000000
 

@@ -178,7 +178,7 @@
     :cond_4
     const-string v7, "support_voip_record"
 
-    invoke-static {v7, v5}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v5}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result v7
 

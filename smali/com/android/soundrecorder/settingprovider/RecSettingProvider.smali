@@ -333,7 +333,7 @@
     :cond_4
     const-string p0, "support_voip_record"
 
-    invoke-static {p0, p5}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {p0, p5}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     move-result p0
 

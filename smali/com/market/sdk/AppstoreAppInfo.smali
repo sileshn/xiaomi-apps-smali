@@ -153,7 +153,7 @@
     .locals 2
 
     :try_start_0
-    sget-boolean v0, Lmiui/os/Build;->IS_DEVELOPMENT_VERSION:Z
+    const/16 v0, 0x0
 
     if-eqz v0, :cond_0
 
@@ -171,7 +171,7 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean v0, Lmiui/os/Build;->IS_STABLE_VERSION:Z
+    const/16 v0, 0x1
 
     if-eqz v0, :cond_1
 

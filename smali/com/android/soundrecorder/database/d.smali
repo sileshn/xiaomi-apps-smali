@@ -1021,11 +1021,11 @@
 
     if-nez v7, :cond_e
 
-    sget-boolean v7, Lmiui/os/Build;->IS_STABLE_VERSION:Z
+    const/16 v7, 0x1
 
     if-nez v7, :cond_e
 
-    sget-boolean v7, Lmiui/os/Build;->IS_ALPHA_BUILD:Z
+    const/16 v7, 0x0
 
     if-eqz v7, :cond_d
 

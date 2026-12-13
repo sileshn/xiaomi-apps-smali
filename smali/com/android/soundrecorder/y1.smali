@@ -347,27 +347,27 @@
     :try_start_4
     const-string v7, "support_stereo_record"
 
-    invoke-static {v7, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v2}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     const-string v7, "is_xiaomi_device"
 
-    invoke-static {v7, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v2}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     const-string v7, "support_hd_record_param"
 
-    invoke-static {v7, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v2}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     const-string v7, "support_record_param"
 
-    invoke-static {v7, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v2}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     const-string v7, "support_interview_record_param"
 
-    invoke-static {v7, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v2}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
 
     const-string v7, "support_24bit_record"
 
-    invoke-static {v7, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {v7, v2}, Lcom/miui/compat/AospCompat;->featureBoolean(Ljava/lang/String;Z)Z
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
