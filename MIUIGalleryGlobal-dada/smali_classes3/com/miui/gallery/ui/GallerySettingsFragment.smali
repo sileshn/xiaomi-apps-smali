@@ -1808,8 +1808,10 @@
 
     iput-object p1, p0, Lcom/miui/gallery/ui/GallerySettingsFragment;->mProblemFeedbackPref:Lmiuix/preference/TextPreference;
 
-    .line 324
-    invoke-virtual {p1, p0}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Landroidx/preference/Preference$OnPreferenceClickListener;)V
+    # Hide the feedback entry, it needs the Xiaomi feedback service
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroidx/preference/Preference;->setVisible(Z)V
 
     .line 326
     const-string p1, "privacy_policy"
