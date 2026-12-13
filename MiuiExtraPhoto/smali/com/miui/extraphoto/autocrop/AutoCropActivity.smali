@@ -1553,6 +1553,29 @@
     return-void
 
     :cond_0
+    iget-object v0, p0, Lcom/miui/extraphoto/autocrop/AutoCropActivity;->mExifInfo:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :renoir_ai_metadata_present
+
+    const-string v0, "AutoCropActivity_"
+
+    const-string v2, "AutoCrop requires camera AI composition metadata"
+
+    invoke-static {v0, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    sget v0, Lcom/miui/extraphoto/autocrop/R$string;->auto_crop_photo_not_support:I
+
+    invoke-static {p0, v0}, Lcom/miui/extraphoto/common/utils/ToastUtils;->makeText(Landroid/content/Context;I)V
+
+    invoke-virtual {p0}, Lmiuix/appcompat/app/AppCompatActivity;->finish()V
+
+    return-void
+
+    :renoir_ai_metadata_present
     const/4 v0, 0x0
 
     .line 514
