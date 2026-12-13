@@ -28,7 +28,8 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # This is the global Recorder build on PixelOS.
+    const/4 v0, 0x1
 
     if-nez v0, :cond_0
 
