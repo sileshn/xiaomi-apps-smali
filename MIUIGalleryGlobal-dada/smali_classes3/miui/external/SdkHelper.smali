@@ -61,20 +61,9 @@
 .method public static isMiuiSystem()Z
     .locals 2
 
-    .line 27
-    const-string/jumbo v0, "ro.miui.ui.version.code"
-
-    const-string v1, ""
-
-    invoke-static {v0, v1}, Lmiui/external/SdkHelper;->getSystemProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    xor-int/lit8 v0, v0, 0x1
+    # The MIUI properties kept on this device only serve camera
+    # compatibility; there is no MIUI framework to talk to.
+    const/4 v0, 0x0
 
     return v0
 .end method

@@ -11,10 +11,9 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    .line 4
-    invoke-static {}, Lmiui/external/SdkHelper;->isMiuiSystem()Z
-
-    move-result v0
+    # PixelOS is not a MIUI framework even though camera compatibility
+    # properties (ro.miui.ui.version.code) are present on the device.
+    const/4 v0, 0x0
 
     sput-boolean v0, Lcom/miui/core/SdkHelper;->IS_MIUI:Z
 
