@@ -101,68 +101,13 @@
 .method public static init(Landroid/content/Context;Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface$AccountStatType;ZZ)V
     .locals 1
 
-    .line 97
-    sget-object v0, Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface$1;->$SwitchMap$com$xiaomi$accountsdk$account$stat$AccountStatInterface$AccountStatType:[I
-
-    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
-
-    move-result p1
-
-    aget p1, v0, p1
-
-    const/4 v0, 0x1
-
-    if-eq p1, v0, :cond_2
-
-    const/4 p3, 0x2
-
-    if-eq p1, p3, :cond_1
-
-    const/4 p0, 0x3
-
-    if-eq p1, p0, :cond_0
-
-    goto :goto_1
-
-    .line 107
-    :cond_0
+    # The OneTrack telemetry SDK is not shipped; always use empty stats.
     new-instance p0, Lcom/xiaomi/accountsdk/account/stat/EmptyStatImpl;
 
     invoke-direct {p0}, Lcom/xiaomi/accountsdk/account/stat/EmptyStatImpl;-><init>()V
 
     sput-object p0, Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;->sInstance:Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;
 
-    goto :goto_1
-
-    .line 103
-    :cond_1
-    new-instance p1, Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;
-
-    invoke-direct {p1, p0, p2}, Lcom/xiaomi/accountsdk/account/stat/PubSubStatImpl;-><init>(Landroid/content/Context;Z)V
-
-    sput-object p1, Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;->sInstance:Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;
-
-    goto :goto_1
-
-    .line 99
-    :cond_2
-    new-instance p1, Lcom/xiaomi/accountsdk/account/stat/OneTrackStatImpl;
-
-    if-eqz p3, :cond_3
-
-    sget-object p3, Lcom/xiaomi/onetrack/OneTrack$Mode;->SDK:Lcom/xiaomi/onetrack/OneTrack$Mode;
-
-    goto :goto_0
-
-    :cond_3
-    sget-object p3, Lcom/xiaomi/onetrack/OneTrack$Mode;->APP:Lcom/xiaomi/onetrack/OneTrack$Mode;
-
-    :goto_0
-    invoke-direct {p1, p0, p2, p3}, Lcom/xiaomi/accountsdk/account/stat/OneTrackStatImpl;-><init>(Landroid/content/Context;ZLcom/xiaomi/onetrack/OneTrack$Mode;)V
-
-    sput-object p1, Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;->sInstance:Lcom/xiaomi/accountsdk/account/stat/AccountStatInterface;
-
-    :goto_1
     return-void
 .end method
 
