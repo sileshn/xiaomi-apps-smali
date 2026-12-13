@@ -31,4 +31,5 @@
     <bool name="theme_crop_share_icon">false</bool>
     <bool name="treat_as_land">false</bool>
     <bool name="workmanager_test_configuration">false</bool>
+    <bool name="redwood_status_bar_light">true</bool>
 </resources>

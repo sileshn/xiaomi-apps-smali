@@ -58,6 +58,9 @@
     <style name="Gallery.Widget.ProgressBar.Small" parent="@style/Widget.ProgressBar.Small.Dark" />
     <style name="GalleryTheme" parent="@style/GalleryTheme.Dark">
         <item name="actionBarTitleEnableEllipsis">true</item>
+        <item name="android:statusBarColor">?android:attr/colorBackground</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
     </style>
     <style name="GalleryTheme.AddToAlbumPageActivity" parent="@style/GalleryTheme.NoTitle.Transparent">
         <item name="bottomSheetStyle">@style/AddAlbum.BottomSheet</item>

@@ -3,4 +3,5 @@
     <bool name="homepage_alwaysShowTargetViewDivider">false</bool>
     <bool name="passport_in_dark_mode">true</bool>
     <bool name="passport_in_light_mode">false</bool>
+    <bool name="redwood_status_bar_light">false</bool>
 </resources>

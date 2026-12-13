@@ -2804,6 +2804,9 @@
     </style>
     <style name="GalleryTheme" parent="@style/GalleryTheme.Light">
         <item name="actionBarTitleEnableEllipsis">true</item>
+        <item name="android:statusBarColor">?android:attr/colorBackground</item>
+        <item name="android:windowLightStatusBar">@bool/redwood_status_bar_light</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
     </style>
     <style name="GalleryTheme.ActionBar.Large" parent="@style/GalleryTheme">
         <item name="android:actionBarStyle">@style/Gallery.Widget.ActionBar.WrapContent</item>
