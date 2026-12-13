@@ -38,7 +38,6 @@
         <meta-data android:name="miui.supportRequiredModifiable" android:value="true"/>
         <meta-data android:name="firebaseMappingFileId" android:value="d7b93cf6e09b476b9dbd30d8eac0b620"/>
         <provider android:authorities="com.miui.extraphoto.accessprovider" android:exported="true" android:name="com.miui.extraphoto.AccessProvider" android:permission="com.miui.extraphoto.permission.EXTRA_PHOTO"/>
-        <uses-library android:name="gson.jar"/>
         <meta-data android:name="notch.config" android:value="portrait"/>
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.miui.extraphoto.refocus.RefocusActivity" android:theme="@style/ExtraPhoto.Bokeh">
             <intent-filter>
