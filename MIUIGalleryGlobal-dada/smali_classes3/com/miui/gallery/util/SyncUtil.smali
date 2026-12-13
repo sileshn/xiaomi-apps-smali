@@ -395,58 +395,12 @@
 .end method
 
 .method public static isGalleryCloudSyncable(Landroid/content/Context;)Z
-    .locals 2
+    .locals 1
 
-    .line 76
-    const-string v0, "SyncUtil"
+    # Xiaomi cloud sync is not available on PixelOS.
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
-
-    if-nez p0, :cond_0
-
-    .line 77
-    const-string p0, "isGalleryCloudSyncable context null"
-
-    invoke-static {v0, p0}, Lcom/miui/gallery/util/logger/DefaultLogger;->e(Ljava/lang/String;Ljava/lang/String;)V
-
-    return v1
-
-    .line 80
-    :cond_0
-    invoke-static {}, Lcom/miui/gallery/cloud/account/AccountCache;->getAccount()Landroid/accounts/Account;
-
-    move-result-object p0
-
-    if-nez p0, :cond_1
-
-    .line 82
-    const-string p0, "isGalleryCloudSyncable account null"
-
-    invoke-static {v0, p0}, Lcom/miui/gallery/util/logger/DefaultLogger;->e(Ljava/lang/String;Ljava/lang/String;)V
-
-    return v1
-
-    .line 85
-    :cond_1
-    invoke-static {}, Lmiui/cloud/util/SyncAutoSettingUtil;->getXiaomiGlobalSyncAutomatically()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    const-string v0, "com.miui.gallery.cloud.provider"
-
-    .line 86
-    invoke-static {p0, v0}, Landroid/content/ContentResolver;->getSyncAutomatically(Landroid/accounts/Account;Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    const/4 v1, 0x1
-
-    :cond_2
-    return v1
+    return v0
 .end method
 
 .method public static isMetaDataRequest()Z

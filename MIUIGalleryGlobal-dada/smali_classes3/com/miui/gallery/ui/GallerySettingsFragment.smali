@@ -674,79 +674,20 @@
 .method public final initGlobalBackupPreference()V
     .locals 3
 
-    .line 388
-    invoke-static {}, Lcom/miui/gallery/util/BaseBuildUtil;->isInternational()Z
+    # No MIUI cloud backup integration on PixelOS; hide the backup banner.
+    const/4 v2, 0x0
 
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    .line 389
-    invoke-static {}, Lcom/miui/gallery/util/PhotoModelTypeUtil;->isSupportOneDrive()Z
-
-    move-result v0
-
-    const-string v1, "google_backup_banner"
-
-    if-eqz v0, :cond_0
-
-    .line 390
-    const-string v0, "backup_automatically"
+    const-string v0, "google_backup_banner"
 
     invoke-virtual {p0, v0}, Landroidx/preference/PreferenceFragmentCompat;->findPreference(Ljava/lang/CharSequence;)Landroidx/preference/Preference;
 
-    move-result-object v0
+    move-result-object v1
 
-    const/4 v2, 0x0
+    if-eqz v1, :next_3
 
-    invoke-virtual {v0, v2}, Landroidx/preference/Preference;->setVisible(Z)V
+    invoke-virtual {v1, v2}, Landroidx/preference/Preference;->setVisible(Z)V
 
-    .line 391
-    invoke-virtual {p0, v1}, Landroidx/preference/PreferenceFragmentCompat;->findPreference(Ljava/lang/CharSequence;)Landroidx/preference/Preference;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v2}, Landroidx/preference/Preference;->setVisible(Z)V
-
-    .line 392
-    iget-object v0, p0, Lcom/miui/gallery/ui/GallerySettingsFragment;->mSelectBackup:Lmiuix/preference/TextPreference;
-
-    invoke-virtual {v0, p0}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Landroidx/preference/Preference$OnPreferenceClickListener;)V
-
-    goto :goto_0
-
-    .line 394
-    :cond_0
-    invoke-virtual {p0, v1}, Landroidx/preference/PreferenceFragmentCompat;->findPreference(Ljava/lang/CharSequence;)Landroidx/preference/Preference;
-
-    move-result-object v0
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1}, Landroidx/preference/Preference;->setVisible(Z)V
-
-    .line 395
-    invoke-virtual {p0}, Landroidx/preference/PreferenceFragmentCompat;->getPreferenceScreen()Landroidx/preference/PreferenceScreen;
-
-    move-result-object v0
-
-    iget-object p0, p0, Lcom/miui/gallery/ui/GallerySettingsFragment;->mSelectBackupCategory:Landroidx/preference/PreferenceCategory;
-
-    invoke-virtual {v0, p0}, Landroidx/preference/PreferenceGroup;->removePreference(Landroidx/preference/Preference;)Z
-
-    goto :goto_0
-
-    .line 398
-    :cond_1
-    invoke-virtual {p0}, Landroidx/preference/PreferenceFragmentCompat;->getPreferenceScreen()Landroidx/preference/PreferenceScreen;
-
-    move-result-object v0
-
-    iget-object p0, p0, Lcom/miui/gallery/ui/GallerySettingsFragment;->mSelectBackupCategory:Landroidx/preference/PreferenceCategory;
-
-    invoke-virtual {v0, p0}, Landroidx/preference/PreferenceGroup;->removePreference(Landroidx/preference/Preference;)Z
-
-    :goto_0
+    :next_3
     return-void
 .end method
 

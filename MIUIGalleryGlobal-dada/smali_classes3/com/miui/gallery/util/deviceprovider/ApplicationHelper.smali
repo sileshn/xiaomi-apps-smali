@@ -105,8 +105,8 @@
 .method public static isCloudTrashBinFeatureOpen()Z
     .locals 1
 
-    .line 0
-    const/4 v0, 0x1
+    # Cloud trash bin depends on Xiaomi cloud sync.
+    const/4 v0, 0x0
 
     return v0
 .end method

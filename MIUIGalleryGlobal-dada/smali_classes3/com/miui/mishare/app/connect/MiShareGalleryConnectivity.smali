@@ -109,48 +109,12 @@
 .end method
 
 .method public static isAvailable(Landroid/content/Context;)Z
-    .locals 3
+    .locals 1
 
-    .line 140
-    new-instance v0, Landroid/content/Intent;
+    # MiShare connectivity service does not exist on PixelOS.
+    const/4 v0, 0x0
 
-    invoke-direct {v0}, Landroid/content/Intent;-><init>()V
-
-    .line 141
-    const-string v1, "com.miui.mishare.connectivity"
-
-    const-string v2, "com.miui.mishare.connectivity.MiShareService"
-
-    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 143
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    move-result-object p0
-
-    const/4 v1, 0x0
-
-    if-nez p0, :cond_0
-
-    return v1
-
-    .line 147
-    :cond_0
-    invoke-virtual {p0, v0, v1}, Landroid/content/pm/PackageManager;->queryIntentServices(Landroid/content/Intent;I)Ljava/util/List;
-
-    move-result-object p0
-
-    .line 148
-    invoke-interface {p0}, Ljava/util/List;->size()I
-
-    move-result p0
-
-    if-lez p0, :cond_1
-
-    const/4 v1, 0x1
-
-    :cond_1
-    return v1
+    return v0
 .end method
 
 
