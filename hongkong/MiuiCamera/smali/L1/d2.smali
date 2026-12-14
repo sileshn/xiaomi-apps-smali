@@ -146,6 +146,8 @@
     invoke-virtual {v1, p2, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 
     :goto_1
+    const p2, 0x10000000
+    invoke-virtual {v1, p2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
     invoke-virtual {v0}, LVf/b;->a()Z
 
     move-result p2
