@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/bee" android:insetRight="@dimen/bee" android:insetTop="@dimen/bef" android:insetBottom="@dimen/bef"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ripple android:color="?android:colorControlHighlight">
+        <item>
+            <selector>
+                <item android:state_enabled="false">
+                    <shape android:shape="rectangle">
+                        <corners android:radius="@dimen/bek" />
+                        <solid android:color="?android:colorButtonNormal" />
+                        <padding android:left="@dimen/beg" android:top="@dimen/beh" android:right="@dimen/beg" android:bottom="@dimen/beh" />
+                    </shape>
+                </item>
+                <item>
+                    <shape android:shape="rectangle">
+                        <corners android:radius="@dimen/bek" />
+                        <solid android:color="?android:colorAccent" />
+                        <padding android:left="@dimen/beg" android:top="@dimen/beh" android:right="@dimen/beg" android:bottom="@dimen/beh" />
+                    </shape>
+                </item>
+            </selector>
+        </item>
+    </ripple>
+</inset>

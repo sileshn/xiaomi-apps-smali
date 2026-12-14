@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/efl" android:textColor="@color/white_alpha_90" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gsv" android:layout_marginVertical="@dimen/cg9" android:paddingHorizontal="@dimen/cg8" />
+    <Button android:textColor="@color/white" android:id="@id/g_r" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/g_r" android:layout_marginEnd="@dimen/cg8" android:layout_marginVertical="@dimen/cg9" style="@style/itm" />
+    <Button android:textColor="@color/white" android:id="@id/cancel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gfg" android:layout_marginEnd="@dimen/cg8" style="@style/itm" />
+</LinearLayout>

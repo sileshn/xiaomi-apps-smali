@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bop">20.0dp</dimen>
+    <dimen name="bor">36.0dp</dimen>
+    <dimen name="cb8">36.0dp</dimen>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/cfx" card_view:ne="@color/cai_input_cardview_bg" card_view:nh="16.0dp" card_view:ni="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:card_view="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/cai_input_item_text" android:ellipsize="end" android:id="@id/input_edit_history_item" android:paddingLeft="@dimen/cg0" android:paddingTop="@dimen/cg3" android:paddingRight="@dimen/cg0" android:paddingBottom="@dimen/cg3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/cfx" android:maxLines="1" android:singleLine="true" />
+</androidx.cardview.widget.CardView>

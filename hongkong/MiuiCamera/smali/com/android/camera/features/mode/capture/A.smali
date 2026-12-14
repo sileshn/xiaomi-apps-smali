@@ -1,0 +1,42 @@
+.class public final synthetic Lcom/android/camera/features/mode/capture/A;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/camera/features/mode/capture/O;
+
+.field public final synthetic b:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/camera/features/mode/capture/O;I)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/features/mode/capture/A;->a:Lcom/android/camera/features/mode/capture/O;
+
+    iput p2, p0, Lcom/android/camera/features/mode/capture/A;->b:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    iget-object v1, p0, Lcom/android/camera/features/mode/capture/A;->a:Lcom/android/camera/features/mode/capture/O;
+
+    iget p0, p0, Lcom/android/camera/features/mode/capture/A;->b:I
+
+    invoke-virtual {v1, p0, v0}, Lcom/android/camera/features/mode/capture/O;->Dv(IZ)V
+
+    return-void
+.end method

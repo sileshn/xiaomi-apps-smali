@@ -1,0 +1,32 @@
+.class public interface abstract Lnc/j;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final F:Lnc/j$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lnc/j$a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lnc/j;->F:Lnc/j$a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a(Lnc/t;)V
+.end method
+
+.method public abstract n()V
+.end method
+
+.method public abstract p(II)Lnc/v;
+.end method

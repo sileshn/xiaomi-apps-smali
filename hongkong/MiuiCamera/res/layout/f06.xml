@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/camera_style_reset_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/c7y"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="start|center" android:id="@id/camera_style_reset_icon" android:layout_width="@dimen/c7w" android:layout_height="@dimen/c7w" android:scaleType="centerInside" android:contentDescription="@string/hwb" android:layout_marginStart="@dimen/c7v" />
+    <miuix.appcompat.widget.TextView android:textSize="@dimen/c85" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/camera_style_reset_text" android:layout_width="wrap_content" android:layout_height="@dimen/c81" android:maxWidth="@dimen/c84" android:text="@string/hwb" android:singleLine="true" android:layout_marginStart="@dimen/c83" android:layout_marginEnd="@dimen/c82" />
+</FrameLayout>

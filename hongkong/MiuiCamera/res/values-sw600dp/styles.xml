@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="iuc" parent="@style/ig3">
+        <item name="b40">center</item>
+        <item name="b4i">fixed</item>
+    </style>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.PoseGuideScrollTipView android:paddingTop="@dimen/egp" android:paddingBottom="@dimen/egp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/egn" android:paddingEnd="@dimen/bhj"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/ai_pose_guide_tip_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:layout_marginEnd="@dimen/bhk">
+        <com.android.camera.ui.JustifiedTextView android:textSize="@dimen/bib" android:textColor="@color/white" android:gravity="start" android:id="@id/ai_pose_guide_tip_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxWidth="@dimen/bhl" android:textDirection="locale" />
+    </ScrollView>
+    <ImageView android:layout_gravity="end|top" android:id="@id/ai_pose_guide_tip_scroll_bar" android:visibility="gone" android:layout_width="@dimen/bj0" android:layout_height="@dimen/biz" android:src="@drawable/ic_ai_tip_scroll_bar" android:contentDescription="@null" />
+</com.android.camera.ui.PoseGuideScrollTipView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_horizontal" android:id="@id/lottie_view" android:layout_width="@dimen/c_t" android:layout_height="@dimen/c_t" android:scaleType="centerInside" />
+    <TextView android:textSize="@dimen/c_z" android:textColor="@color/white_alpha_40" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/selfie_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/glt" android:layout_marginStart="@dimen/ca1" android:layout_marginEnd="@dimen/ca1" />
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/arrow_root" android:paddingTop="@dimen/ca2" android:paddingBottom="@dimen/ca2" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ca0" android:paddingStart="@dimen/ca1" android:paddingEnd="@dimen/ca1">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/arrow" android:layout_width="@dimen/c_p" android:layout_height="@dimen/c_p" android:elevation="2.0dp" />
+        <com.android.camera.fragment.presentation.LinearGradientSlideView android:id="@id/slide_mask" android:layout_width="@dimen/c_q" android:layout_height="match_parent" android:layout_marginEnd="@dimen/c_u" android:elevation="1.0dp" />
+        <com.android.camera.ui.ScrollTextview android:textSize="@dimen/c_z" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/slide_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/c_w" android:text="@string/gls" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:layout_marginEnd="@dimen/c_v" />
+    </LinearLayout>
+</FrameLayout>

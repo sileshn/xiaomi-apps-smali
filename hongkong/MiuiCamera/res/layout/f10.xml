@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="horizontal" android:id="@id/show_time_mark_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:abj="parent" />
+    <com.android.camera.ui.AdaptiveTextView android:textSize="@dimen/eps" android:textColor="@color/white" android:id="@id/show_time_tick_text" android:layout_width="@dimen/epv" android:layout_height="match_parent" android:text="@string/hmn" app:aaq="@id/show_time_mark_layout" app:abf="@id/show_time_mark_layout" app:abj="@id/show_time_mark_layout" app:ag7="1.0" />
+    <FrameLayout android:orientation="horizontal" android:id="@id/show_location_mark_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/epn" app:abi="@id/show_time_mark_layout" />
+    <com.android.camera.ui.AdaptiveTextView android:textSize="@dimen/eps" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/show_location_tick_text" android:layout_width="@dimen/epv" android:layout_height="match_parent" android:text="@string/hmm" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" app:aaq="@id/show_location_mark_layout" app:abf="@id/show_location_mark_layout" app:abj="@id/show_location_mark_layout" app:ag7="1.0" />
+    <ScrollView android:orientation="horizontal" android:id="@id/show_description_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/egc" android:layout_marginBottom="@dimen/eev" app:abi="@id/show_location_mark_layout">
+        <TextView android:textSize="@dimen/eps" android:textColor="@color/white" android:layout_gravity="start" android:id="@id/show_description_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.5" android:layout_marginStart="@dimen/efx" android:layout_marginEnd="@dimen/efx" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

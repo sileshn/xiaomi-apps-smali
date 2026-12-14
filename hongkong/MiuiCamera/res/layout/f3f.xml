@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:id="@id/rl_bubble_pop_parent" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/ugc_bottom_menu_root" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/cor">
+        <com.android.camera2.compat.theme.custom.cv.ui.BottomMenuTextView android:textSize="@dimen/cou" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/ugc_bottom_menu" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/hc2" app:b21="@color/alpha24_black" app:b22="@dimen/bqm" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center|top" android:id="@id/rv_parent" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.android.camera.ui.SideFadingSpringBackLayout android:id="@id/rv_springbacklayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:au1="horizontal" app:au5="@id/style_workspace_list">
+            <TextView android:id="@id/filter_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.android.camera2.compat.theme.custom.cv.FilterSelectViewCV android:id="@id/style_workspace_list" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.android.camera.ui.SideFadingSpringBackLayout>
+        <include android:layout_gravity="start|top" android:id="@id/filter_original" android:layout_width="@dimen/dxj" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dxt" android:layout_marginStart="@dimen/c_5" layout="@layout/f2i" />
+        <ImageView android:layout_gravity="center|top" android:id="@id/effect_item_selected_indicator" android:layout_width="@dimen/dxo" android:layout_height="@dimen/dxo" android:src="@drawable/effect_filter_item_selector_cv" android:contentDescription="@null" app:asg="@dimen/dxw" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_updating" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ProgressBar android:layout_width="@dimen/c8s" android:layout_height="@dimen/c8s" android:indeterminateDrawable="@drawable/post_process_progress_vector" android:indeterminateDuration="@integer/ey0" style="?android:progressBarStyleLarge" />
+            <TextView android:textSize="@dimen/dxy" android:textColor="@color/white" android:id="@id/ll_updating_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gw9" android:layout_marginStart="@dimen/cli" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

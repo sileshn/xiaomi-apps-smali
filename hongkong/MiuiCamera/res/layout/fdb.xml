@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.internal.widget.AlertActionSheetPanel android:orientation="vertical" android:id="@id/action_sheet_content_panel" android:background="@color/miuix_appcompat_transparent" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.smooth.SmoothFrameLayout2 android:id="@id/action_sheet_content" android:background="?tp" android:layout_width="match_parent" android:layout_height="wrap_content" android:radius="@dimen/d03">
+        <LinearLayout android:orientation="vertical" android:id="@id/action_sheet_content_container" android:background="?tp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/cxl" android:textColor="?sv" android:ellipsize="end" android:gravity="center" android:id="@id/action_sheet_message" android:background="?tp" android:paddingTop="@dimen/cx6" android:paddingBottom="@dimen/cx5" android:focusable="true" android:focusableInTouchMode="true" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" android:textDirection="locale" android:textAlignment="center" android:paddingStart="@dimen/cxm" android:paddingEnd="@dimen/cxm" />
+            <miuix.core.widget.NestedScrollView android:id="@id/actionSheetScrollView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/alertContentWrapper" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <miuix.springback.view.SpringBackLayout android:id="@id/actionSheetSpringBack" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:au1="bc2" app:au5="@id/action_sheet_list_view">
+                    <include layout="@layout/fdg" />
+                </miuix.springback.view.SpringBackLayout>
+                <miuix.internal.widget.GroupButton android:textSize="@dimen/cxh" android:layout_gravity="center_horizontal" android:id="@id/action_sheet_cancel_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cxf" android:layout_marginBottom="@dimen/cxd" android:minHeight="@dimen/cxp" android:fontFamily="@string/h3i" android:textAlignment="center" android:layout_marginStart="@dimen/cxe" android:layout_marginEnd="@dimen/cxe" style="?android:buttonBarNegativeButtonStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </miuix.smooth.SmoothFrameLayout2>
+</miuix.internal.widget.AlertActionSheetPanel>

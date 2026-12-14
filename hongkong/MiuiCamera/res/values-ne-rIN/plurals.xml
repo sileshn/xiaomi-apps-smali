@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fky">
+        <item quantity="one">केन्द्रित गरियो। %d अनुहार पत्ता लगाइयो</item>
+        <item quantity="other">केन्द्रित गरियो। %d अनुहारहरू पत्ता लगाइयो</item>
+    </plurals>
+    <plurals name="fkz">
+        <item quantity="one">बर्स्ट शूट प्रयोग गरेर %d फोटो लिइयो</item>
+        <item quantity="other">बर्स्ट शूट प्रयोग गरेर %d फोटो लिइयो</item>
+    </plurals>
+    <plurals name="fl0">
+        <item quantity="one">अन्तराल: %d सेकेन्ड</item>
+        <item quantity="other">अन्तराल: %d सेकेन्ड</item>
+    </plurals>
+    <plurals name="fl1">
+        <item quantity="one">अवधि: %d मिनेट</item>
+        <item quantity="other">अवधि: %d मिनेट</item>
+    </plurals>
+    <plurals name="fl2">
+        <item quantity="one">गति: %dX</item>
+        <item quantity="other">गति: %dX</item>
+    </plurals>
+    <plurals name="fl3">
+        <item quantity="one">अवधि: %d सेकेन्ड</item>
+        <item quantity="other">अवधि: %d सेकेन्ड</item>
+    </plurals>
+    <plurals name="fl4">
+        <item quantity="one">%d वर्ण प्रविष्ट गरियो।</item>
+        <item quantity="other">%d वर्णहरू प्रविष्ट गरियो।</item>
+    </plurals>
+    <plurals name="fl5">
+        <item quantity="one">%d क्यारेक्टसम्म थप्नुहोस्।</item>
+        <item quantity="other">%d क्यारेक्टहरूसम्म थप्नुहोस्।</item>
+    </plurals>
+    <plurals name="fl6">
+        <item quantity="one">%dसे</item>
+        <item quantity="other">%dसे</item>
+    </plurals>
+    <plurals name="fl7">
+        <item quantity="one">तपाईं एउटै नेटवर्कमा %d सम्म क्यामेरा कनेक्ट गर्न सक्नुहुन्छ</item>
+        <item quantity="other">तपाईं एउटै नेटवर्कमा %d सम्म क्यामेराहरू कनेक्ट गर्न सक्नुहुन्छ</item>
+    </plurals>
+    <plurals name="fl8">
+        <item quantity="one">तपाईँ एउटै नेटवर्कमा %d मोनिटर सम्म कनेक्ट गर्न सक्नुहुन्छ</item>
+        <item quantity="other">तपाईँ एउटै नेटवर्कमा %d मोनिटरहरू सम्म कनेक्ट गर्न सक्नुहुन्छ</item>
+    </plurals>
+    <plurals name="fl9">
+        <item quantity="one">तपाईंले एकपटकमा %d क्लोन बनाउन सक्नुहुन्छ।</item>
+        <item quantity="other">तपाईंले एकपटकमा %d क्लोनहरू बनाउन सक्नुहुन्छ।</item>
+    </plurals>
+    <plurals name="fl_">
+        <item quantity="one"><Data>क्यामेरामा कनेक्ट गर्न सकिएन।&lt;br>यो एप &lt;font color=#FFCE16>&lt;b>%1$d सेकेन्ड&lt;/b>&lt;/font> मा बन्द हुनेछ। यस पछि, एक-दुई मिनेट पर्खनुहोस् र फेरि प्रयास गर्नुहोस्।</Data></item>
+        <item quantity="other"><Data>क्यामेरामा कनेक्ट गर्न सकिएन।&lt;br>यो एप &lt;font color=#FFCE16>&lt;b>%1$d सेकेन्ड&lt;/b>&lt;/font> मा बन्द हुनेछ। यस पछि, एक-दुई मिनेट पर्खनुहोस् र फेरि प्रयास गर्नुहोस्।</Data></item>
+    </plurals>
+    <plurals name="fla">
+        <item quantity="one"><Data>यो डिभाइस अहिले एकदमै तातो छ।&lt;br>एप &lt;font color=#FFCE16>&lt;b>%1$d सेकेन्ड&lt;/b>&lt;/font> मा बन्द हुनेछ। वर्तमान प्रगति स्वचालित रूपमा सेभ गरियो।</Data></item>
+        <item quantity="other"><Data>यो डिभाइस अहिले एकदमै तातो छ।&lt;br>एप&lt;font color=#FFCE16>&lt;b>%1$d सेकेन्ड&lt;/b>&lt;/font> मा बन्द हुनेछ। वर्तमान प्रगति स्वचालित रूपमा सेभ गरियो।</Data></item>
+    </plurals>
+    <plurals name="flb">
+        <item quantity="one"><Data>तपाईंले प्रयोग गरिरहनुभएको क्यामेरा संस्करण तपाईंको यन्त्र मोडेलसँग मिल्दो छैन।&lt;br> एप &lt;font color=#FFCE16>&lt;b>%1$d sec&lt;/b>&lt;/font> मा बन्द हुनेछ। क्यामेराका अपडेटहरू अनइन्स्टल गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</Data></item>
+        <item quantity="other"><Data>तपाईंले प्रयोग गरिरहनुभएको क्यामेरा संस्करण तपाईंको यन्त्र मोडेलसँग मिल्दो छैन।&lt;br> एप &lt;font color=#FFCE16>&lt;b>%1$d sec&lt;/b>&lt;/font> मा बन्द हुनेछ। क्यामेराका अपडेटहरू अनइन्स्टल गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</Data></item>
+    </plurals>
+    <plurals name="flc">
+        <item quantity="one">%1$d मिनेट</item>
+        <item quantity="other">%1$d मिनेट</item>
+    </plurals>
+    <plurals name="fld">
+        <item quantity="one">%1$d सेके</item>
+        <item quantity="other">%1$d सेके</item>
+    </plurals>
+    <plurals name="fle">
+        <item quantity="one">टाइमर (%1$d सेकेन्ड) चालु गरियो । तस्बिरहरू यस डिभाइसमा ट्रान्स्फर गरिने छ।</item>
+        <item quantity="other">टाइमर (%1$d सेकेन्ड) चालु गरियो । तस्बिरहरू यस डिभाइसमा ट्रान्स्फर गरिने छ।</item>
+    </plurals>
+    <plurals name="flf">
+        <item quantity="one">%1$d ड्राफ्ट मेटाउनुहुन्छ?</item>
+        <item quantity="other">%1$d ड्राफ्टहरू मेटाउनुहुन्छ?</item>
+    </plurals>
+    <plurals name="flg">
+        <item quantity="one">%d प्रिसेट सम्म थप्नुहोस्</item>
+        <item quantity="other">%d प्रिसेट सम्म थप्नुहोस्</item>
+    </plurals>
+    <plurals name="flh">
+        <item quantity="one">अहिले %d प्रिसेट मेटाउने हो?</item>
+        <item quantity="other">अहिले %d प्रिसेट मेटाउने हो?</item>
+    </plurals>
+    <plurals name="fli">
+        <item quantity="one">%d प्रिसेट मेटाइयो</item>
+        <item quantity="other">%d प्रिसेट मेटाइयो</item>
+    </plurals>
+    <plurals name="flj">
+        <item quantity="one">%d प्रिसेट इम्पोर्ट गरियो</item>
+        <item quantity="other">%d प्रिसेट इम्पोर्ट गरियो</item>
+    </plurals>
+    <plurals name="fll">
+        <item quantity="one">%dसे</item>
+        <item quantity="other">%dसे</item>
+    </plurals>
+    <plurals name="flm">
+        <item quantity="one">%1$s मिनेट</item>
+        <item quantity="other">%1$s मिनेट</item>
+    </plurals>
+    <plurals name="fln">
+        <item quantity="one">%d सेकेन्डसम्म लाइभ पल खिच्दै</item>
+        <item quantity="other">%d सेकेन्डसम्म लाइभ पल खिच्दै</item>
+    </plurals>
+    <plurals name="flo">
+        <item quantity="one">%d सेकेन्डसम्म रेकर्ड गर्नुहोस्</item>
+        <item quantity="other">%d सेकेन्डसम्म रेकर्ड गर्नुहोस्</item>
+    </plurals>
+    <plurals name="flp">
+        <item quantity="one">Withdraw (%d)</item>
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="flq">
+        <item quantity="one">समय फ्रिज भिडियो तपाईं %d वस्तुसंग मात्र शूट गर्न सक्नुहुन्छ।</item>
+        <item quantity="other">समय फ्रिज भिडियो तपाईं %d वस्तुहरूसंग मात्र शूट गर्न सक्नुहुन्छ।</item>
+    </plurals>
+    <plurals name="flr">
+        <item quantity="one">%1$s फोटो</item>
+        <item quantity="other">%1$s फोटोहरू</item>
+    </plurals>
+    <plurals name="fls">
+        <item quantity="one">%d प्रिसेट इम्पोर्ट गरियो</item>
+        <item quantity="other">%d प्रिसेट इम्पोर्ट गरियो</item>
+    </plurals>
+</resources>

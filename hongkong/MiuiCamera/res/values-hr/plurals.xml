@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fky">
+        <item quantity="one">Fokusirano. %d lice otkriveno</item>
+        <item quantity="few">Fokusirano. %d lica otkriveno</item>
+        <item quantity="other">Fokusirano. %d lica otkriveno</item>
+    </plurals>
+    <plurals name="fkz">
+        <item quantity="one">%d fotografija u brzom snimanju</item>
+        <item quantity="few">%d fotografije u brzom snimanju</item>
+        <item quantity="other">%d fotografija u brzom snimanju</item>
+    </plurals>
+    <plurals name="fl0">
+        <item quantity="one">Interval: %d sekunda</item>
+        <item quantity="few">Interval: %d sekunde</item>
+        <item quantity="other">Interval: %d sekundi</item>
+    </plurals>
+    <plurals name="fl1">
+        <item quantity="one">Trajanje: %d minuta</item>
+        <item quantity="few">Trajanje: %d minute</item>
+        <item quantity="other">Trajanje: %d minuta</item>
+    </plurals>
+    <plurals name="fl2">
+        <item quantity="one">Brzina: %dX</item>
+        <item quantity="few">Brzina: %dX</item>
+        <item quantity="other">Brzina: %dX</item>
+    </plurals>
+    <plurals name="fl3">
+        <item quantity="one">Trajanje: %d sekunda</item>
+        <item quantity="few">Trajanje: %d sekunde</item>
+        <item quantity="other">Trajanje: %d sekundi</item>
+    </plurals>
+    <plurals name="fl4">
+        <item quantity="one">Unesen %d znak.</item>
+        <item quantity="few">Unesena %d znaka.</item>
+        <item quantity="other">Uneseno %d znakova.</item>
+    </plurals>
+    <plurals name="fl5">
+        <item quantity="one">Unesite do %d znak.</item>
+        <item quantity="few">Unesite do %d znaka.</item>
+        <item quantity="other">Unesite do %d znakova.</item>
+    </plurals>
+    <plurals name="fl6">
+        <item quantity="one">%ds</item>
+        <item quantity="few">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="fl7">
+        <item quantity="one">Možete spojiti do %d fotoaparat na istu mrežu</item>
+        <item quantity="few">Možete spojiti do %d fotoaparata na istu mrežu</item>
+        <item quantity="other">Možete spojiti do %d fotoaparata na istu mrežu</item>
+    </plurals>
+    <plurals name="fl8">
+        <item quantity="one">Možete spojiti do %d monitor na istu mrežu</item>
+        <item quantity="few">Možete spojiti do %d monitora na istu mrežu</item>
+        <item quantity="other">Možete spojiti do %d monitora na istu mrežu</item>
+    </plurals>
+    <plurals name="fl9">
+        <item quantity="one">Možete stvoriti do %d klona odjednom.</item>
+        <item quantity="few">Možete stvoriti do %d klona odjednom.</item>
+        <item quantity="other">Možete stvoriti do %d klona odjednom.</item>
+    </plurals>
+    <plurals name="fl_">
+        <item quantity="one"><Data>Povezivanje s Fotoaparatom nije moguće.&lt;br>Ova aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Nakon toga pričekajte minutu dvije, pa pokušajte ponovno.</Data></item>
+        <item quantity="few"><Data>Povezivanje s Fotoaparatom nije moguće.&lt;br>Ova aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Nakon toga pričekajte minutu dvije, pa pokušajte ponovno.</Data></item>
+        <item quantity="other"><Data>Povezivanje s Fotoaparatom nije moguće.&lt;br>Ova aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Nakon toga pričekajte minutu dvije, pa pokušajte ponovno.</Data></item>
+    </plurals>
+    <plurals name="fla">
+        <item quantity="one"><Data>Ovaj se uređaj previše zagrijao.&lt;br>Aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Prethodne promjene i ažuriranja pohranjene su automatski.</Data></item>
+        <item quantity="few"><Data>Ovaj se uređaj previše zagrijao.&lt;br>Aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Prethodne promjene i ažuriranja pohranjene su automatski.</Data></item>
+        <item quantity="other"><Data>Ovaj se uređaj previše zagrijao.&lt;br>Aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Prethodne promjene i ažuriranja pohranjene su automatski.</Data></item>
+    </plurals>
+    <plurals name="flb">
+        <item quantity="one"><Data>Verzija fotoaparata koju koristite nije kompatibilna s modelom vašeg uređaja.&lt;br>Aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Deinstalirajte ažuriranja fotoaparata i pokušajte ponovno.</Data></item>
+        <item quantity="few"><Data>Verzija fotoaparata koju koristite nije kompatibilna s modelom vašeg uređaja.&lt;br>Aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Deinstalirajte ažuriranja fotoaparata i pokušajte ponovno.</Data></item>
+        <item quantity="other"><Data>Verzija fotoaparata koju koristite nije kompatibilna s modelom vašeg uređaja.&lt;br>Aplikacija će se zatvoriti za &lt;font color=#FFCE16>&lt;b>%1$d sek&lt;/b>&lt;/font>. Deinstalirajte ažuriranja fotoaparata i pokušajte ponovno.</Data></item>
+    </plurals>
+    <plurals name="flc">
+        <item quantity="one">%1$d min</item>
+        <item quantity="few">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="fld">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="few">%1$d sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="fle">
+        <item quantity="one">Uključen mjerač vremena (%1$d s). Fotografije će se prenijeti na ovaj uređaj.</item>
+        <item quantity="few">Uključen mjerač vremena (%1$d s). Fotografije će se prenijeti na ovaj uređaj.</item>
+        <item quantity="other">Uključen mjerač vremena (%1$d s). Fotografije će se prenijeti na ovaj uređaj.</item>
+    </plurals>
+    <plurals name="flf">
+        <item quantity="one">Obrisati %1$d skicu?</item>
+        <item quantity="few">Obrisati %1$d skice?</item>
+        <item quantity="other">Obrisati %1$d skica?</item>
+    </plurals>
+    <plurals name="flg">
+        <item quantity="one">Dodati do %d postavke unaprijed</item>
+        <item quantity="few">Dodati do %d postavke unaprijed</item>
+        <item quantity="other">Dodati do %d postavki unaprijed</item>
+    </plurals>
+    <plurals name="flh">
+        <item quantity="one">Izbrisati %d unaprijed postavljenog?</item>
+        <item quantity="few">Izbrisati %d unaprijed postavljenog?</item>
+        <item quantity="other">Izbrisati %d unaprijed postavljenog?</item>
+    </plurals>
+    <plurals name="fli">
+        <item quantity="one">Izbrisano %d unaprijed postavljenog</item>
+        <item quantity="few">Izbrisano %d unaprijed postavljenog</item>
+        <item quantity="other">Izbrisano %d unaprijed postavljenog</item>
+    </plurals>
+    <plurals name="flj">
+        <item quantity="one">Uvezeno %d unaprijed postavljenog</item>
+        <item quantity="few">Uvezeno %d unaprijed postavljenog</item>
+        <item quantity="other">Uvezeno %d unaprijed postavljenog</item>
+    </plurals>
+    <plurals name="flk">
+        <item quantity="one">%d nova obavijest</item>
+        <item quantity="few">%d nove obavijesti</item>
+        <item quantity="other">%d novih obavijesti</item>
+    </plurals>
+    <plurals name="fll">
+        <item quantity="one">%ds</item>
+        <item quantity="few">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="flm">
+        <item quantity="one">%1$s min</item>
+        <item quantity="few">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="fln">
+        <item quantity="one">Hvatanje trenutka uživo, do %d sek</item>
+        <item quantity="few">Hvatanje trenutka uživo, do %d sek</item>
+        <item quantity="other">Hvatanje trenutka uživo, do %d sek</item>
+    </plurals>
+    <plurals name="flo">
+        <item quantity="one">Snimi %d sekundu</item>
+        <item quantity="few">Snimi %d sekunde</item>
+        <item quantity="other">Snimi %d sekundi</item>
+    </plurals>
+    <plurals name="flp">
+        <item quantity="one">Withdraw (%d)</item>
+        <item quantity="few">Withdraw (%d)</item>
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="flq">
+        <item quantity="one">Možete snimati zamrznute videozapise samo sa %d subjektom.</item>
+        <item quantity="few">Možete snimati zamrznute videozapise samo sa %d subjekta.</item>
+        <item quantity="other">Možete snimati zamrznute videozapise samo sa %d subjekata.</item>
+    </plurals>
+    <plurals name="flr">
+        <item quantity="one">%1$s fotografija</item>
+        <item quantity="few">%1$s fotografije</item>
+        <item quantity="other">%1$s fotografija</item>
+    </plurals>
+    <plurals name="fls">
+        <item quantity="one">Uvezena %d pret-postavka</item>
+        <item quantity="few">Uvezene %d pret-postavke</item>
+        <item quantity="other">Uvezeno %d pret-postavki</item>
+    </plurals>
+</resources>

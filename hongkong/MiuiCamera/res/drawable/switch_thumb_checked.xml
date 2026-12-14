@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/ddf" android:top="@dimen/ddf" android:right="@dimen/ddf" android:bottom="@dimen/ddf">
+        <shape android:shape="oval">
+            <size android:height="@dimen/ddg" android:width="@dimen/ddg" />
+            <solid android:color="@color/miuix_appcompat_white" />
+        </shape>
+    </item>
+</layer-list>

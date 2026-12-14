@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/d__" android:right="@dimen/d_9">
+        <drawable app:hz="0.08" app:a7c="0.06" app:alv="0.0" app:ar1="0.12" app:b93="@color/miuix_preference_item_tint_color_light" app:b96="@dimen/d9x" class="com.miui.support.drawable.CardStateDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

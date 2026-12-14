@@ -1,0 +1,1065 @@
+.class public LL4/i;
+.super LL4/g;
+.source "SourceFile"
+
+# interfaces
+.implements Lio/reactivex/u;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LL4/g;",
+        "Lio/reactivex/u<",
+        "Ljava/lang/Long;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final Q:I
+
+
+# instance fields
+.field public H:Lct/m;
+
+.field public L:Z
+
+.field public M:Z
+
+.field public N:Landroid/view/ViewGroup;
+
+.field public O:I
+
+.field public P:Z
+
+.field public s:I
+
+.field public t:Landroid/widget/TextView;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    invoke-static {}, LN6/b;->c()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/16 v0, 0xa
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x3
+
+    :goto_0
+    sput v0, LL4/i;->Q:I
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, LL4/g;-><init>()V
+
+    const/4 v0, 0x1
+
+    iput v0, p0, LL4/i;->s:I
+
+    const/4 v0, 0x2
+
+    iput v0, p0, LL4/i;->O:I
+
+    return-void
+.end method
+
+.method public static os(ZZ)V
+    .locals 4
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    const-string v0, "key_camera_exception"
+
+    invoke-static {v0}, LNr/i$a;->a(Ljava/lang/String;)LNr/i;
+
+    move-result-object v1
+
+    const-string v2, "attr_feature_name"
+
+    const-string v3, "camera_error_dialog_show"
+
+    invoke-virtual {v1, v3, v2}, LNr/i;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v1}, LNr/i;->d()V
+
+    sget-boolean v1, LZa/c;->k:Z
+
+    if-eqz v1, :cond_0
+
+    if-nez p1, :cond_0
+
+    sget-boolean p1, LVf/c;->j:Z
+
+    if-eqz p1, :cond_0
+
+    sget-boolean p1, LZa/c;->c:Z
+
+    if-nez p1, :cond_0
+
+    invoke-static {p0}, Lxr/a;->a(Z)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-static {v0}, LNr/i$a;->a(Ljava/lang/String;)LNr/i;
+
+    move-result-object p0
+
+    const-string p1, "camera_broadcast_kill_service"
+
+    invoke-virtual {p0, p1, v2}, LNr/i;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, LNr/i;->d()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static ps(Landroidx/fragment/app/k;)V
+    .locals 1
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    invoke-static {}, LIj/b;->b()V
+
+    invoke-static {}, Ln2/a;->g()LB2/e1;
+
+    move-result-object v0
+
+    iget-object v0, v0, LB2/e1;->m:Ljava/util/HashMap;
+
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
+
+    invoke-static {}, LC6/f;->R()LC6/f;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LC6/f;->reset()V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+.end method
+
+.method public static ts(Landroidx/fragment/app/k;Landroidx/fragment/app/x;IZZ)V
+    .locals 3
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const-string v2, "CameraExitHint"
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p0, LL4/i;
+
+    invoke-direct {p0}, LL4/i;-><init>()V
+
+    iput p2, p0, LL4/i;->s:I
+
+    iput-boolean p3, p0, LL4/i;->L:Z
+
+    iput-boolean p4, p0, LL4/i;->M:Z
+
+    const p2, 0x7f150165
+
+    invoke-virtual {p0, p2}, Landroidx/fragment/app/f;->ks(I)V
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    const-string/jumbo p3, "showErrorScreen, fragment: "
+
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    new-array p3, v1, [Ljava/lang/Object;
+
+    invoke-static {v2, p2, p3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance p2, Landroidx/fragment/app/a;
+
+    invoke-direct {p2, p1}, Landroidx/fragment/app/a;-><init>(Landroidx/fragment/app/FragmentManager;)V
+
+    const/4 p1, 0x1
+
+    invoke-virtual {p2, v1, p0, v2, p1}, Landroidx/fragment/app/a;->f(ILandroidx/fragment/app/Fragment;Ljava/lang/String;I)V
+
+    invoke-virtual {p2}, Landroidx/fragment/app/a;->p()V
+
+    return-void
+
+    :cond_1
+    :goto_0
+    const-string/jumbo p0, "showErrorScreen: activity invalid, skip"
+
+    new-array p1, v1, [Ljava/lang/Object;
+
+    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ms()I
+    .locals 1
+
+    iget-boolean v0, p0, LL4/i;->P:Z
+
+    if-eqz v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    const v0, 0x7f060034
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getColor(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final onComplete()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, LL4/i;->qs(Z)V
+
+    return-void
+.end method
+
+.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
+    .locals 0
+
+    invoke-super {p0, p1}, LL4/g;->onConfigurationChanged(Landroid/content/res/Configuration;)V
+
+    const/4 p1, 0x0
+
+    invoke-static {p1}, LR2/c;->o(I)Landroid/graphics/Rect;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, LL4/i;->us(Landroid/graphics/Rect;)V
+
+    return-void
+.end method
+
+.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .locals 7
+
+    const p3, 0x7f0e0103
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, p3, p2, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p1
+
+    const p2, 0x7f0b01a5
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/view/ViewGroup;
+
+    iput-object p2, p0, LL4/i;->N:Landroid/view/ViewGroup;
+
+    invoke-static {}, LR2/c;->a0()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_0
+
+    move p2, v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p2, 0x4
+
+    :goto_0
+    invoke-static {p2}, LR2/c;->o(I)Landroid/graphics/Rect;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p2}, LL4/i;->us(Landroid/graphics/Rect;)V
+
+    const p2, 0x7f0b01a4
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/widget/TextView;
+
+    iput-object p2, p0, LL4/i;->t:Landroid/widget/TextView;
+
+    sget-boolean p2, LVf/c;->d:Z
+
+    const/4 p3, 0x2
+
+    const-string v1, "CameraExitHint"
+
+    const/4 v2, 0x1
+
+    if-eqz p2, :cond_2
+
+    sget-boolean p2, LZa/c;->i:Z
+
+    if-nez p2, :cond_2
+
+    const-string p2, "persist.vendor.camera.provider.restart.time"
+
+    const-string v3, "0"
+
+    invoke-static {p2, v3}, Lbt/g;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v3
+
+    const-string/jumbo v5, "stable providerRestartTime="
+
+    invoke-static {v5, p2}, LBe/h;->f(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    new-array v5, v0, [Ljava/lang/Object;
+
+    invoke-static {v1, p2, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const-wide/16 v5, 0x0
+
+    cmp-long p2, v3, v5
+
+    if-lez p2, :cond_1
+
+    move p2, v2
+
+    goto :goto_1
+
+    :cond_1
+    move p2, v0
+
+    :goto_1
+    iput-boolean p2, p0, LL4/i;->P:Z
+
+    sget-boolean p2, LVf/b;->j:Z
+
+    sget-object p2, LVf/b$b;->a:LVf/b;
+
+    iget-object p2, p2, LVf/b;->e:L珜珐珒玑珒珖玑珛珚珉珖珜珚玑珜珐珒珒珐珑玑珼珐珒珒珐珑;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput p3, p0, LL4/i;->O:I
+
+    :cond_2
+    iget-boolean p2, p0, LL4/i;->P:Z
+
+    if-nez p2, :cond_4
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object p2
+
+    const-string/jumbo v3, "satellite_state"
+
+    invoke-static {p2, v3, v0}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result p2
+
+    if-eqz p2, :cond_3
+
+    move p2, v2
+
+    goto :goto_2
+
+    :cond_3
+    move p2, v0
+
+    :goto_2
+    const-string/jumbo v3, "satelliteOn="
+
+    invoke-static {v3, p2}, LDw/m;->e(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-array v4, v0, [Ljava/lang/Object;
+
+    invoke-static {v1, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    if-eqz p2, :cond_4
+
+    iput-boolean v2, p0, LL4/i;->P:Z
+
+    iput p3, p0, LL4/i;->O:I
+
+    :cond_4
+    iget p2, p0, LL4/i;->s:I
+
+    sget v3, LL4/i;->Q:I
+
+    if-eq p2, v2, :cond_7
+
+    if-eq p2, p3, :cond_5
+
+    invoke-virtual {p0, v3}, LL4/i;->rs(I)V
+
+    return-object p1
+
+    :cond_5
+    iget-boolean p2, p0, LL4/i;->P:Z
+
+    if-eqz p2, :cond_6
+
+    invoke-virtual {p0, v2}, LL4/i;->rs(I)V
+
+    return-object p1
+
+    :cond_6
+    invoke-virtual {p0, v3}, LL4/i;->rs(I)V
+
+    return-object p1
+
+    :cond_7
+    iget-boolean p2, p0, LL4/i;->P:Z
+
+    if-eqz p2, :cond_8
+
+    const-string p2, "camera auto recover start"
+
+    new-array p3, v0, [Ljava/lang/Object;
+
+    invoke-static {v1, p2, p3}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget p2, p0, LL4/i;->O:I
+
+    invoke-virtual {p0, p2}, LL4/i;->rs(I)V
+
+    return-object p1
+
+    :cond_8
+    invoke-virtual {p0, v3}, LL4/i;->rs(I)V
+
+    return-object p1
+.end method
+
+.method public final onError(Ljava/lang/Throwable;)V
+    .locals 0
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1}, LL4/i;->qs(Z)V
+
+    return-void
+.end method
+
+.method public final onNext(Ljava/lang/Object;)V
+    .locals 1
+
+    check-cast p1, Ljava/lang/Long;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p1}, Ljava/lang/Long;->intValue()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL4/i;->rs(I)V
+
+    return-void
+.end method
+
+.method public final onPause()V
+    .locals 4
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "onPause, mCameraTimer: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, LL4/i;->H:Lct/m;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const-string v3, "CameraExitHint"
+
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, LL4/i;->H:Lct/m;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lct/m;->a()V
+
+    :cond_0
+    invoke-virtual {p0, v1}, LL4/i;->qs(Z)V
+
+    return-void
+.end method
+
+.method public final onSubscribe(Lio/reactivex/disposables/c;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+    .locals 3
+
+    invoke-super {p0, p1, p2}, LL4/g;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/k;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_8
+
+    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_2
+
+    :cond_0
+    iget p1, p0, LL4/i;->s:I
+
+    const/4 p2, 0x2
+
+    if-eq p1, p2, :cond_1
+
+    const/4 v0, 0x3
+
+    if-eq p1, v0, :cond_3
+
+    const/4 v0, 0x4
+
+    if-eq p1, v0, :cond_3
+
+    invoke-virtual {p0}, LL4/i;->ss()Z
+
+    move-result p1
+
+    iget-boolean v0, p0, LL4/i;->L:Z
+
+    invoke-static {v0, p1}, LL4/i;->os(ZZ)V
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p0}, LL4/i;->ss()Z
+
+    move-result p1
+
+    iget-boolean v0, p0, LL4/i;->P:Z
+
+    if-eqz v0, :cond_2
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "CameraExitHint"
+
+    const-string v2, "camera auto recover fail"
+
+    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-boolean v0, p0, LL4/i;->L:Z
+
+    invoke-static {v0, p1}, LL4/i;->os(ZZ)V
+
+    goto :goto_0
+
+    :cond_2
+    iget-boolean v0, p0, LL4/i;->L:Z
+
+    invoke-static {v0, p1}, LL4/i;->os(ZZ)V
+
+    :cond_3
+    :goto_0
+    new-instance p1, Lct/m;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LL4/i;->H:Lct/m;
+
+    iget v0, p0, LL4/i;->s:I
+
+    sget v1, LL4/i;->Q:I
+
+    const/4 v2, 0x1
+
+    if-eq v0, v2, :cond_6
+
+    if-eq v0, p2, :cond_4
+
+    iput v1, p1, Lct/m;->c:I
+
+    iput v2, p1, Lct/m;->e:I
+
+    goto :goto_1
+
+    :cond_4
+    iget-boolean p2, p0, LL4/i;->P:Z
+
+    if-eqz p2, :cond_5
+
+    iput v2, p1, Lct/m;->c:I
+
+    iput v2, p1, Lct/m;->e:I
+
+    goto :goto_1
+
+    :cond_5
+    iput v1, p1, Lct/m;->c:I
+
+    iput v2, p1, Lct/m;->e:I
+
+    goto :goto_1
+
+    :cond_6
+    iget-boolean p2, p0, LL4/i;->P:Z
+
+    if-eqz p2, :cond_7
+
+    iget p2, p0, LL4/i;->O:I
+
+    iput p2, p1, Lct/m;->c:I
+
+    iput v2, p1, Lct/m;->e:I
+
+    goto :goto_1
+
+    :cond_7
+    iput v1, p1, Lct/m;->c:I
+
+    iput v2, p1, Lct/m;->e:I
+
+    :goto_1
+    invoke-virtual {p1, p0}, Lct/m;->d(Lio/reactivex/u;)V
+
+    :cond_8
+    :goto_2
+    return-void
+.end method
+
+.method public final qs(Z)V
+    .locals 4
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/k;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_7
+
+    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget v1, p0, LL4/i;->s:I
+
+    const/4 v2, -0x1
+
+    if-ne v1, v2, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v3, 0x1
+
+    if-eq v1, v3, :cond_4
+
+    const/4 p1, 0x2
+
+    if-eq v1, p1, :cond_3
+
+    const/4 p1, 0x3
+
+    if-eq v1, p1, :cond_2
+
+    const/4 p1, 0x4
+
+    if-eq v1, p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/k;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_3
+    invoke-static {v0}, LL4/i;->ps(Landroidx/fragment/app/k;)V
+
+    return-void
+
+    :cond_4
+    iget-boolean v1, p0, LL4/i;->P:Z
+
+    if-eqz v1, :cond_6
+
+    if-eqz p1, :cond_5
+
+    iput v2, p0, LL4/i;->s:I
+
+    invoke-virtual {p0}, Landroidx/fragment/app/f;->hs()V
+
+    invoke-static {}, Ln2/a;->g()LB2/e1;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, LB2/e1;->n:Z
+
+    check-cast v0, Lcom/android/camera/Camera;
+
+    invoke-virtual {v0}, Lcom/android/camera/Camera;->l3()Z
+
+    return-void
+
+    :cond_5
+    invoke-static {v0}, LL4/i;->ps(Landroidx/fragment/app/k;)V
+
+    return-void
+
+    :cond_6
+    invoke-static {v0}, LL4/i;->ps(Landroidx/fragment/app/k;)V
+
+    :cond_7
+    :goto_0
+    return-void
+.end method
+
+.method public final rs(I)V
+    .locals 3
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iget v0, p0, LL4/i;->s:I
+
+    const/4 v1, 0x3
+
+    if-eq v0, v1, :cond_3
+
+    const/4 v1, 0x4
+
+    if-eq v0, v1, :cond_2
+
+    iget-boolean v0, p0, LL4/i;->P:Z
+
+    if-eqz v0, :cond_1
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    const v0, 0x7f120016
+
+    goto :goto_0
+
+    :cond_2
+    const v0, 0x7f120018
+
+    goto :goto_0
+
+    :cond_3
+    const v0, 0x7f120017
+
+    :goto_0
+    if-eqz v0, :cond_4
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v0, p1, v2}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, LL4/i;->t:Landroid/widget/TextView;
+
+    const/16 v1, 0x3f
+
+    invoke-static {p1, v1}, Landroid/text/Html;->fromHtml(Ljava/lang/String;I)Landroid/text/Spanned;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object p0, p0, LL4/i;->t:Landroid/widget/TextView;
+
+    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_4
+    iget-object p0, p0, LL4/i;->t:Landroid/widget/TextView;
+
+    const/16 p1, 0x8
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+.end method
+
+.method public final ss()Z
+    .locals 8
+
+    iget-boolean p0, p0, LL4/i;->M:Z
+
+    const-string v0, "CameraExitHint"
+
+    const/4 v1, 0x0
+
+    if-nez p0, :cond_2
+
+    const-string v2, "persist.vendor.camera.provider.restart.time"
+
+    const-string v3, "0"
+
+    invoke-static {v2, v3}, Lbt/g;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "providerRestartTime "
+
+    invoke-static {v3, v2}, LBe/h;->f(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-array v4, v1, [Ljava/lang/Object;
+
+    invoke-static {v0, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {v2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v2
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    const-wide/16 v6, 0x3e8
+
+    mul-long/2addr v6, v2
+
+    sub-long/2addr v4, v6
+
+    const-wide/16 v6, 0x1388
+
+    cmp-long v4, v4, v6
+
+    const/4 v5, 0x1
+
+    if-gtz v4, :cond_0
+
+    move v4, v5
+
+    goto :goto_0
+
+    :cond_0
+    move v4, v1
+
+    :goto_0
+    invoke-static {}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->isMIVIBinderDied()Z
+
+    move-result v6
+
+    if-nez v4, :cond_1
+
+    if-eqz v6, :cond_2
+
+    const-wide/16 v6, 0x0
+
+    cmp-long v2, v2, v6
+
+    if-lez v2, :cond_2
+
+    :cond_1
+    move p0, v5
+
+    :cond_2
+    const-string/jumbo v2, "shouldDisableKillProvider="
+
+    invoke-static {v2, p0}, LDw/m;->e(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return p0
+.end method
+
+.method public final us(Landroid/graphics/Rect;)V
+    .locals 2
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "RtlHardcoded"
+        }
+    .end annotation
+
+    iget-object v0, p0, LL4/i;->N:Landroid/view/ViewGroup;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
+
+    iget v1, p1, Landroid/graphics/Rect;->left:I
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    iget p1, p1, Landroid/graphics/Rect;->top:I
+
+    iput p1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    const/16 p1, 0x33
+
+    iput p1, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-static {}, Ln2/a;->g()LB2/e1;
+
+    move-result-object p1
+
+    iget v0, p1, LB2/e1;->u:I
+
+    invoke-virtual {p1, v0}, LB2/e1;->D(I)I
+
+    move-result p1
+
+    const/16 v0, 0xe5
+
+    if-ne p1, v0, :cond_1
+
+    iget-object p0, p0, LL4/i;->N:Landroid/view/ViewGroup;
+
+    const/high16 p1, 0x42b40000    # 90.0f
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setRotation(F)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method

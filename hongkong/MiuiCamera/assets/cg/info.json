@@ -1,0 +1,229 @@
+{
+  "version": "20260915-gl-1",
+  "data": [
+    {
+      "id": "cg.cg7",
+      "category": "cg",
+      "uri": "assets://cg/cg7.zip",
+      "ratio": "2x3",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg7"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg8",
+      "category": "cg",
+      "uri": "assets://cg/cg8.zip",
+      "ratio": "2x3",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg8"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg13",
+      "category": "cg",
+      "uri": "assets://cg/cg13.zip",
+      "ratio": "2X3",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg13"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg14",
+      "category": "cg",
+      "uri": "assets://cg/cg14.zip",
+      "ratio": "2X3",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg14"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg15",
+      "category": "cg",
+      "uri": "assets://cg/cg15.zip",
+      "ratio": "2X3",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg15"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg16",
+      "category": "cg",
+      "uri": "assets://cg/cg16.zip",
+      "ratio": "2X3",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg16"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg9",
+      "category": "cg",
+      "uri": "assets://cg/cg9.zip",
+      "ratio": "2x3",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg9"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg10",
+      "category": "cg",
+      "uri": "assets://cg/cg10.zip",
+      "ratio": "2x3",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg10"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg11",
+      "category": "cg",
+      "uri": "assets://cg/cg11.zip",
+      "ratio": "2x3",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg11"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg12",
+      "category": "cg",
+      "uri": "assets://cg/cg12.zip",
+      "ratio": "2x3",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg12"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg1",
+      "category": "cg",
+      "uri": "assets://cg/cg1.zip",
+      "ratio": "1x1",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg1"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg6",
+      "category": "cg",
+      "uri": "assets://cg/cg6.zip",
+      "ratio": "1x1",
+      "versionCode": 2,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg6"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg17",
+      "category": "cg",
+      "uri": "assets://cg/cg17.zip",
+      "ratio": "1x1",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg17"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg18",
+      "category": "cg",
+      "uri": "assets://cg/cg18.zip",
+      "ratio": "1x1",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg18"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg2",
+      "category": "cg",
+      "uri": "assets://cg/cg2.zip",
+      "ratio": "1x1",
+      "versionCode": 1,
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg2"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg3",
+      "category": "cg",
+      "uri": "assets://cg/cg3.zip",
+      "ratio": "1x1",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg3"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg4",
+      "category": "cg",
+      "uri": "assets://cg/cg4.zip",
+      "ratio": "1x1",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg4"
+        }
+      ]
+    },
+    {
+      "id": "cg.cg5",
+      "category": "cg",
+      "uri": "assets://cg/cg5.zip",
+      "ratio": "1x1",
+      "i18n": [
+        {
+          "lang": "default",
+          "name": "Cg5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flt">Navigate home</string>
+    <string name="flu">Navigate up</string>
+    <string name="flv">Done</string>
+    <string name="flw">OFF</string>
+    <string name="flx">ON</string>
+    <string name="fly">Alt+</string>
+    <string name="flz">Ctrl+</string>
+    <string name="fm0">delete</string>
+    <string name="fm1">enter</string>
+    <string name="fm2">Function+</string>
+    <string name="fm3">Meta+</string>
+    <string name="fm4">Shift+</string>
+    <string name="fm5">space</string>
+    <string name="fm6">Sym+</string>
+    <string name="fm7">Menu+</string>
+    <string name="fm8">Search…</string>
+    <string name="fm9">Clear query</string>
+    <string name="fm_">Search</string>
+    <string name="fma">Submit query</string>
+    <string name="fmb">Voice search</string>
+    <string name="fmc">Collapse</string>
+    <string name="g1f">Hang Up</string>
+    <string name="gdx">Copy</string>
+    <string name="gju">Advanced</string>
+    <string name="h8a">Not set</string>
+    <string name="hv7">"'%1$s' copied to clipboard."</string>
+    <string name="i0m">%1$s, %2$s</string>
+    <string name="i6x">OFF</string>
+    <string name="i6y">ON</string>
+</resources>

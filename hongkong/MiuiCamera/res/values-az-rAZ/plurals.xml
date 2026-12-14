@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fky">
+        <item quantity="one">Fokuslandı. %d üz aşkarlandı</item>
+        <item quantity="other">Fokuslandı. %d üz aşkarlandı</item>
+    </plurals>
+    <plurals name="fkz">
+        <item quantity="one">ardıcıl çəkilişdə %d şəkil</item>
+        <item quantity="other">ardıcıl çəkilişdə %d şəkil</item>
+    </plurals>
+    <plurals name="fl0">
+        <item quantity="one">İnterval: %d saniyə</item>
+        <item quantity="other">İnterval: %d saniyə</item>
+    </plurals>
+    <plurals name="fl1">
+        <item quantity="one">Müddət: %d dəqiqə</item>
+        <item quantity="other">Müddət: %d dəqiqə</item>
+    </plurals>
+    <plurals name="fl2">
+        <item quantity="one">Sürət: %dX</item>
+        <item quantity="other">Sürət: %dX</item>
+    </plurals>
+    <plurals name="fl3">
+        <item quantity="one">Müddət: %d saniyə</item>
+        <item quantity="other">Müddət: %d saniyə</item>
+    </plurals>
+    <plurals name="fl4">
+        <item quantity="one">%d simvol daxil edildi.</item>
+        <item quantity="other">%d simvol daxil edildi.</item>
+    </plurals>
+    <plurals name="fl5">
+        <item quantity="one">%d simvola qədər daxil edin.</item>
+        <item quantity="other">%d simvola qədər daxil edin.</item>
+    </plurals>
+    <plurals name="fl6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="fl7">
+        <item quantity="one">Siz eyni şəbəkəyə %d-dək kamera qoşa bilərsiniz</item>
+        <item quantity="other">Siz eyni şəbəkəyə %d-dək kamera qoşa bilərsiniz</item>
+    </plurals>
+    <plurals name="fl8">
+        <item quantity="one">Siz eyni şəbəkəyə %d-dək monitor qoşa bilərsiniz</item>
+        <item quantity="other">Siz eyni şəbəkəyə %d-dək monitor qoşa bilərsiniz</item>
+    </plurals>
+    <plurals name="fl9">
+        <item quantity="one">Bir dəfədə %d klona qədər yarada bilərsiniz.</item>
+        <item quantity="other">Bir dəfədə %d klona qədər yarada bilərsiniz.</item>
+    </plurals>
+    <plurals name="fl_">
+        <item quantity="one"><Data>Kameraya qoşula bilmir.&lt;br>Bu tətbiq &lt;font color=#FFCE16>&lt;b>%1$d san ərzində bağlanacaq&lt;/b>&lt;/font>. Bundan sonra bir-iki dəqiqə gözləyin və yenidən cəhd edin.</Data></item>
+        <item quantity="other"><Data>Kameraya qoşula bilmir.&lt;br>Bu tətbiq &lt;font color=#FFCE16>&lt;b>%1$d san ərzində bağlanacaq&lt;/b>&lt;/font>. Bundan sonra bir-iki dəqiqə gözləyin və yenidən cəhd edin.</Data></item>
+    </plurals>
+    <plurals name="fla">
+        <item quantity="one"><Data>Cihaz indi çox istidir.&lt;br>Tətbiq &lt;font color=#FFCE16>&lt;b>%1$d san ərizndə bağlanacaq&lt;/b>&lt;/font>. Cari tərəqqi avtomatik olaraq qeyd edildi.</Data></item>
+        <item quantity="other"><Data>Cihaz indi çox istidir.&lt;br>Tətbiq &lt;font color=#FFCE16>&lt;b>%1$d san ərizndə bağlanacaq&lt;/b>&lt;/font>. Cari tərəqqi avtomatik olaraq qeyd edildi.</Data></item>
+    </plurals>
+    <plurals name="flb">
+        <item quantity="one"><Data>İstifadə etdiyiniz Kamera versiyası cihazınızın modelinə uyğun deyil.&lt;br>Tətbiq &lt;font color=#FFCE16>&lt;b>%1$d san ərzində bağlanacaq&lt;/b>&lt;/font>. Kamera yeniləmələrini silin və yenidən cəhd edin.</Data></item>
+        <item quantity="other"><Data>İstifadə etdiyiniz Kamera versiyası cihazınızın modelinə uyğun deyil.&lt;br>Tətbiq &lt;font color=#FFCE16>&lt;b>%1$d san ərzində bağlanacaq&lt;/b>&lt;/font>. Kamera yeniləmələrini silin və yenidən cəhd edin.</Data></item>
+    </plurals>
+    <plurals name="flc">
+        <item quantity="one">%1$d dəq</item>
+        <item quantity="other">%1$d dəq</item>
+    </plurals>
+    <plurals name="fld">
+        <item quantity="one">%1$d san</item>
+        <item quantity="other">%1$d san</item>
+    </plurals>
+    <plurals name="fle">
+        <item quantity="one">Taymer (%1$d san) açıldı. Şəkillər bu cihaza köçürüləcək.</item>
+        <item quantity="other">Taymer (%1$d san) açıldı. Şəkillər bu cihaza köçürüləcək.</item>
+    </plurals>
+    <plurals name="flf">
+        <item quantity="one">%1$d qaralama silinsin?</item>
+        <item quantity="other">%1$d qaralama silinsin?</item>
+    </plurals>
+    <plurals name="flg">
+        <item quantity="one">%d qədər ön tənzimləmə əlavə edin</item>
+        <item quantity="other">%d qədər ön tənzimləmə əlavə edin</item>
+    </plurals>
+    <plurals name="flh">
+        <item quantity="one">%d əvvəlcədən təyin edilmiş indi silinsin?</item>
+        <item quantity="other">%d əvvəlcədən təyin edilmiş indi silinsin?</item>
+    </plurals>
+    <plurals name="fli">
+        <item quantity="one">%d əvvəlcədən təyin edilmiş silindi</item>
+        <item quantity="other">%d əvvəlcədən təyin edilmiş silindi</item>
+    </plurals>
+    <plurals name="flj">
+        <item quantity="one">%d əvvəlcədən təyin edilmiş idxal olundu</item>
+        <item quantity="other">%d əvvəlcədən təyin edilmiş idxal olundu</item>
+    </plurals>
+    <plurals name="fll">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="flm">
+        <item quantity="one">%1$s dəq</item>
+        <item quantity="other">%1$s dəq</item>
+    </plurals>
+    <plurals name="fln">
+        <item quantity="one">Canlı an çəkilir, %d saniyəyə qədər</item>
+        <item quantity="other">Canlı an çəkilir, %d saniyəyə qədər</item>
+    </plurals>
+    <plurals name="flo">
+        <item quantity="one">%dsaniyə yaz</item>
+        <item quantity="other">%dsaniyə yaz</item>
+    </plurals>
+    <plurals name="flp">
+        <item quantity="one">Withdraw (%d)</item>
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="flq">
+        <item quantity="one">Zaman dondurma videolarını yalnız%dmövzu ilə çəkə bilərsiniz</item>
+        <item quantity="other">Vaxt dondurma videolarını yalnız %d mövzu ilə çəkə bilərsiniz.</item>
+    </plurals>
+    <plurals name="flr">
+        <item quantity="one">%1$s şəkil</item>
+        <item quantity="other">%1$s şəkil</item>
+    </plurals>
+    <plurals name="fls">
+        <item quantity="one">%d ön tənzimləmə idxal edildi</item>
+        <item quantity="other">%d ön tənzimləmə idxal edildi</item>
+    </plurals>
+</resources>

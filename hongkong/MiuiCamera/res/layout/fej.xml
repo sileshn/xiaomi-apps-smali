@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingTop="@dimen/d1d" android:paddingBottom="@dimen/d1c" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/d18" android:paddingEnd="@dimen/d18"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/body" android:layout_width="match_parent" android:layout_height="match_parent" android:baselineAligned="false">
+        <miuix.androidbasewidget.widget.ProgressBar android:id="@android:id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:max="10000" android:layout_marginEnd="@dimen/d17" style="?xr" />
+        <TextView android:textSize="@dimen/d1a" android:layout_gravity="center_vertical" android:id="@id/message" android:layout_width="match_parent" android:layout_height="wrap_content" style="?xq" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingTop="@dimen/cyf" android:paddingBottom="@dimen/cyc" android:paddingStart="@dimen/cye" android:paddingEnd="@dimen/cyd"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/cye" android:top="@dimen/cyf" android:right="@dimen/cyd" android:bottom="@dimen/cyc">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/miuix_appcompat_arrow_popup_triangle_color_dark" />
+            <corners android:radius="@dimen/cyg" />
+        </shape>
+    </item>
+</layer-list>

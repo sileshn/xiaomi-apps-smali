@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list>
+    <item>
+        <miuix.smooth.SmoothContainerDrawable2 android:radius="@dimen/d03"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <child>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/miuix_appcompat_transparent" />
+                    <padding android:left="@dimen/d04" android:top="@dimen/d04" android:right="@dimen/d04" android:bottom="@dimen/d04" />
+                </shape>
+            </child>
+        </miuix.smooth.SmoothContainerDrawable2>
+    </item>
+    <item>
+        <miuix.smooth.SmoothContainerDrawable2 android:radius="@dimen/d03"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <child>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/miuix_appcompat_dialog_default_bg_color_light" />
+                </shape>
+            </child>
+        </miuix.smooth.SmoothContainerDrawable2>
+    </item>
+</layer-list>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/e8z" android:paddingHorizontal="@dimen/e90" android:paddingVertical="@dimen/e91"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/edit_btn_cancel_container" android:background="@drawable/bg_tab_confirm_bar_button" android:layout_width="@dimen/e8x" android:layout_height="@dimen/e8x" app:aaq="parent" app:abf="parent" app:abj="parent">
+        <ImageButton android:layout_gravity="center" android:id="@id/edit_btn_cancel" android:background="@null" android:layout_width="@dimen/e8y" android:layout_height="@dimen/e8y" android:src="@drawable/miuix_action_icon_immersion_close_dark" android:contentDescription="@string/h3s" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/edit_title_container" android:layout_width="0.0dp" android:layout_height="wrap_content" app:aaq="parent" app:aax="@id/edit_btn_confirm_container" app:abe="@id/edit_btn_cancel_container" app:abj="parent">
+        <TextView android:textSize="@dimen/e96" android:textColor="@color/white_alpha_95" android:id="@id/edit_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h43" />
+        <TextView android:textSize="@dimen/e95" android:textColor="@color/white_alpha_50" android:id="@id/edit_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h45" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/edit_btn_confirm_container" android:background="@drawable/bg_tab_confirm_bar_button" android:layout_width="@dimen/e8x" android:layout_height="@dimen/e8x" app:aaq="parent" app:aaw="parent" app:abj="parent">
+        <ImageButton android:layout_gravity="center" android:id="@id/edit_btn_confirm" android:background="@null" android:layout_width="@dimen/e8y" android:layout_height="@dimen/e8y" android:src="@drawable/miuix_action_icon_immersion_confirm_dark" android:contentDescription="@string/gfx" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

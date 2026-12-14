@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="c1o">279.82812dp</dimen>
+    <dimen name="c1q">36.0dp</dimen>
+    <dimen name="c1u">96.0dp</dimen>
+    <dimen name="dnd">-17.0dp</dimen>
+</resources>

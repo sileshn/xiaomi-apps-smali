@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bq_">10.0dp</dimen>
+    <dimen name="c66">12.0dp</dimen>
+    <dimen name="dv2">56.0dp</dimen>
+    <dimen name="e7j">0.70000005dp</dimen>
+    <dimen name="e_t">44.0dp</dimen>
+    <dimen name="ec7">4.0dp</dimen>
+    <dimen name="ec_">16.0dp</dimen>
+    <dimen name="ecb">94.0dp</dimen>
+    <dimen name="ecc">12.0dp</dimen>
+    <dimen name="ecd">70.0dp</dimen>
+    <dimen name="ece">10.0dp</dimen>
+    <dimen name="ech">14.0sp</dimen>
+    <dimen name="edw">20.0dp</dimen>
+    <dimen name="een">36.0dp</dimen>
+</resources>

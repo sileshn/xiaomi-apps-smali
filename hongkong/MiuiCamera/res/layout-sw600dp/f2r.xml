@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.SideFadingSpringBackLayout android:id="@id/filter_spring_layout" android:layout_width="match_parent" android:layout_height="@dimen/dxk" app:abj="parent" app:au1="horizontal" app:au5="@id/effect_list">
+        <TextView android:id="@id/filter_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.xiaomi.camera.features.filter.ui.widget.FilterSelectViewCV android:id="@id/effect_list" android:focusable="false" android:clickable="false" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.android.camera.ui.SideFadingSpringBackLayout>
+    <include android:id="@id/filter_original" android:layout_width="@dimen/cl_" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" android:layout_marginEnd="6.0dp" app:abf="parent" app:abj="parent" layout="@layout/f_v" />
+    <ImageView android:id="@id/effect_item_selected_indicator" android:layout_width="@dimen/dxo" android:layout_height="@dimen/dxo" android:src="@drawable/effect_filter_item_selector_cv" android:contentDescription="@null" app:aaw="parent" app:abf="parent" app:abj="parent" app:asg="@dimen/dxw" />
+    <micamx.compat.ui.widget.seekbar.IndicatorTickedSeekBar android:id="@id/combine_slide_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/e3z" app:aaw="parent" app:abf="parent" app:abi="@id/filter_spring_layout" app:bai="@color/zoom_slider_normal_color" app:baj="@dimen/e9i" app:bak="@dimen/e4a" app:bal="true" app:ban="@color/tint_color_yellow_depth2" app:bap="@dimen/bnu" app:bar="@dimen/bnx" app:bat="@dimen/e9k" app:bau="100" app:bav="0" app:baw="move_tick" app:bb4="@color/black" app:bb9="true" app:bbb="@dimen/e9p" app:bbc="@color/zoom_slider_normal_color" app:bbd="@dimen/bnq" app:bbe="@dimen/e9p" app:bbf="5.0" app:bbg="@dimen/bo1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

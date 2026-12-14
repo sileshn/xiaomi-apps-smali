@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fky">
+        <item quantity="one">Enfocado. %d de cara detectada</item>
+        <item quantity="other">Enfocado. %d de caras detectadas</item>
+    </plurals>
+    <plurals name="fkz">
+        <item quantity="one">%d foto por ráfaga de fotos</item>
+        <item quantity="other">%d fotos por ráfaga de fotos</item>
+    </plurals>
+    <plurals name="fl0">
+        <item quantity="one">Intervalo: %d segundo</item>
+        <item quantity="other">Intervalo: %d segundos</item>
+    </plurals>
+    <plurals name="fl1">
+        <item quantity="one">Duración: %d minuto</item>
+        <item quantity="other">Duración: %d minutos</item>
+    </plurals>
+    <plurals name="fl2">
+        <item quantity="one">Velocidad: %dX</item>
+        <item quantity="other">Velocidad: %dX</item>
+    </plurals>
+    <plurals name="fl3">
+        <item quantity="one">Duración: %d segundo</item>
+        <item quantity="other">Duración: %d segundos</item>
+    </plurals>
+    <plurals name="fl4">
+        <item quantity="one">Se ingresó %d carácter.</item>
+        <item quantity="other">Se ingresaron %d caracteres.</item>
+    </plurals>
+    <plurals name="fl5">
+        <item quantity="one">Ingresa hasta %d carácter.</item>
+        <item quantity="other">Ingresa hasta %d caracteres.</item>
+    </plurals>
+    <plurals name="fl6">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="fl7">
+        <item quantity="one">Puedes conectar hasta %d cámara a la misma red</item>
+        <item quantity="other">Puedes conectar hasta %d cámaras a la misma red</item>
+    </plurals>
+    <plurals name="fl8">
+        <item quantity="one">Puedes conectar hasta %d monitor a la misma red</item>
+        <item quantity="other">Puedes conectar hasta %d monitores a la misma red</item>
+    </plurals>
+    <plurals name="fl9">
+        <item quantity="one">Puedes crear hasta %d clon a la vez.</item>
+        <item quantity="other">Puedes crear hasta %d clones a la vez.</item>
+    </plurals>
+    <plurals name="fl_">
+        <item quantity="one"><Data>No se puede conectar a la cámara.&lt;br>Esta aplicación se cerrará en &lt;font color=#FFCE16>&lt;b>%1$d segundo&lt;/b>&lt;/font>. Después de esto, espera uno o dos minutos y vuelve a intentarlo.</Data></item>
+        <item quantity="other"><Data>No se puede conectar a la cámara.&lt;br>Esta aplicación se cerrará en &lt;font color=#FFCE16>&lt;b>%1$d segundos&lt;/b>&lt;/font>. Después de esto, espera uno o dos minutos y vuelve a intentarlo.</Data></item>
+    </plurals>
+    <plurals name="fla">
+        <item quantity="one"><Data>Ahora este dispositivo está demasiado caliente.&lt;br>La aplicación se cerrará en &lt;font color=#FFCE16>&lt;b>%1$d segundo&lt;/b>&lt;/font>. El progreso actual se guardó automáticamente.</Data></item>
+        <item quantity="other"><Data>Ahora este dispositivo está demasiado caliente.&lt;br>La aplicación se cerrará en &lt;font color=#FFCE16>&lt;b>%1$d segundos&lt;/b>&lt;/font>. El progreso actual se guardó automáticamente.</Data></item>
+    </plurals>
+    <plurals name="flb">
+        <item quantity="one"><Data>La versión de Cámara que estás usando no es compatible con tu modelo de dispositivo.&lt;br>La aplicación se cerrará en &lt;font color=#FFCE16>&lt;b>%1$d s&lt;/b>&lt;/font>. Desinstala las actualizaciones de Cámara e inténtalo de nuevo.</Data></item>
+        <item quantity="other"><Data>La versión de Cámara que estás usando no es compatible con tu modelo de dispositivo.&lt;br>La aplicación se cerrará en &lt;font color=#FFCE16>&lt;b>%1$d s&lt;/b>&lt;/font>. Desinstala las actualizaciones de Cámara e inténtalo de nuevo.</Data></item>
+    </plurals>
+    <plurals name="flc">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="fld">
+        <item quantity="one">%1$d s</item>
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="fle">
+        <item quantity="one">Temporizador activado (%1$d s). Las fotos serán transferidas a este dispositivo.</item>
+        <item quantity="other">Temporizador activado (%1$d s). Las fotos serán transferidas a este dispositivo.</item>
+    </plurals>
+    <plurals name="flf">
+        <item quantity="one">¿Eliminar %1$d borrador?</item>
+        <item quantity="other">¿Eliminar %1$d borradores?</item>
+    </plurals>
+    <plurals name="flg">
+        <item quantity="one">Añade hasta %d preajuste</item>
+        <item quantity="other">Añade hasta %d preajustes</item>
+    </plurals>
+    <plurals name="flh">
+        <item quantity="one">¿Eliminar %d preajuste?</item>
+        <item quantity="other">¿Eliminar %d preajustes?</item>
+    </plurals>
+    <plurals name="fli">
+        <item quantity="one">Se eliminó %d preajuste</item>
+        <item quantity="other">Se eliminaron %d preajustes</item>
+    </plurals>
+    <plurals name="flj">
+        <item quantity="one">Se importó %d preajuste</item>
+        <item quantity="other">Se importaron %d preajustes</item>
+    </plurals>
+    <plurals name="flk">
+        <item quantity="one">%d notificación nueva</item>
+        <item quantity="other">%d notificaciones nuevas</item>
+    </plurals>
+    <plurals name="fll">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="flm">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="fln">
+        <item quantity="one">Capturando momento en vivo, hasta %d s</item>
+        <item quantity="other">Capturando momento en vivo, hasta %d s</item>
+    </plurals>
+    <plurals name="flo">
+        <item quantity="one">Grabar %d segundo</item>
+        <item quantity="other">Grabar %d segundos</item>
+    </plurals>
+    <plurals name="flp">
+        <item quantity="one">Retirar (%d)</item>
+        <item quantity="other">Retirar (%d)</item>
+    </plurals>
+    <plurals name="flq">
+        <item quantity="one">Puedes grabar vídeos con congelación del tiempo con hasta %d sujeto.</item>
+        <item quantity="other">Puedes grabar vídeos con congelación del tiempo con hasta %d sujetos.</item>
+    </plurals>
+    <plurals name="flr">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s fotos</item>
+    </plurals>
+    <plurals name="fls">
+        <item quantity="one">Se importó %d preajuste</item>
+        <item quantity="other">Se importaron %d preajustes</item>
+    </plurals>
+</resources>

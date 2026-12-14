@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="false" android:focusableInTouchMode="false" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.features.zoom.ui.view.toggle.ZoomIndexButtonsLayout android:id="@id/index_buttons" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/ett" android:layout_marginStart="@dimen/cnq" android:layout_marginEnd="@dimen/cnq" app:abf="parent" app:abj="parent" />
+    <View android:id="@id/extra_background" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="0.0dp" app:aaq="parent" app:abf="parent" app:abj="parent" />
+    <TextView android:textSize="@dimen/e49" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/zoom_tip_text" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/evo" android:singleLine="true" app:aaw="parent" app:abf="parent" app:abj="parent" />
+    <FrameLayout android:id="@id/sliding_view_parent" android:layout_width="wrap_content" android:layout_height="match_parent" app:aaq="parent" app:abf="parent" app:abj="parent">
+        <com.xiaomi.camera.features.zoom.ui.view.scale.HorizontalScaleZoomView android:layout_gravity="center" android:id="@id/sliding_view" android:layout_width="@dimen/dng" android:layout_height="@dimen/dnf" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

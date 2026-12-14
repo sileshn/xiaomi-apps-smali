@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:ne="@color/secure_prompt_bg" app:nh="@dimen/e1_" app:ni="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/e18" android:layout_marginVertical="@dimen/e19">
+        <ImageView android:id="@id/privacy_logo" android:layout_width="@dimen/e1c" android:layout_height="@dimen/e1c" android:src="@drawable/ic_privacy_logo_without_text" android:scaleType="center" android:contentDescription="@null" app:abf="parent" app:abj="parent" />
+        <TextView android:textSize="@dimen/e1k" android:textStyle="bold" android:textColor="@color/secure_prompt_title" android:id="@id/b9f" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/e1m" android:text="@string/i4u" android:layout_marginStart="@dimen/e1a" android:letterSpacing="0.0" android:textFontWeight="380" app:aaw="parent" app:ab6="0.0" app:abe="@id/privacy_logo" app:abj="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

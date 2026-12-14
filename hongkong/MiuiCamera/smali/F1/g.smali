@@ -1,0 +1,199 @@
+.class public final LF1/g;
+.super LF1/b;
+.source "SourceFile"
+
+
+# instance fields
+.field public final D:Ly1/d;
+
+.field public final E:LF1/c;
+
+.field public final F:Lz1/c;
+
+
+# direct methods
+.method public constructor <init>(Lw1/C;LF1/e;LF1/c;Lw1/h;)V
+    .locals 2
+
+    invoke-direct {p0, p1, p2}, LF1/b;-><init>(Lw1/C;LF1/e;)V
+
+    iput-object p3, p0, LF1/g;->E:LF1/c;
+
+    new-instance p3, LE1/r;
+
+    const-string v0, "__container"
+
+    iget-object p2, p2, LF1/e;->a:Ljava/util/List;
+
+    const/4 v1, 0x0
+
+    invoke-direct {p3, v0, p2, v1}, LE1/r;-><init>(Ljava/lang/String;Ljava/util/List;Z)V
+
+    new-instance p2, Ly1/d;
+
+    invoke-direct {p2, p1, p0, p3, p4}, Ly1/d;-><init>(Lw1/C;LF1/b;LE1/r;Lw1/h;)V
+
+    iput-object p2, p0, LF1/g;->D:Ly1/d;
+
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    invoke-virtual {p2, p1, p1}, Ly1/d;->b(Ljava/util/List;Ljava/util/List;)V
+
+    iget-object p1, p0, LF1/b;->p:LF1/e;
+
+    iget-object p1, p1, LF1/e;->x:LH1/j;
+
+    if-eqz p1, :cond_0
+
+    new-instance p2, Lz1/c;
+
+    invoke-direct {p2, p0, p0, p1}, Lz1/c;-><init>(LF1/b;LF1/b;LH1/j;)V
+
+    iput-object p2, p0, LF1/g;->F:Lz1/c;
+
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final e(LGd/Q5;Ljava/lang/Object;)V
+    .locals 1
+
+    invoke-super {p0, p1, p2}, LF1/b;->e(LGd/Q5;Ljava/lang/Object;)V
+
+    sget-object v0, Lw1/I;->a:Landroid/graphics/PointF;
+
+    const/4 v0, 0x5
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iget-object p0, p0, LF1/g;->F:Lz1/c;
+
+    if-ne p2, v0, :cond_0
+
+    if-eqz p0, :cond_0
+
+    iget-object p0, p0, Lz1/c;->c:Lz1/b;
+
+    invoke-virtual {p0, p1}, Lz1/a;->j(LGd/Q5;)V
+
+    return-void
+
+    :cond_0
+    sget-object v0, Lw1/I;->B:Ljava/lang/Float;
+
+    if-ne p2, v0, :cond_1
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0, p1}, Lz1/c;->c(LGd/Q5;)V
+
+    return-void
+
+    :cond_1
+    sget-object v0, Lw1/I;->C:Ljava/lang/Float;
+
+    if-ne p2, v0, :cond_2
+
+    if-eqz p0, :cond_2
+
+    iget-object p0, p0, Lz1/c;->e:Lz1/d;
+
+    invoke-virtual {p0, p1}, Lz1/a;->j(LGd/Q5;)V
+
+    return-void
+
+    :cond_2
+    sget-object v0, Lw1/I;->D:Ljava/lang/Float;
+
+    if-ne p2, v0, :cond_3
+
+    if-eqz p0, :cond_3
+
+    iget-object p0, p0, Lz1/c;->f:Lz1/d;
+
+    invoke-virtual {p0, p1}, Lz1/a;->j(LGd/Q5;)V
+
+    return-void
+
+    :cond_3
+    sget-object v0, Lw1/I;->E:Ljava/lang/Float;
+
+    if-ne p2, v0, :cond_4
+
+    if-eqz p0, :cond_4
+
+    iget-object p0, p0, Lz1/c;->g:Lz1/d;
+
+    invoke-virtual {p0, p1}, Lz1/a;->j(LGd/Q5;)V
+
+    :cond_4
+    return-void
+.end method
+
+.method public final h(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+    .locals 0
+
+    invoke-super {p0, p1, p2, p3}, LF1/b;->h(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+
+    iget-object p2, p0, LF1/b;->n:Landroid/graphics/Matrix;
+
+    iget-object p0, p0, LF1/g;->D:Ly1/d;
+
+    invoke-virtual {p0, p1, p2, p3}, Ly1/d;->h(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+
+    return-void
+.end method
+
+.method public final k(Landroid/graphics/Canvas;Landroid/graphics/Matrix;ILJ1/b;)V
+    .locals 1
+
+    iget-object v0, p0, LF1/g;->F:Lz1/c;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p2, p3}, Lz1/c;->b(Landroid/graphics/Matrix;I)LJ1/b;
+
+    move-result-object p4
+
+    :cond_0
+    iget-object p0, p0, LF1/g;->D:Ly1/d;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Ly1/d;->g(Landroid/graphics/Canvas;Landroid/graphics/Matrix;ILJ1/b;)V
+
+    return-void
+.end method
+
+.method public final l()LE1/a;
+    .locals 1
+
+    iget-object v0, p0, LF1/b;->p:LF1/e;
+
+    iget-object v0, v0, LF1/e;->w:LE1/a;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    iget-object p0, p0, LF1/g;->E:LF1/c;
+
+    iget-object p0, p0, LF1/b;->p:LF1/e;
+
+    iget-object p0, p0, LF1/e;->w:LE1/a;
+
+    return-object p0
+.end method
+
+.method public final p(LC1/e;ILjava/util/ArrayList;LC1/e;)V
+    .locals 0
+
+    iget-object p0, p0, LF1/g;->D:Ly1/d;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Ly1/d;->f(LC1/e;ILjava/util/ArrayList;LC1/e;)V
+
+    return-void
+.end method

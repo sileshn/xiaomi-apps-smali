@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/guide_view" android:background="@color/alpha80_black" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guide_margin_start" android:layout_width="wrap_content" android:layout_height="match_parent" app:aay="@dimen/csx" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guide_margin_end" android:layout_width="wrap_content" android:layout_height="match_parent" app:aaz="@dimen/csw" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guide_margin_top" android:layout_width="wrap_content" android:layout_height="match_parent" app:aay="@dimen/csz" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guide_margin_bottom" android:layout_width="wrap_content" android:layout_height="match_parent" app:aaz="@dimen/csz" />
+    <ImageView android:id="@id/guide_image" android:layout_width="@dimen/dzv" android:layout_height="@dimen/dzv" android:src="@drawable/guide_second_screen_hand_gesture_image" android:scaleType="centerCrop" android:contentDescription="@null" app:aar="@id/guide_content" app:aaw="@id/guide_margin_end" app:abf="@id/guide_margin_start" app:abj="@id/guide_margin_top" app:abl="packed" />
+    <TextView android:textSize="@dimen/dzu" android:textColor="@color/white_alpha_95" android:gravity="center" android:id="@id/guide_content" android:layout_width="@dimen/e02" android:layout_height="wrap_content" android:layout_marginTop="@dimen/csy" android:maxHeight="@dimen/cu7" android:text="@string/gpf" app:aaq="@id/guide_margin_bottom" app:aaw="@id/guide_margin_end" app:abf="@id/guide_margin_start" app:abi="@id/guide_image" app:abl="packed" />
+</androidx.constraintlayout.widget.ConstraintLayout>

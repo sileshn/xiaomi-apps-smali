@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="bw">
+        <item>none</item>
+        <item>document</item>
+        <item>flower</item>
+        <item>food</item>
+        <item>ppt</item>
+        <item>sky</item>
+        <item>sunrise_sunset</item>
+        <item>cat</item>
+        <item>dog</item>
+        <item>green_plants</item>
+        <item>night</item>
+        <item>snow</item>
+        <item>ocean</item>
+        <item>autumn</item>
+        <item>candlelight</item>
+        <item>car</item>
+        <item>grass</item>
+        <item>maple_leaf</item>
+        <item>succulent</item>
+        <item>building</item>
+        <item>city</item>
+        <item>cloudy</item>
+        <item>overcast</item>
+        <item>back_light_portrait</item>
+        <item>silhouette</item>
+        <item>portrait</item>
+        <item>jewels</item>
+        <item>buddha</item>
+        <item>cow</item>
+        <item>curry</item>
+        <item>motorcycle</item>
+        <item>temple</item>
+        <item>beach</item>
+        <item>underwater</item>
+        <item>tower</item>
+        <item>moon</item>
+        <item>group_photo</item>
+        <item>statue</item>
+        <item>id_card</item>
+    </string-array>
+    <string-array name="bx">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </string-array>
+    <string-array name="by">
+        <item>@string/fxm</item>
+        <item>@string/h_b</item>
+    </string-array>
+    <string-array name="certificates_com_android_camera">
+        <item>27196e386b875e76adf700e7ea84e4c6eee33dfa</item>
+    </string-array>
+    <string-array name="certificates_com_xiaomi_wearable">
+        <item>1da20e2bdfa678ae888e81e5ca0ec4744ebbbbbd</item>
+        <item>e7e4ad22ca1abf56185c807d0e02702300939c39</item>
+    </string-array>
+    <string-array name="bz">
+        <item>@string/g6r</item>
+        <item>@string/g72</item>
+        <item>@string/g7c</item>
+        <item>@string/g7e</item>
+        <item>@string/g7f</item>
+        <item>@string/g7g</item>
+        <item>@string/g7h</item>
+        <item>@string/g7i</item>
+        <item>@string/g7j</item>
+        <item>@string/g6s</item>
+        <item>@string/g6t</item>
+        <item>@string/g6u</item>
+        <item>@string/g6v</item>
+        <item>@string/g6w</item>
+        <item>@string/g6x</item>
+        <item>@string/g6y</item>
+        <item>@string/g6z</item>
+        <item>@string/g70</item>
+        <item>@string/g71</item>
+        <item>@string/g73</item>
+        <item>@string/g74</item>
+        <item>@string/g75</item>
+        <item>@string/g76</item>
+        <item>@string/g77</item>
+        <item>@string/g78</item>
+        <item>@string/g79</item>
+        <item>@string/g7_</item>
+        <item>@string/g7a</item>
+        <item>@string/g7b</item>
+        <item>@string/g7d</item>
+    </string-array>
+    <string-array name="c0">
+        <item>@string/g7u</item>
+        <item>@string/g7o</item>
+        <item>@string/g7t</item>
+        <item>@string/g7s</item>
+        <item>@string/g7m</item>
+        <item>@string/g7l</item>
+        <item>@string/g7q</item>
+        <item>@string/g7p</item>
+        <item>@string/g7k</item>
+        <item>@string/g7n</item>
+        <item>@string/g7r</item>
+    </string-array>
+    <string-array name="c1">
+        <item>@string/gj7</item>
+        <item>@string/g7v</item>
+    </string-array>
+    <string-array name="c2">
+        <item>@string/g81</item>
+        <item>@string/g80</item>
+        <item>@string/g84</item>
+        <item>@string/g7x</item>
+        <item>@string/g85</item>
+        <item>@string/g83</item>
+        <item>@string/g82</item>
+        <item>@string/g7y</item>
+        <item>@string/g88</item>
+        <item>@string/g87</item>
+        <item>@string/g86</item>
+        <item>@string/g7z</item>
+    </string-array>
+    <string-array name="c3">
+        <item>@string/g8e</item>
+        <item>@string/g8_</item>
+        <item>@string/g8j</item>
+        <item>@string/g8g</item>
+        <item>@string/g8b</item>
+        <item>@string/g8i</item>
+        <item>@string/g8c</item>
+        <item>@string/g8h</item>
+        <item>@string/g8d</item>
+        <item>@string/g89</item>
+        <item>@string/g8a</item>
+        <item>@string/g8f</item>
+    </string-array>
+    <string-array name="c4">
+        <item>@string/i_o</item>
+        <item>@string/i_r</item>
+        <item>@string/i_p</item>
+    </string-array>
+    <string-array name="c5">
+        <item>@string/gqd</item>
+        <item>@string/gqc</item>
+    </string-array>
+    <string-array name="c6">
+        <item>@string/gyy</item>
+        <item>@string/gia</item>
+        <item>@string/h66</item>
+        <item>@string/h88</item>
+        <item>@string/fty</item>
+        <item>@string/gje</item>
+        <item>@string/h84</item>
+    </string-array>
+    <string-array name="c7">
+        <item>@string/gim</item>
+        <item>@string/gic</item>
+        <item>@string/gik</item>
+        <item>@string/gie</item>
+        <item>@string/gib</item>
+        <item>@string/gig</item>
+        <item>@string/gii</item>
+        <item>@string/gih</item>
+        <item>@string/gif</item>
+        <item>@string/gil</item>
+        <item>@string/gij</item>
+        <item>@string/gid</item>
+    </string-array>
+    <string-array name="c8">
+        <item>@string/gjb</item>
+        <item>@string/gja</item>
+    </string-array>
+    <string-array name="c9">
+        <item>@string/gp6</item>
+        <item>@string/gp_</item>
+        <item>@string/gp1</item>
+        <item>@string/gp2</item>
+        <item>@string/gp8</item>
+        <item>@string/gp5</item>
+        <item>@string/gp3</item>
+        <item>@string/gp9</item>
+        <item>@string/gp7</item>
+        <item>@string/gp4</item>
+    </string-array>
+    <string-array name="c_">
+        <item></item>
+        <item>LIVE-FAIR</item>
+        <item>LIVE-MOUSSE</item>
+        <item>LIVE-SOLAR</item>
+        <item>LIVE-BLUE</item>
+        <item>LIVE-CONTRAST</item>
+        <item>LIVE-YEARS</item>
+        <item>LIVE-DEEPBLACK</item>
+    </string-array>
+    <array name="ca">
+        <item>@drawable/gc4</item>
+        <item>@drawable/gc2</item>
+        <item>@drawable/gc3</item>
+        <item>@drawable/gc5</item>
+        <item>@drawable/gbz</item>
+        <item>@drawable/gc0</item>
+        <item>@drawable/gc6</item>
+        <item>@drawable/gc1</item>
+    </array>
+    <string-array name="cb">
+        <item>@string/gc4</item>
+        <item>@string/gc2</item>
+        <item>@string/gc3</item>
+        <item>@string/gc5</item>
+        <item>@string/gbz</item>
+        <item>@string/gc0</item>
+        <item>@string/gc6</item>
+        <item>@string/gc1</item>
+    </string-array>
+    <integer-array name="cc">
+        <item>2131231258</item>
+        <item>2131232052</item>
+        <item>2131232059</item>
+        <item>2131232060</item>
+        <item>2131232061</item>
+        <item>2131232062</item>
+        <item>2131232063</item>
+        <item>2131232064</item>
+        <item>2131232065</item>
+        <item>2131232066</item>
+        <item>2131232067</item>
+        <item>2131232068</item>
+        <item>2131232069</item>
+        <item>2131232070</item>
+        <item>2131232071</item>
+        <item>2131232072</item>
+        <item>2131232073</item>
+        <item>2131232074</item>
+        <item>2131232075</item>
+        <item>2131232076</item>
+        <item>2131232077</item>
+        <item>2131232078</item>
+        <item>2131232079</item>
+        <item>2131232080</item>
+        <item>2131232081</item>
+        <item>2131232082</item>
+        <item>2131232083</item>
+        <item>2131232084</item>
+        <item>2131232085</item>
+        <item>2131232086</item>
+        <item>2131232087</item>
+        <item>2131232088</item>
+        <item>2131232089</item>
+        <item>2131232090</item>
+        <item>2131232091</item>
+        <item>2131232092</item>
+        <item>2131232093</item>
+        <item>2131232094</item>
+        <item>2131232095</item>
+        <item>2131232096</item>
+        <item>2131232097</item>
+        <item>2131232098</item>
+        <item>2131232099</item>
+        <item>2131232100</item>
+        <item>2131232101</item>
+        <item>2131232102</item>
+        <item>2131232103</item>
+        <item>2131232104</item>
+        <item>2131232105</item>
+        <item>2131232106</item>
+        <item>2131232109</item>
+        <item>2131232110</item>
+        <item>2131232111</item>
+        <item>2131232112</item>
+        <item>2131233179</item>
+        <item>2131233180</item>
+        <item>2131234825</item>
+        <item>2131951764</item>
+        <item>2131951767</item>
+        <item>2131951768</item>
+        <item>2131951769</item>
+        <item>2131951987</item>
+        <item>2131951988</item>
+        <item>2131951989</item>
+        <item>2131951990</item>
+        <item>2131951991</item>
+        <item>2131951992</item>
+        <item>2131951993</item>
+        <item>2131951994</item>
+        <item>2131951995</item>
+        <item>2131951996</item>
+        <item>2131951997</item>
+        <item>2131951998</item>
+        <item>2131951999</item>
+        <item>2131952000</item>
+        <item>2131952001</item>
+        <item>2131952002</item>
+        <item>2131952003</item>
+        <item>2131952004</item>
+        <item>2131952059</item>
+        <item>2131952060</item>
+        <item>2131952062</item>
+        <item>2131952070</item>
+        <item>2131952071</item>
+        <item>2131952100</item>
+        <item>2131952263</item>
+        <item>2131952264</item>
+    </integer-array>
+    <integer-array name="cd">
+        <item>2132017804</item>
+        <item>2132017805</item>
+        <item>2132017806</item>
+        <item>2132017807</item>
+        <item>2132017808</item>
+        <item>2132017830</item>
+        <item>2132017898</item>
+        <item>2132017899</item>
+        <item>2132017900</item>
+        <item>2132017901</item>
+        <item>2132017903</item>
+        <item>2132017904</item>
+        <item>2132017905</item>
+        <item>2132017906</item>
+        <item>2132017907</item>
+        <item>2132017908</item>
+        <item>2132018345</item>
+        <item>2132018346</item>
+        <item>2132018386</item>
+        <item>2132018387</item>
+        <item>2132018388</item>
+        <item>2132018676</item>
+        <item>2132018677</item>
+        <item>2132018753</item>
+        <item>2132018964</item>
+        <item>2132018965</item>
+        <item>2132018966</item>
+        <item>2132018967</item>
+        <item>2132018968</item>
+        <item>2132018969</item>
+        <item>2132018970</item>
+        <item>2132018974</item>
+        <item>2132018975</item>
+        <item>2132019082</item>
+        <item>2132019083</item>
+        <item>2132020141</item>
+        <item>2132020547</item>
+        <item>2132020654</item>
+        <item>2132021226</item>
+        <item>2132021231</item>
+        <item>2132021232</item>
+        <item>2132021234</item>
+        <item>2132021235</item>
+        <item>2132021237</item>
+        <item>2132021239</item>
+        <item>2132021240</item>
+        <item>2132021242</item>
+        <item>2132021243</item>
+        <item>2132021244</item>
+        <item>2132021265</item>
+        <item>2132021268</item>
+        <item>2132021270</item>
+        <item>2132021273</item>
+        <item>2132021824</item>
+        <item>2132021830</item>
+        <item>2132021874</item>
+        <item>2132022296</item>
+        <item>2132022347</item>
+        <item>2132022349</item>
+        <item>2132022350</item>
+        <item>2132022351</item>
+        <item>2132022352</item>
+        <item>2132022353</item>
+    </integer-array>
+    <string-array name="ce">
+        <item>p_pref_qc_camera_style_vibrance_key_-33</item>
+        <item>p_pref_qc_camera_style_tone_key_12</item>
+        <item>p_pref_qc_camera_style_color_tone_key_-23</item>
+        <item>p_pref_qc_camera_style_color_temp_key_-32</item>
+    </string-array>
+    <string-array name="cf">
+        <item>p_pref_qc_camera_style_vibrance_key_10</item>
+        <item>p_pref_qc_camera_style_tone_key_-25</item>
+        <item>p_pref_qc_camera_style_color_tone_key_-25</item>
+        <item>p_pref_qc_camera_style_color_temp_key_5</item>
+    </string-array>
+    <string-array name="cg">
+        <item>p_pref_qc_camera_style_vibrance_key_-10</item>
+        <item>p_pref_qc_camera_style_tone_key_30</item>
+        <item>p_pref_qc_camera_style_color_temp_key_-6</item>
+    </string-array>
+    <string-array name="ch">
+        <item>p_pref_qc_camera_style_vibrance_key_-10</item>
+        <item>p_pref_qc_camera_style_tone_key_22</item>
+        <item>p_pref_qc_camera_style_texture_key_42</item>
+        <item>p_pref_qc_camera_style_color_tone_key_-17</item>
+        <item>p_pref_qc_camera_style_color_temp_key_36</item>
+    </string-array>
+    <string-array name="ci">
+        <item>@string/h5c</item>
+        <item>@string/h5_</item>
+        <item>@string/h5l</item>
+        <item>@string/h51</item>
+        <item>@string/h5o</item>
+        <item>@string/h5i</item>
+        <item>@string/h5f</item>
+        <item>@string/h54</item>
+        <item>@string/h5x</item>
+        <item>@string/h5u</item>
+        <item>@string/h5r</item>
+        <item>@string/h57</item>
+    </string-array>
+    <string-array name="cj">
+        <item>@string/h5d</item>
+        <item>@string/h5a</item>
+        <item>@string/h5m</item>
+        <item>@string/h52</item>
+        <item>@string/h5p</item>
+        <item>@string/h5j</item>
+        <item>@string/h5g</item>
+        <item>@string/h55</item>
+        <item>@string/h5y</item>
+        <item>@string/h5v</item>
+        <item>@string/h5s</item>
+        <item>@string/h58</item>
+    </string-array>
+    <string-array name="ck">
+        <item>@string/h5e</item>
+        <item>@string/h5b</item>
+        <item>@string/h5n</item>
+        <item>@string/h53</item>
+        <item>@string/h5q</item>
+        <item>@string/h5k</item>
+        <item>@string/h5h</item>
+        <item>@string/h56</item>
+        <item>@string/h5z</item>
+        <item>@string/h5w</item>
+        <item>@string/h5t</item>
+        <item>@string/h59</item>
+    </string-array>
+    <string-array name="cl">
+        <item>com.miui.securitycenter</item>
+        <item>com.miui.weather2</item>
+        <item>com.android.calendar</item>
+        <item>com.android.contacts</item>
+        <item>com.android.mms</item>
+        <item>com.miui.notes</item>
+        <item>com.android.settings</item>
+        <item>com.miui.gallery</item>
+        <item>com.miui.cloudservice</item>
+        <item>com.android.deskclock</item>
+        <item>com.android.phone</item>
+        <item>com.miui.yellowpage</item>
+        <item>com.xiaomi.aiasst.service</item>
+        <item>com.xiaomi.bluetooth</item>
+    </string-array>
+    <string-array name="cm">
+        <item>@string/ho_</item>
+        <item>@string/ho9</item>
+    </string-array>
+    <string-array name="cn">
+        <item>@string/hb5</item>
+        <item>@string/hb8</item>
+        <item>@string/hb6</item>
+        <item>@string/hb7</item>
+    </string-array>
+    <string-array name="co">
+        <item>@string/hbb</item>
+        <item>@string/hba</item>
+        <item>@string/hb9</item>
+        <item>@string/hb_</item>
+    </string-array>
+    <string-array name="cp">
+        <item>@string/hbr</item>
+        <item>@string/hbq</item>
+        <item>@string/hbs</item>
+    </string-array>
+    <string-array name="cq">
+        <item>@string/hbv</item>
+        <item>@string/hbu</item>
+        <item>@string/hbw</item>
+    </string-array>
+    <string-array name="cr">
+        <item>0</item>
+        <item>2</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>8</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="cs">
+        <item>@string/hcj</item>
+        <item>@string/hcp</item>
+        <item>@string/hcr</item>
+        <item>@string/hct</item>
+        <item>@string/hcw</item>
+        <item>@string/hcy</item>
+        <item>@string/hd1</item>
+        <item>@string/hd5</item>
+        <item>@string/hd8</item>
+        <item>@string/hcl</item>
+        <item>@string/hcn</item>
+        <item>@string/hcq</item>
+    </string-array>
+    <string-array name="ct">
+        <item>@string/g31</item>
+        <item>@string/g2m</item>
+        <item>@string/g2i</item>
+        <item>@string/g2_</item>
+        <item>@string/g2a</item>
+        <item>@string/g2b</item>
+        <item>@string/g2g</item>
+        <item>@string/g2h</item>
+        <item>@string/g2j</item>
+        <item>@string/g2n</item>
+        <item>@string/g29</item>
+        <item>@string/g2l</item>
+        <item>@string/g28</item>
+    </string-array>
+    <string-array name="cu">
+        <item>@string/g30</item>
+        <item>@string/g2x</item>
+        <item>@string/g2v</item>
+        <item>@string/g2q</item>
+        <item>@string/g2r</item>
+        <item>@string/g2s</item>
+        <item>@string/g2t</item>
+        <item>@string/g2u</item>
+        <item>@string/g2w</item>
+        <item>@string/g2z</item>
+        <item>@string/g2p</item>
+        <item>@string/g2y</item>
+        <item>@string/g2o</item>
+    </string-array>
+    <string-array name="cv">
+        <item>@string/g33</item>
+        <item>@string/g32</item>
+    </string-array>
+    <string-array name="cw">
+        <item>@string/g35</item>
+        <item>@string/g34</item>
+    </string-array>
+    <string-array name="cx">
+        <item>@string/g36</item>
+        <item>@string/g37</item>
+        <item>@string/g3g</item>
+        <item>@string/g3f</item>
+        <item>@string/g38</item>
+        <item>@string/g3e</item>
+        <item>@string/g39</item>
+    </string-array>
+    <string-array name="cy">
+        <item>@string/g3h</item>
+        <item>@string/g3i</item>
+        <item>@string/g3o</item>
+        <item>@string/g3n</item>
+        <item>@string/g3j</item>
+        <item>@string/g3m</item>
+        <item>@string/g3k</item>
+    </string-array>
+    <string-array name="cz">
+        <item>@string/g3s</item>
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+    </string-array>
+    <string-array name="d0">
+        <item>@string/g3v</item>
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+    </string-array>
+    <string-array name="d1">
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+        <item>@string/g36</item>
+        <item>@string/hc2</item>
+    </string-array>
+    <string-array name="d2">
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+        <item>@string/g36</item>
+        <item>@string/hc2</item>
+    </string-array>
+    <string-array name="d3">
+        <item>@string/g36</item>
+        <item>@string/hc2</item>
+        <item>@string/g39</item>
+    </string-array>
+    <string-array name="d4">
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+        <item>@string/g36</item>
+    </string-array>
+    <string-array name="d5">
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+    </string-array>
+    <string-array name="d6">
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+        <item>@string/hc2</item>
+        <item>@string/g39</item>
+    </string-array>
+    <string-array name="d7">
+        <item>@string/g3r</item>
+        <item>@string/g3t</item>
+        <item>@string/g36</item>
+        <item>@string/hc2</item>
+        <item>@string/g3f</item>
+        <item>@string/g3g</item>
+        <item>@string/g38</item>
+        <item>@string/g3q</item>
+        <item>@string/g3e</item>
+    </string-array>
+    <string-array name="d8">
+        <item>@string/g3t</item>
+        <item>@string/g36</item>
+        <item>@string/hc2</item>
+        <item>@string/g3e</item>
+    </string-array>
+    <string-array name="d9">
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+        <item>@string/g3h</item>
+        <item>@string/g3l</item>
+    </string-array>
+    <string-array name="d_">
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+        <item>@string/g3h</item>
+        <item>@string/g3l</item>
+    </string-array>
+    <string-array name="da">
+        <item>@string/g3h</item>
+        <item>@string/g3l</item>
+        <item>@string/g3k</item>
+    </string-array>
+    <string-array name="db">
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+        <item>@string/g3h</item>
+    </string-array>
+    <string-array name="dc">
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+    </string-array>
+    <string-array name="dd">
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+        <item>@string/g3l</item>
+        <item>@string/g3k</item>
+    </string-array>
+    <string-array name="de">
+        <item>@string/g3u</item>
+        <item>@string/g3w</item>
+        <item>@string/g3h</item>
+        <item>@string/g3l</item>
+        <item>@string/g3n</item>
+        <item>@string/g3o</item>
+        <item>@string/g3j</item>
+        <item>@string/g3p</item>
+        <item>@string/g3m</item>
+    </string-array>
+    <string-array name="df">
+        <item>@string/g3w</item>
+        <item>@string/g3h</item>
+        <item>@string/g3l</item>
+        <item>@string/g3m</item>
+    </string-array>
+    <string-array name="dg">
+        <item>@string/hgr</item>
+        <item>@string/hgs</item>
+        <item>@string/hgu</item>
+        <item>@string/hgw</item>
+        <item>@string/hgx</item>
+        <item>@string/hgt</item>
+        <item>@string/hgv</item>
+    </string-array>
+    <string-array name="dh">
+        <item>@string/hgr</item>
+        <item>@string/hgg</item>
+        <item>@string/hgk</item>
+        <item>@string/hgn</item>
+        <item>@string/hgs</item>
+        <item>@string/hg2</item>
+        <item>@string/hg5</item>
+        <item>@string/hgu</item>
+        <item>@string/hg9</item>
+        <item>@string/hgb</item>
+        <item>@string/hgw</item>
+        <item>@string/hgh</item>
+        <item>@string/hgl</item>
+        <item>@string/hgx</item>
+        <item>@string/hg0</item>
+        <item>@string/hg3</item>
+        <item>@string/hgt</item>
+        <item>@string/hg8</item>
+        <item>@string/hg_</item>
+        <item>@string/hgv</item>
+        <item>@string/hge</item>
+        <item>@string/hgf</item>
+        <item>@string/hgi</item>
+        <item>@string/hgm</item>
+        <item>@string/hgp</item>
+        <item>@string/hg1</item>
+        <item>@string/hg4</item>
+        <item>@string/hga</item>
+        <item>@string/hgj</item>
+    </string-array>
+    <string-array name="di">
+        <item>@string/hh0</item>
+        <item>@string/hh2</item>
+        <item>@string/hh1</item>
+    </string-array>
+    <string-array name="dj">
+        <item>@string/hh4</item>
+        <item>@string/hh6</item>
+        <item>@string/hh5</item>
+    </string-array>
+    <string-array name="dk">
+        <item>@string/hha</item>
+        <item>@string/hh_</item>
+    </string-array>
+    <string-array name="dl">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="dm">
+        <item>@string/gk9</item>
+        <item>@string/gk8</item>
+    </string-array>
+    <string-array name="dn">
+        <item>@string/gk_</item>
+        <item>@string/gk7</item>
+    </string-array>
+    <string-array name="do">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="dp">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="dq">
+        <item>@string/i84</item>
+        <item>@string/i83</item>
+    </string-array>
+    <string-array name="dr">
+        <item>@string/hnn</item>
+        <item>@string/hnm</item>
+    </string-array>
+    <string-array name="ds">
+        <item>@string/htx</item>
+        <item>@string/hty</item>
+        <item>@string/htw</item>
+        <item>@string/htu</item>
+        <item>@string/htv</item>
+    </string-array>
+    <string-array name="dt">
+        <item>@string/htx</item>
+        <item>@string/hty</item>
+        <item>@string/htw</item>
+        <item>@string/htu</item>
+        <item>@string/htv</item>
+    </string-array>
+    <string-array name="du">
+        <item>@string/hqz</item>
+        <item>@string/hr0</item>
+    </string-array>
+    <string-array name="dv">
+        <item>h264</item>
+        <item>h265</item>
+    </string-array>
+    <string-array name="dw">
+        <item>@string/hry</item>
+        <item>@string/hs2</item>
+        <item>@string/hru</item>
+        <item>@string/hs0</item>
+        <item>@string/hs4</item>
+        <item>@string/hs5</item>
+        <item>@string/hrv</item>
+        <item>@string/hrw</item>
+        <item>@string/hrz</item>
+        <item>@string/hs1</item>
+        <item>@string/hs3</item>
+        <item>@string/hs6</item>
+        <item>@string/hrx</item>
+    </string-array>
+    <integer-array name="dx">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>8</item>
+        <item>10</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+    </integer-array>
+    <string-array name="dy">
+        <item>67</item>
+        <item>120</item>
+        <item>300</item>
+        <item>1000</item>
+        <item>2000</item>
+        <item>3000</item>
+        <item>4000</item>
+        <item>5000</item>
+        <item>8000</item>
+        <item>10000</item>
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+    </string-array>
+    <string-array name="dz">
+        <item>@string/hlt</item>
+        <item>@string/hlw</item>
+        <item>@string/hlq</item>
+        <item>@string/hlp</item>
+        <item>@string/hly</item>
+        <item>@string/hlv</item>
+        <item>@string/hlr</item>
+        <item>@string/hln</item>
+        <item>@string/hlo</item>
+    </string-array>
+    <string-array name="e0">
+        <item>watermark_off</item>
+        <item>watermark_regular</item>
+        <item>watermark_leica</item>
+        <item>watermark_film</item>
+        <item>watermark_westcoast</item>
+        <item>watermark_punch_in</item>
+        <item>watermark_leica_100th</item>
+        <item>watermark_westcoast3_snow_white</item>
+        <item>watermark_westcoast3_evil_queen</item>
+    </string-array>
+    <string-array name="e1">
+        <item>@string/htq</item>
+        <item>@string/htr</item>
+        <item>@string/hts</item>
+        <item>@string/htt</item>
+        <item>@string/hu3</item>
+    </string-array>
+    <string-array name="e2">
+        <item>@string/htq</item>
+        <item>@string/htr</item>
+        <item>@string/hts</item>
+        <item>@string/htt</item>
+        <item>@string/hu3</item>
+    </string-array>
+    <string-array name="e3">
+        <item>@string/hu5</item>
+        <item>@string/hu6</item>
+        <item>@string/hu7</item>
+    </string-array>
+    <string-array name="e4">
+        <item>@string/hu9</item>
+        <item>@string/hu8</item>
+        <item>@string/hu_</item>
+    </string-array>
+    <array name="e5">
+        <item>@array/certificates_com_xiaomi_wearable</item>
+        <item>@array/certificates_com_android_camera</item>
+    </array>
+    <string-array name="e6">
+        <item>@string/gj7</item>
+        <item>@string/hz4</item>
+        <item>@string/hyy</item>
+        <item>@string/hz6</item>
+        <item>@string/hz_</item>
+        <item>@string/hz2</item>
+        <item>@string/hza</item>
+        <item>@string/hyt</item>
+        <item>@string/hyx</item>
+        <item>@string/hz8</item>
+        <item>@string/hyv</item>
+        <item>@string/hyw</item>
+        <item>@string/hz9</item>
+        <item>@string/hz5</item>
+        <item>@string/hyz</item>
+        <item>@string/hyr</item>
+        <item>@string/hz7</item>
+        <item>@string/hzb</item>
+        <item>@string/hys</item>
+        <item>@string/hyu</item>
+        <item>@string/hz1</item>
+        <item>@string/hzc</item>
+        <item>@string/hz3</item>
+        <item>@string/hz0</item>
+        <item>@string/hzd</item>
+    </string-array>
+    <string-array name="e7">
+        <item>@string/i0p</item>
+        <item>@string/h4y</item>
+        <item>@string/i5j</item>
+        <item>@string/i9y</item>
+        <item>@string/i1n</item>
+        <item>@string/gnq</item>
+        <item>@string/hwc</item>
+    </string-array>
+    <string-array name="e8">
+        <item>@string/i0q</item>
+        <item>@string/h4z</item>
+        <item>@string/i5k</item>
+        <item>@string/i9z</item>
+        <item>@string/i1o</item>
+        <item>@string/gnr</item>
+        <item>@string/hwd</item>
+    </string-array>
+    <string-array name="e9">
+        <item>@string/i0r</item>
+        <item>@string/h50</item>
+        <item>@string/i5l</item>
+        <item>@string/i_0</item>
+        <item>@string/i1p</item>
+        <item>@string/gns</item>
+        <item>@string/hwe</item>
+    </string-array>
+    <array name="e_" />
+</resources>

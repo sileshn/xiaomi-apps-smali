@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingTop="@dimen/d9m" android:paddingStart="?apk" android:paddingEnd="?apj"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/miuix_appcompat_transparent" />
+        </shape>
+    </item>
+    <item android:gravity="top" android:left="?apk" android:top="@dimen/d9k" android:right="?apj">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/miuix_preference_first_last_divider_line_light" />
+            <size android:height="@dimen/d9l" />
+        </shape>
+    </item>
+</layer-list>

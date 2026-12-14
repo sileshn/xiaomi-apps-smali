@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/polaroid_edit_container" android:clipChildren="false" android:layout_width="@dimen/dre" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/polaroid_edit_viewPager" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/edit_menu_indicator" android:layout_width="match_parent" android:layout_height="@dimen/drd" android:layout_marginBottom="@dimen/dri">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/polaroid_edit_cancel" android:contentDescription="@string/gfg" android:layout_marginStart="@dimen/dr0" />
+        <TextView android:textSize="@dimen/dqy" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/text_tab_filter" android:layout_width="@dimen/dqz" android:layout_height="@dimen/dqx" android:text="@string/h_d" android:singleLine="true" android:layout_marginStart="@dimen/drf" />
+        <TextView android:textSize="@dimen/dqy" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/text_tab_watermark" android:layout_width="@dimen/dqz" android:layout_height="@dimen/dqx" android:text="@string/h_i" android:singleLine="true" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/polaroid_edit_done" android:contentDescription="@string/h2g" android:layout_marginStart="@dimen/dr1" />
+    </LinearLayout>
+</LinearLayout>

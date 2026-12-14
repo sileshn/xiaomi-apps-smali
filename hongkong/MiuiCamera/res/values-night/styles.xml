@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="iby" parent="@style/ibx" />
+    <style name="ii0" parent="@style/isg">
+        <item name="android:checkboxStyle">@style/itv</item>
+        <item name="oi">@drawable/miuix_appcompat_btn_checkbox_dark</item>
+        <item name="oj">@bool/bdu</item>
+        <item name="ok">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="ol">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+        <item name="oq">@integer/ewk</item>
+        <item name="or">@integer/ewm</item>
+        <item name="os">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ot">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ou">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="ov">@integer/ewo</item>
+        <item name="ow">@integer/ewq</item>
+        <item name="ox">temporary</item>
+        <item name="oy">@dimen/czw</item>
+        <item name="p1">@color/miuix_appcompat_checkable_btn_text_color_stable_dark</item>
+    </style>
+    <style name="ii1" parent="@style/ish">
+        <item name="android:radioButtonStyle">@style/iu0</item>
+        <item name="oq">@integer/ewk</item>
+        <item name="or">@integer/ewm</item>
+        <item name="os">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ot">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ou">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="ov">@integer/ewo</item>
+        <item name="ow">@integer/ewq</item>
+        <item name="p1">@color/miuix_appcompat_checkable_btn_text_color_stable_dark</item>
+        <item name="as_">@bool/bdu</item>
+        <item name="asa">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="asb">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+    </style>
+    <style name="ija" parent="@style/ij_" />
+    <style name="ip8" parent="@style/ip5" />
+    <style name="ip9" parent="@style/ip6" />
+    <style name="ip_" parent="@style/ip7" />
+    <style name="ipf" parent="@style/ipe" />
+    <style name="ipk" parent="@style/ip8">
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+        <item name="fo">segmentTab</item>
+        <item name="a0c">true</item>
+        <item name="a2j">@style/iv5</item>
+        <item name="aqv">@style/ipf</item>
+    </style>
+    <style name="ipp" parent="@style/ipo">
+        <item name="a2j">@style/iv5</item>
+    </style>
+    <style name="iti" parent="@style/ith" />
+    <style name="iu4" parent="@style/iu3" />
+    <style name="iuq" parent="@style/iup" />
+    <style name="ius" parent="@style/iur" />
+    <style name="iv1" parent="@style/iv0" />
+    <style name="iv6" parent="@style/iv4" />
+    <style name="iva" parent="@style/iv_" />
+    <style name="ive" parent="@style/ivd" />
+    <style name="ivn" parent="@style/ivm" />
+    <style name="ivq" parent="@style/ivp" />
+    <style name="ivv" parent="@style/ivu" />
+    <style name="iym" parent="@style/iyl" />
+    <style name="iyq" parent="@style/iyp" />
+    <style name="iyt" parent="@style/iys" />
+    <style name="iyz" parent="@style/iyy" />
+    <style name="iz7" parent="@style/iz6" />
+    <style name="izs" parent="@style/izr" />
+    <style name="izw" parent="@style/izv" />
+    <style name="j04" parent="@style/j03" />
+</resources>

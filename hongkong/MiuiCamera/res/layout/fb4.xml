@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/eed" android:textColor="@color/top_hint_text_color" android:gravity="center" android:layout_gravity="center_horizontal" android:paddingTop="@dimen/eec" android:paddingBottom="@dimen/eec" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ee8" android:includeFontPadding="false" android:layout_centerHorizontal="true" android:paddingStart="@dimen/eeb" android:paddingEnd="@dimen/eeb" android:layout_marginStart="@dimen/ee7" android:layout_marginEnd="@dimen/ee7"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

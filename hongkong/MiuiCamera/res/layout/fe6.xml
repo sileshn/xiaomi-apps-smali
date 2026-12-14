@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/d3c" android:paddingBottom="@dimen/d3c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/d37" android:paddingEnd="@dimen/d37"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

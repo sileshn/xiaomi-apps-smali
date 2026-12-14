@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.appcompat.app.SearchModeStubView android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/search_mode_stub" android:clickable="false" android:layout_width="match_parent" android:layout_height="@dimen/d6d" style="@style/izh">
+        <LinearLayout android:id="@android:id/inputArea" android:background="?aih" android:layout_width="match_parent" android:layout_height="@dimen/d6h" android:forceDarkAllowed="false">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?ai3" android:scaleType="centerInside" android:paddingStart="@dimen/d25" android:paddingEnd="@dimen/d24" />
+            <TextView android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@android:id/input" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" android:contentDescription="@string/h3_" android:textDirection="locale" style="@style/ij2" />
+        </LinearLayout>
+    </FrameLayout>
+</miuix.appcompat.app.SearchModeStubView>

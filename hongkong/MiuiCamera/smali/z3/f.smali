@@ -1,0 +1,7 @@
+.class public final Lz3/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:Z

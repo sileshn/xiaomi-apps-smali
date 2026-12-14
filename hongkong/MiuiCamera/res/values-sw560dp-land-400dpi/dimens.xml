@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bjl">38.0dp</dimen>
+    <dimen name="buy">156.29999dp</dimen>
+    <dimen name="c8h">58.625dp</dimen>
+    <dimen name="cdf">114.0dp</dimen>
+    <dimen name="dlf">5.0dp</dimen>
+    <dimen name="dml">20.679993dp</dimen>
+    <dimen name="dnm">115.0dp</dimen>
+    <dimen name="dnp">80.0dp</dimen>
+    <dimen name="eev">22.619995dp</dimen>
+    <dimen name="efh">212.93dp</dimen>
+    <dimen name="efi">33.97998dp</dimen>
+    <dimen name="efj">82.22dp</dimen>
+    <dimen name="efl">19.339996sp</dimen>
+    <dimen name="efv">53.19998dp</dimen>
+    <dimen name="eg7">96.72998dp</dimen>
+    <dimen name="egc">9.669983dp</dimen>
+    <dimen name="egd">26.71997dp</dimen>
+    <dimen name="ej5">124.54999dp</dimen>
+    <dimen name="el8">214.54999dp</dimen>
+    <dimen name="eld">217.01999dp</dimen>
+    <dimen name="elj">14.5dp</dimen>
+    <dimen name="elm">196.23999dp</dimen>
+    <dimen name="eln">3.899994dp</dimen>
+    <dimen name="elo">435.20312dp</dimen>
+    <dimen name="elp">421.54688dp</dimen>
+    <dimen name="er5">27.46997dp</dimen>
+</resources>

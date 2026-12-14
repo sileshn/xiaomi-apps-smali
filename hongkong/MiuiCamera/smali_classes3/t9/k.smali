@@ -1,0 +1,195 @@
+.class public final Lt9/k;
+.super Lt9/d;
+.source "SourceFile"
+
+
+# virtual methods
+.method public final E()Lt9/a$d;
+    .locals 6
+
+    invoke-virtual {p0}, Lt9/d;->J()Lt9/a$d;
+
+    move-result-object v0
+
+    iget-boolean v1, p0, Ls9/D0;->m:Z
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, p0, Ls9/D0;->b:Ls9/q0;
+
+    iget-object v1, v1, Ls9/q0;->C:Ls9/e1;
+
+    iget-object v1, v1, Ls9/e1;->f:Landroid/media/ImageReader;
+
+    iget-object v2, p0, Ls9/D0;->a:Ljava/lang/String;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "add preview callback "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v4, p0, Ls9/D0;->b:Ls9/q0;
+
+    iget v4, v4, Ls9/q0;->G:I
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    new-array v5, v4, [Ljava/lang/Object;
+
+    invoke-static {v2, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v2, p0, Ls9/D0;->b:Ls9/q0;
+
+    iget v2, v2, Ls9/q0;->G:I
+
+    and-int/lit8 v2, v2, 0x10
+
+    if-eqz v2, :cond_0
+
+    if-eqz v1, :cond_0
+
+    iget-object p0, p0, Ls9/D0;->a:Ljava/lang/String;
+
+    const-string v2, "add preview target"
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    invoke-static {p0, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p0, v0, Lt9/a$d;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    return-object v0
+.end method
+
+.method public final H(Lt9/a$c;)V
+    .locals 3
+
+    invoke-super {p0, p1}, Lt9/d;->H(Lt9/a$c;)V
+
+    const/4 v0, 0x0
+
+    new-array v1, v0, [Ljava/lang/Object;
+
+    iget-object p0, p0, Ls9/D0;->a:Ljava/lang/String;
+
+    const-string v2, "enable ZSL for pureview algo "
+
+    invoke-static {p0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p0, p1, Lt9/a$c;->a:Landroid/hardware/camera2/CaptureRequest$Builder;
+
+    sget-object p1, Landroid/hardware/camera2/CaptureRequest;->CONTROL_ENABLE_ZSL:Landroid/hardware/camera2/CaptureRequest$Key;
+
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-static {p0, p1, v1, v0}, Lpa/F0;->c(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+
+    return-void
+.end method
+
+.method public final x(ILandroid/hardware/camera2/CaptureRequest$Builder;)V
+    .locals 5
+
+    iget-object v0, p0, Ls9/D0;->b:Ls9/q0;
+
+    iget-object v0, v0, Ls9/q0;->E:Ls9/a0;
+
+    iget-object v0, v0, Ls9/a0;->a:Ls9/b0;
+
+    iget v0, v0, Ls9/b0;->g3:I
+
+    const/4 v1, 0x2
+
+    if-ne v1, v0, :cond_0
+
+    sget-object v1, Lpa/B0;->m2:Lpa/E0;
+
+    const-wide/16 v2, -0x1
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-static {p2, v1, v2}, Lpa/F0;->f(Landroid/hardware/camera2/CaptureRequest$Builder;Lpa/E0;Ljava/lang/Object;)V
+
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "applyPureViewParameter mSequenceNum:"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, p0, Lt9/a;->A:Ls9/s1;
+
+    iget-object v3, v2, Ls9/s1;->g:Ls9/s1$a;
+
+    iget v3, v3, Ls9/s1$a;->c:I
+
+    const-string v4, " capture type:"
+
+    invoke-static {v3, v0, v4, v1}, LL1/H;->a(IILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v3, 0x0
+
+    new-array v4, v3, [Ljava/lang/Object;
+
+    iget-object p0, p0, Ls9/D0;->a:Ljava/lang/String;
+
+    invoke-static {p0, v1, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    sget-object p0, Lw9/a$a;->a:Lw9/b;
+
+    const/4 v1, 0x1
+
+    add-int/2addr p1, v1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1, p2}, Lw9/b;->V(ILandroid/hardware/camera2/CaptureRequest$Builder;)V
+
+    iget-object p0, v2, Ls9/s1;->g:Ls9/s1$a;
+
+    iget p0, p0, Ls9/s1$a;->c:I
+
+    invoke-static {p0, p2}, Lw9/b;->U(ILandroid/hardware/camera2/CaptureRequest$Builder;)V
+
+    iget-object p0, v2, Ls9/s1;->g:Ls9/s1$a;
+
+    iget p0, p0, Ls9/s1$a;->c:I
+
+    invoke-static {p0, p2}, Lw9/b;->W(ILandroid/hardware/camera2/CaptureRequest$Builder;)V
+
+    invoke-static {p2, v1}, Lw9/b;->e0(Landroid/hardware/camera2/CaptureRequest$Builder;Z)V
+
+    invoke-static {p2, v3}, Lw9/b;->v0(Landroid/hardware/camera2/CaptureRequest$Builder;Z)V
+
+    invoke-static {p2, v3}, Lw9/b;->O(Landroid/hardware/camera2/CaptureRequest$Builder;Z)V
+
+    invoke-static {p2, v3}, Lw9/b;->u0(Landroid/hardware/camera2/CaptureRequest$Builder;Z)V
+
+    sget-object p0, Lpa/B0;->t3:Lpa/E0;
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    invoke-static {p2, p0, p1}, Lpa/F0;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lpa/E0;Ljava/lang/Object;)V
+
+    return-void
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_vertical" android:layout_width="@dimen/cuj" android:layout_height="@dimen/cuj" android:layout_marginEnd="6.0dp">
+        <ImageView android:id="@id/push_img1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <ImageView android:layout_gravity="start|bottom" android:id="@id/ai_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp" android:src="@drawable/mi_fcmpush_ai_icon_above_img" android:scaleType="fitXY" android:layout_marginStart="6.0dp" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/push_img2" android:layout_width="@dimen/cuj" android:layout_height="@dimen/cuj" android:scaleType="fitCenter" android:layout_marginEnd="6.0dp" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/push_img3" android:layout_width="@dimen/cuj" android:layout_height="@dimen/cuj" android:scaleType="fitCenter" android:layout_marginEnd="6.0dp" />
+    <TextView android:textSize="@dimen/cuo" android:textColor="@color/mi_fcmpush_notification_button_text_color" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/push_button" android:background="@drawable/mi_fcmpush_expanded_layout_btn_bg" android:layout_width="match_parent" android:layout_height="24.0dp" android:maxLines="1" android:layout_marginStart="20.0dp" />
+</LinearLayout>

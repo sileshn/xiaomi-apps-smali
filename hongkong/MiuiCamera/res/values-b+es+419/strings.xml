@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="g13">Expandir hasta la mitad</string>
+    <string name="g1a">Cambiar al mes siguiente</string>
+    <string name="g1b">Cambiar al mes anterior</string>
+    <string name="g6o">Caracteres ingresados: %1$d de %2$d</string>
+    <string name="g6p">Se excedió en %1$d el límite de caracteres de %2$d</string>
+    <string name="g9o">Borrar texto</string>
+    <string name="gjc">Error</string>
+    <string name="gjv">Mostrar menú desplegable</string>
+    <string name="gt0">Pestaña</string>
+    <string name="gyk">Selecciona a.m. o p.m.</string>
+    <string name="gyt">a.m.</string>
+    <string name="gyu">p.m.</string>
+    <string name="h6d">Notificación nueva</string>
+    <string name="h6m">Marcada</string>
+    <string name="h6n">Verificado parcialmente</string>
+    <string name="h6o">Sin marcar</string>
+    <string name="h6p">Quitar %1$s</string>
+    <string name="h6q">Más de %1$d notificaciones nuevas</string>
+    <string name="h6s">Cambiar al mes siguiente</string>
+    <string name="h6t">Cambiar al mes anterior</string>
+    <string name="h6u">Cancelar</string>
+    <string name="h6v">Aceptar</string>
+    <string name="h6w">%1$s</string>
+    <string name="h6x">Fecha de finalización: %1$s</string>
+    <string name="h6y">Navegar al año actual (%1$d)</string>
+    <string name="h6z">Navegar al año %1$d</string>
+    <string name="h70">Guardar</string>
+    <string name="h71">Fecha de inicio: %1$s</string>
+    <string name="h72">Hoy, %1$s</string>
+    <string name="h73">Cambiar al modo de entrada de calendario</string>
+    <string name="h74">Presiona para cambiar a la vista de Calendario</string>
+    <string name="h75">Cambiar al modo de entrada de texto</string>
+    <string name="h76">Presiona para cambiar a la vista de año</string>
+    <string name="h9v">Mostrar contraseña</string>
+    <string name="hwy">Hoja lateral</string>
+</resources>

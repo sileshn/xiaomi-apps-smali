@@ -1,0 +1,62 @@
+.class public final LSy/k;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:Z
+
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;Ljava/lang/Runnable;)V
+    .locals 0
+
+    iput-object p1, p0, LSy/k;->b:Landroid/view/View;
+
+    iput-object p2, p0, LSy/k;->c:Ljava/lang/Runnable;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, LSy/k;->a:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 0
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, LSy/k;->a:Z
+
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 0
+
+    iget-object p1, p0, LSy/k;->b:Landroid/view/View;
+
+    invoke-static {p1}, LSy/m;->l(Landroid/view/View;)V
+
+    iget-boolean p1, p0, LSy/k;->a:Z
+
+    if-nez p1, :cond_0
+
+    iget-object p0, p0, LSy/k;->c:Ljava/lang/Runnable;
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    :cond_0
+    return-void
+.end method

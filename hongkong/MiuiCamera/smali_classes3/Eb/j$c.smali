@@ -1,0 +1,69 @@
+.class public final LEb/j$c;
+.super LEb/j$b;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime LAb/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LEb/j;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "c"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LEb/j$b<",
+        "Ljava/util/Date;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final f:LEb/j$c;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, LEb/j$c;
+
+    const-class v1, Ljava/util/Date;
+
+    invoke-direct {v0, v1}, LEb/j$b;-><init>(Ljava/lang/Class;)V
+
+    sput-object v0, LEb/j$c;->f:LEb/j$c;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final j(Lzb/g;)Ljava/lang/Object;
+    .locals 2
+
+    new-instance p0, Ljava/util/Date;
+
+    const-wide/16 v0, 0x0
+
+    invoke-direct {p0, v0, v1}, Ljava/util/Date;-><init>(J)V
+
+    return-object p0
+.end method
+
+.method public final l0(Ljava/text/DateFormat;Ljava/lang/String;)LEb/j$b;
+    .locals 1
+
+    new-instance v0, LEb/j$c;
+
+    invoke-direct {v0, p0, p1, p2}, LEb/j$b;-><init>(LEb/j$b;Ljava/text/DateFormat;Ljava/lang/String;)V
+
+    return-object v0
+.end method

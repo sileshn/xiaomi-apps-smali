@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="be6">48.0dp</dimen>
+    <dimen name="cu5">450.0dp</dimen>
+    <dimen name="cu6">600.0dp</dimen>
+    <dimen name="cwr">10.0dp</dimen>
+    <dimen name="cws">10.0dp</dimen>
+    <dimen name="dfa">24.0dp</dimen>
+    <dimen name="dfd">24.0dp</dimen>
+    <dimen name="dgi">20.0dp</dimen>
+    <dimen name="dgk">4.0dp</dimen>
+    <dimen name="dgo">96.0dp</dimen>
+    <dimen name="dgr">0.0dp</dimen>
+    <dimen name="dgs">0.0dp</dimen>
+    <dimen name="dgt">104.0dp</dimen>
+    <dimen name="dh0">68.0dp</dimen>
+    <dimen name="dh1">64.0dp</dimen>
+    <dimen name="dh2">24.0dp</dimen>
+    <dimen name="dh3">32.0dp</dimen>
+</resources>

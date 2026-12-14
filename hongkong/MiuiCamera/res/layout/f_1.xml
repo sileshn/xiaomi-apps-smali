@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/zoom_panel_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="vertical" android:id="@id/zoom_panel_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.android.camera2.compat.theme.custom.mm.zoom.HorizontalScaleZoomView android:id="@id/zoom_panel" android:layout_width="match_parent" android:layout_height="@dimen/dw_" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center|bottom" android:id="@id/zoom_panel_tip_layout" android:visibility="gone" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="@dimen/e48" android:layout_marginBottom="@dimen/dw_">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/fko" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c30">
+            <TextView android:textSize="@dimen/e49" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/zoom_panel_tip_text" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <ViewStub android:layout_gravity="center" android:id="@id/zoom_panel_audio_indicator" android:layout="@layout/ezx" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

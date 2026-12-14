@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:shareInterpolator="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <translatewithclip android:interpolator="@anim/t" android:duration="350" app:wf="0.4" app:a3j="@dimen/d30" app:a3s="@dimen/d33" app:a98="true" app:at2="0.36" app:ate="@dimen/d2v" app:bdj="0" />
+</set>

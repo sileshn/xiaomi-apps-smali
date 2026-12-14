@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xiaomi.camera.base.ui.bottom.BottomMotionLayout android:id="@id/bottom_motion_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="@dimen/bof" app:aa_="@xml/j0g" app:awf="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:id="@id/start_guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ab0="0.5" />
+    <androidx.constraintlayout.widget.Guideline android:id="@id/center_guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ab0="0.5" />
+    <androidx.constraintlayout.widget.Guideline android:id="@id/end_extra_guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ab0="0.5" />
+    <androidx.constraintlayout.widget.Guideline android:id="@id/end_guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ab0="0.5" />
+    <FrameLayout android:id="@id/start_container" android:focusable="false" android:clipChildren="false" android:layout_width="@dimen/bqk" android:layout_height="@dimen/bqk" />
+    <FrameLayout android:id="@id/snap_layout" android:focusable="false" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.xiaomi.camera.ui.base.shutter.ShutterView android:layout_gravity="center" android:id="@id/shutter_view" android:layout_width="@dimen/bq9" android:layout_height="@dimen/bq9" app:ax1="@color/ax1" app:ax4="@color/white" app:ax5="@color/shutter_recording_color" app:ax9="@color/white" app:ax_="@color/white" app:axa="@dimen/e2l" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/end_extra_container" android:focusable="false" android:visibility="invisible" android:clipChildren="false" android:layout_width="@dimen/bpk" android:layout_height="@dimen/bpk" />
+    <FrameLayout android:id="@id/end_container" android:focusable="false" android:clipChildren="false" android:layout_width="@dimen/bpk" android:layout_height="@dimen/bpk" />
+</com.xiaomi.camera.base.ui.bottom.BottomMotionLayout>

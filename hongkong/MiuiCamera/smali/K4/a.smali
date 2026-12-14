@@ -1,0 +1,70 @@
+.class public final synthetic LK4/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LCw/l;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/util/Map$Entry;
+
+.field public final synthetic c:Landroidx/fragment/app/k;
+
+.field public final synthetic d:LK4/b;
+
+.field public final synthetic e:I
+
+.field public final synthetic f:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/util/Map$Entry;Landroidx/fragment/app/k;LK4/b;IZ)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, LK4/a;->a:I
+
+    iput-object p2, p0, LK4/a;->b:Ljava/util/Map$Entry;
+
+    iput-object p3, p0, LK4/a;->c:Landroidx/fragment/app/k;
+
+    iput-object p4, p0, LK4/a;->d:LK4/b;
+
+    iput p5, p0, LK4/a;->e:I
+
+    iput-boolean p6, p0, LK4/a;->f:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
+
+    move-object v6, p1
+
+    check-cast v6, LY6/j0;
+
+    iget-object v1, p0, LK4/a;->b:Ljava/util/Map$Entry;
+
+    iget-object v2, p0, LK4/a;->c:Landroidx/fragment/app/k;
+
+    iget-object v3, p0, LK4/a;->d:LK4/b;
+
+    iget v4, p0, LK4/a;->e:I
+
+    iget v0, p0, LK4/a;->a:I
+
+    iget-boolean v5, p0, LK4/a;->f:Z
+
+    invoke-static/range {v0 .. v6}, LK4/b;->us(ILjava/util/Map$Entry;Landroidx/fragment/app/k;LK4/b;IZLY6/j0;)Lnw/A;
+
+    move-result-object p0
+
+    return-object p0
+.end method

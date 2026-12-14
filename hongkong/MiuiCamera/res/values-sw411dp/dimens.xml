@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bfi">15.0sp</dimen>
+    <dimen name="bk2">1.5999756dp</dimen>
+    <dimen name="bml">112.28598dp</dimen>
+    <dimen name="bmm">68.94699dp</dimen>
+    <dimen name="bmz">2.8569946dp</dimen>
+    <dimen name="bu_">12.856995dp</dimen>
+    <dimen name="bua">10.28598dp</dimen>
+    <dimen name="c61">45.679993dp</dimen>
+    <dimen name="cei">60.179993dp</dimen>
+    <dimen name="dsb">135.0dp</dimen>
+    <dimen name="eiu">25.139984dp</dimen>
+    <dimen name="esf">14.47998dp</dimen>
+    <dimen name="esh">15.0dp</dimen>
+    <dimen name="etb">3.8099976dp</dimen>
+    <dimen name="euw">3.8099976dp</dimen>
+</resources>
