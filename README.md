@@ -1,4 +1,4 @@
-# xiaomi-nezha-smali
+# xiaomi-apps-smali
 
 Decoded Xiaomi apps, with the changes needed to run them on AOSP/LineageOS as
 one commit per change. The apps come from the nezha dump (OS4.0.0.10.XPAMIXM),
@@ -6,30 +6,32 @@ except the Gallery, which comes from the dada dump (OS3.0.305.0.WOCEUXM). The
 patches are used by the redwood (Poco X5 Pro 5G) vendor repos.
 
 Each app lives in its own directory and is an `apktool d` decode of the stock
-APK. The first commit of an app is the untouched decode, so `git log -p` on
-a directory shows every change made to the stock app.
+APK. The directories are grouped by the device the dump comes from: `nezha/`
+for the apps of the nezha dump and `dada/` for the dada Gallery. The first
+commit of an app is the untouched decode, so `git log -p` on a directory shows
+every change made to the stock app.
 
 | Directory | Package | Version | Used by |
 | --- | --- | --- | --- |
-| `MiuiCamera-6.7.000280.0` | `com.android.camera` | 6.7.000280.0 | previous camera base |
-| `MiuiCamera-6.7.000500.0` | `com.android.camera` | 6.7.000500.0 | [vendor_xiaomi_redwood-miuicamera](https://codeberg.org/sileshn/vendor_xiaomi_redwood-miuicamera) |
-| `MiuiScanner` | `com.xiaomi.scanner` | 13.2204.30 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `MiuiSoundRecorder` | `com.android.soundrecorder` | 8.1.6-056aff0d5 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `MIMediaEditorGlobal` | `com.miui.mediaeditor` | 2.10.43.0.4-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `MIUIGalleryGlobal-dada` | `com.miui.gallery` | 4.3.1.16-global (dada) | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
-| `HyperGalleryPluginGlobal` | `com.hyper.gallery.plugin` | 5.4.2.6-global | stock decode only |
+| `nezha/MiuiCamera-6.7.000280.0` | `com.android.camera` | 6.7.000280.0 | previous camera base |
+| `nezha/MiuiCamera-6.7.000500.0` | `com.android.camera` | 6.7.000500.0 | [vendor_xiaomi_redwood-miuicamera](https://codeberg.org/sileshn/vendor_xiaomi_redwood-miuicamera) |
+| `nezha/MiuiScanner` | `com.xiaomi.scanner` | 13.2204.30 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `nezha/MiuiSoundRecorder` | `com.android.soundrecorder` | 8.1.6-056aff0d5 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `nezha/MIMediaEditorGlobal` | `com.miui.mediaeditor` | 2.10.43.0.4-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `nezha/MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `dada/MIUIGalleryGlobal` | `com.miui.gallery` | 4.3.1.16-global (dada) | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `nezha/HyperGalleryPluginGlobal` | `com.hyper.gallery.plugin` | 5.4.2.6-global | stock decode only |
 
 Stock APK checksums, so a decode can be checked against a dump:
 
 | App | Checksum |
 | --- | --- |
-| MiuiCamera 6.7.000280.0 | sha256 `d4596e396ee12315fc664476daec5b246551d697a126fc100ba20ce27714c446` |
-| MiuiScanner | sha1 `e2f1d2cd0e5d70eb62c80f0db07cbdb7b1715929` |
-| MiuiSoundRecorder | sha1 `65617569da31f38a4f7582c28c28dacba3c67b20` |
-| MIMediaEditorGlobal | sha1 `e0b008690f99bf1adc4f1bd827065f00cf50ffc1` |
-| MiuiExtraPhoto | sha1 `0ed23543a692fe16a5cf3ea3e05f18a70bd492d4` |
-| MIUIGalleryGlobal-dada | sha1 `2d727b3bb24caa9ba763247a15c6b5e1815092fb` |
+| nezha/MiuiCamera-6.7.000280.0 | sha256 `d4596e396ee12315fc664476daec5b246551d697a126fc100ba20ce27714c446` |
+| nezha/MiuiScanner | sha1 `e2f1d2cd0e5d70eb62c80f0db07cbdb7b1715929` |
+| nezha/MiuiSoundRecorder | sha1 `65617569da31f38a4f7582c28c28dacba3c67b20` |
+| nezha/MIMediaEditorGlobal | sha1 `e0b008690f99bf1adc4f1bd827065f00cf50ffc1` |
+| nezha/MiuiExtraPhoto | sha1 `0ed23543a692fe16a5cf3ea3e05f18a70bd492d4` |
+| dada/MIUIGalleryGlobal | sha1 `2d727b3bb24caa9ba763247a15c6b5e1815092fb` |
 
 ## Notes on the Gallery set
 
@@ -40,7 +42,7 @@ Stock APK checksums, so a decode can be checked against a dump:
 - The nezha Gallery 5.4.2.23 cannot be ported: its manifest sets
   `hasCode="false"` and the dump has no dex or oat for it, so it is not kept
   here.
-- `HyperGalleryPluginGlobal` is the plugin that goes with that Gallery and is
+- `nezha/HyperGalleryPluginGlobal` is the plugin that goes with that Gallery and is
   kept as a stock decode only.
 - The MediaEditor and ExtraPhoto patches are the ones of the renoir repo minus
   four that only make sense on renoir: the Mi 11 Lite 5G watermark identifiers
@@ -50,6 +52,7 @@ Stock APK checksums, so a decode can be checked against a dump:
 ## Rules
 
 - One change per commit, with a subject like `soundrecorder: Hide delete synced recordings setting`.
+- Put a new app in the directory of the device its dump comes from (`nezha/`, `dada/`).
 - Do not mix a change to one app with another app in the same commit.
 - Keep the stock decode commit separate from the patches on top of it.
 - Do not commit build output (`build/`, `dist/`).
@@ -61,7 +64,8 @@ app comes from, installed as an apktool framework: `miuisystem-h4.apk` for the
 nezha apps and the dada `miuisystem.apk` (package 18) for the dada Gallery:
 
 ```sh
-apktool b MiuiScanner -p <framework dir> -o MiuiScanner.apk
+apktool b nezha/MiuiScanner -p <framework dir> -o MiuiScanner.apk
+apktool b dada/MIUIGalleryGlobal -p <dada framework dir> -o MIUIGalleryGlobal.apk
 ```
 
 Check that the rebuild compiles after every change. For MiuiScanner the vendor
@@ -76,9 +80,10 @@ The vendor repos do not read this repo. They keep the changes as patch files
 and apply them to the stock APK during `extract-files.py`:
 
 1. Make the change in the app directory here and commit it.
-2. Export it with `git show --format= <commit> > NNNN-subject.patch`, with the
-   paths relative to the app directory, and add the file to the app's `patches/`
-   directory in the vendor repo.
+2. Export it with `git diff --relative=<group>/<app> <commit>^ <commit> > NNNN-subject.patch`
+   (for example `--relative=nezha/MiuiSoundRecorder`), so the paths are relative
+   to the app directory, and add the file to the app's `patches/` directory in
+   the vendor repo.
 3. For the Scanner and the Recorder, rebuild the APK, replace it in the vendor
    repo and update the fixup hash in `proprietary-files.txt` to the new APK's
    sha1. The Gallery, MediaEditor and ExtraPhoto APKs are not committed, they
