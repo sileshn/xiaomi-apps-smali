@@ -177,7 +177,11 @@
 
     if-ne v2, v3, :redwood_size_ok
 
-    goto :cond_0
+    invoke-static {}, Ls9/d;->q9()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
 
     :redwood_size_ok
 

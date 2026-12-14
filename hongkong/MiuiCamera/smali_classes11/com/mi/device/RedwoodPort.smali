@@ -143,3 +143,11 @@
 
     return-object v0
 .end method
+
+.method public Y5()Z
+    .locals 1
+    # Enable the legacy QCFA path only in the dedicated high-resolution mode.
+    invoke-static {}, Ls9/d;->q9()Z
+    move-result v0
+    return v0
+.end method

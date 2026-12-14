@@ -3057,6 +3057,9 @@
     move-result v3
     if-eqz v3, :cond_0
     if-eqz p1, :cond_0
+    invoke-static {}, Ls9/d;->q9()Z
+    move-result v3
+    if-nez v3, :cond_0
     invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
     move-result v3
     const/16 v0, 0x2ee0
