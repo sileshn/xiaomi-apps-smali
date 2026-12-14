@@ -130,3 +130,16 @@
     const/4 v0, 0x1
     return v0
 .end method
+
+.method public v0()Ljava/lang/String;
+    .locals 1
+
+    # UltraPixel descriptor consumed by Zf.c.n(): "<resolution index>:<W>x<H>".
+    # The leading digit selects the ComponentRunningUltraPixel table entry
+    # (2 = 64MP, 3 = 108MP, 4 = 50MP, 5 = 48MP). It is not a camera id, and
+    # the size after the colon is parsed by OooO0OO(String) into the stream
+    # size 12000x9000 of Redwood's 108MP main sensor (verify on device).
+    const-string v0, "3:12000x9000"
+
+    return-object v0
+.end method
