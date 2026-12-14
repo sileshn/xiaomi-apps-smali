@@ -6976,7 +6976,7 @@
 
     const-string v7, "1"
 
-    invoke-virtual {v4, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-static {v4}, Lcom/mi/device/RedwoodStyle;->enabled(Ljava/lang/String;)Z
 
     move-result v4
 
@@ -7096,6 +7096,8 @@
 .method public final b0(I)V
     .locals 6
 
+    invoke-static {p1}, Lcom/mi/device/RedwoodStyle;->filter(I)I
+    move-result p1
     iget-object v0, p0, Lcom/xiaomi/camera/effect/EffectController;->Z:Ljava/lang/Object;
 
     monitor-enter v0
@@ -8279,6 +8281,8 @@
     :try_start_0
     iget p0, p0, Lcom/xiaomi/camera/effect/EffectController;->i:I
 
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->filter(I)I
+    move-result p0
     monitor-exit v0
 
     return p0
@@ -9003,7 +9007,7 @@
 
     const-string v6, "1"
 
-    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-static {v4}, Lcom/mi/device/RedwoodStyle;->enabled(Ljava/lang/String;)Z
 
     move-result v4
 

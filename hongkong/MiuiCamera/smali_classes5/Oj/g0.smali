@@ -4055,6 +4055,32 @@
 
     :cond_7
     :goto_8
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v0
+    if-eqz v0, :redwood_native_filters_done
+    new-instance v14, Lp3/b;
+    const v15, 0x700e7
+    sget v16, Lvj/b;->color_effect_entry_nc:I
+    sget v17, LJj/i;->color_effect_image_nc:I
+    const/16 v18, 0x5a
+    invoke-direct/range {v14 .. v18}, Lp3/b;-><init>(IIII)V
+    const/16 v0, 0x48
+    iput v0, v14, Lp3/b;->l:I
+    const v0, 0x700a8
+    iput v0, v14, Lp3/b;->n:I
+    invoke-virtual {v1, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    new-instance v14, Lp3/b;
+    const v15, 0x700e6
+    sget v16, Lvj/b;->color_effect_entry_cc:I
+    sget v17, LJj/i;->color_effect_image_cc:I
+    const/16 v18, 0x5b
+    invoke-direct/range {v14 .. v18}, Lp3/b;-><init>(IIII)V
+    const/16 v0, 0x49
+    iput v0, v14, Lp3/b;->l:I
+    const v0, 0x700a7
+    iput v0, v14, Lp3/b;->n:I
+    invoke-virtual {v1, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :redwood_native_filters_done
     invoke-static {v1}, Ljava/util/Collections;->sort(Ljava/util/List;)V
 
     return-object v1

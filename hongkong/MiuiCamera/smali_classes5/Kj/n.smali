@@ -419,6 +419,8 @@
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
+    invoke-static {p0}, Lcom/mi/device/RedwoodFilters;->mergeLocal(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object p0
 
     invoke-static {p0}, Lcom/xiaomi/camera/cloudfilter/CloudFilterLocalParser;->parse(Ljava/lang/String;)Lcom/xiaomi/camera/cloudfilter/entity/CloudFilterData;
 

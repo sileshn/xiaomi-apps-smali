@@ -60,3 +60,73 @@
     move-result-object v0
     return-object v0
 .end method
+
+.method public c1()Ljava/util/Map;
+    .locals 1
+    # Redwood uses ratio buttons, not focal-length inner lens-cycle groups.
+    const/4 v0, 0x0
+    return-object v0
+.end method
+
+.method public X0()Landroid/util/SparseArray;
+    .locals 5
+    new-instance v0, Landroid/util/SparseArray;
+    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+    const v1, 0x3f19999a
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move-result-object v1
+    const/high16 v2, 0x3f800000
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move-result-object v2
+    const/high16 v3, 0x40000000
+    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move-result-object v3
+    filled-new-array {v1, v2, v3}, [Ljava/lang/Float;
+    move-result-object v1
+    const/16 v2, 0xa3
+    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    # Full-resolution mode uses the main sensor at 1x only.
+    const/high16 v1, 0x3f800000    # 1.0f
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move-result-object v1
+    filled-new-array {v1}, [Ljava/lang/Float;
+    move-result-object v1
+    const/16 v2, 0xaf
+    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    return-object v0
+.end method
+
+.method public t1()Z
+    .locals 1
+    # Show the existing multi-ratio toggle instead of the single-lens UI.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public D2()Z
+    .locals 1
+    # Expose the built-in Leica colour-style selector.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public C2()Z
+    .locals 1
+    # Use the app effect pipeline for Leica colour-style processing.
+    const/4 v0, 0x1
+    return v0
+.end method
+
+.method public b1()I
+    .locals 1
+    # Legacy aux-camera switch support (main + ultra-wide + macro).
+    const/4 v0, 0x3
+    return v0
+.end method
+
+.method public Z1()Z
+    .locals 1
+    # Photo top-bar entry for the existing colour-style popup.
+    const/4 v0, 0x1
+    return v0
+.end method

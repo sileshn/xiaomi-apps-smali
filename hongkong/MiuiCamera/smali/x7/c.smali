@@ -1231,6 +1231,8 @@
     goto/16 :goto_20
 
     :cond_23
+    if-eqz v20, :cond_24
+
     if-eqz v13, :cond_24
 
     invoke-interface {v13}, Lmj/e;->getSize()I

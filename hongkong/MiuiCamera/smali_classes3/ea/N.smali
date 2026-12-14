@@ -2074,6 +2074,8 @@
     invoke-virtual {v0, v1, v3, v6}, Lea/N;->v0(ILjava/util/Optional;Z)Ljava/util/List;
 
     move-result-object v3
+    invoke-static {v3}, Lcom/mi/device/RedwoodStyle;->ensureTop(Ljava/util/List;)Ljava/util/List;
+    move-result-object v3
 
     invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
 

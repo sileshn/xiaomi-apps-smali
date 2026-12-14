@@ -1441,6 +1441,13 @@
 
 .method public M(Ljava/lang/String;Z)I
     .locals 0
+    const-string p0, "2"
+    invoke-static {p1, p0}, LDw/n;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result p0
+    if-eqz p0, :redwood_style_original_checked
+    sget p0, Lij/b;->ic_cvtype_item_natural_portrait:I
+    return p0
+    :redwood_style_original_checked
 
     const-string p0, "0"
 
@@ -2511,6 +2518,13 @@
 
 .method public o0(Ljava/lang/String;Z)I
     .locals 0
+    const-string p0, "2"
+    invoke-static {p1, p0}, LDw/n;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result p0
+    if-eqz p0, :redwood_style_original_checked
+    sget p0, Lij/b;->ic_cvtype_item_natural_portrait:I
+    return p0
+    :redwood_style_original_checked
 
     const-string p0, "0"
 

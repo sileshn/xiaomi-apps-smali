@@ -13182,6 +13182,23 @@
 
     move-result v0
 
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v1
+    if-eqz v1, :redwood_qcfa_checked
+    if-eqz v0, :redwood_qcfa_checked
+    iget-object v1, p0, Lcom/android/camera/module/Camera2Module;->mLoadStreamSizeBase:Lt6/p;
+    if-eqz v1, :redwood_qcfa_unavailable
+    iget-object v1, v1, Lt6/p;->i:Landroid/util/Size;
+    if-eqz v1, :redwood_qcfa_unavailable
+    invoke-virtual {v1}, Landroid/util/Size;->getWidth()I
+    move-result v2
+    if-lez v2, :redwood_qcfa_unavailable
+    invoke-virtual {v1}, Landroid/util/Size;->getHeight()I
+    move-result v2
+    if-gtz v2, :redwood_qcfa_checked
+    :redwood_qcfa_unavailable
+    const/4 v0, 0x0
+    :redwood_qcfa_checked
     const-string v1, "[QCFA]startPreview: set qcfa enable "
 
     invoke-static {v1, v0}, LDw/m;->e(Ljava/lang/String;Z)Ljava/lang/String;
