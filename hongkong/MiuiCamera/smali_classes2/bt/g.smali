@@ -105,6 +105,18 @@
 .method public static b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 4
 
+    const-string v0, "ro.product.marketname"
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v0
+    if-eqz v0, :redwood_stock_property
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v1, "redwood"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v0
+    if-eqz v0, :redwood_stock_property
+    const-string v0, "POCO X5 Pro 5G"
+    return-object v0
+    :redwood_stock_property
     const-class v0, Ljava/lang/String;
 
     :try_start_0
