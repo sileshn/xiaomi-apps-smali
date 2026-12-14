@@ -445,6 +445,15 @@
         }
     .end annotation
 
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v1, "redwood"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v0
+    if-eqz v0, :redwood_stock_photo_filters
+    invoke-static {}, LOj/g0;->l()Ljava/util/ArrayList;
+    move-result-object v0
+    return-object v0
+    :redwood_stock_photo_filters
     const/4 v0, 0x1
 
     new-instance v1, Ljava/util/ArrayList;

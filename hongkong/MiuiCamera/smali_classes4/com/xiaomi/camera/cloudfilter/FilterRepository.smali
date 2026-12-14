@@ -885,6 +885,13 @@
 
 .method public final loadSupportedCloudFilter(ZLrw/d;)Ljava/lang/Object;
     .locals 4
+    sget-object v1, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v2, "redwood"
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v1
+    if-eqz v1, :redwood_stock_filter_catalog
+    const/4 p1, 0x1
+    :redwood_stock_filter_catalog
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z",
