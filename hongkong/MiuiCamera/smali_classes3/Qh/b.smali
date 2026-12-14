@@ -61,6 +61,22 @@
     return-object v0
 
     :cond_0
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v1, "redwood"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v0
+    if-eqz v0, :redwood_port_stock_factory
+    new-instance v0, Lcom/mi/device/RedwoodPort;
+    invoke-direct {v0}, Lcom/mi/device/RedwoodPort;-><init>()V
+    sput-object v0, LQh/b;->b:L珜珐珒玑珒珖玑珛珚珉珖珜珚玑珜珐珒珒珐珑玑珼珐珒珒珐珑;
+    sput-object v1, LQh/b;->c:Ljava/lang/String;
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sput-object v1, LQh/b;->a:Ljava/lang/Boolean;
+    const-string v1, "RedwoodCameraPort"
+    const-string v2, "profile=redwood engine=legacy-algoup prototype"
+    invoke-static {v1, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    return-object v0
+    :redwood_port_stock_factory
     sget-object v0, LVf/a;->c:Lnw/n;
 
     invoke-virtual {v0}, Lnw/n;->getValue()Ljava/lang/Object;
