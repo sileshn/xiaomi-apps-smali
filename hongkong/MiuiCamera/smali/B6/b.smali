@@ -3429,8 +3429,25 @@
 
     check-cast v9, Ly2/B;
 
+    const/4 v10, 0x0
+    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
+    move-result v11
+    if-eqz v11, :redwood_hdr_stock_reset
+    iget v11, v0, LB6/b;->b:I
+    const/4 v12, 0x4
+    if-ne v11, v12, :redwood_hdr_stock_reset
+    iget v11, v0, LB6/a;->a:I
+    const/16 v12, 0xa3
+    if-ne v11, v12, :redwood_hdr_stock_reset
+    invoke-virtual {v9, v12}, Ly2/B;->getComponentValue(I)Ljava/lang/String;
+    move-result-object v10
+    :redwood_hdr_stock_reset
     invoke-virtual {v9, v2}, Ly2/B;->x(Loj/a;)V
 
+    if-eqz v10, :redwood_hdr_restore_done
+    const/16 v11, 0xa3
+    invoke-virtual {v9, v11, v10}, Ly2/B;->setComponentValue(ILjava/lang/String;)V
+    :redwood_hdr_restore_done
     invoke-virtual {v3, v8}, Loj/b;->x(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v8
