@@ -2475,3 +2475,17 @@
 
     return-void
 .end method
+
+.method public final isInterpolatedSlowMotion()Z
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/module/video/I;->h:Ljava/lang/String;
+
+    sget-object v1, Lcom/android/camera/module/video/E;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method

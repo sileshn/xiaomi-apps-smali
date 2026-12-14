@@ -3790,7 +3790,11 @@
 
     if-nez v3, :cond_23
 
-    goto :cond_22
+    invoke-virtual {v6}, Lcom/android/camera/module/video/I;->isInterpolatedSlowMotion()Z
+    move-result v3
+    if-eqz v3, :cond_22
+    const/16 v3, 0xac
+    if-ne v3, v1, :cond_22
 
     sget-object v3, LVf/b$b;->a:LVf/b;
 
