@@ -72,11 +72,11 @@
 
     new-instance v1, Landroid/content/Intent;
 
-    const-string v2, "com.xiaomi.scanner.receiver.senderbarcodescanner"
+    const-string v2, "miui.intent.action.receiverResultBarcodeScanner"
 
     invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    const v2, 0x10000020
+    const v2, 0x10008000
 
     invoke-virtual {v1, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
@@ -86,7 +86,7 @@
 
     new-instance v3, Landroid/content/ComponentName;
 
-    const-string v4, "com.xiaomi.scanner.module.code.app.BarCodeScannerReceiver"
+    const-string v4, "com.xiaomi.scanner.module.code.app.QRResultActivity"
 
     invoke-direct {v3, v2, v4}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -96,7 +96,7 @@
 
     invoke-virtual {v1, v2, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-virtual {p0, v1}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;)V
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
 
     invoke-virtual {v0}, LGi/e;->n()Lgj/d;
 
