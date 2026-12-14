@@ -151,7 +151,6 @@
 .method public static dumpGcov()V
     .locals 0
 
-    invoke-static {}, Lcom/xiaomi/engine/MiCamAlgoInterfaceJNI;->dumpGcov()V
 
     return-void
 .end method
