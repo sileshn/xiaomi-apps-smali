@@ -256,7 +256,7 @@
 
     const/4 v3, 0x0
 
-    const-string v4, "com.android.camera.action.REVIEW"
+    const-string v4, "android.provider.action.REVIEW"
 
     if-eqz v1, :cond_0
 
@@ -302,7 +302,7 @@
 
     const-string v5, "GalleryHelper"
 
-    const-string v6, "gotoGallery: com.android.camera.action.REVIEW"
+    const-string v6, "gotoGallery: android.provider.action.REVIEW"
 
     invoke-static {v5, v6, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -311,9 +311,6 @@
     invoke-direct {v1, v4, p3}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
 
     :goto_0
-    const-string p3, "com.miui.gallery"
-
-    invoke-virtual {v1, p3}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
     const-string p3, "from_MiuiCamera"
 
