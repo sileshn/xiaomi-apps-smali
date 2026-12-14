@@ -317,9 +317,11 @@
 .end method
 
 .method public static c(Landroid/hardware/camera2/CaptureResult;)F
-    .locals 2
+    .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
+
+    move-object v2, p0
 
     sget-object v0, Lpa/D0;->a:Lpa/E0;
 
@@ -331,17 +333,31 @@
 
     check-cast p0, Ljava/lang/Float;
 
-    if-nez p0, :cond_0
+    if-eqz p0, :cond_0
 
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_0
     invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
     move-result p0
 
+    const/4 v0, 0x0
+
+    cmpl-float v0, p0, v0
+
+    if-gtz v0, :cond_2
+
+    :cond_0
+    if-eqz v2, :cond_1
+
+    invoke-static {v2}, Lcom/mi/device/RedwoodFocal;->a(Landroid/hardware/camera2/CaptureResult;)F
+
+    move-result p0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    :cond_2
     return p0
 .end method
 
