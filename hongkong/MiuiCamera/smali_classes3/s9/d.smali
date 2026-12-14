@@ -2802,9 +2802,8 @@
     add-int/lit8 v2, v2, 0x1
     goto :goto_0
 
+    :cond_2
     :cond_0
-    return-object v0
-    :cond_3
     return-object v0
     :cond_4
     invoke-static {p0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
@@ -8706,7 +8705,7 @@
 
     move-result-object v7
 
-    const-string v8, "OutputTargetModeListByFormat"
+    const-string v8, "OutputTargetModeListByFormat2"
 
     filled-new-array {v8, v4, v5, v6, v7}, [Ljava/lang/Object;
 
@@ -8769,7 +8768,7 @@
     return-object p2
 
     :cond_1
-    invoke-virtual {p0, p1}, Landroid/hardware/camera2/params/StreamConfigurationMap;->getOutputSizes(I)[Landroid/util/Size;
+    invoke-static {p0, p1}, Lcom/mi/device/RedwoodSizes;->outputs(Landroid/hardware/camera2/params/StreamConfigurationMap;I)[Landroid/util/Size;
 
     move-result-object p0
 
