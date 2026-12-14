@@ -14942,6 +14942,14 @@
 
     .line 6
     :cond_0
+    iget v3, v0, Ls9/a;->a:I
+    invoke-static {}, LC6/f;->R()LC6/f;
+    move-result-object v4
+    invoke-virtual {v4}, LC6/f;->z()I
+    move-result v4
+    if-ne v3, v4, :cond_redwood_rear
+    return v2
+    :cond_redwood_rear
     iget-object v3, p0, Lcom/android/camera/module/VideoBase;->mUserRecordSetting:Lcom/android/camera/module/video/I;
 
     iget p0, p0, Lcom/android/camera/module/y;->mModuleIndex:I
