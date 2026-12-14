@@ -151,6 +151,35 @@
     move-result-object v0
 
     check-cast v0, Landroid/util/Size;
+    sget-object v2, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+
+    const-string v3, "redwood"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :redwood_size_ok
+
+    invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
+
+    move-result v2
+
+    const/16 v3, 0x2ee0
+
+    if-ne v2, v3, :redwood_size_ok
+
+    invoke-virtual {v0}, Landroid/util/Size;->getHeight()I
+
+    move-result v2
+
+    const/16 v3, 0x2328
+
+    if-ne v2, v3, :redwood_size_ok
+
+    goto :cond_0
+
+    :redwood_size_ok
 
     invoke-static {v0}, LCf/c;->k(Landroid/util/Size;)F
 

@@ -2907,6 +2907,65 @@
 .end method
 
 .method public final k(I)Ljava/util/List;
+    .locals 5
+
+    invoke-direct {p0, p1}, Lt6/p;->k$redwood(I)Ljava/util/List;
+
+    move-result-object v0
+
+    sget-object v1, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+
+    const-string v2, "redwood"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :redwood_filter
+
+    return-object v0
+
+    :redwood_filter
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :redwood_next
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :redwood_done
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/util/Size;
+
+    invoke-static {v3}, Ls9/d;->p(Landroid/util/Size;)Z
+
+    move-result v4
+
+    if-eqz v4, :redwood_next
+
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :redwood_next
+
+    :redwood_done
+    return-object v1
+.end method
+
+.method private k$redwood(I)Ljava/util/List;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -2990,8 +3049,27 @@
 .end method
 
 .method public final l(Landroid/util/Size;)V
-    .locals 3
+    .locals 4
 
+    sget-object v3, Landroid/os/Build;->DEVICE:Ljava/lang/String;
+    const-string v0, "redwood"
+    invoke-virtual {v3, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v3
+    if-eqz v3, :cond_0
+    if-eqz p1, :cond_0
+    invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
+    move-result v3
+    const/16 v0, 0x2ee0
+    if-ne v3, v0, :cond_0
+    invoke-virtual {p1}, Landroid/util/Size;->getHeight()I
+    move-result v3
+    const/16 v0, 0x2328
+    if-ne v3, v0, :cond_0
+    new-instance p1, Landroid/util/Size;
+    const/16 v3, 0xfa0
+    const/16 v0, 0xbb8
+    invoke-direct {p1, v3, v0}, Landroid/util/Size;-><init>(II)V
+    :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "putPictureSize pictureSize = "
@@ -6002,6 +6080,9 @@
 
     if-eqz v9, :cond_6
 
+    invoke-static {v9}, Ls9/d;->p(Landroid/util/Size;)Z
+    move-result v12
+    if-nez v12, :cond_6
     invoke-virtual {v0, v9}, Lt6/p;->l(Landroid/util/Size;)V
 
     sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
