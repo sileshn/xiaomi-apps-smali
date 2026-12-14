@@ -3449,6 +3449,8 @@
 
     :cond_6a
     :goto_11
+    invoke-static {v0, v12, v1}, Lcom/mi/device/RedwoodStyle;->satOverride(III)I
+    move-result v12
     invoke-static {v0, v12, v1}, LI2/c;->a(III)I
 
     move-result v12
