@@ -2373,6 +2373,13 @@
 
     if-eqz v8, :cond_6
 
+    move-object/from16 v1, p1
+    iget v1, v1, Lcom/android/camera/data/data/C;->a:I
+    iget-object v2, v0, Lcom/android/camera/data/data/c;->mItems:Ljava/util/List;
+    iget-object v3, v0, LC2/I0;->c:Ljava/lang/String;
+    invoke-static {v2, v1, v3}, Lcom/mi/device/RedwoodVideoFilter;->prune(Ljava/util/List;ILjava/lang/String;)Ljava/lang/String;
+    move-result-object v3
+    iput-object v3, v0, LC2/I0;->c:Ljava/lang/String;
     new-array v0, v6, [Ljava/lang/Object;
 
     const-string v1, "ComponentRunningShine"
@@ -5484,6 +5491,13 @@
 
     :cond_a0
     :goto_3f
+    move-object/from16 v1, p1
+    iget v1, v1, Lcom/android/camera/data/data/C;->a:I
+    iget-object v2, v0, Lcom/android/camera/data/data/c;->mItems:Ljava/util/List;
+    iget-object v3, v0, LC2/I0;->c:Ljava/lang/String;
+    invoke-static {v2, v1, v3}, Lcom/mi/device/RedwoodVideoFilter;->prune(Ljava/util/List;ILjava/lang/String;)Ljava/lang/String;
+    move-result-object v3
+    iput-object v3, v0, LC2/I0;->c:Ljava/lang/String;
     iget-object v1, v0, LC2/I0;->c:Ljava/lang/String;
 
     if-nez v1, :cond_a1

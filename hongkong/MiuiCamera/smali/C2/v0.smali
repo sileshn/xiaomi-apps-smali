@@ -193,6 +193,7 @@
         }
     .end annotation
 
+    return-void
     invoke-static {}, Ln2/a;->g()LB2/e1;
 
     move-result-object v0
@@ -316,6 +317,7 @@
 .method public final d(I)V
     .locals 3
 
+    return-void
     sget-boolean v0, LVf/b;->j:Z
 
     sget-object v0, LVf/b$b;->a:LVf/b;
@@ -554,6 +556,8 @@
 .method public final isSupportMode(I)Z
     .locals 0
 
+    const/4 p0, 0x0
+    return p0
     const/16 p0, 0xa2
 
     if-eq p1, p0, :cond_0
@@ -595,6 +599,8 @@
 .method public final isSwitchOn(I)Z
     .locals 0
 
+    const/4 p0, 0x0
+    return p0
     invoke-virtual {p0, p1}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p0
@@ -620,4 +626,15 @@
     xor-int/2addr p0, p1
 
     return p0
+.end method
+
+.method public getComponentValue(I)Ljava/lang/String;
+    .locals 0
+
+    # redwood: ignore a filter saved by an earlier build
+    invoke-virtual {p0, p1}, LC2/v0;->getDefaultValue(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method
