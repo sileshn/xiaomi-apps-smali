@@ -3762,6 +3762,11 @@
     invoke-virtual {v4, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setOrientation(I)V
 
     :cond_2
+    const/16 v2, 0x100
+    if-ne v2, v6, :redwood_orientation_done
+    iget v2, v15, Ljj/A;->d:I
+    invoke-virtual {v4, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setOrientation(I)V
+    :redwood_orientation_done
     iget-byte v2, v3, Ljj/s;->v:B
 
     invoke-virtual {v4, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setSiqeType(B)V
