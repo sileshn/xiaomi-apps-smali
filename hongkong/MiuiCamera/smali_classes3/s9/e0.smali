@@ -4356,6 +4356,8 @@
 
     iget p1, p2, Ls9/b0;->W1:I
 
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->halId(I)I
+    move-result p1
     const/4 p2, -0x1
 
     if-eq p1, p2, :cond_1

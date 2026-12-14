@@ -32,6 +32,13 @@
         }
     .end annotation
 
+    invoke-static {p0}, Lcom/mi/device/RedwoodVideoFilter;->isFilterVideo(I)Z
+    move-result v0
+    if-eqz v0, :stock
+    invoke-static {}, Lcom/mi/device/RedwoodVideoFilter;->list()Ljava/util/ArrayList;
+    move-result-object p0
+    return-object p0
+    :stock
     const/16 v0, 0xb7
 
     if-ne p0, v0, :cond_1
@@ -193,7 +200,12 @@
         }
     .end annotation
 
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->isFilterVideo(I)Z
+    move-result v0
+    if-nez v0, :filter
     return-void
+    :filter
+    sget-object p2, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
     invoke-static {}, Ln2/a;->g()LB2/e1;
 
     move-result-object v0
@@ -317,6 +329,9 @@
 .method public final d(I)V
     .locals 3
 
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->isFilterVideo(I)Z
+    move-result v0
+    if-nez v0, :cond_0
     return-void
     sget-boolean v0, LVf/b;->j:Z
 
@@ -556,7 +571,8 @@
 .method public final isSupportMode(I)Z
     .locals 0
 
-    const/4 p0, 0x0
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->isFilterVideo(I)Z
+    move-result p0
     return p0
     const/16 p0, 0xa2
 
@@ -597,10 +613,13 @@
 .end method
 
 .method public final isSwitchOn(I)Z
-    .locals 0
+    .locals 1
 
-    const/4 p0, 0x0
-    return p0
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->isFilterVideo(I)Z
+    move-result v0
+    if-nez v0, :filter
+    return v0
+    :filter
     invoke-virtual {p0, p1}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p0
@@ -629,10 +648,27 @@
 .end method
 
 .method public getComponentValue(I)Ljava/lang/String;
-    .locals 0
+    .locals 1
 
-    # redwood: ignore a filter saved by an earlier build
+    invoke-static {p1}, Lcom/mi/device/RedwoodVideoFilter;->isFilterVideo(I)Z
+
+    move-result v0
+
+    if-nez v0, :filter
+
     invoke-virtual {p0, p1}, LC2/v0;->getDefaultValue(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :filter
+    invoke-super {p0, p1}, Ly2/a;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    # redwood: ignore a saved filter the camera HAL does not have
+    invoke-static {p0}, Lcom/mi/device/RedwoodVideoFilter;->sanitize(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
