@@ -59,17 +59,6 @@
 .method private addCheckUpgradePreference(Landroidx/preference/PreferenceCategory;)V
     .locals 0
 
-    sget-object p0, LYs/l;->a:Lio/reactivex/disposables/c;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
-
-    move-result-object p0
-
-    invoke-static {p0}, LYs/l;->c(Landroid/app/Application;)Lcom/xiaomi/camera/upgrade/preference/DrawablePreference;
-
-    move-result-object p0
-
-    invoke-virtual {p1, p0}, Landroidx/preference/PreferenceGroup;->h0(Landroidx/preference/Preference;)Z
 
     return-void
 .end method

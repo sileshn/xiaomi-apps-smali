@@ -1710,50 +1710,8 @@
 .method public final L()Z
     .locals 1
 
-    invoke-virtual {p0}, LVf/b;->K()Z
-
-    move-result p0
-
-    if-nez p0, :cond_1
-
-    sget-object p0, LZa/c;->m0:Ljava/lang/String;
-
-    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    sget-object p0, LZa/c;->m0:Ljava/lang/String;
-
-    goto :goto_0
-
-    :cond_0
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/util/Locale;->getCountry()Ljava/lang/String;
-
-    move-result-object p0
-
-    :goto_0
-    sget-object v0, LZa/c;->i0:Ljava/util/List;
-
-    invoke-interface {v0, p0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    const/4 p0, 0x0
-
-    return p0
+    const/4 v0, 0x0
+    return v0
 .end method
 
 .method public final L0()V
