@@ -97,7 +97,7 @@
     goto :goto_1
 
     :cond_3
-    invoke-virtual {p0, v2, v2}, Landroid/view/Window;->setFlags(II)V
+    invoke-virtual {p0, v2}, Landroid/view/Window;->clearFlags(I)V
 
     :goto_1
     const/16 v2, 0x11
