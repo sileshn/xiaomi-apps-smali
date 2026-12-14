@@ -51,7 +51,7 @@
 
     const/high16 v0, 0x4000000
 
-    invoke-virtual {p0, v0}, Landroid/view/Window;->addFlags(I)V
+    invoke-virtual {p0, v0}, Landroid/view/Window;->clearFlags(I)V
 
     :cond_0
     if-eqz p2, :cond_2
