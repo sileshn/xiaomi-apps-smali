@@ -106,6 +106,12 @@
     goto :goto_1
 
     :cond_1
+    # redwood: the VIDEO_BEAUTY session (0x8009) aborts the camera HAL when
+    # front video starts recording, use the normal session.
+    move v3, v6
+
+    goto :goto_1
+
     iget-object v0, p1, LF3/L;->d:Ls9/d;
 
     invoke-static {v0}, Ls9/e;->j4(Ls9/d;)Z
