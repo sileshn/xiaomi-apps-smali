@@ -151,3 +151,10 @@
     move-result v0
     return v0
 .end method
+
+.method public K4()I
+    .locals 1
+    # SOFTWARE_CODEC: the HAL exposes no virtual camera for reprocessing.
+    const/4 v0, 0x2
+    return v0
+.end method
