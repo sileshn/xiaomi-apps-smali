@@ -50,6 +50,6 @@
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>
-        <Button android:textColor="@color/text_color_secondary" android:gravity="center" android:id="@id/clean_btn" android:background="@drawable/add_private_bg" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp" android:text="@string/phone_storage_clean" android:layout_marginStart="22.0dp" android:layout_marginEnd="22.0dp" />
+        <Button android:visibility="gone" android:textColor="@color/text_color_secondary" android:gravity="center" android:id="@id/clean_btn" android:background="@drawable/add_private_bg" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp" android:text="@string/phone_storage_clean" android:layout_marginStart="22.0dp" android:layout_marginEnd="22.0dp" />
     </LinearLayout>
 </ScrollView>

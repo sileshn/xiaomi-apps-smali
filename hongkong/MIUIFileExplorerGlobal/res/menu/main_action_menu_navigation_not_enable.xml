@@ -7,7 +7,6 @@
         <item android:enabled="false" android:id="@id/immid_ftp" android:title="@string/menu_item_ftp" />
         <item android:enabled="false" android:id="@id/menu_item_trash" android:title="@string/menu_item_trash" />
         <item android:enabled="false" android:id="@id/immid_storage" android:title="@string/imm_str_storage" />
-        <item android:enabled="false" android:id="@id/clean" android:title="@string/menu_item_cleanup" />
         <item android:enabled="false" android:id="@id/immid_settings" android:title="@string/settings" />
         <item android:id="@id/pic_to_pdf" android:visible="false" android:title="@string/operation_pic_to_pdf" />
     </group>

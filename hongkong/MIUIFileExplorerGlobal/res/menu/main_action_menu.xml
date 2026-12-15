@@ -19,7 +19,6 @@
     </item>
     <item android:id="@id/menu_item_midrop" android:title="@string/menu_item_midrop" />
     <item android:id="@id/immid_storage" android:title="@string/imm_str_storage" />
-    <item android:id="@id/clean" android:title="@string/menu_item_cleanup" />
     <item android:id="@id/immid_refresh" android:title="@string/operation_refresh" />
     <item android:id="@id/immid_settings" android:title="@string/settings" />
 </menu>
