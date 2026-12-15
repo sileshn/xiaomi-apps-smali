@@ -232,9 +232,8 @@
     return v2
 
     :cond_3
-    invoke-static {v0, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v0
+    # No MIUI FeatureParser sensor configuration exists on PixelOS, use the default.
+    const/4 v0, 0x0
 
     sget-boolean v3, Lcom/miui/compass/C;->c:Z
 
