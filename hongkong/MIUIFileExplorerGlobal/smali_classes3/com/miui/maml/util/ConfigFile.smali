@@ -1380,8 +1380,14 @@
 
     .line 25
     :goto_1
+    :try_start_tnu
     invoke-static {p1}, Lmiui/content/res/ThemeNativeUtils;->updateFilePermissionWithThemeContext(Ljava/lang/String;)Z
+    :try_end_tnu
+    .catchall {:try_start_tnu .. :try_end_tnu} :catch_tnu
 
+    return v4
+
+    :catch_tnu
     return v4
 
     .line 26

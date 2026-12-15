@@ -46,6 +46,7 @@
     iget v0, p0, Landroid/content/res/MiuiConfiguration;->themeChanged:I
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catch_0
 
     :goto_0
     return v0

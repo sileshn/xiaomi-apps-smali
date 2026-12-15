@@ -1013,10 +1013,21 @@
 
     .line 34
     :cond_7
+    :try_start_ic3
     invoke-static/range {p1 .. p3}, Lmiui/content/res/IconCustomizer;->getFancyIconRelativePath(Landroid/content/pm/PackageItemInfo;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
+    :try_end_ic3
+    .catchall {:try_start_ic3 .. :try_end_ic3} :catch_ic3
 
+    goto :ic3_normal
+
+    :catch_ic3
+    const/4 v0, 0x0
+
+    goto :goto_2
+
+    :ic3_normal
     .line 35
     :goto_2
     sget-object v1, Lcom/miui/maml/util/AppIconsHelper;->mRendererCoreCache:Lcom/miui/maml/util/RendererCoreCache;
