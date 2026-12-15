@@ -170,7 +170,7 @@
 
     invoke-virtual {p1, p2, p0}, LQ/a;->a(Ljava/lang/String;Ljava/lang/String;)LQ/a;
 
-    invoke-static {v0}, Lcom/miui/misight/mievent/MiSight;->a(LQ/a;)V
+    # MiSight diagnostics events are not sent.
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

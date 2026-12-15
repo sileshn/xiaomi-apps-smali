@@ -216,6 +216,12 @@
 .method public c(JDD)I
     .locals 3
 
+    # Never send the location to the Xiaomi weather service. 0x3 is the
+    # "calibration failed" result the caller already handles.
+    const/4 v0, 0x3
+
+    return v0
+
     const-string v0, "doCalibrateAltitude begin request"
 
     const-string v1, "Compass:PressureRequestor"
