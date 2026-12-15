@@ -1152,4 +1152,8 @@
     <string name="year_month_day_format">yyyy년M월d일</string>
     <string name="yes">네</string>
     <string name="yesterday">어제</string>
+
+    <!-- PixelOS: Korean translations for strings whose default value is Chinese-only -->
+    <string name="menu_new_display_open">새 창에서 열기</string>
+    <string name="menu_pc_open">PC 프로그램으로 열기</string>
 </resources>
