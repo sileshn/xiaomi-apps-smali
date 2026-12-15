@@ -42,30 +42,16 @@
 .end method
 
 .method public initAd()V
-    .locals 2
+    .locals 0
 
-    invoke-static {}, Lcom/fileexplorer/advert/util/ExecutorManager;->commonExecutor()Ljava/util/concurrent/ExecutorService;
-
-    move-result-object v0
-
-    new-instance v1, Lcom/fileexplorer/advert/AdManager$1;
-
-    invoke-direct {v1, p0}, Lcom/fileexplorer/advert/AdManager$1;-><init>(Lcom/fileexplorer/advert/AdManager;)V
-
-    invoke-interface {v0, v1}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
-
+    # Ads are disabled on this port; never schedule the ad loader.
     return-void
 .end method
 
 .method public loadAd(Ljava/lang/String;)V
-    .locals 1
+    .locals 0
 
-    invoke-static {}, Lcom/fileexplorer/advert/loader/GlobalAdLoader;->getInstance()Lcom/fileexplorer/advert/loader/GlobalAdLoader;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p1}, Lcom/fileexplorer/advert/loader/GlobalAdLoader;->loadAd(Ljava/lang/String;)V
-
+    # Ads are disabled on this port.
     return-void
 .end method
 
@@ -96,14 +82,9 @@
 .end method
 
 .method public reportPV(Ljava/lang/String;)V
-    .locals 1
+    .locals 0
 
-    invoke-static {}, Lcom/fileexplorer/advert/loader/GlobalAdLoader;->getInstance()Lcom/fileexplorer/advert/loader/GlobalAdLoader;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p1}, Lcom/fileexplorer/advert/loader/GlobalAdLoader;->reportPV(Ljava/lang/String;)V
-
+    # Ads are disabled on this port.
     return-void
 .end method
 

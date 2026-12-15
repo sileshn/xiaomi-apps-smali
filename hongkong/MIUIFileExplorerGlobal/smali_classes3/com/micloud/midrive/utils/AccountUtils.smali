@@ -37,22 +37,11 @@
 .end method
 
 .method public static getAccount(Landroid/content/Context;)Landroid/accounts/Account;
-    .locals 2
+    .locals 1
 
-    invoke-static {p0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
-
-    move-result-object p0
-
-    if-nez p0, :cond_0
-
-    const-string v0, "AccountUtils"
-
-    const-string v1, "Account is null!"
-
-    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_0
-    return-object p0
+    # MiDrive is disabled on this port. Preserve the existing no-account path.
+    const/4 v0, 0x0
+    return-object v0
 .end method
 
 .method public static getCUserId(Landroid/content/Context;Landroid/accounts/Account;)Ljava/lang/String;
