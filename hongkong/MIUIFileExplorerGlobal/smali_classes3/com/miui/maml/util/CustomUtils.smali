@@ -17,7 +17,8 @@
 
     const-string v0, "vela"
 
-    sget-object v1, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    # PixelOS does not provide miui.os.Build; only "vela" devices need this fixup.
+    const-string v1, ""
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
