@@ -29,6 +29,8 @@ them. The camera commits have the subject prefix `miuicamera-hongkong:` or
 | `nezha/MIMediaEditorGlobal` | `com.miui.mediaeditor` | 2.10.43.0.4-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
 | `nezha/MiuiExtraPhoto` | `com.miui.extraphoto` | 2.2.1.0.1-global | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
 | `dada/MIUIGalleryGlobal` | `com.miui.gallery` | 4.3.1.16-global (dada) | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `hongkong/MIUIFileExplorerGlobal` | `com.mi.android.globalFileexplorer` | V1-260305 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
+| `hongkong/MIUICompassGlobal` | `com.miui.compass` | 17.1.4.0 | [vendor_xiaomi_redwood_xiaomiapps](https://codeberg.org/sileshn/vendor_xiaomi_redwood_xiaomiapps) |
 | `nezha/HyperGalleryPluginGlobal` | `com.hyper.gallery.plugin` | 5.4.2.6-global | stock decode only |
 
 Stock APK checksums, so a decode can be checked against a dump:
@@ -43,6 +45,8 @@ Stock APK checksums, so a decode can be checked against a dump:
 | nezha/MIMediaEditorGlobal | sha1 `e0b008690f99bf1adc4f1bd827065f00cf50ffc1` |
 | nezha/MiuiExtraPhoto | sha1 `0ed23543a692fe16a5cf3ea3e05f18a70bd492d4` |
 | dada/MIUIGalleryGlobal | sha1 `2d727b3bb24caa9ba763247a15c6b5e1815092fb` |
+| hongkong/MIUIFileExplorerGlobal | sha1 `8513164088053a2e04b8ecfa7dc01dcdbb566c80` |
+| hongkong/MIUICompassGlobal | sha1 `a50175d20f6e7afb2cb0fd4aabaeafdc88e43304` |
 
 ## Notes on the Gallery set
 
