@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CardView.DayNight" parent="@style/CardView.Dark">
+        <item name="outlineStyle">@style/BackgroundOutline.Dark</item>
+    </style>
+    <style name="DayNightTheme" parent="@style/Theme.DayNight">
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="preferenceTheme">@style/Theme.PreferenceOverlay.DayNight</item>
+        <item name="windowActionBarOverlay">true</item>
+        <item name="windowTranslucentStatus">transparentDark</item>
+    </style>
+    <style name="Miuix.DropDownPopupList.DayNight" parent="@style/Miuix.DropDownPopupList.Dark" />
+    <style name="RecyclerViewCardStyle.DayNight" parent="@style/RecyclerViewCardStyle.Dark" />
+    <style name="Theme.DayNight" parent="@style/Theme.Dark" />
+    <style name="Theme.PreferenceOverlay.DayNight" parent="@style/Theme.PreferenceOverlay.Dark" />
+    <style name="Widget.ArrowPopupView.DayNight" parent="@style/Widget.ArrowPopupView.Dark" />
+    <style name="Widget.DateTimePicker.Big.DayNight" parent="@style/Widget.DateTimePicker.Big.Dark" />
+    <style name="Widget.EditText.DayNight" parent="@style/Widget.EditText.Dark" />
+    <style name="Widget.FilterSortTabView.DayNight" parent="@style/Widget.FilterSortTabView.Dark" />
+    <style name="Widget.FilterSortTabView2.DayNight" parent="@style/Widget.FilterSortTabView2.Dark" />
+    <style name="Widget.GuidePopupView.DayNight" parent="@style/Widget.GuidePopupView.Dark" />
+    <style name="Widget.HyperScrollBar.DayNight" parent="@style/Widget.HyperScrollBar.Dark" />
+    <style name="Widget.NumberPicker.DayNight" parent="@style/Widget.NumberPicker.Dark" />
+    <style name="Widget.PageIndicator.DayNight" parent="@style/Widget.PageIndicator.Dark" />
+    <style name="Widget.PopupWindow.DayNight" parent="@style/Widget.PopupWindow.Dark" />
+    <style name="Widget.ProgressBar.Horizontal.DayNight" parent="@style/Widget.ProgressBar.Horizontal.Dark" />
+    <style name="Widget.SlidingButton.DayNight" parent="@style/Widget.SlidingButton.Dark" />
+    <style name="Widget.TextInputLayout.Error.DayNight" parent="@style/Widget.TextInputLayout.Error.Dark" />
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/miuix_appcompat_message_view_bg_radius" />
+    <solid android:color="@color/location_tip_background_color" />
+    <size android:height="@dimen/miuix_appcompat_message_view_bg_height" />
+</shape>

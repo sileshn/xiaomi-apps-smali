@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">За 1 час</item>
+        <item quantity="few">За 1 час</item>
+        <item quantity="other">За 1 час</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">За пола сата</item>
+        <item quantity="few">За пола сата</item>
+        <item quantity="other">За пола сата</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Одмах</item>
+        <item quantity="few">Одмах</item>
+        <item quantity="other">Одмах</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">за 1 мин.</item>
+        <item quantity="few">за %d минута</item>
+        <item quantity="other">за %d минута</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Укупно %d страница</item>
+        <item quantity="few">Укупно %d странице</item>
+        <item quantity="other">Укупно %d страница</item>
+    </plurals>
+</resources>

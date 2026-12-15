@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="zero">Pēc 1 stundas</item>
+        <item quantity="one">Pēc 1 stundas</item>
+        <item quantity="other">Pēc 1 stundas</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="zero">Pēc pusstundas</item>
+        <item quantity="one">Pēc pusstundas</item>
+        <item quantity="other">Pēc pusstundas</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="zero">Nekavējoties</item>
+        <item quantity="one">Nekavējoties</item>
+        <item quantity="other">Nekavējoties</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="zero">pēc %d minūtēm</item>
+        <item quantity="one">pēc 1 minūtes</item>
+        <item quantity="other">pēc %d minūtēm</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="zero">Kopā %d lapas</item>
+        <item quantity="one">Kopā %d lapa</item>
+        <item quantity="other">Kopā %d lapas</item>
+    </plurals>
+</resources>

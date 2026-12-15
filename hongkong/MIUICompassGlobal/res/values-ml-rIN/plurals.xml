@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 മണിക്കൂറില്‍</item>
+        <item quantity="other">1 മണിക്കൂറില്‍</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">അര മണിക്കൂറില്‍</item>
+        <item quantity="other">അര മണിക്കൂറില്‍</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">ഉടനടി</item>
+        <item quantity="other">ഉടനടി</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 മിനിറ്റില്‍</item>
+        <item quantity="other">%d മിനിറ്റില്‍</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">ആകെ %d പേജ്</item>
+        <item quantity="other">ആകെ %d പേജുകൾ</item>
+    </plurals>
+</resources>

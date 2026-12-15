@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/height_direction_icon" android:width="@dimen/width_direction_icon" android:viewportWidth="79.0" android:viewportHeight="74.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffffff" android:pathData="M30.167,17.68V47.864L12.359,17.68H4.295V58H10.847V27.088L29.159,58H36.719V17.68H30.167Z" android:fillAlpha="0.8" />
+    <path android:fillColor="#ff2020" android:pathData="M76,38.7672C77.3333,39.537 77.3333,41.4615 76,42.2313L60.25,51.3246C58.9167,52.0944 57.25,51.1321 57.25,49.5925L57.25,31.406C57.25,29.8664 58.9167,28.9042 60.25,29.674L76,38.7672Z" />
+</vector>

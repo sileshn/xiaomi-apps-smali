@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Do hodiny</item>
+        <item quantity="few">Do hodiny</item>
+        <item quantity="many">Do hodiny</item>
+        <item quantity="other">Do hodiny</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Do pol hodiny</item>
+        <item quantity="few">Do pol hodiny</item>
+        <item quantity="many">Do pol hodiny</item>
+        <item quantity="other">Do pol hodiny</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Okamžite</item>
+        <item quantity="few">Okamžite</item>
+        <item quantity="many">Okamžite</item>
+        <item quantity="other">Okamžite</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">do 1 minúty</item>
+        <item quantity="few">do %d minút</item>
+        <item quantity="many">do %d minúty</item>
+        <item quantity="other">do %d minút</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Celkovo %d strana</item>
+        <item quantity="few">Celkovo %d strany</item>
+        <item quantity="many">Celkovo %d strany</item>
+        <item quantity="other">Celkovo %d strán</item>
+    </plurals>
+</resources>

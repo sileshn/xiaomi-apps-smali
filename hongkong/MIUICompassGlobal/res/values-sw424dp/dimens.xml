@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="angle_text_size">33.69998dp</dimen>
+    <dimen name="bottom_text_size">14.0sp</dimen>
+    <dimen name="bottom_value_text_size">17.0sp</dimen>
+    <dimen name="circle_lying_radius">117.44998dp</dimen>
+    <dimen name="compass_content_margin_top">8.0dp</dimen>
+    <dimen name="compass_large_scale_width">1.3099976dp</dimen>
+    <dimen name="compass_scale_height">9.789978dp</dimen>
+    <dimen name="compass_scale_width">0.65dp</dimen>
+    <dimen name="height_compass">261.0dp</dimen>
+    <dimen name="height_compass_pointer">15.659973dp</dimen>
+    <dimen name="height_direction_arrow">14.399994dp</dimen>
+    <dimen name="height_gradienter_circle_lying">261.0dp</dimen>
+    <dimen name="margin_bottom_angle_panel_gradienter_lying">15.0dp</dimen>
+    <dimen name="margin_bottom_angle_panel_lying">15.299988dp</dimen>
+    <dimen name="margin_end_direction_text">3.8899841dp</dimen>
+    <dimen name="portrait_degree_bottom_space">1.0</dimen>
+    <dimen name="portrait_degree_top_space">0.0</dimen>
+    <dimen name="text_direction_size">28.5dp</dimen>
+    <dimen name="width_compass">261.0dp</dimen>
+    <dimen name="width_compass_pointer">2.6099854dp</dimen>
+    <dimen name="width_direction_arrow">16.199982dp</dimen>
+    <dimen name="width_gradienter_circle_lying">261.0dp</dimen>
+    <dimen name="width_gradienter_pointer_lying">26.099976dp</dimen>
+</resources>

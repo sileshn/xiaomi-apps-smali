@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/data_portrait_fold" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <GridLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:rowCount="2" android:columnCount="2" android:useDefaultMargins="false">
+        <include android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="0" android:layout_row="0" android:layout_marginEnd="24.0dp" layout="@layout/item_data_latitude" />
+        <include android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="1" android:layout_row="0" android:layout_marginStart="24.0dp" layout="@layout/item_data_longitude" />
+        <include android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" android:layout_column="0" android:layout_row="1" android:layout_marginEnd="24.0dp" layout="@layout/item_data_pressure" />
+        <include android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" android:layout_column="1" android:layout_row="1" android:layout_marginStart="24.0dp" layout="@layout/item_data_altitude" />
+    </GridLayout>
+</LinearLayout>

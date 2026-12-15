@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 сағатта</item>
+        <item quantity="other">1 сағатта</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Жарты сағатта</item>
+        <item quantity="other">Жарты сағатта</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Дереу</item>
+        <item quantity="other">Дереу</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 минутта</item>
+        <item quantity="other">%d минутта</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Барлығы %d бет</item>
+        <item quantity="other">Барлығы %d бет</item>
+    </plurals>
+</resources>

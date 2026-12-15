@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<misearch
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <items>
+        <item>
+            <id>0</id>
+            <title>app_label</title>
+            <class>com.miui.compass.CompassActivity</class>
+            <keywords>keywords_search_compass</keywords>
+        </item>
+    </items>
+</misearch>

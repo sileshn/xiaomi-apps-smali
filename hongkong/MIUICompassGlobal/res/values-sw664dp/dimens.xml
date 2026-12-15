@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="compass_scale_height">10.869995dp</dimen>
+    <dimen name="compass_scale_width">0.73dp</dimen>
+    <dimen name="degree_bottom_space">0.222</dimen>
+    <dimen name="degree_top_space">0.778</dimen>
+    <dimen name="gradienter_degree_bottom_space">0.4587</dimen>
+    <dimen name="gradienter_degree_top_space">0.5413</dimen>
+    <dimen name="guideline_bias_percent">0.58</dimen>
+    <dimen name="height_gradienter_circle_portrait">290.0dp</dimen>
+    <dimen name="height_gradienter_pointer_lying">29.0dp</dimen>
+    <dimen name="height_gradienter_pointer_portrait">14.5dp</dimen>
+    <dimen name="margin_top_create_background_bitmap">227.0dp</dimen>
+    <dimen name="panel_compass_max_width">560.0dp</dimen>
+    <dimen name="panel_compass_max_width_portrait">450.0dp</dimen>
+    <dimen name="portrait_degree_bottom_space">0.844</dimen>
+    <dimen name="portrait_degree_top_space">0.156</dimen>
+    <dimen name="width_gradienter_circle_portrait">345.09375dp</dimen>
+    <dimen name="width_gradienter_pointer_portrait">269.6953dp</dimen>
+</resources>

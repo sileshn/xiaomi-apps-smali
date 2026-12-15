@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 ಗಂಟೆಯಲ್ಲಿ</item>
+        <item quantity="other">1 ಗಂಟೆಯಲ್ಲಿ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">ಅರ್ಧಗಂಟೆಯಲ್ಲಿ</item>
+        <item quantity="other">ಅರ್ಧಗಂಟೆಯಲ್ಲಿ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">ಈ ಕ್ಷಣವೇ</item>
+        <item quantity="other">ಈ ಕ್ಷಣವೇ</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 ನಿಮಿಷದಲ್ಲಿ</item>
+        <item quantity="other">%d ನಿಮಿಷಗಳಲ್ಲಿ</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">ಒಟ್ಟು %d ಪುಟ</item>
+        <item quantity="other">ಒಟ್ಟು %d ಪುಟಗಳು</item>
+    </plurals>
+</resources>

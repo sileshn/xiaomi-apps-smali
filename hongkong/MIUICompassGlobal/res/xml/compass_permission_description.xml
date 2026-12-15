@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory>
+        <miuix.preference.TextPreference android:title="@string/get_location" android:key="key_location" android:summary="@string/new_permission_location_desc" />
+        <miuix.preference.TextPreference android:key="key_camera" android:summary="@string/new_permission_camera_desc" app:title="@string/open_camera" />
+    </PreferenceCategory>
+    <com.miui.compass.ICPInfoPreference android:persistent="false" android:key="icp_info" />
+</PreferenceScreen>

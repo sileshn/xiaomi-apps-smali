@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 საათში</item>
+        <item quantity="other">1 საათში</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">ნახევარ საათში</item>
+        <item quantity="other">ნახევარ საათში</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">დაუყოვნებლივ</item>
+        <item quantity="other">დაუყოვნებლივ</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 წუთში</item>
+        <item quantity="other">%d წუთში</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">სულ %d გვერდი</item>
+        <item quantity="other">სულ %d გვერდი</item>
+    </plurals>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 घंंटे में</item>
+        <item quantity="other">1 घंंटे में</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">आधे घंंटे में</item>
+        <item quantity="other">आधे घंंटे में</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">तुरंत</item>
+        <item quantity="other">तुरंत</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1मिनट में</item>
+        <item quantity="other">%d मिनट में</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">कुल %d पेज</item>
+        <item quantity="other">कुल %d पेज</item>
+    </plurals>
+</resources>

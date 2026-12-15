@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Cikin awa 1</item>
+        <item quantity="other">Cikin awa 1</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Cikin rabin awa</item>
+        <item quantity="other">Cikin rabin awa</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Nan da nan</item>
+        <item quantity="other">Nan da nan</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">cikin minti 1</item>
+        <item quantity="other">cikin mintuna %d</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Dukan shafi %d</item>
+        <item quantity="other">Dukan shafuffuka %d</item>
+    </plurals>
+</resources>

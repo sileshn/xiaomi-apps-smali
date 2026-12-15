@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 ժամում</item>
+        <item quantity="other">1 ժամում</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Կես ժամից</item>
+        <item quantity="other">Կես ժամից</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Անմիջապես</item>
+        <item quantity="other">Անմիջապես</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 րոպեից</item>
+        <item quantity="other">%d րոպեից</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Ընդհանուր %d էջ</item>
+        <item quantity="other">Ընդհանուր %d էջ</item>
+    </plurals>
+</resources>

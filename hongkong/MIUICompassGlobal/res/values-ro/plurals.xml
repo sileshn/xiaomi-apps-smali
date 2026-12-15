@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">În 1 oră</item>
+        <item quantity="few">În 1 oră</item>
+        <item quantity="other">În 1 oră</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">În jumătate de oră</item>
+        <item quantity="few">În jumătate de oră</item>
+        <item quantity="other">În jumătate de oră</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Imediat</item>
+        <item quantity="few">Imediat</item>
+        <item quantity="other">Imediat</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">în 1 minut</item>
+        <item quantity="few">în %d minute</item>
+        <item quantity="other">în %d minute</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Total %d pagină</item>
+        <item quantity="few">Total %d pagini</item>
+        <item quantity="other">Total %d pagini</item>
+    </plurals>
+</resources>

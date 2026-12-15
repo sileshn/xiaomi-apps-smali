@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Om 1 timme</item>
+        <item quantity="other">Om 1 timme</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Om en halvtimma</item>
+        <item quantity="other">Om en halvtimma</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Omedelbart</item>
+        <item quantity="other">Omedelbart</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">om 1 minut</item>
+        <item quantity="other">om %d minuter</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Totalt %d sida</item>
+        <item quantity="other">Totalt %d sidor</item>
+    </plurals>
+</resources>

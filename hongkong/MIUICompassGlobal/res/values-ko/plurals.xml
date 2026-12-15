@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="other">1시간 후</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">30분 후</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">방금</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">%d분 후</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="other">총 %d 페이지</item>
+    </plurals>
+</resources>

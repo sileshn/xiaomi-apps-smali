@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="total_pages">
+        <item quantity="one">එකතුව %d පිටුවයි</item>
+        <item quantity="other">එකතුව පිටු %d යි</item>
+    </plurals>
+</resources>

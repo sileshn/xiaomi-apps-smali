@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="miuix_appcompat_action_bar_back_dark">@drawable/miuix_action_icon_back_dark</drawable>
+    <drawable name="miuix_appcompat_action_bar_back_light">@drawable/miuix_action_icon_back_light</drawable>
+    <drawable name="miuix_appcompat_action_bar_navigator_switch_dark">@drawable/miuix_action_icon_navigator_switch_dark</drawable>
+    <drawable name="miuix_appcompat_action_bar_navigator_switch_light">@drawable/miuix_action_icon_navigator_switch_light</drawable>
+    <drawable name="miuix_appcompat_action_mode_immersion_more_dark">@drawable/miuix_action_icon_immersion_more_dark</drawable>
+    <drawable name="miuix_appcompat_action_mode_immersion_more_light">@drawable/miuix_action_icon_immersion_more_light</drawable>
+    <drawable name="miuix_appcompat_list_item_fg_multichoice_dark">@drawable/miuix_appcompat_list_item_multichoice_press_effect_fg_dark</drawable>
+    <drawable name="miuix_appcompat_list_item_fg_multichoice_light">@drawable/miuix_appcompat_list_item_multichoice_press_effect_fg_light</drawable>
+    <drawable name="notification_template_icon_bg">#3333b5e5</drawable>
+    <drawable name="notification_template_icon_low_bg">#0cffffff</drawable>
+</resources>

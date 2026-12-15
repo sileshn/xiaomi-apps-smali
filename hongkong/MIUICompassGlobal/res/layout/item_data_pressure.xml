@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/bottom_unit_pressure" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/bottom_text_size" android:textColor="#ccffffff" android:gravity="center_horizontal" android:id="@id/tag_pressure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bottom_unit_text_margin_bottom" android:text="@string/pressure_title" />
+    <TextView android:textSize="@dimen/bottom_value_text_size" android:textColor="@android:color/white" android:gravity="center_horizontal" android:id="@id/textview_pressure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cannot_get_location" />
+</LinearLayout>

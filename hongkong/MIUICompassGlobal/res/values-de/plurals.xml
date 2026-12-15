@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">In 1 Stunde</item>
+        <item quantity="other">In 1 Stunde</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">In einer halben Stunde</item>
+        <item quantity="other">In einer halben Stunde</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Sofort</item>
+        <item quantity="other">Sofort</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">In 1 Minute</item>
+        <item quantity="other">In %d Min</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Gesamt %d Seite</item>
+        <item quantity="other">Gesamt %d Seiten</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/miuix_action_icon_order_dark" android:id="@id/privacy_policy" android:title="@string/preference_privacy_policy" app:showAsAction="never" />
+        <item android:icon="@drawable/miuix_action_icon_info_dark" android:id="@id/permission_description" android:title="@string/permission_description" app:showAsAction="never" />
+    </group>
+</menu>

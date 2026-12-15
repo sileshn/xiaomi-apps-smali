@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="degree_bottom_space">0.295</dimen>
+    <dimen name="degree_top_space">0.705</dimen>
+    <dimen name="gradienter_degree_bottom_space">0.562</dimen>
+    <dimen name="gradienter_degree_top_space">0.438</dimen>
+    <dimen name="guideline_bias_percent">0.61</dimen>
+    <dimen name="margin_top_create_background_bitmap">207.0dp</dimen>
+    <dimen name="panel_compass_max_width">580.0dp</dimen>
+    <dimen name="panel_compass_max_width_portrait">470.0dp</dimen>
+    <dimen name="portrait_degree_bottom_space">0.832</dimen>
+    <dimen name="portrait_degree_top_space">0.168</dimen>
+</resources>

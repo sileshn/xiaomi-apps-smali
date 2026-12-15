@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="total_pages">
+        <item quantity="other">ཁྱོན་ཤོག་གྲངས%d</item>
+    </plurals>
+</resources>

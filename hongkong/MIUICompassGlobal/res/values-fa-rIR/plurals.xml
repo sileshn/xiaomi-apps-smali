@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">در ۱ ساعت</item>
+        <item quantity="other">در ۱ ساعت</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">در نیم ساعت</item>
+        <item quantity="other">در نیم ساعت</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">بلافاصله</item>
+        <item quantity="other">بلافاصله</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">در ۱ دقیقه</item>
+        <item quantity="other">در %d دقیقه</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">کل %d صفحه</item>
+        <item quantity="other">کل %d صفحه</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="total_pages">
+        <item quantity="one">Total %d page</item>
+        <item quantity="other">Total %d pages</item>
+    </plurals>
+</resources>

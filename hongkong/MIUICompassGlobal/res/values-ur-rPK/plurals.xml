@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 گھنٹہ میں</item>
+        <item quantity="other">1 گھنٹہ میں</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">آدھا گھنٹہ میں</item>
+        <item quantity="other">آدھا گھنٹہ میں</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">فوراً</item>
+        <item quantity="other">فوری طور پر</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 منٹ میں</item>
+        <item quantity="other">%d منٹ میں</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">کل %d صفحہ</item>
+        <item quantity="other">کل %d صفحات</item>
+    </plurals>
+</resources>

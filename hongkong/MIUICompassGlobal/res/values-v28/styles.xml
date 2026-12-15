@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V28.Theme.AppCompat.Light" />
+    <style name="Base.V28.Theme.AppCompat.Light" parent="@style/Base.V26.Theme.AppCompat.Light">
+        <item name="dialogCornerRadius">?android:dialogCornerRadius</item>
+    </style>
+    <style name="CardView.DayNight" parent="@style/CardView.Light">
+        <item name="android:outlineSpotShadowColor">#000000</item>
+        <item name="outlineStyle">@style/BackgroundOutline.Light</item>
+    </style>
+    <style name="Miuix.AppCompat.TextAppearance.CommentPreference" parent="@style/Miuix.AppCompat.TextAppearance">
+        <item name="android:textSize">@dimen/miuix_preference_commnet_text_size</item>
+        <item name="android:textColor">?preferenceCommentTextColor</item>
+        <item name="android:lineHeight">@dimen/miuix_preference_commnet_line_height</item>
+    </style>
+    <style name="Widget.BottomNavigationView" parent="@style/Base.Widget.BottomNavigationView">
+        <item name="android:outlineSpotShadowColor">@android:color/transparent</item>
+        <item name="android:outlineAmbientShadowColor">@android:color/transparent</item>
+    </style>
+</resources>

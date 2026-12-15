@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Za godzinę</item>
+        <item quantity="few">Za godzinę</item>
+        <item quantity="many">Za godzinę</item>
+        <item quantity="other">Za godzinę</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Za pół godziny</item>
+        <item quantity="few">Za pół godziny</item>
+        <item quantity="many">Za pół godziny</item>
+        <item quantity="other">Za pół godziny</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Natychmiast</item>
+        <item quantity="few">Natychmiast</item>
+        <item quantity="many">Natychmiast</item>
+        <item quantity="other">Natychmiast</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">za 1 minutę</item>
+        <item quantity="few">za %d minuty</item>
+        <item quantity="many">za %d minut</item>
+        <item quantity="other">za %d minut</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Łącznie %d strona</item>
+        <item quantity="few">Łącznie %d strony</item>
+        <item quantity="many">Łącznie %d stron</item>
+        <item quantity="other">Łącznie %d stron</item>
+    </plurals>
+</resources>

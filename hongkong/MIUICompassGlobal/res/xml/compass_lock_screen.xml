@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <intent android:icon="@drawable/app_icon_systemui" android:name="@string/app_label" android:targetPackage="com.miui.compass" android:action="mi.quicksearch.intent.action.RETRIEVE" android:targetClass="com.miui.compass.CompassActivity" android:tag="COMPASS_HOME" />
+</config>

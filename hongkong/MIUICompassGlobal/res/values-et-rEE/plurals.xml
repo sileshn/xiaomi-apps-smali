@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 tunni pärast</item>
+        <item quantity="other">1 tunni jooksul</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Poole tunni pärast</item>
+        <item quantity="other">Poole tunni pärast</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Kohe</item>
+        <item quantity="other">Kohe</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 minuti pärast</item>
+        <item quantity="other">%d minuti pärast</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Kokku %d leht</item>
+        <item quantity="other">Kokku %d lehte</item>
+    </plurals>
+</resources>

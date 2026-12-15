@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/bottom_unit_altitude" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/bottom_text_size" android:textColor="#ccffffff" android:gravity="center_horizontal" android:id="@id/tag_altitude" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bottom_unit_text_margin_bottom" android:text="@string/altitude_title" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/bottom_value_text_size" android:textColor="@android:color/white" android:gravity="center_horizontal" android:id="@id/textview_altitude" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cannot_get_location" />
+        <ImageView android:gravity="center_horizontal" android:id="@id/tip_altitude" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+</LinearLayout>

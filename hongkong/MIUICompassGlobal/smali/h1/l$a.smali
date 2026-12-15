@@ -1,0 +1,106 @@
+.class Lh1/l$a;
+.super Lmiuix/animation/property/ViewProperty;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lh1/l;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;F)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lmiuix/animation/property/ViewProperty;-><init>(Ljava/lang/String;F)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getValue(Landroid/view/View;)F
+    .locals 0
+
+    .line 2
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    return p1
+.end method
+
+.method public bridge synthetic getValue(Ljava/lang/Object;)F
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p0, p1}, Lh1/l$a;->getValue(Landroid/view/View;)F
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public setValue(Landroid/view/View;F)V
+    .locals 3
+
+    .line 2
+    instance-of v0, p1, Lh1/l;
+
+    if-eqz v0, :cond_1
+
+    .line 3
+    move-object v0, p1
+
+    check-cast v0, Lh1/l;
+
+    .line 4
+    invoke-static {v0}, Lh1/l;->b(Lh1/l;)I
+
+    move-result v1
+
+    if-ltz v1, :cond_0
+
+    int-to-float v1, v1
+
+    cmpg-float v2, p2, v1
+
+    if-gez v2, :cond_0
+
+    move p2, v1
+
+    :cond_0
+    float-to-int v1, p2
+
+    .line 5
+    iput v1, v0, Lh1/l;->D:I
+
+    :cond_1
+    float-to-int p2, p2
+
+    .line 6
+    invoke-virtual {p1, p2}, Landroid/view/View;->setLeft(I)V
+
+    return-void
+.end method
+
+.method public bridge synthetic setValue(Ljava/lang/Object;F)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/view/View;
+
+    invoke-virtual {p0, p1, p2}, Lh1/l$a;->setValue(Landroid/view/View;F)V
+
+    return-void
+.end method

@@ -1,0 +1,83 @@
+.class public Lj1/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnDragListener;
+
+
+# instance fields
+.field private final a:Ljava/lang/Runnable;
+
+.field private final b:J
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Runnable;)V
+    .locals 2
+
+    const-wide/16 v0, 0x1f4
+
+    .line 1
+    invoke-direct {p0, p1, v0, v1}, Lj1/a;-><init>(Ljava/lang/Runnable;J)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Runnable;J)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lj1/a;->a:Ljava/lang/Runnable;
+
+    .line 4
+    iput-wide p2, p0, Lj1/a;->b:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onDrag(Landroid/view/View;Landroid/view/DragEvent;)Z
+    .locals 3
+
+    invoke-virtual {p2}, Landroid/view/DragEvent;->getAction()I
+
+    move-result p2
+
+    const/4 v0, 0x1
+
+    if-eq p2, v0, :cond_2
+
+    const/4 v1, 0x5
+
+    if-eq p2, v1, :cond_1
+
+    const/4 v1, 0x6
+
+    if-eq p2, v1, :cond_0
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_0
+    iget-object p2, p0, Lj1/a;->a:Ljava/lang/Runnable;
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    return v0
+
+    :cond_1
+    iget-object p2, p0, Lj1/a;->a:Ljava/lang/Runnable;
+
+    iget-wide v1, p0, Lj1/a;->b:J
+
+    invoke-virtual {p1, p2, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_2
+    return v0
+.end method

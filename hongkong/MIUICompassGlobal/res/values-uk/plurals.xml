@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Через годину</item>
+        <item quantity="few">Через годину</item>
+        <item quantity="many">Через годину</item>
+        <item quantity="other">Через годину</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Через півгодини</item>
+        <item quantity="few">Через півгодини</item>
+        <item quantity="many">Через півгодини</item>
+        <item quantity="other">Через півгодини</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Негайно</item>
+        <item quantity="few">Негайно</item>
+        <item quantity="many">Негайно</item>
+        <item quantity="other">Негайно</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">через 1 хв</item>
+        <item quantity="few">через %d хв</item>
+        <item quantity="many">через %d хв</item>
+        <item quantity="other">через %d хв</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Всього %d сторінка</item>
+        <item quantity="few">Всього %d сторінки</item>
+        <item quantity="many">Всього %d сторінок</item>
+        <item quantity="other">Всього %d сторінок</item>
+    </plurals>
+</resources>

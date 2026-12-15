@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/preference_privacy_policy" android:key="key_privacy_policy" />
+    <Preference android:title="@string/permission_description" android:key="key_permission_description" />
+</PreferenceScreen>

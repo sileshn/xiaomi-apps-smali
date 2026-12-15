@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/tilt_rotate_view_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/rotate_title_text_size" android:textColor="@color/calibrate_title_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_tilt_rotate_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/calibrate_title" android:lines="1" android:autoSizeTextType="uniform" />
+    <com.miui.compass.RotateView android:id="@id/img_tilt_rotate" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="29.799988dp" android:importantForAccessibility="no" />
+    <TextView android:textSize="@dimen/calibrate_tip_text_size" android:textColor="@color/calibrate_tip_color" android:gravity="center" android:id="@id/tv_tilt_rotate_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_top_rotate_desc" android:text="@string/calibrate_new_tip" />
+</LinearLayout>

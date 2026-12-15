@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Ordubete barru</item>
+        <item quantity="other">Ordubete barru</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Ordu erdi barru</item>
+        <item quantity="other">Ordu erdi barru</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Berehala</item>
+        <item quantity="other">Berehala</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">Minutu 1 barru</item>
+        <item quantity="other">%d minutu barru</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Guztira %d orrialdea</item>
+        <item quantity="other">Guztira %d orrialdeak</item>
+    </plurals>
+</resources>

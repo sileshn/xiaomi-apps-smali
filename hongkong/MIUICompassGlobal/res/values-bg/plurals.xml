@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">След 1 час</item>
+        <item quantity="other">След 1 час</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">След половин час</item>
+        <item quantity="other">След половин час</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Всеки момент</item>
+        <item quantity="other">Всеки момент</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">след 1 минута</item>
+        <item quantity="other">след %d минути</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Общо %d страница</item>
+        <item quantity="other">Общо %d страници</item>
+    </plurals>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 மணி நேரத்தில்</item>
+        <item quantity="other">1 மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">அரை மணி நேரத்தில்</item>
+        <item quantity="other">அரை மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">உடனடியாக</item>
+        <item quantity="other">உடனடியாக</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 நிமிடத்தில்</item>
+        <item quantity="other">%d நிமிடங்களில்</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">மொத்தம் %d பக்கம்</item>
+        <item quantity="other">மொத்தம் %d பக்கங்கள்</item>
+    </plurals>
+</resources>

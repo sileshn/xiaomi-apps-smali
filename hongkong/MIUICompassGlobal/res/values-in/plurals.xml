@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="other">1 jam lagi</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">0,5 jam lagi</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Segera</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">%d mnt lagi</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="other">Total %d halaman</item>
+    </plurals>
+</resources>

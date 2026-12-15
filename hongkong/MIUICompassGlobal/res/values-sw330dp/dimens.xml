@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="circle_lying_radius">130.5dp</dimen>
+    <dimen name="circle_radius">123.5dp</dimen>
+    <dimen name="compass_large_scale_width">1.4499817dp</dimen>
+    <dimen name="compass_scale_height">10.869995dp</dimen>
+    <dimen name="compass_scale_width">0.73dp</dimen>
+    <dimen name="degree_bottom_space">0.175</dimen>
+    <dimen name="degree_top_space">0.825</dimen>
+    <dimen name="dimen_space_of_circles">7.0dp</dimen>
+    <dimen name="gradienter_degree_bottom_space">0.35</dimen>
+    <dimen name="gradienter_degree_top_space">0.65</dimen>
+    <dimen name="guideline_bias_percent">0.6</dimen>
+    <dimen name="height_compass">290.0dp</dimen>
+    <dimen name="height_compass_pointer">17.399994dp</dimen>
+    <dimen name="height_gradienter_circle_lying">290.0dp</dimen>
+    <dimen name="height_gradienter_circle_portrait">290.0dp</dimen>
+    <dimen name="height_gradienter_pointer_lying">29.0dp</dimen>
+    <dimen name="height_gradienter_pointer_portrait">14.5dp</dimen>
+    <dimen name="indicator_circle_radius">14.5dp</dimen>
+    <dimen name="panel_compass_max_width">260.0dp</dimen>
+    <dimen name="panel_compass_max_width_portrait">200.0dp</dimen>
+    <dimen name="width_compass">290.0dp</dimen>
+    <dimen name="width_compass_pointer">2.899994dp</dimen>
+    <dimen name="width_gradienter_circle_lying">290.0dp</dimen>
+    <dimen name="width_gradienter_circle_portrait">345.09375dp</dimen>
+    <dimen name="width_gradienter_pointer_lying">29.0dp</dimen>
+    <dimen name="width_gradienter_pointer_portrait">269.6953dp</dimen>
+</resources>

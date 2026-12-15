@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="zero">خلال ١ ساعة</item>
+        <item quantity="one">خلال ١ ساعة</item>
+        <item quantity="two">خلال ١ ساعة</item>
+        <item quantity="few">خلال ١ ساعة</item>
+        <item quantity="many">خلال ١ ساعة</item>
+        <item quantity="other">خلال ١ ساعة</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="zero">في نصف ساعة</item>
+        <item quantity="one">في نصف ساعة</item>
+        <item quantity="two">في نصف ساعة</item>
+        <item quantity="few">في نصف ساعة</item>
+        <item quantity="many">في نصف ساعة</item>
+        <item quantity="other">في نصف ساعة</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="zero">فوراً</item>
+        <item quantity="one">فوراً</item>
+        <item quantity="two">فوراً</item>
+        <item quantity="few">فوراً</item>
+        <item quantity="many">فوراً</item>
+        <item quantity="other">فوراً</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="zero">في %d دقيقة</item>
+        <item quantity="one">في دقيقة</item>
+        <item quantity="two">في %d دقائق</item>
+        <item quantity="few">في %d دقائق</item>
+        <item quantity="many">في %d دقيقة</item>
+        <item quantity="other">في %d دقيقة</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="zero">إجمالي %d صفحة</item>
+        <item quantity="one">إجمالي %d صفحة</item>
+        <item quantity="two">إجمالي %d صفحات</item>
+        <item quantity="few">إجمالي %d صفحات</item>
+        <item quantity="many">إجمالي %d صفحة</item>
+        <item quantity="other">إجمالي %d صفحة</item>
+    </plurals>
+</resources>

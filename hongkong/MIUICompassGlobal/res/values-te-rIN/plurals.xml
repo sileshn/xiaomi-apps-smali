@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 గంటలో</item>
+        <item quantity="other">1 గంటలో</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">అర గంటలో</item>
+        <item quantity="other">అర గంటలో</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">వెంటనే</item>
+        <item quantity="other">వెంటనే</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 నిమిషంలో</item>
+        <item quantity="other">%d నిమిషాల్లో</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">మొత్తం %d పేజీ</item>
+        <item quantity="other">మొత్తం %d పేజీలు</item>
+    </plurals>
+</resources>

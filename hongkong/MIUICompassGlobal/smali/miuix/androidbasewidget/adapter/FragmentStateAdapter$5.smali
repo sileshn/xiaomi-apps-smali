@@ -1,0 +1,37 @@
+.class Lmiuix/androidbasewidget/adapter/FragmentStateAdapter$5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/k;
+
+
+# instance fields
+.field final synthetic d:Landroid/os/Handler;
+
+.field final synthetic e:Ljava/lang/Runnable;
+
+
+# virtual methods
+.method public g(Landroidx/lifecycle/m;Landroidx/lifecycle/g$b;)V
+    .locals 1
+
+    sget-object v0, Landroidx/lifecycle/g$b;->ON_DESTROY:Landroidx/lifecycle/g$b;
+
+    if-ne p2, v0, :cond_0
+
+    iget-object p2, p0, Lmiuix/androidbasewidget/adapter/FragmentStateAdapter$5;->d:Landroid/os/Handler;
+
+    iget-object v0, p0, Lmiuix/androidbasewidget/adapter/FragmentStateAdapter$5;->e:Ljava/lang/Runnable;
+
+    invoke-virtual {p2, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    invoke-interface {p1}, Landroidx/lifecycle/m;->F()Landroidx/lifecycle/g;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Landroidx/lifecycle/g;->c(Landroidx/lifecycle/l;)V
+
+    :cond_0
+    return-void
+.end method

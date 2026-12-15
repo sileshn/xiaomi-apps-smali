@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="in_a_hour">
+        <item quantity="one">Katika saa 1 Ijayo</item>
+        <item quantity="other">Katika saa 1 Ijayo</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Katika nusu saa ijayo</item>
+        <item quantity="other">Katika nusu saa ijayo</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Mara moja</item>
+        <item quantity="other">Mara moja</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">katika dakika 1</item>
+        <item quantity="other">katika dakika %d</item>
+    </plurals>
+    <plurals name="total_pages">
+        <item quantity="one">Jumla ya ukurasa %d</item>
+        <item quantity="other">Jumla ya kurasa %d</item>
+    </plurals>
+</resources>

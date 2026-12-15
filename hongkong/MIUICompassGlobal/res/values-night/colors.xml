@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icp_info_text_color">#4dffffff</color>
+    <color name="miuix_appcompat_action_bar_floating_mask_color">@color/miuix_appcompat_black</color>
+    <color name="miuix_appcompat_action_mode_button_text">@color/miuix_appcompat_action_mode_button_text_dark</color>
+    <color name="miuix_appcompat_dialog_default_progress_percent_color">@color/miuix_appcompat_dialog_default_progress_percent_color_dark</color>
+    <color name="miuix_appcompat_fab_color">@color/miuix_appcompat_fab_color_dark</color>
+    <color name="miuix_appcompat_filter_sort_tab_view_fg_hovered">#14ffffff</color>
+    <color name="miuix_appcompat_hyper_popup_menu_group_title_text_color">@color/miuix_appcompat_grey_title_text_color_dark</color>
+    <color name="miuix_appcompat_seekbar_background_disabled_color">@color/miuix_default_color_surface_container_low_dark</color>
+    <color name="miuix_appcompat_seekbar_background_normal_color">@color/miuix_default_color_surface_container_low_dark</color>
+    <color name="miuix_appcompat_seekbar_scale_secondary_color">@color/miuix_appcompat_seekbar_scale_secondary_color_dark</color>
+    <color name="miuix_folme_color_blink_tint">#26ffffff</color>
+    <color name="miuix_folme_color_hover_tint">@color/miuix_folme_color_hover_tint_dark</color>
+    <color name="miuix_folme_color_touch_tint">@color/miuix_folme_color_touch_tint_dark</color>
+</resources>

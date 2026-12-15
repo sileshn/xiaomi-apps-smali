@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="space_unit_parent">10</integer>
+    <integer name="weight_bottom_space">16</integer>
+    <integer name="weight_center_space">17</integer>
+</resources>
