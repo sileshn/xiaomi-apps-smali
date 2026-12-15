@@ -1212,7 +1212,10 @@
 
     iget-object v3, p1, Lcom/android/fileexplorer/fileparse/model/FileParseTaskVo;->uploadStatus:Ljava/lang/String;
 
-    invoke-virtual {v3}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
+    # Use Locale.ROOT so Turkish/Azerbaijani dotted-İ casing cannot break Enum.valueOf.
+    sget-object v5, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 
     move-result-object v3
 
