@@ -1,5 +1,5 @@
 .class public Lcom/miui/compass/CompassBackupAgent;
-.super Lmiui/app/backup/FullBackupAgent;
+.super Landroid/app/backup/BackupAgentHelper;
 .source "SourceFile"
 
 
@@ -7,7 +7,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lmiui/app/backup/FullBackupAgent;-><init>()V
+    invoke-direct {p0}, Landroid/app/backup/BackupAgentHelper;-><init>()V
 
     return-void
 .end method
