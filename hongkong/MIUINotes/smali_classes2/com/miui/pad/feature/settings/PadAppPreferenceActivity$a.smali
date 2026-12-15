@@ -1,0 +1,54 @@
+.class public final Lcom/miui/pad/feature/settings/PadAppPreferenceActivity$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/miui/pad/feature/settings/PadAppPreferenceActivity;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/f;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/miui/pad/feature/settings/PadAppPreferenceActivity$a;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final open(Landroid/app/Activity;)V
+    .locals 1
+
+    const-string p0, "activity"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p0, Landroid/content/Intent;
+
+    const-class v0, Lcom/miui/pad/feature/settings/PadAppPreferenceActivity;
+
+    invoke-direct {p0, p1, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    invoke-virtual {p1, p0}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+
+    return-void
+.end method

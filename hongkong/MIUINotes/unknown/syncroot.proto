@@ -1,0 +1,19 @@
+import "note.proto";
+import "appconfig.proto";
+import "todo.proto";
+import "todoappconfig.proto";
+
+package syncroot;
+
+option optimize_for = LITE_RUNTIME;
+option java_package = "com.miui.notes.backup";
+option java_outer_classname = "SyncRootProtos";
+
+message SyncRoot {
+  optional note.Notes note = 6;
+  optional appconfig.AppConfig config = 7;
+  optional todo.Todos todo = 8;
+  optional todoappconfig.AppConfig todoconfig = 9;
+  // 新版笔记容器（旧版解析器遇到未知 field 10 自动跳过，实现容器隔离）
+  optional note.Notes modernNote = 10;
+}

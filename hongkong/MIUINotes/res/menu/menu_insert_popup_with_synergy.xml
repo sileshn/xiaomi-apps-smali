@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_menu_pick_image" android:id="@id/menu_pick_image" android:title="@string/image_menu_pick_image" />
+    <item android:icon="@drawable/ic_menu_camera" android:id="@id/menu_take_photo" android:title="@string/image_menu_take_photo">
+        <menu>
+            <item android:icon="@drawable/ic_menu_camera" android:id="@id/menu_take_photo_local" android:title="@string/insert_menu_take_photo_local" />
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_menu_voice" android:id="@id/menu_import_audio" android:title="@string/attachment_menu_audio" />
+    <item android:icon="@drawable/ic_import_file" android:id="@id/menu_import_file" android:title="@string/edit_menu_import_file" />
+</menu>

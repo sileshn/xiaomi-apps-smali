@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/header" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/btn_back" android:visibility="gone" android:layout_width="@dimen/v12_notes_edit_header_ic_size" android:layout_height="@dimen/v12_notes_edit_header_ic_size" android:src="@drawable/ic_edit_back" android:scaleType="centerInside" android:contentDescription="@string/action_back" android:layout_marginStart="@dimen/v12_notes_edit_header_ic_margin" />
+    <View android:layout_width="0.0dp" android:layout_height="@dimen/v12_notes_edit_header_ic_size" android:layout_weight="1.0" />
+    <ImageView android:id="@id/share" android:background="@drawable/ic_action_share" android:visibility="visible" android:contentDescription="@string/toolbar_share_description" style="@style/ActionBarIconStyle" />
+    <ImageView android:id="@id/more" android:background="@drawable/ic_action_more" android:visibility="visible" android:contentDescription="@string/menu_more_description" android:layout_marginStart="@dimen/v12_notes_edit_header_ic_margin" style="@style/ActionBarIconStyle" />
+</LinearLayout>

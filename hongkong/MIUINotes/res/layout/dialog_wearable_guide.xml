@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="28.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivWearableGuide" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/wearable_guide_illustration" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/text_secondary" android:id="@id/tvWearableGuideMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/wearable_guide_dialog_message" android:lineSpacingMultiplier="1.3" />
+</LinearLayout>

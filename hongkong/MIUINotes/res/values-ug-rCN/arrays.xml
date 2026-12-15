@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="attachment_chooser">
+        <item>رەسىم تارتىش</item>
+        <item>يەرلىكتىن رەسىم تاللاش</item>
+    </string-array>
+    <string-array name="contact_entries">
+        <item>نامى</item>
+        <item>ئىسمى</item>
+        <item>تېلېفون</item>
+        <item>تورخەت</item>
+        <item>شىركەت</item>
+        <item>پەيتلىك ئۇچۇر</item>
+        <item>تور تېلېفون</item>
+        <item>تۇغۇلغان كۈن</item>
+        <item>تور ئادرېسى</item>
+        <item>ئادرېسى</item>
+        <item>ئىزاھات</item>
+    </string-array>
+    <string-array name="font_size_names">
+        <item>كىچىك</item>
+        <item>سۈكۈتتىكى</item>
+        <item>چوڭ</item>
+        <item>چوڭراق</item>
+    </string-array>
+    <string-array name="note_sort_way">
+        <item>قۇرۇلغان ۋاقتى بويىچە</item>
+        <item>تەھرىرلەنگەن ۋاقتى بويىچە</item>
+    </string-array>
+    <string-array name="translate_language_array">
+        <item>دۆلەت تىلى</item>
+        <item>ئېنگلىزچە</item>
+        <item>ئەزەربەيجان تىلى</item>
+        <item>مالاي تىلى</item>
+        <item>چېخ تىلى</item>
+        <item>گېرمانچە</item>
+        <item>ئىسپانچە</item>
+        <item>فىرانسۇزچە</item>
+        <item>ھىندونوزىيەچە</item>
+        <item>ئىتالىيانچە</item>
+        <item>ۋىنگىرىيەچە</item>
+        <item>گوللاندىيەچە</item>
+        <item>ئۆزبېكچە</item>
+        <item>پولشاچە</item>
+        <item>پورتۇگالچە</item>
+        <item>رومانىيەچە</item>
+        <item>سلوۋاك تىلى</item>
+        <item>ۋېيتنامچە</item>
+        <item>تۈركچە</item>
+        <item>گرېك تىلى</item>
+        <item>قازاقچە</item>
+        <item>رۇسچە</item>
+        <item>ئەرەبچە</item>
+        <item>ھىندىچە</item>
+        <item>تايلاندچە</item>
+        <item>بېرما تىلى</item>
+        <item>كورىيەچە</item>
+        <item>ياپونچە</item>
+        <item>繁体中文（台湾）</item>
+        <item>繁体中文（香港）</item>
+        <item>菲律宾语</item>
+    </string-array>
+</resources>

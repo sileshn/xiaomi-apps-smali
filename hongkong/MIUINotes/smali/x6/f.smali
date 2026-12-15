@@ -1,0 +1,410 @@
+.class public final Lx6/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/Object;
+
+.field public final b:Lop/b;
+
+.field public c:Z
+
+.field public volatile d:Z
+
+.field public e:Ljava/lang/Object;
+
+.field public f:Ljava/lang/Exception;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    new-instance v0, Lop/b;
+
+    const/4 v1, 0x6
+
+    invoke-direct {v0, v1}, Lop/b;-><init>(I)V
+
+    iput-object v0, p0, Lx6/f;->b:Lop/b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 3
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, Lx6/f;->c:Z
+
+    const-string v2, "Task is not yet complete"
+
+    invoke-static {v2, v1}, Lh6/p;->e(Ljava/lang/String;Z)V
+
+    iget-boolean v1, p0, Lx6/f;->d:Z
+
+    if-nez v1, :cond_1
+
+    iget-object v1, p0, Lx6/f;->f:Ljava/lang/Exception;
+
+    if-nez v1, :cond_0
+
+    iget-object p0, p0, Lx6/f;->e:Ljava/lang/Object;
+
+    monitor-exit v0
+
+    return-object p0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p0, Landroidx/fragment/app/i0;
+
+    invoke-direct {p0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p0
+
+    :cond_1
+    new-instance p0, Ljava/util/concurrent/CancellationException;
+
+    const-string v1, "Task is already canceled."
+
+    invoke-direct {p0, v1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p0
+.end method
+
+.method public final b()Z
+    .locals 1
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean p0, p0, Lx6/f;->c:Z
+
+    monitor-exit v0
+
+    return p0
+
+    :catchall_0
+    move-exception p0
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p0
+.end method
+
+.method public final c()Z
+    .locals 3
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, Lx6/f;->c:Z
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_0
+
+    iget-boolean v1, p0, Lx6/f;->d:Z
+
+    if-nez v1, :cond_0
+
+    iget-object p0, p0, Lx6/f;->f:Ljava/lang/Exception;
+
+    if-nez p0, :cond_0
+
+    const/4 v2, 0x1
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    :goto_0
+    monitor-exit v0
+
+    return v2
+
+    :goto_1
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p0
+.end method
+
+.method public final d()V
+    .locals 2
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, Lx6/f;->c:Z
+
+    if-eqz v1, :cond_0
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Lx6/f;->c:Z
+
+    iput-boolean v1, p0, Lx6/f;->d:Z
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    iget-object v0, p0, Lx6/f;->b:Lop/b;
+
+    invoke-virtual {v0, p0}, Lop/b;->m(Lx6/f;)V
+
+    return-void
+
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+.end method
+
+.method public final e(Ljava/lang/Boolean;)Z
+    .locals 2
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, Lx6/f;->c:Z
+
+    if-eqz v1, :cond_0
+
+    monitor-exit v0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Lx6/f;->c:Z
+
+    iput-object p1, p0, Lx6/f;->e:Ljava/lang/Object;
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    iget-object p1, p0, Lx6/f;->b:Lop/b;
+
+    invoke-virtual {p1, p0}, Lop/b;->m(Lx6/f;)V
+
+    return v1
+
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+.end method
+
+.method public final f()V
+    .locals 3
+
+    iget-boolean v0, p0, Lx6/f;->c:Z
+
+    if-eqz v0, :cond_4
+
+    sget v0, Lij/r3;->a:I
+
+    invoke-virtual {p0}, Lx6/f;->b()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-object v1, p0, Lx6/f;->f:Ljava/lang/Exception;
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-nez v1, :cond_2
+
+    invoke-virtual {p0}, Lx6/f;->c()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-boolean p0, p0, Lx6/f;->d:Z
+
+    if-eqz p0, :cond_0
+
+    const-string p0, "cancellation"
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "unknown issue"
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p0}, Lx6/f;->a()Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "result "
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_2
+    const-string p0, "failure"
+
+    :goto_0
+    new-instance v0, Lij/r3;
+
+    const-string v2, "Complete with: "
+
+    invoke-virtual {v2, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception p0
+
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+
+    :cond_3
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string p0, "DuplicateTaskCompletionException can only be created from completed Task."
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    :goto_1
+    throw v0
+
+    :cond_4
+    return-void
+.end method
+
+.method public final g()V
+    .locals 2
+
+    iget-object v0, p0, Lx6/f;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, Lx6/f;->c:Z
+
+    if-nez v1, :cond_0
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    iget-object v0, p0, Lx6/f;->b:Lop/b;
+
+    invoke-virtual {v0, p0}, Lop/b;->m(Lx6/f;)V
+
+    return-void
+
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+.end method

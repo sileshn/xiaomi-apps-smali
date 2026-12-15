@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/settings_category_ai" android:key="pref_category_ai">
+        <SwitchPreference android:persistent="false" android:title="@string/ai_voice_title" android:key="pref_voice_memo" android:summary="@string/ai_setting_voice_memo_desc" app:singleLineTitle="false" />
+        <SwitchPreference android:persistent="false" android:title="@string/ai_key_voice_note_title" android:key="pref_ai_key_voice_note" android:summary="@string/ai_key_voice_note_desc" app:singleLineTitle="false" />
+        <SwitchPreference android:title="@string/settings_smart_call_note_title" android:key="pref_smart_call_note" android:summary="@string/ai_setting_call_note_desc" android:defaultValue="false" app:singleLineTitle="false" />
+        <miuix.preference.TextPreference android:selectable="false" android:key="pref_smart_call_note_hint" android:summary="@string/settings_smart_call_note_unavailable" />
+        <Preference android:title="@string/ai_settings_wearable_device_settings_title" android:key="pref_wearable_auto_note" android:summary="@string/ai_settings_wearable_device_settings_summary" />
+        <miuix.preference.DropDownPreference android:title="@string/settings_ai_engine_source_title" android:key="pref_ai_engine_source" android:summary="@string/settings_ai_engine_source_summary" android:defaultValue="miclaw" app:entries="@array/settings_ai_engine_source_entries" app:entryValues="@array/settings_ai_engine_source_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/settings_category_cloud" android:key="pref_category_cloud">
+        <miuix.preference.TextPreference android:title="@string/settings_micloud_title" android:key="pref_micloud" android:summary="@string/settings_micloud_summary" />
+        <Preference android:title="@string/settings_recently_deleted_title" android:key="pref_recently_deleted" android:summary="@string/settings_recently_deleted_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/settings_category_note_style" android:key="pref_category_note_style">
+        <miuix.preference.DropDownPreference android:title="@string/settings_note_sort_way_title" android:key="pref_key_note_sort_way" android:defaultValue="1" app:entries="@array/settings_note_sort_way_entries" app:entryValues="@array/settings_note_sort_way_values" />
+        <miuix.preference.DropDownPreference android:title="@string/settings_font_size_title" android:key="pref_font_size" android:defaultValue="1" app:entries="@array/settings_font_size_entries" app:entryValues="@array/settings_font_size_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/settings_category_shortcut" android:key="pref_category_shortcut">
+        <Preference android:title="@string/ai_settings_quick_note_title" android:key="pref_quick_note" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/settings_category_reminder">
+        <SwitchPreference android:title="@string/settings_remind_type_title" android:key="pref_remind_type" android:summary="@string/settings_remind_type_summary" android:defaultValue="false" />
+        <miuix.preference.TextPreference android:title="@string/settings_recording_notification_title" android:key="pref_recording_notification" android:summary="@string/settings_recording_notification_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/settings_category_version_filing">
+        <Preference android:title="@string/settings_version_info" android:key="pref_about" />
+        <Preference android:title="@string/settings_filing_info" android:key="pref_filing_info" />
+        <Preference android:title="@string/settings_open_source_declaration" android:key="pref_open_source_declaration" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/settings_category_other_settings">
+        <Preference android:title="@string/settings_privacy_settings" android:key="pref_privacy_settings" />
+        <Preference android:title="@string/settings_user_agreement" android:key="pref_user_agreement" />
+        <Preference android:title="@string/settings_feedback" android:key="pref_feedback" />
+    </PreferenceCategory>
+    <com.miui.notes.notesui.feature.note.presentation.settings.FooterBrandPreference android:persistent="false" android:layout="@layout/preference_footer_brand" android:selectable="false" android:key="pref_footer_brand" />
+</PreferenceScreen>

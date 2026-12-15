@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_note_settings_sheet" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/note_settings_bs_title_bar" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="6.0dp" android:paddingHorizontal="12.0dp">
+        <ImageView android:id="@id/note_settings_bs_close" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_document_preview_close" android:layout_centerVertical="true" android:contentDescription="@string/actionbar_close_description" android:layout_alignParentStart="true" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/creation_more_popwindow_item_text" android:id="@id/note_settings_bs_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/creation_note_settings" android:layout_centerInParent="true" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" />
+        <ImageView android:id="@id/note_settings_bs_confirm" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/navbar_right_area_done" android:layout_centerVertical="true" android:contentDescription="@string/creation_tool_done" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ScrollView android:id="@id/note_settings_bs_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:textSize="17.0sp" android:textColor="@color/creation_more_popwindow_item_text" android:textColorHint="@color/creation_more_popwindow_line" android:id="@id/note_settings_bs_title_edit" android:background="@drawable/bg_note_settings_edit_text" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginTop="12.0dp" android:hint="@string/handwrite_description" android:maxLines="1" android:inputType="text" android:layout_marginHorizontal="28.0dp" android:paddingHorizontal="16.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/creation_more_popwindow_item_text" android:id="@id/note_settings_bs_cover_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/creation_setting_select_cover" android:layout_marginStart="28.0dp" />
+            <HorizontalScrollView android:id="@id/note_settings_bs_cover_scroll" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingHorizontal="20.0dp">
+                <LinearLayout android:orientation="horizontal" android:id="@id/note_settings_bs_cover_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </HorizontalScrollView>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/note_settings_bs_bg_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginHorizontal="20.0dp">
+                <TextView android:textSize="13.0sp" android:textColor="@color/creation_more_popwindow_item_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/note_settings_bs_select_bg_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/creation_setting_select_background" android:maxLines="3" android:layout_weight="1.0" android:textAlignment="viewStart" />
+                <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/note_settings_bs_colors" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <FrameLayout android:layout_width="26.0dp" android:layout_height="26.0dp">
+                        <ImageView android:layout_gravity="center" android:background="@drawable/bg_drawing_check_color_bg" android:padding="0.5dp" android:layout_width="21.0dp" android:layout_height="21.0dp" android:src="@drawable/bg_drawing_paper_color_white" android:contentDescription="@string/creation_desc_paper_white_accessibility" />
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginStart="16.0dp">
+                        <ImageView android:layout_gravity="center" android:background="@drawable/bg_drawing_check_color_bg" android:padding="0.5dp" android:layout_width="21.0dp" android:layout_height="21.0dp" android:src="@drawable/bg_drawing_paper_color_yellow" android:contentDescription="@string/creation_desc_paper_yellow_accessibility" />
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginStart="16.0dp">
+                        <ImageView android:layout_gravity="center" android:background="@drawable/bg_drawing_check_color_bg" android:padding="0.5dp" android:layout_width="21.0dp" android:layout_height="21.0dp" android:src="@drawable/bg_drawing_paper_color_black" android:contentDescription="@string/creation_desc_paper_black_accessibility" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <include layout="@layout/layout_draw_papers" />
+            <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/note_settings_bs_spacing_parent" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginTop="16.0dp">
+                <TextView android:gravity="start|center" android:id="@id/note_settings_bs_spacing_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/creation_page_size_spinner_item_width" android:text="@string/creation_page_spacing_title" android:layout_centerVertical="true" android:textDirection="locale" style="@style/creation_more_action_item_exact_height" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/note_settings_bs_spacing_select" android:background="@drawable/creation_page_size_selected_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/creation_page_size_margin_end" android:layout_alignParentEnd="true" android:paddingHorizontal="@dimen/creation_page_size_padding">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/blank_view_text_color" android:ellipsize="end" android:id="@id/note_settings_bs_spacing_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="130.0dp" android:text="@string/creation_page_spacing_with_margin" android:textDirection="locale" android:paddingHorizontal="0.0dp" style="@style/creation_more_action_item_exact_height" />
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/creation_paper_size" android:layout_marginStart="@dimen/creation_page_size_image_margin_start" />
+                </LinearLayout>
+            </RelativeLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="32.0dp">
+                <View android:layout_gravity="center" android:background="@color/creation_more_popwindow_line" android:layout_width="match_parent" android:layout_height="0.74dp" android:layout_marginHorizontal="28.0dp" />
+            </FrameLayout>
+            <TextView android:id="@id/note_settings_bs_export_image" android:text="@string/export_share_image" style="@style/creation_more_action_item" />
+            <TextView android:id="@id/note_settings_bs_export_pdf" android:text="@string/export_share_pdf" style="@style/creation_more_action_item" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="32.0dp">
+                <View android:layout_gravity="center" android:background="@color/creation_more_popwindow_line" android:layout_width="match_parent" android:layout_height="0.74dp" android:layout_marginHorizontal="28.0dp" />
+            </FrameLayout>
+            <TextView android:id="@id/note_settings_bs_leave_blank" android:text="@string/white_space_settings" style="@style/creation_more_action_item" />
+            <RelativeLayout android:id="@id/note_settings_bs_clear_content_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/note_settings_bs_clear_content" android:text="@string/creation_more_tool_clear_content" style="@style/creation_more_action_item" />
+            </RelativeLayout>
+            <TextView android:id="@id/note_settings_bs_delete_page" android:visibility="gone" android:text="@string/creation_more_tool_delete_page" style="@style/creation_more_action_item" />
+            <RelativeLayout android:id="@id/note_settings_bs_finger_write_item" style="@style/creation_more_action_item">
+                <TextView android:id="@id/note_settings_bs_finger_write_text" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxWidth="350.0dp" android:text="@string/creation_more_tool_finger_write" android:layout_centerVertical="true" android:paddingStart="0.0dp" style="@style/creation_more_action_item_limit" />
+                <miuix.slidingwidget.widget.SlidingButton android:id="@id/note_settings_bs_finger_write_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/creation_more_action_item">
+                <TextView android:id="@id/note_settings_bs_undo_text" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxWidth="260.0dp" android:text="@string/creation_more_tool_finger_undo" android:layout_centerVertical="true" android:paddingStart="0.0dp" style="@style/creation_more_action_item_limit" />
+                <miuix.slidingwidget.widget.SlidingButton android:id="@id/note_settings_bs_undo_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/note_settings_bs_math_item" style="@style/creation_more_action_item">
+                <TextView android:id="@id/note_settings_bs_math_text" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxWidth="260.0dp" android:text="@string/creation_more_tool_math_recognition" android:layout_centerVertical="true" android:paddingStart="0.0dp" style="@style/creation_more_action_item_limit" />
+                <miuix.slidingwidget.widget.SlidingButton android:id="@id/note_settings_bs_math_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

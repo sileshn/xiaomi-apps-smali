@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.navigator.NavigationBlendLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/miuix_navigator_navigation_padding_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.navigator.NavigationRoot android:id="@id/navigation_root_collapsed" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/navigation_rv_collapsed">
+        <miuix.recyclerview.widget.RecyclerView android:id="@id/navigation_rv_collapsed" android:paddingTop="@dimen/miuix_navigator_navigation_list_padding_top" android:paddingBottom="@dimen/miuix_navigator_navigation_list_padding_bottom" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="1.0" />
+    </miuix.navigator.NavigationRoot>
+    <miuix.navigator.NavigationRoot android:id="@id/navigation_root_expanded" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/navigation_rv">
+        <miuix.recyclerview.widget.RecyclerView android:id="@id/navigation_rv" android:paddingTop="@dimen/miuix_navigator_navigation_list_padding_top" android:paddingBottom="@dimen/miuix_navigator_navigation_list_padding_bottom" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="1.0" />
+    </miuix.navigator.NavigationRoot>
+</miuix.navigator.NavigationBlendLayout>

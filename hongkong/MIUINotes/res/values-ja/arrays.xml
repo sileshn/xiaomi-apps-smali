@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="attachment_chooser">
+        <item>カメラ</item>
+        <item>ギャラリー</item>
+    </string-array>
+    <string-array name="big_screen_layouts">
+        <item>@string/setting_big_screen_layout_columns</item>
+        <item>@string/setting_big_screen_layout_flat</item>
+    </string-array>
+    <string-array name="contact_entries">
+        <item>名前</item>
+        <item>ニックネーム</item>
+        <item>電話番号</item>
+        <item>メールアドレス</item>
+        <item>会社</item>
+        <item>IM</item>
+        <item>SIP電話</item>
+        <item>誕生日</item>
+        <item>ウェブサイト</item>
+        <item>住所</item>
+        <item>メモ</item>
+    </string-array>
+    <string-array name="font_size_names">
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+        <item>特大</item>
+    </string-array>
+    <string-array name="note_sort_way">
+        <item>作成日順</item>
+        <item>変更日順</item>
+    </string-array>
+    <string-array name="setting_phone_note_layout_way">
+        <item>@string/action_mode_switcher_list_description</item>
+        <item>@string/action_mode_switcher_grid_description</item>
+    </string-array>
+    <string-array name="translate_language_array">
+        <item>簡体字中国語</item>
+        <item>英語</item>
+        <item>アゼルバイジャン語</item>
+        <item>マレー語</item>
+        <item>チェコ語</item>
+        <item>ドイツ語</item>
+        <item>スペイン語</item>
+        <item>フランス語</item>
+        <item>インドネシア語</item>
+        <item>イタリア語</item>
+        <item>ハンガリー語</item>
+        <item>オランダ語</item>
+        <item>ウズベク語</item>
+        <item>ポーランド語</item>
+        <item>ポルトガル語</item>
+        <item>ルーマニア語</item>
+        <item>スロバキア語</item>
+        <item>ベトナム語</item>
+        <item>トルコ語</item>
+        <item>ギリシャ語</item>
+        <item>カザフ語</item>
+        <item>ロシア語</item>
+        <item>アラビア語</item>
+        <item>ヒンディー語</item>
+        <item>タイ語</item>
+        <item>ミャンマー語</item>
+        <item>韓国語</item>
+        <item>日本語</item>
+        <item>Traditional Chinese (Taiwan region)</item>
+        <item>Traditional Chinese (Hong Kong)</item>
+        <item>Filipino</item>
+    </string-array>
+</resources>

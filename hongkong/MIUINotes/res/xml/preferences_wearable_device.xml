@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/settings_wearable_category_device" android:key="pref_category_wearable_device">
+        <SwitchPreference android:title="@string/settings_wearable_device_watch" android:key="pref_wearable_watch" android:defaultValue="false" />
+        <SwitchPreference android:title="@string/settings_wearable_device_band" android:key="pref_wearable_band" android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

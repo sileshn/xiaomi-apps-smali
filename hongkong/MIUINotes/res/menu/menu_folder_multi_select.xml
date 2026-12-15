@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_pin_bottom" android:id="@id/action_folder_pin" android:title="@string/folder_action_pin" />
+    <item android:icon="@drawable/ic_delete_bottom" android:id="@id/action_folder_delete" android:title="@string/folder_action_delete" />
+    <item android:icon="@drawable/ic_edit_bottom" android:id="@id/action_folder_rename" android:title="@string/folder_list_edit_action_rename" />
+</menu>

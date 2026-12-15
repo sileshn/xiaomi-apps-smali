@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/sidebarOverlay" android:background="#4d000000" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/sidebarContent" android:background="@drawable/bg_folder_sidebar_panel" android:layout_width="312.0dp" android:layout_height="match_parent" android:layout_marginTop="46.0dp" android:layout_marginBottom="24.0dp" android:layout_marginStart="14.0dp" android:clipToOutline="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/headerNormal" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <ImageView android:id="@id/btnCloseSidebar" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_close_folder_list" android:scaleType="centerInside" android:contentDescription="@string/cd_btn_close" />
+            <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <ImageView android:id="@id/btnCreateFolder" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_new_folder" android:scaleType="centerInside" android:contentDescription="@string/btn_create_folder" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/headerEdit" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <ImageView android:id="@id/btnExitEdit" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_close_folder_list" android:scaleType="centerInside" android:contentDescription="@string/cd_btn_close" />
+            <TextView android:textSize="18.0sp" android:textColor="?android:textColorPrimary" android:gravity="center" android:id="@id/tvEditTitle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:letterSpacing="0.0" />
+            <ImageView android:id="@id/btnSelectAll" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_folder_sidebar_select_all" android:scaleType="centerInside" android:contentDescription="@string/multi_select_none" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <miuix.springback.view.SpringBackLayout android:id="@id/springbacklayout" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical" app:scrollableView="@id/rvSidebarFolders">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rvSidebarFolders" android:paddingTop="4.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+            </miuix.springback.view.SpringBackLayout>
+            <View android:layout_gravity="top" android:id="@id/topFadeOverlay" android:background="@drawable/bg_folder_sidebar_top_gradient" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="4.0dp" android:importantForAccessibility="no" />
+            <RelativeLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:orientation="horizontal" android:id="@id/editToolbar" android:background="@drawable/bg_folder_sidebar_edit_toolbar" android:padding="3.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="31.0dp" android:layout_marginEnd="31.0dp">
+                <FrameLayout android:id="@id/toolbarItemPin" android:focusable="true" android:clickable="true" android:layout_width="88.0dp" android:layout_height="match_parent" android:layout_alignParentStart="true">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/toolbarItemPinContent" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:id="@id/toolbarIconPin" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_pin_bottom" android:contentDescription="@string/folder_action_pin" />
+                        <TextView android:textSize="11.0dp" android:textColor="@color/text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/toolbarLabelPin" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/toolbarItemPinOverlay" android:background="@drawable/bg_folder_sidebar_toolbar_item_pressable" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/toolbarItemDelete" android:focusable="true" android:clickable="true" android:layout_width="88.0dp" android:layout_height="match_parent" android:layout_centerInParent="true">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/toolbarItemDeleteOverlay" android:background="@drawable/bg_folder_sidebar_toolbar_item_pressable" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/toolbarItemDeleteContent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_delete_bottom" android:contentDescription="@string/folder_action_delete" />
+                        <TextView android:textSize="11.0dp" android:textColor="@color/text_primary" android:ellipsize="end" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/folder_action_delete" android:maxLines="1" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" />
+                    </LinearLayout>
+                </FrameLayout>
+                <FrameLayout android:id="@id/toolbarItemRename" android:focusable="true" android:clickable="true" android:layout_width="88.0dp" android:layout_height="match_parent" android:layout_alignParentEnd="true">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/toolbarItemRenameContent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_edit_bottom" android:contentDescription="@string/folder_list_edit_action_rename" />
+                        <TextView android:textSize="11.0dp" android:textColor="@color/text_primary" android:ellipsize="end" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/folder_list_edit_action_rename" android:maxLines="1" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/toolbarItemRenameOverlay" android:background="@drawable/bg_folder_sidebar_toolbar_item_pressable" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </FrameLayout>
+            </RelativeLayout>
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

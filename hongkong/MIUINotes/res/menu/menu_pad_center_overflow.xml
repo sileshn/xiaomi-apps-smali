@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_input_ai_star_left" android:id="@id/pad_btnAskAi" android:title="@string/editor_action_ask_ai" />
+    <item android:icon="@drawable/ic_editor_voice" android:id="@id/pad_btnVoice" android:title="@string/editor_action_voice" />
+    <item android:icon="@drawable/ic_editor_brush" android:id="@id/pad_btnDoodle" android:title="@string/editor_action_doodle" />
+    <item android:icon="@drawable/ic_editor_checkbox" android:id="@id/pad_btnCheckbox" android:title="@string/editor_action_checkbox" />
+    <item android:icon="@drawable/ic_insert_attachments" android:id="@id/pad_btnInsertAttachment" android:title="@string/editor_action_insert_attachment" />
+    <item android:icon="@drawable/ic_editor_font_style" android:id="@id/pad_btnFontStyle" android:title="@string/editor_action_font_style" />
+</menu>

@@ -1,0 +1,317 @@
+[
+    {
+        "component": "kotlin-stdlib",
+        "license": "Apache-2.0",
+        "url": "https://github.com/JetBrains/kotlin"
+    },
+    {
+        "component": "kotlin-reflect",
+        "license": "Apache-2.0",
+        "url": "https://github.com/JetBrains/kotlin"
+    },
+    {
+        "component": "kotlinx-coroutines-core",
+        "license": "Apache-2.0",
+        "url": "https://github.com/Kotlin/kotlinx.coroutines"
+    },
+    {
+        "component": "kotlinx-coroutines-android",
+        "license": "Apache-2.0",
+        "url": "https://github.com/Kotlin/kotlinx.coroutines"
+    },
+    {
+        "component": "kotlinx-serialization-json",
+        "license": "Apache-2.0",
+        "url": "https://github.com/Kotlin/kotlinx.serialization"
+    },
+    {
+        "component": "hilt-android",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google/dagger"
+    },
+    {
+        "component": "hilt-android-compiler",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google/dagger"
+    },
+    {
+        "component": "room-runtime",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/room"
+    },
+    {
+        "component": "room-ktx",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/room"
+    },
+    {
+        "component": "room-compiler",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/room"
+    },
+    {
+        "component": "androidx-datastore-preferences",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/datastore"
+    },
+    {
+        "component": "rxjava",
+        "license": "Apache-2.0",
+        "url": "https://github.com/ReactiveX/RxJava"
+    },
+    {
+        "component": "rxandroid",
+        "license": "Apache-2.0",
+        "url": "https://github.com/ReactiveX/RxAndroid"
+    },
+    {
+        "component": "okhttp",
+        "license": "Apache-2.0",
+        "url": "https://github.com/square/okhttp"
+    },
+    {
+        "component": "okhttp-sse",
+        "license": "Apache-2.0",
+        "url": "https://github.com/square/okhttp"
+    },
+    {
+        "component": "okhttp-logging-interceptor",
+        "license": "Apache-2.0",
+        "url": "https://github.com/square/okhttp"
+    },
+    {
+        "component": "gson",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google/gson"
+    },
+    {
+        "component": "protobuf-java",
+        "license": "BSD-3-Clause",
+        "url": "https://github.com/protocolbuffers/protobuf"
+    },
+    {
+        "component": "mmkv",
+        "license": "BSD-3-Clause",
+        "url": "https://github.com/Tencent/MMKV"
+    },
+    {
+        "component": "glide",
+        "license": "BSD + Apache-2.0",
+        "url": "https://github.com/bumptech/glide"
+    },
+    {
+        "component": "glide-compiler",
+        "license": "BSD + Apache-2.0",
+        "url": "https://github.com/bumptech/glide"
+    },
+    {
+        "component": "lottie-android",
+        "license": "Apache-2.0",
+        "url": "https://github.com/airbnb/lottie-android"
+    },
+    {
+        "component": "markwon-core",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "markwon-ext-tables",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "markwon-ext-strikethrough",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "markwon-ext-tasklist",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "markwon-html",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "markwon-image",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "markwon-linkify",
+        "license": "Apache-2.0",
+        "url": "https://github.com/noties/Markwon"
+    },
+    {
+        "component": "flexbox-layout",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google/flexbox-layout"
+    },
+    {
+        "component": "material-components-android",
+        "license": "Apache-2.0",
+        "url": "https://github.com/material-components/material-components-android"
+    },
+    {
+        "component": "androidx-constraintlayout",
+        "license": "Apache-2.0",
+        "url": "https://github.com/androidx/constraintlayout"
+    },
+    {
+        "component": "AndroidMath",
+        "license": "MIT",
+        "url": "https://github.com/gregcockroft/AndroidMath"
+    },
+    {
+        "component": "androidx-viewpager2",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/viewpager2"
+    },
+    {
+        "component": "androidx-core-ktx",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/core"
+    },
+    {
+        "component": "androidx-appcompat",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/appcompat"
+    },
+    {
+        "component": "androidx-fragment-ktx",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/fragment"
+    },
+    {
+        "component": "androidx-lifecycle-process",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle"
+    },
+    {
+        "component": "androidx-lifecycle-runtime-ktx",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle"
+    },
+    {
+        "component": "androidx-activity-ktx",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/activity"
+    },
+    {
+        "component": "androidx-localbroadcastmanager",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/localbroadcastmanager"
+    },
+    {
+        "component": "androidx-asynclayoutinflater",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/asynclayoutinflater"
+    },
+    {
+        "component": "androidx-multidex",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/multidex"
+    },
+    {
+        "component": "androidx-webkit",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/webkit"
+    },
+    {
+        "component": "androidx-coordinatorlayout",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/coordinatorlayout"
+    },
+    {
+        "component": "androidx-recyclerview",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/recyclerview"
+    },
+    {
+        "component": "androidx-collection-ktx",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/collection"
+    },
+    {
+        "component": "androidx-cardview",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/cardview"
+    },
+    {
+        "component": "androidx-appfunctions",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions"
+    },
+    {
+        "component": "androidx-appfunctions-compiler",
+        "license": "Apache-2.0",
+        "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions"
+    },
+    {
+        "component": "jsoup",
+        "license": "MIT",
+        "url": "https://github.com/jhy/jsoup"
+    },
+    {
+        "component": "tagsoup",
+        "license": "Apache-2.0",
+        "url": "https://github.com/wsargent/tagsoup"
+    },
+    {
+        "component": "zip4j",
+        "license": "Apache-2.0",
+        "url": "https://github.com/srikanth-lingala/zip4j"
+    },
+    {
+        "component": "pdfbox-android",
+        "license": "Apache-2.0",
+        "url": "https://github.com/TomRoush/PdfBox-Android"
+    },
+    {
+        "component": "commons-text",
+        "license": "Apache-2.0",
+        "url": "https://github.com/apache/commons-text"
+    },
+    {
+        "component": "utilcodex",
+        "license": "Apache-2.0",
+        "url": "https://github.com/Blankj/AndroidUtilCode"
+    },
+    {
+        "component": "kotlinpoet",
+        "license": "Apache-2.0",
+        "url": "https://github.com/square/kotlinpoet"
+    },
+    {
+        "component": "kotlinpoet-ksp",
+        "license": "Apache-2.0",
+        "url": "https://github.com/square/kotlinpoet"
+    },
+    {
+        "component": "symbol-processing-api",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google/ksp"
+    },
+    {
+        "component": "slf4j-api",
+        "license": "MIT",
+        "url": "https://github.com/qos-ch/slf4j"
+    },
+    {
+        "component": "logback-android",
+        "license": "Apache-2.0",
+        "url": "https://github.com/tony19/logback-android"
+    },
+    {
+        "component": "listenablefuture",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google/guava"
+    },
+    {
+        "component": "mlkit-language-id",
+        "license": "Google ToS（非开源）",
+        "url": "https://developers.google.com/ml-kit/language/identification"
+    }
+]

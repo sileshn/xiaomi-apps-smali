@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56.0dp">
+        <ImageButton android:layout_gravity="start|center" android:id="@id/btn_close" android:background="?android:selectableItemBackgroundBorderless" android:padding="8.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_close" android:scaleType="fitCenter" android:contentDescription="@string/sheet_close_content_description" android:layout_marginStart="6.0dp" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <miuix.appcompat.widget.TextView android:textSize="18.0sp" android:textColor="@color/note_detail_text_primary" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/float_menu_text_extract" />
+            <miuix.appcompat.widget.TextView android:textSize="11.0sp" android:textColor="@color/note_detail_text_hint" android:id="@id/tv_show_ai" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/playback_ai_content_disclaimer" />
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:minHeight="502.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/loading_container" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <miuix.androidbasewidget.widget.ProgressBar android:layout_width="28.0dp" android:layout_height="28.0dp" android:indeterminate="true" />
+            <miuix.appcompat.widget.TextView android:textSize="14.0sp" android:textColor="@color/ocr_secondary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/ocr_extracting" />
+        </LinearLayout>
+        <miuix.appcompat.widget.TextView android:textSize="17.0sp" android:textColor="@color/ocr_secondary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ocr_empty" />
+        <ScrollView android:id="@id/result_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+            <miuix.appcompat.widget.TextView android:textSize="16.0sp" android:textColor="@color/note_detail_text_primary" android:id="@id/tv_ocr_text" android:paddingTop="4.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.5" android:textIsSelectable="true" android:paddingHorizontal="24.0dp" />
+        </ScrollView>
+    </FrameLayout>
+    <FrameLayout android:id="@id/bottom_bar" android:paddingBottom="24.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/bg_capsule_bar" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="56.0dp" android:elevation="12.0dp" android:paddingHorizontal="3.0dp" android:paddingVertical="3.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_copy" android:background="@drawable/bg_ocr_action_pressable" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="88.0dp" android:minHeight="50.0dp" android:paddingHorizontal="3.0dp" android:paddingVertical="4.0dp">
+                <ImageView android:duplicateParentState="true" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_ocr_copy" android:importantForAccessibility="no" />
+                <miuix.appcompat.widget.TextView android:textSize="11.0sp" android:textColor="@color/note_detail_text_primary" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/ocr_copy" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_insert" android:background="@drawable/bg_ocr_action_pressable" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="88.0dp" android:minHeight="50.0dp" android:paddingHorizontal="3.0dp" android:paddingVertical="4.0dp">
+                <ImageView android:duplicateParentState="true" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_ocr_insert" android:importantForAccessibility="no" />
+                <miuix.appcompat.widget.TextView android:textSize="11.0sp" android:textColor="@color/note_detail_text_primary" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/ocr_insert" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

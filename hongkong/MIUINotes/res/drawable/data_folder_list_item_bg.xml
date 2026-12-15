@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/data_folder_item_bg_color" />
+    <corners android:radius="@dimen/data_folder_list_item_bg_radius" />
+    <stroke android:width="1.0dp" android:color="@color/data_folder_item_select_bg_stroke_color" />
+</shape>

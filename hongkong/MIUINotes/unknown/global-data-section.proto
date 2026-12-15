@@ -1,0 +1,20 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "GlobalDataSectionProto";
+
+message GlobalDataSection {
+  // 下面存储的都是页面相关的全局数据，比如pageWidth是当前全局页面的默认宽度
+  string title = 3;
+  int32 pageWidth = 4;
+  int32 pageHeight = 5;
+  int32 coverIndex = 6;
+  int32 pageOrientation = 7;
+  int32 pageRadius = 8;
+  // 画纸间距模式: 0=有间距(默认), 1=无间距
+  int32 pageSpacingMode = 9;
+}

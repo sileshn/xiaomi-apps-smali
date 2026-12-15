@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/ic_search" android:id="@id/action_search" android:visible="false" android:title="@string/label_search" android:showAsAction="always" />
+        <item android:icon="@drawable/ic_task_check" android:id="@id/action_task" android:title="@string/cd_tab_todo" android:showAsAction="always" />
+        <item android:icon="?endActionMoreButtonIcon" android:id="@id/action_more" android:title="更多" android:showAsAction="always" />
+    </group>
+</menu>

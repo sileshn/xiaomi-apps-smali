@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/$avd_editor_font_style_reverse__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="bar_h" android:animation="@drawable/$avd_editor_font_style_reverse__1" />
+    <target android:name="path_h" android:animation="@drawable/$avd_editor_font_style_reverse__5" />
+    <target android:name="bar_v" android:animation="@drawable/$avd_editor_font_style_reverse__7" />
+    <target android:name="path_v" android:animation="@drawable/$avd_editor_font_style_reverse__9" />
+</animated-vector>

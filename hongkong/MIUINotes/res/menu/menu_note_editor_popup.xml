@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/menu_choose_theme" android:title="@string/editor_menu_theme" />
+    <item android:id="@id/menu_set_private" android:title="@string/action_set_private" />
+    <item android:id="@id/menu_move_to" android:title="@string/action_move_to" />
+    <item android:id="@id/menu_set_reminder" android:title="@string/alarm_bar_title" />
+    <item android:id="@id/menu_send_to_desktop" android:title="@string/action_send_to_desktop" />
+    <item android:id="@id/menu_delete" android:title="@string/menu_delete" />
+</menu>

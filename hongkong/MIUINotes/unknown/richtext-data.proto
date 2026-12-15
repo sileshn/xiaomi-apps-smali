@@ -1,0 +1,21 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "RichTextDataProto";
+
+message RichTextData {
+  int32 formatType = 1;
+  int32 textColor = 2;
+  float left = 3;
+  float top = 4;
+  float width = 5;
+  float height = 6;
+  float degrees = 7;
+  float textSize = 8;
+  int32 bgColor = 9;
+  string text = 10;
+}

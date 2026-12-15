@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/group_item_group" android:paddingTop="@dimen/todo_fw_item_group_padding_top" android:paddingBottom="@dimen/todo_fw_item_group_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="18.0dp" android:layout_marginEnd="18.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/list_section_title_size" android:textColor="@color/todo_fw_group_btn_color" android:gravity="start|center" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="24.0dp" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/iv_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_todo_fw_switch_for_group" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

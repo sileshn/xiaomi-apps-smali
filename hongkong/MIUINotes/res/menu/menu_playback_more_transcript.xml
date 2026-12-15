@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/action_retranscribe" android:title="@string/playback_retranscribe" />
+    <item android:id="@id/action_copy_all" android:title="@string/sub_content_copy_full" />
+    <item android:id="@id/action_share" android:title="@string/share_action" />
+</menu>

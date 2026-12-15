@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:start="0.0dp">
+        <bitmap android:src="@drawable/miuix_appcompat_text_select_handle_middle_mtrl_alpha" android:tint="@color/ai_sidebar_select_handle_tint" />
+    </item>
+</layer-list>

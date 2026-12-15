@@ -1,0 +1,536 @@
+.class public final Lp10/h;
+.super Ljava/io/InputStream;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lp10/k;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lp10/k;I)V
+    .locals 0
+
+    iput p2, p0, Lp10/h;->a:I
+
+    iput-object p1, p0, Lp10/h;->b:Lp10/k;
+
+    invoke-direct {p0}, Ljava/io/InputStream;-><init>()V
+
+    return-void
+.end method
+
+.method private final e()V
+    .locals 0
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final available()I
+    .locals 4
+
+    iget v0, p0, Lp10/h;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/y;
+
+    iget-boolean v0, p0, Lp10/y;->c:Z
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lp10/y;->b:Lp10/i;
+
+    iget-wide v0, p0, Lp10/i;->b:J
+
+    const p0, 0x7fffffff
+
+    int-to-long v2, p0
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v0
+
+    long-to-int p0, v0
+
+    return p0
+
+    :cond_0
+    new-instance p0, Ljava/io/IOException;
+
+    const-string v0, "closed"
+
+    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_0
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/i;
+
+    iget-wide v0, p0, Lp10/i;->b:J
+
+    const p0, 0x7fffffff
+
+    int-to-long v2, p0
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v0
+
+    long-to-int p0, v0
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final close()V
+    .locals 1
+
+    iget v0, p0, Lp10/h;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/y;
+
+    invoke-virtual {p0}, Lp10/y;->close()V
+
+    :pswitch_0
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final read()I
+    .locals 5
+
+    iget v0, p0, Lp10/h;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    .line 1
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/y;
+
+    iget-boolean v0, p0, Lp10/y;->c:Z
+
+    if-nez v0, :cond_1
+
+    .line 2
+    iget-object v0, p0, Lp10/y;->b:Lp10/i;
+
+    .line 3
+    iget-wide v1, v0, Lp10/i;->b:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v1, v1, v3
+
+    if-nez v1, :cond_0
+
+    .line 4
+    iget-object p0, p0, Lp10/y;->a:Lp10/e0;
+
+    const-wide/16 v1, 0x2000
+
+    invoke-interface {p0, v0, v1, v2}, Lp10/e0;->o(Lp10/i;J)J
+
+    move-result-wide v1
+
+    const-wide/16 v3, -0x1
+
+    cmp-long p0, v1, v3
+
+    if-nez p0, :cond_0
+
+    const/4 p0, -0x1
+
+    goto :goto_0
+
+    .line 5
+    :cond_0
+    invoke-virtual {v0}, Lp10/i;->X()B
+
+    move-result p0
+
+    and-int/lit16 p0, p0, 0xff
+
+    :goto_0
+    return p0
+
+    .line 6
+    :cond_1
+    new-instance p0, Ljava/io/IOException;
+
+    const-string v0, "closed"
+
+    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    .line 7
+    :pswitch_0
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/i;
+
+    iget-wide v0, p0, Lp10/i;->b:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v0, v0, v2
+
+    if-lez v0, :cond_2
+
+    .line 8
+    invoke-virtual {p0}, Lp10/i;->X()B
+
+    move-result p0
+
+    and-int/lit16 p0, p0, 0xff
+
+    goto :goto_1
+
+    :cond_2
+    const/4 p0, -0x1
+
+    :goto_1
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final read([BII)I
+    .locals 7
+
+    iget v0, p0, Lp10/h;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    const-string v0, "data"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/y;
+
+    iget-boolean v0, p0, Lp10/y;->c:Z
+
+    if-nez v0, :cond_1
+
+    .line 10
+    array-length v0, p1
+
+    int-to-long v1, v0
+
+    int-to-long v3, p2
+
+    int-to-long v5, p3
+
+    invoke-static/range {v1 .. v6}, Lp10/b;->c(JJJ)V
+
+    .line 11
+    iget-object v0, p0, Lp10/y;->b:Lp10/i;
+
+    .line 12
+    iget-wide v1, v0, Lp10/i;->b:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v1, v1, v3
+
+    if-nez v1, :cond_0
+
+    .line 13
+    iget-object p0, p0, Lp10/y;->a:Lp10/e0;
+
+    const-wide/16 v1, 0x2000
+
+    invoke-interface {p0, v0, v1, v2}, Lp10/e0;->o(Lp10/i;J)J
+
+    move-result-wide v1
+
+    const-wide/16 v3, -0x1
+
+    cmp-long p0, v1, v3
+
+    if-nez p0, :cond_0
+
+    const/4 p0, -0x1
+
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    invoke-virtual {v0, p1, p2, p3}, Lp10/i;->E([BII)I
+
+    move-result p0
+
+    :goto_0
+    return p0
+
+    .line 15
+    :cond_1
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "closed"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    .line 16
+    :pswitch_0
+    const-string v0, "sink"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/i;
+
+    invoke-virtual {p0, p1, p2, p3}, Lp10/i;->E([BII)I
+
+    move-result p0
+
+    return p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    iget v0, p0, Lp10/h;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/y;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ".inputStream()"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/i;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ".inputStream()"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public transferTo(Ljava/io/OutputStream;)J
+    .locals 14
+
+    iget v0, p0, Lp10/h;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    invoke-super {p0, p1}, Ljava/io/InputStream;->transferTo(Ljava/io/OutputStream;)J
+
+    move-result-wide p0
+
+    return-wide p0
+
+    :pswitch_0
+    const-string v0, "out"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p0, p0, Lp10/h;->b:Lp10/k;
+
+    check-cast p0, Lp10/y;
+
+    iget-boolean v0, p0, Lp10/y;->c:Z
+
+    if-nez v0, :cond_4
+
+    const-wide/16 v0, 0x0
+
+    move-wide v2, v0
+
+    :cond_0
+    iget-object v4, p0, Lp10/y;->b:Lp10/i;
+
+    iget-wide v5, v4, Lp10/i;->b:J
+
+    cmp-long v5, v5, v0
+
+    if-nez v5, :cond_2
+
+    iget-object v5, p0, Lp10/y;->a:Lp10/e0;
+
+    const-wide/16 v6, 0x2000
+
+    invoke-interface {v5, v4, v6, v7}, Lp10/e0;->o(Lp10/i;J)J
+
+    move-result-wide v5
+
+    const-wide/16 v7, -0x1
+
+    cmp-long v5, v5, v7
+
+    if-eqz v5, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    return-wide v2
+
+    :cond_2
+    :goto_0
+    iget-wide v6, v4, Lp10/i;->b:J
+
+    add-long/2addr v2, v6
+
+    const-wide/16 v8, 0x0
+
+    move-wide v10, v6
+
+    invoke-static/range {v6 .. v11}, Lp10/b;->c(JJJ)V
+
+    iget-object v5, v4, Lp10/i;->a:Lp10/a0;
+
+    :cond_3
+    :goto_1
+    cmp-long v8, v6, v0
+
+    if-lez v8, :cond_0
+
+    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget v8, v5, Lp10/a0;->c:I
+
+    iget v9, v5, Lp10/a0;->b:I
+
+    sub-int/2addr v8, v9
+
+    int-to-long v8, v8
+
+    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v8
+
+    long-to-int v8, v8
+
+    iget-object v9, v5, Lp10/a0;->a:[B
+
+    iget v10, v5, Lp10/a0;->b:I
+
+    invoke-virtual {p1, v9, v10, v8}, Ljava/io/OutputStream;->write([BII)V
+
+    iget v9, v5, Lp10/a0;->b:I
+
+    add-int/2addr v9, v8
+
+    iput v9, v5, Lp10/a0;->b:I
+
+    iget-wide v10, v4, Lp10/i;->b:J
+
+    int-to-long v12, v8
+
+    sub-long/2addr v10, v12
+
+    iput-wide v10, v4, Lp10/i;->b:J
+
+    sub-long/2addr v6, v12
+
+    iget v8, v5, Lp10/a0;->c:I
+
+    if-ne v9, v8, :cond_3
+
+    invoke-virtual {v5}, Lp10/a0;->a()Lp10/a0;
+
+    move-result-object v8
+
+    iput-object v8, v4, Lp10/i;->a:Lp10/a0;
+
+    invoke-static {v5}, Lp10/b0;->a(Lp10/a0;)V
+
+    move-object v5, v8
+
+    goto :goto_1
+
+    :cond_4
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "closed"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method

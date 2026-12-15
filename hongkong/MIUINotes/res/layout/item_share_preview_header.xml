@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText android:textSize="16.0sp" android:textColor="?android:textColorPrimary" android:textColorHint="?android:textColorHint" android:id="@id/et_pdf_file_name" android:background="@drawable/bg_pdf_file_name_input" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="10.0dp" android:hint="@string/export_pdf_file_name_hint" android:maxLines="1" android:singleLine="true" android:inputType="text" android:paddingHorizontal="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

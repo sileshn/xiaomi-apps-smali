@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="@color/btn_primary_bg" android:layout_gravity="center_vertical" android:id="@id/tv_component_name" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingMultiplier="1.5" />
+        <View android:background="@color/divider" android:layout_width="1.0dp" android:layout_height="match_parent" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_primary" android:layout_gravity="center_vertical" android:id="@id/tv_license" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="0.7" android:lineSpacingMultiplier="1.5" />
+    </LinearLayout>
+    <View android:id="@id/divider_bottom" android:background="@color/divider" android:layout_width="match_parent" android:layout_height="1.0dp" />
+</LinearLayout>

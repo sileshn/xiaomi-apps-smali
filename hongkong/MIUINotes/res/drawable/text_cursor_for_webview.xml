@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nine-patch android:src="@drawable/text_cursor" android:tint="@color/theme_main_color" android:tintMode="src_in"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

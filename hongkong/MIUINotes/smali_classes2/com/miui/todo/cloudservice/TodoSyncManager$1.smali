@@ -1,0 +1,14 @@
+.class Lcom/miui/todo/cloudservice/TodoSyncManager$1;
+.super Lcom/google/gson/reflect/TypeToken;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/reflect/TypeToken<",
+        "Ljava/util/List<",
+        "Ljava/lang/Long;",
+        ">;>;"
+    }
+.end annotation

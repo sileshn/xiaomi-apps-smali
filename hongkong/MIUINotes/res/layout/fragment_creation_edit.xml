@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.handwriting.common.MiuiHandWritingView android:id="@id/handwriting_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.miui.handwriting.common.mask.CanvasElementTransactionMask android:id="@id/transaction_mask_iew" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.miui.pad.feature.notes.pdf.ResizableSidebarView android:id="@id/resizable_sidebar" android:layout_width="@dimen/pdf_sidebar_width" android:layout_height="0.0dp" android:layout_marginTop="@dimen/pdf_sidebar_margin_top" android:layout_marginBottom="@dimen/pdf_sidebar_margin_bottom" android:layout_marginStart="@dimen/pdf_sidebar_margin_start" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

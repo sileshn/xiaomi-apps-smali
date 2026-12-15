@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="0.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="17.0sp" android:textColor="@color/text_primary" android:id="@id/et_folder_name" android:background="@drawable/bg_folder_input" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_folder_name" android:singleLine="true" android:selectAllOnFocus="true" android:maxLength="100" android:inputType="text" android:fontFamily="sans-serif" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:textFontWeight="380" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/auto_archive_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp">
+        <CheckBox android:theme="@style/Widget.Core.Checkbox.Folder" android:id="@id/cb_auto_archive" android:padding="0.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:minWidth="0.0dp" android:minHeight="0.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auto_archive_by_folder_name" android:fontFamily="@string/miuix_font_style_misans_regular_font_family" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

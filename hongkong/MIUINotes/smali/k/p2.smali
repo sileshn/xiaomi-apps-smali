@@ -1,0 +1,661 @@
+.class public final Lk/p2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lk/y0;
+
+
+# instance fields
+.field public final a:Landroidx/appcompat/widget/Toolbar;
+
+.field public b:I
+
+.field public final c:Landroid/view/View;
+
+.field public d:Landroid/graphics/drawable/Drawable;
+
+.field public e:Landroid/graphics/drawable/Drawable;
+
+.field public final f:Landroid/graphics/drawable/Drawable;
+
+.field public final g:Z
+
+.field public h:Ljava/lang/CharSequence;
+
+.field public final i:Ljava/lang/CharSequence;
+
+.field public final j:Ljava/lang/CharSequence;
+
+.field public k:Landroid/view/Window$Callback;
+
+.field public l:Z
+
+.field public m:Lk/j;
+
+.field public final n:I
+
+.field public final o:Landroid/graphics/drawable/Drawable;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/appcompat/widget/Toolbar;Z)V
+    .locals 7
+
+    sget v0, Le/a;->abc_action_bar_up_description:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v1, 0x0
+
+    iput v1, p0, Lk/p2;->n:I
+
+    iput-object p1, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getTitle()Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lk/p2;->h:Ljava/lang/CharSequence;
+
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getSubtitle()Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lk/p2;->i:Ljava/lang/CharSequence;
+
+    iget-object v2, p0, Lk/p2;->h:Ljava/lang/CharSequence;
+
+    const/4 v3, 0x1
+
+    if-eqz v2, :cond_0
+
+    move v2, v3
+
+    goto :goto_0
+
+    :cond_0
+    move v2, v1
+
+    :goto_0
+    iput-boolean v2, p0, Lk/p2;->g:Z
+
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lk/p2;->f:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    sget-object v4, Le/b;->a:[I
+
+    const v5, 0x7f04003f
+
+    const/4 v6, 0x0
+
+    invoke-static {v2, v6, v4, v5}, Li1/q;->H(Landroid/content/Context;Landroid/util/AttributeSet;[II)Li1/q;
+
+    move-result-object v2
+
+    const/16 v4, 0x2a
+
+    invoke-virtual {v2, v4}, Li1/q;->t(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v4
+
+    iput-object v4, p0, Lk/p2;->o:Landroid/graphics/drawable/Drawable;
+
+    if-eqz p2, :cond_f
+
+    iget-object p2, v2, Li1/q;->c:Ljava/lang/Object;
+
+    check-cast p2, Landroid/content/res/TypedArray;
+
+    const/16 v4, 0x41
+
+    invoke-virtual {p2, v4}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object v4
+
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    iput-boolean v3, p0, Lk/p2;->g:Z
+
+    iput-object v4, p0, Lk/p2;->h:Ljava/lang/CharSequence;
+
+    iget v3, p0, Lk/p2;->b:I
+
+    and-int/lit8 v3, v3, 0x8
+
+    if-eqz v3, :cond_1
+
+    iget-object v3, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
+
+    iget-boolean v5, p0, Lk/p2;->g:Z
+
+    if-eqz v5, :cond_1
+
+    invoke-virtual {v3}, Landroid/view/View;->getRootView()Landroid/view/View;
+
+    move-result-object v3
+
+    invoke-static {v3, v4}, Lx0/u0;->l(Landroid/view/View;Ljava/lang/CharSequence;)V
+
+    :cond_1
+    const/16 v3, 0x3e
+
+    invoke-virtual {p2, v3}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object v3
+
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_2
+
+    iput-object v3, p0, Lk/p2;->i:Ljava/lang/CharSequence;
+
+    iget v4, p0, Lk/p2;->b:I
+
+    and-int/lit8 v4, v4, 0x8
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {p1, v3}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
+
+    :cond_2
+    const/16 v3, 0x2f
+
+    invoke-virtual {v2, v3}, Li1/q;->t(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_3
+
+    iput-object v3, p0, Lk/p2;->e:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {p0}, Lk/p2;->c()V
+
+    :cond_3
+    const/16 v3, 0x2c
+
+    invoke-virtual {v2, v3}, Li1/q;->t(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_4
+
+    iput-object v3, p0, Lk/p2;->d:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {p0}, Lk/p2;->c()V
+
+    :cond_4
+    iget-object v3, p0, Lk/p2;->f:Landroid/graphics/drawable/Drawable;
+
+    if-nez v3, :cond_6
+
+    iget-object v3, p0, Lk/p2;->o:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v3, :cond_6
+
+    iput-object v3, p0, Lk/p2;->f:Landroid/graphics/drawable/Drawable;
+
+    iget v4, p0, Lk/p2;->b:I
+
+    and-int/lit8 v4, v4, 0x4
+
+    iget-object v5, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    if-eqz v4, :cond_5
+
+    invoke-virtual {v5, v3}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    goto :goto_1
+
+    :cond_5
+    invoke-virtual {v5, v6}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_6
+    :goto_1
+    const/16 v3, 0x21
+
+    invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result v3
+
+    invoke-virtual {p0, v3}, Lk/p2;->a(I)V
+
+    const/16 v3, 0x1f
+
+    invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v3
+
+    if-eqz v3, :cond_9
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    invoke-static {v4}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3, p1, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v3
+
+    iget-object v4, p0, Lk/p2;->c:Landroid/view/View;
+
+    if-eqz v4, :cond_7
+
+    iget v5, p0, Lk/p2;->b:I
+
+    and-int/lit8 v5, v5, 0x10
+
+    if-eqz v5, :cond_7
+
+    invoke-virtual {p1, v4}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    :cond_7
+    iput-object v3, p0, Lk/p2;->c:Landroid/view/View;
+
+    if-eqz v3, :cond_8
+
+    iget v4, p0, Lk/p2;->b:I
+
+    and-int/lit8 v4, v4, 0x10
+
+    if-eqz v4, :cond_8
+
+    invoke-virtual {p1, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    :cond_8
+    iget v3, p0, Lk/p2;->b:I
+
+    or-int/lit8 v3, v3, 0x10
+
+    invoke-virtual {p0, v3}, Lk/p2;->a(I)V
+
+    :cond_9
+    const/16 v3, 0x28
+
+    invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getLayoutDimension(II)I
+
+    move-result v3
+
+    if-lez v3, :cond_a
+
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v4
+
+    iput v3, v4, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    invoke-virtual {p1, v4}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    :cond_a
+    const/16 v3, 0x1d
+
+    const/4 v4, -0x1
+
+    invoke-virtual {p2, v3, v4}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+
+    move-result v3
+
+    const/16 v5, 0x19
+
+    invoke-virtual {p2, v5, v4}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+
+    move-result v4
+
+    if-gez v3, :cond_b
+
+    if-ltz v4, :cond_c
+
+    :cond_b
+    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    invoke-static {v4, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->d()V
+
+    iget-object v5, p1, Landroidx/appcompat/widget/Toolbar;->x:Lk/a2;
+
+    invoke-virtual {v5, v3, v4}, Lk/a2;->a(II)V
+
+    :cond_c
+    const/16 v3, 0x44
+
+    invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v3
+
+    if-eqz v3, :cond_d
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    iput v3, p1, Landroidx/appcompat/widget/Toolbar;->l:I
+
+    iget-object v5, p1, Landroidx/appcompat/widget/Toolbar;->b:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v5, :cond_d
+
+    invoke-virtual {v5, v4, v3}, Landroidx/appcompat/widget/AppCompatTextView;->setTextAppearance(Landroid/content/Context;I)V
+
+    :cond_d
+    const/16 v3, 0x3f
+
+    invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v3
+
+    if-eqz v3, :cond_e
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    iput v3, p1, Landroidx/appcompat/widget/Toolbar;->m:I
+
+    iget-object v5, p1, Landroidx/appcompat/widget/Toolbar;->c:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v5, :cond_e
+
+    invoke-virtual {v5, v4, v3}, Landroidx/appcompat/widget/AppCompatTextView;->setTextAppearance(Landroid/content/Context;I)V
+
+    :cond_e
+    const/16 v3, 0x37
+
+    invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result p2
+
+    if-eqz p2, :cond_11
+
+    invoke-virtual {p1, p2}, Landroidx/appcompat/widget/Toolbar;->setPopupTheme(I)V
+
+    goto :goto_3
+
+    :cond_f
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_10
+
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lk/p2;->o:Landroid/graphics/drawable/Drawable;
+
+    const/16 p2, 0xf
+
+    goto :goto_2
+
+    :cond_10
+    const/16 p2, 0xb
+
+    :goto_2
+    iput p2, p0, Lk/p2;->b:I
+
+    :cond_11
+    :goto_3
+    invoke-virtual {v2}, Li1/q;->N()V
+
+    iget p2, p0, Lk/p2;->n:I
+
+    if-ne v0, p2, :cond_12
+
+    goto :goto_5
+
+    :cond_12
+    iput v0, p0, Lk/p2;->n:I
+
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getNavigationContentDescription()Ljava/lang/CharSequence;
+
+    move-result-object p2
+
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_14
+
+    iget p2, p0, Lk/p2;->n:I
+
+    if-nez p2, :cond_13
+
+    goto :goto_4
+
+    :cond_13
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    :goto_4
+    iput-object v6, p0, Lk/p2;->j:Ljava/lang/CharSequence;
+
+    invoke-virtual {p0}, Lk/p2;->b()V
+
+    :cond_14
+    :goto_5
+    invoke-virtual {p1}, Landroidx/appcompat/widget/Toolbar;->getNavigationContentDescription()Ljava/lang/CharSequence;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lk/p2;->j:Ljava/lang/CharSequence;
+
+    new-instance p2, Lk/o2;
+
+    invoke-direct {p2, p0}, Lk/o2;-><init>(Lk/p2;)V
+
+    invoke-virtual {p1, p2}, Landroidx/appcompat/widget/Toolbar;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(I)V
+    .locals 4
+
+    iget v0, p0, Lk/p2;->b:I
+
+    xor-int/2addr v0, p1
+
+    iput p1, p0, Lk/p2;->b:I
+
+    if-eqz v0, :cond_8
+
+    and-int/lit8 v1, v0, 0x4
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_3
+
+    and-int/lit8 v1, p1, 0x4
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {p0}, Lk/p2;->b()V
+
+    :cond_0
+    iget v1, p0, Lk/p2;->b:I
+
+    and-int/lit8 v1, v1, 0x4
+
+    iget-object v3, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lk/p2;->f:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v1, p0, Lk/p2;->o:Landroid/graphics/drawable/Drawable;
+
+    :goto_0
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    goto :goto_1
+
+    :cond_2
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_3
+    :goto_1
+    and-int/lit8 v1, v0, 0x3
+
+    if-eqz v1, :cond_4
+
+    invoke-virtual {p0}, Lk/p2;->c()V
+
+    :cond_4
+    and-int/lit8 v1, v0, 0x8
+
+    iget-object v3, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    if-eqz v1, :cond_6
+
+    and-int/lit8 v1, p1, 0x8
+
+    if-eqz v1, :cond_5
+
+    iget-object v1, p0, Lk/p2;->h:Ljava/lang/CharSequence;
+
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
+
+    iget-object v1, p0, Lk/p2;->i:Ljava/lang/CharSequence;
+
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
+
+    goto :goto_2
+
+    :cond_5
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
+
+    :cond_6
+    :goto_2
+    and-int/lit8 v0, v0, 0x10
+
+    if-eqz v0, :cond_8
+
+    iget-object p0, p0, Lk/p2;->c:Landroid/view/View;
+
+    if-eqz p0, :cond_8
+
+    and-int/lit8 p1, p1, 0x10
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {v3, p0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    return-void
+
+    :cond_7
+    invoke-virtual {v3, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    :cond_8
+    return-void
+.end method
+
+.method public final b()V
+    .locals 2
+
+    iget v0, p0, Lk/p2;->b:I
+
+    and-int/lit8 v0, v0, 0x4
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lk/p2;->j:Ljava/lang/CharSequence;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    iget-object v1, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    if-eqz v0, :cond_0
+
+    iget p0, p0, Lk/p2;->n:I
+
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(I)V
+
+    return-void
+
+    :cond_0
+    iget-object p0, p0, Lk/p2;->j:Ljava/lang/CharSequence;
+
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(Ljava/lang/CharSequence;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final c()V
+    .locals 2
+
+    iget v0, p0, Lk/p2;->b:I
+
+    and-int/lit8 v1, v0, 0x2
+
+    if-eqz v1, :cond_2
+
+    and-int/lit8 v0, v0, 0x1
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lk/p2;->e:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Lk/p2;->d:Landroid/graphics/drawable/Drawable;
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lk/p2;->d:Landroid/graphics/drawable/Drawable;
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    :goto_0
+    iget-object p0, p0, Lk/p2;->a:Landroidx/appcompat/widget/Toolbar;
+
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->setLogo(Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+.end method

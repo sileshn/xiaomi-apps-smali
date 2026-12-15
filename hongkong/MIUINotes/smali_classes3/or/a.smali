@@ -1,0 +1,152 @@
+.class public final Lor/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lor/a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public b:I
+
+.field public c:Ljava/lang/String;
+
+.field public d:Ljava/lang/String;
+
+.field public e:I
+
+.field public f:I
+
+.field public g:Z
+
+.field public h:[B
+
+.field public i:I
+
+.field public j:[B
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lt/c;
+
+    const/16 v1, 0x15
+
+    invoke-direct {v0, v1}, Lt/c;-><init>(I)V
+
+    sput-object v0, Lor/a;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lor/a;->b:I
+
+    iput v0, p0, Lor/a;->e:I
+
+    iput v0, p0, Lor/a;->f:I
+
+    iput-boolean v0, p0, Lor/a;->g:Z
+
+    iput v0, p0, Lor/a;->i:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final describeContents()I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
+
+    invoke-virtual {p1}, Landroid/os/Parcel;->dataPosition()I
+
+    move-result p2
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget-object v0, p0, Lor/a;->a:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    iget v0, p0, Lor/a;->b:I
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget-object v0, p0, Lor/a;->c:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lor/a;->d:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    iget v0, p0, Lor/a;->e:I
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget v0, p0, Lor/a;->f:I
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget-boolean v0, p0, Lor/a;->g:Z
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget-object v0, p0, Lor/a;->h:[B
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeByteArray([B)V
+
+    iget v0, p0, Lor/a;->i:I
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget-object p0, p0, Lor/a;->j:[B
+
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeByteArray([B)V
+
+    invoke-virtual {p1}, Landroid/os/Parcel;->dataPosition()I
+
+    move-result p0
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    sub-int p2, p0, p2
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    return-void
+.end method

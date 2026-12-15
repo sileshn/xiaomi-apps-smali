@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory>
+        <miuix.preference.TextPreference android:title="@string/settings_icp_title" android:key="pref_icp" android:summary="@string/settings_icp_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="pref_category_agi">
+        <miuix.preference.TextPreference android:title="@string/settings_agi_mimo_title" android:key="pref_agi_mimo" android:summary="@string/settings_agi_mimo_summary" />
+        <miuix.preference.TextPreference android:title="@string/settings_shell_title" android:key="pref_shell" android:summary="@string/settings_shell_title_summary" />
+        <miuix.preference.TextPreference android:title="@string/settings_tezan_aigc_title" android:key="pref_tezan_aigc" android:summary="@string/settings_tezan_aigc_title_summary" />
+        <miuix.preference.TextPreference android:title="@string/settings_agi_login_name" android:key="pref_agi_login" android:summary="@string/settings_agi_login_summary" />
+        <miuix.preference.TextPreference android:title="@string/settings_agi_reg_name" android:key="pref_agi_reg" android:summary="@string/settings_agi_reg_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

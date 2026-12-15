@@ -1,0 +1,21 @@
+.class public final Lyv/h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lyv/h;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lyv/h;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lyv/h;->a:Lyv/h;
+
+    return-void
+.end method

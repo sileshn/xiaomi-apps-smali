@@ -1,0 +1,19 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "PointDataProto";
+
+message PointData {
+  float x = 1;
+  float y = 2;
+  float pressure = 3;
+  float tilt = 4;
+  float rotateAngle = 5;
+  int64 time = 6;
+  float orientation = 7;
+  float velocity = 8;
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "rollback_operation",
+    "descriptions": {"zh": "查看或恢复 AI 之前对笔记的修改历史。action=list 列出版本,action=restore 恢复指定版本,action=restore_latest 恢复最近一次。【触发场景】用户想撤销 AI 的改动(如\"撤销刚才的修改\"\"回到上一版\"\"恢复之前那版笔记\")。【不适用场景】编辑/重写正文用 note_write;本工具只能恢复 AI 的修改历史,用户手动编辑的不在范围内。"},
+    "method": "rollbackOperation",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 3,
+    "params": [
+      {"name": "action", "type": "string", "descriptions": {"zh": "list = 列出可恢复的历史版本；restore = 恢复到指定版本；restore_latest = 直接恢复最近一次修改"}, "required": true, "index": 0},
+      {"name": "note_id", "type": "integer", "descriptions": {"zh": "笔记 ID，传入则只返回/恢复该笔记的历史版本"}, "required": false, "index": 1},
+      {"name": "snapshot_id", "type": "string", "descriptions": {"zh": "要恢复的版本 ID，action 为 restore 时必填"}, "required": false, "index": 2}
+    ]
+  }
+]

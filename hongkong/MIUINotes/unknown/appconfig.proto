@@ -1,0 +1,23 @@
+package appconfig;
+
+option optimize_for = LITE_RUNTIME;
+option java_package = "com.miui.notes.backup";
+option java_outer_classname = "AppConfigProtos";
+
+message AppConfig {
+  optional string FontSize = 1;
+  optional string QuickDelete = 2;
+  optional string SortMode = 3;
+  optional int32 ListMode = 4;
+  optional int32 AlertMode = 5;
+  optional string ExcerptLinkRemind = 6;
+  optional string BigScreenLayouts = 7;
+  // 排序方向：DESC=最新在前（默认），ASC=最旧在前
+  optional string SortDirection = 8;
+  // 智能通话笔记开关
+  optional bool SmartCallNote = 9;
+  // AI 语音速记开关
+  optional bool VoiceMemoSettingEnabled = 10;
+  // AI 键语音笔记开关
+  optional bool AiKeyVoiceNoteSettingEnabled = 11;
+}

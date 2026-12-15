@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nestedHeaderLayout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:headerView="@id/searchHeaderView" app:scrollableView="@id/contentContainer">
+            <View android:id="@id/searchHeaderView" android:layout_width="match_parent" android:layout_height="0.0dp" />
+            <FrameLayout android:id="@id/contentContainer" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+                <include layout="@layout/layout_empty_state_guide" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/text_quaternary" android:gravity="center" android:id="@id/tvAiDisclaimer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="35.0dp" android:text="@string/ai_generated_disclaimer" android:fontFamily="@string/miuix_font_style_misans_regular_font_family" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvChat" android:paddingBottom="8.0dp" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:paddingHorizontal="16.0dp" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/realtimeMatchContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_hint" android:id="@id/tvMatchCount" android:paddingTop="10.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="0.0dp" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvRealtimeMatch" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16.0dp" />
+                </LinearLayout>
+            </FrameLayout>
+        </miuix.nestedheader.widget.NestedHeaderLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/inlineMatchContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="260.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_hint" android:id="@id/tvInlineMatchCount" android:paddingTop="10.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="0.0dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvInlineMatch" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="220.0dp" android:paddingHorizontal="16.0dp" />
+        </LinearLayout>
+        <com.miui.notes.notesui.feature.common.voicemodule.InputBarView android:id="@id/inputBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_marginHorizontal="16.0dp" />
+        <View android:id="@id/navBarSpacer" android:layout_width="match_parent" android:layout_height="0.0dp" />
+    </LinearLayout>
+    <com.miui.notes.notesui.feature.common.voicemodule.SpeechOverlayView android:id="@id/speechOverlay" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

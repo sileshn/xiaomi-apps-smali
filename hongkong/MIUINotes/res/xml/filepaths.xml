@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <paths>
+        <external-path name="share" path="." />
+        <files-path name="note_image" path="attachment/" />
+        <external-path name="note_audio" path="mp3/" />
+        <files-path name="audio_files" path="audio/" />
+        <files-path name="audio_recordings" path="audio_recordings/" />
+        <files-path name="documents" path="documents/" />
+        <files-path name="handwritten_temp" path="handwritten_temp/multi_handwrite_share/" />
+        <files-path name="handwrite_share" path="handwritten_temp/handwrite_share/" />
+        <files-path name="convert_files" path="convert_files/" />
+        <files-path name="wps_documents" path="." />
+        <cache-path name="tapshare_preview" path="." />
+        <external-cache-path name="camera_temp" path="." />
+        <files-path name="images" path="images/" />
+        <external-files-path name="pictures" path="Pictures/" />
+    </paths>
+</resources>

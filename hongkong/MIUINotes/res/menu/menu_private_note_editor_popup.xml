@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/menu_choose_theme" android:title="@string/editor_menu_theme" />
+    <item android:id="@id/menu_set_reminder" android:title="@string/detail_menu_set_reminder" />
+    <item android:id="@id/menu_unset_private" android:title="@string/action_set_normal" />
+    <item android:id="@id/menu_delete" android:title="@string/menu_delete" />
+</menu>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/group_page_spacing">
+        <item android:id="@id/menu_page_spacing_with_margin" android:title="@string/creation_page_spacing_with_margin" android:checkable="true" />
+        <item android:id="@id/menu_page_spacing_no_margin" android:title="@string/creation_page_spacing_no_margin" android:checkable="true" />
+    </group>
+</menu>

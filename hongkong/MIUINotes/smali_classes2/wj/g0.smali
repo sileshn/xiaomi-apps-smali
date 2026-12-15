@@ -1,0 +1,94 @@
+.class public final Lwj/g0;
+.super Lyu/i;
+.source "SourceFile"
+
+# interfaces
+.implements Lgv/p;
+
+
+# instance fields
+.field public final synthetic a:Lwj/s;
+
+.field public final synthetic b:Landroid/net/Uri;
+
+
+# direct methods
+.method public constructor <init>(Lwj/s;Landroid/net/Uri;Lwu/e;)V
+    .locals 0
+
+    iput-object p1, p0, Lwj/g0;->a:Lwj/s;
+
+    iput-object p2, p0, Lwj/g0;->b:Landroid/net/Uri;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p3}, Lyu/i;-><init>(ILwu/e;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lwu/e;)Lwu/e;
+    .locals 1
+
+    new-instance p1, Lwj/g0;
+
+    iget-object v0, p0, Lwj/g0;->a:Lwj/s;
+
+    iget-object p0, p0, Lwj/g0;->b:Landroid/net/Uri;
+
+    invoke-direct {p1, v0, p0, p2}, Lwj/g0;-><init>(Lwj/s;Landroid/net/Uri;Lwu/e;)V
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lrv/y;
+
+    check-cast p2, Lwu/e;
+
+    invoke-virtual {p0, p1, p2}, Lwj/g0;->create(Ljava/lang/Object;Lwu/e;)Lwu/e;
+
+    move-result-object p0
+
+    check-cast p0, Lwj/g0;
+
+    sget-object p1, Lru/e0;->a:Lru/e0;
+
+    invoke-virtual {p0, p1}, Lwj/g0;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    sget-object v0, Lxu/a;->a:Lxu/a;
+
+    invoke-static {p1}, Lt6/a8;->g(Ljava/lang/Object;)V
+
+    sget-object p1, Lcom/miui/notes/notesui/feature/note/presentation/editor/webview/a;->a:Ljava/util/Set;
+
+    iget-object p1, p0, Lwj/g0;->a:Lwj/s;
+
+    invoke-virtual {p1}, Landroidx/fragment/app/m0;->requireContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    const-string v0, "requireContext(...)"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p0, p0, Lwj/g0;->b:Landroid/net/Uri;
+
+    invoke-static {p1, p0}, Lcom/miui/notes/notesui/feature/note/presentation/editor/webview/a;->c(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

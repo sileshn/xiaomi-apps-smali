@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="@color/widget_note_list_item_select_bg_color_start" android:endColor="@color/widget_note_list_item_select_bg_color_end" android:angle="315.0" />
+    <corners android:radius="@dimen/widget_note_list_item_radius" />
+    <stroke android:width="@dimen/widget_item_select_bg_stoke_size" android:color="#fffb0f" />
+</shape>

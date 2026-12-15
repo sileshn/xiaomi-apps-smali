@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingHorizontal="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/iv_action_btn" android:layout_width="28.0dp" android:layout_height="28.0dp" android:scaleType="centerInside" android:contentDescription="@null" />
+    <FrameLayout android:id="@id/fl_center_touch_area" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="4.0dp">
+        <TextView android:textSize="17.0sp" android:textColor="@color/input_bar_text_primary" android:textColorHint="@color/input_bar_text_hint" android:ellipsize="end" android:gravity="center" android:id="@id/tv_center_label" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" android:fontFamily="@string/miuix_font_style_misans_regular_font_family" android:textDirection="locale" android:textAlignment="gravity" android:letterSpacing="0.0" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/iv_toggle_mode" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="centerInside" android:contentDescription="@null" />
+    <ImageView android:layout_gravity="center" android:id="@id/iv_send_collapsed" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="centerInside" android:contentDescription="@string/action_send" />
+</LinearLayout>

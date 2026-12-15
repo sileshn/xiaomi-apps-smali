@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <miuix.smooth.SmoothContainerDrawable android:radius="16.0dp">
+            <child>
+                <shape android:shape="rectangle">
+                    <padding android:right="20.0dp" />
+                </shape>
+            </child>
+        </miuix.smooth.SmoothContainerDrawable>
+    </item>
+</level-list>

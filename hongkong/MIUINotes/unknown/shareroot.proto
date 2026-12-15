@@ -1,0 +1,20 @@
+syntax = "proto2";
+package syncroot;
+
+option optimize_for = LITE_RUNTIME;
+option java_package = "com.miui.notes.share";
+option java_outer_classname = "ShareRootProtos";
+
+message Notes {
+  repeated NoteEntity note = 1;
+}
+
+message NoteEntity {
+  optional bool hasAttachment = 1;
+  repeated NoteData data = 2;
+}
+
+message NoteData {
+  optional string mimeType = 1;
+  optional string content = 2;
+}

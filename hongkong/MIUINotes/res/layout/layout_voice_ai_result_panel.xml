@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scroll_ai_result" android:background="@drawable/bg_voice_result_panel" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="16.0dp" android:maxHeight="300.0dp" android:layout_marginHorizontal="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="13.0sp" android:textColor="#b3ffffff" android:ellipsize="end" android:id="@id/tv_user_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" />
+        <android.widget.Space android:id="@id/space_user_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="12.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_note_result" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_note_result_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/tv_note_result_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <android.widget.Space android:layout_width="match_parent" android:layout_height="10.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/card_note_result" android:background="@drawable/bg_voice_result_card" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="10.0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/tv_note_card_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+                    <TextView android:textSize="12.0sp" android:textColor="#b3ffffff" android:ellipsize="end" android:id="@id/tv_note_card_subtitle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="2" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/voice_result_open" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_search_result" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@android:drawable/ic_menu_search" android:tint="#ccffffff" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/tv_search_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" />
+            </LinearLayout>
+            <android.widget.Space android:layout_width="match_parent" android:layout_height="10.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#99ffffff" android:gravity="center" android:id="@id/tv_search_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/voice_result_search_empty" />
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_search_items" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_delete_confirm" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@android:drawable/ic_menu_delete" android:tint="#ffff9800" />
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/voice_result_confirm_delete" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <android.widget.Space android:layout_width="match_parent" android:layout_height="8.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="#d9ffffff" android:id="@id/tv_delete_confirm_msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" />
+            <android.widget.Space android:layout_width="match_parent" android:layout_height="14.0dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/btn_delete_cancel" android:background="@drawable/bg_voice_result_close_button" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="36.0dp" android:layout_weight="1.0" android:layout_marginEnd="5.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/negative_button" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/btn_delete_confirm" android:background="@drawable/bg_voice_delete_button" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="36.0dp" android:layout_weight="1.0" android:layout_marginStart="5.0dp">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu_delete" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_delete_result" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_delete_result_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/tv_delete_result_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#b3ffffff" android:id="@id/tv_delete_result_detail" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:id="@id/tv_text_reply" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" />
+        <android.widget.Space android:id="@id/space_close_btn" android:visibility="gone" android:layout_width="match_parent" android:layout_height="12.0dp" />
+        <FrameLayout android:id="@id/btn_result_close" android:background="@drawable/bg_voice_result_close_button" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="36.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/voice_result_close" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>

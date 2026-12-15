@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/$ic_start_mic__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="mic" android:animation="@drawable/$ic_start_mic__1" />
+    <target android:name="ripple_a" android:animation="@drawable/$ic_start_mic__4" />
+    <target android:name="path_ripple_a" android:animation="@drawable/$ic_start_mic__7" />
+    <target android:name="ripple_b" android:animation="@drawable/$ic_start_mic__8" />
+    <target android:name="path_ripple_b" android:animation="@drawable/$ic_start_mic__11" />
+    <target android:name="ripple_c" android:animation="@drawable/$ic_start_mic__12" />
+    <target android:name="path_ripple_c" android:animation="@drawable/$ic_start_mic__15" />
+</animated-vector>

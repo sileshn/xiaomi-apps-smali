@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AlertDialog.Theme.DayNight" parent="@style/AlertDialog.Theme.Dark" />
+    <style name="AlertDialog.Theme.DayNight.Danger" parent="@style/AlertDialog.Theme.Dark.Danger" />
+    <style name="CardView.DayNight" parent="@style/CardView.Dark">
+        <item name="android:outlineSpotShadowColor">#000000</item>
+        <item name="outlineStyle">@style/BackgroundOutline.Dark</item>
+    </style>
+    <style name="ChatHistoryDeleteDialog" parent="@style/AlertDialog.Theme.DayNight">
+        <item name="primaryButtonBackground">@drawable/miuix_appcompat_dialog_default_btn_bg_dark</item>
+        <item name="primaryButtonTextColor">@color/color_error</item>
+    </style>
+    <style name="DefaultDarkPhoneActionMenu" parent="@style/Widget.ResponsiveActionMenuView.Dark">
+        <item name="bottomMenuBackground">@color/miuix_design_dark_default_color_surface_variant</item>
+    </style>
+    <style name="HyperCardView.DayNight.Border" parent="@style/HyperCardView.Dark.Border" />
+    <style name="HyperCardView.DayNight.NoShadow" parent="@style/HyperCardView.Dark.NoShadow" />
+    <style name="MiCloudStateView.DayNight" parent="@style/MiCloudStateView.Dark" />
+    <style name="Miuix.AppCompat.CheckBoxStyle" parent="@style/Widget.AppCompat.CompoundButton.CheckBox">
+        <item name="android:checkboxStyle">@style/Widget.CompoundButton.CheckBox</item>
+        <item name="checkBoxButtonCompat">@drawable/miuix_appcompat_btn_checkbox_dark</item>
+        <item name="checkBoxDrawableTouchAnimEnable">@bool/check_widget_anim_enable</item>
+        <item name="checkBoxOnDrawableBackgroundColor">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="checkBoxOnDrawableForegroundColor">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+        <item name="checkWidgetBackgroundDisableAlpha">@integer/checkwidget_background_disable_alpha_dark</item>
+        <item name="checkWidgetBackgroundNormalAlpha">@integer/checkwidget_background_normal_alpha_dark</item>
+        <item name="checkWidgetDisableDrawableBackgroundColor">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="checkWidgetOnAlphaDrawableBackgroundColor">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="checkWidgetStrokeColor">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="checkWidgetStrokeDisableAlpha">@integer/checkwidget_stroke_disable_alpha_dark</item>
+        <item name="checkWidgetStrokeNormalAlpha">@integer/checkwidget_stroke_normal_alpha_dark</item>
+        <item name="checkWidgetStrokeStyle">temporary</item>
+        <item name="checkWidgetStrokeWidth">@dimen/miuix_appcompat_check_widget_stroke_width</item>
+        <item name="checkableButtonTextColorSingle">@color/miuix_appcompat_checkable_btn_text_color_stable_dark</item>
+    </style>
+    <style name="Miuix.AppCompat.RadioButtonStyle" parent="@style/Widget.AppCompat.CompoundButton.RadioButton">
+        <item name="android:radioButtonStyle">@style/Widget.CompoundButton.RadioButton.Circle</item>
+        <item name="checkWidgetBackgroundDisableAlpha">@integer/checkwidget_background_disable_alpha_dark</item>
+        <item name="checkWidgetBackgroundNormalAlpha">@integer/checkwidget_background_normal_alpha_dark</item>
+        <item name="checkWidgetDisableDrawableBackgroundColor">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="checkWidgetOnAlphaDrawableBackgroundColor">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="checkWidgetStrokeColor">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="checkWidgetStrokeDisableAlpha">@integer/checkwidget_stroke_disable_alpha_dark</item>
+        <item name="checkWidgetStrokeNormalAlpha">@integer/checkwidget_stroke_normal_alpha_dark</item>
+        <item name="checkableButtonTextColorSingle">@color/miuix_appcompat_checkable_btn_text_color_stable_dark</item>
+        <item name="radioButtonDrawableTouchAnimEnable">@bool/check_widget_anim_enable</item>
+        <item name="radioButtonOnDrawableBackgroundColor">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="radioButtonOnDrawableForegroundColor">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+    </style>
+    <style name="Miuix.DropDownPopupList.DayNight" parent="@style/Miuix.DropDownPopupList.Dark" />
+    <style name="Miuix.DropdownItem.DayNight" parent="@style/Miuix.DropdownItem.Dark" />
+    <style name="Miuix.GuidePopupText.DayNight" parent="@style/Miuix.GuidePopupText.Dark" />
+    <style name="MiuixCardView.DayNight" parent="@style/MiuixCardView.Dark" />
+    <style name="MiuixFloatTheme.DayNight" parent="@style/Theme.DayNight.FloatingWindow">
+        <item name="android:windowBackground">@color/page_bg_pure</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="NaviFragmentTheme" parent="@style/Theme.Dark.NavigationFragment">
+        <item name="checkBoxOnDrawableBackgroundColor">@color/theme_main_color</item>
+    </style>
+    <style name="NavigatorActivityTheme" parent="@style/Theme.DayNight.Navigator">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="actionBottomButtonColor">@color/action_bottom_button_color</item>
+        <item name="actionButtonColorSelected">@color/action_button_color_selected</item>
+        <item name="bgBlurOptions">splitActionBar</item>
+        <item name="miuixBottomTabColorOnContainer">@color/navigator_bottom_button_color</item>
+        <item name="miuixBottomTabColorOnContainerUnchecked">@color/navigator_bottom_button_unchecked_color</item>
+        <item name="miuixColorBottomSurface">@color/tab_bottom_surface</item>
+        <item name="navigationFragmentStyle">@style/NaviFragmentTheme</item>
+    </style>
+    <style name="NoteDetailBottomSheet" parent="@style/Widget.Miuix.BottomSheet.Modal.Dark">
+        <item name="contentHeightMatchParent">true</item>
+        <item name="handleOverlay">true</item>
+        <item name="miuixPaddingBottomSystemWindowInsets">false</item>
+    </style>
+    <style name="NoteList.FilterTabTextAppearance.Activated.Dark" parent="@style/FilterSortTabView2TextAppearance.Activated.Dark">
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="NoteTheme.BaseRoot" parent="@style/MiuixTheme.DayNight.NoTitle">
+        <item name="android:splitMotionEvents">false</item>
+        <item name="android:textCursorDrawable">@drawable/text_cursor</item>
+        <item name="android:actionModeStyle">@style/NoteTheme.ActionMode</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="actionBarBackground">@color/homepage_primary_color</item>
+        <item name="actionBottomButtonColor">@color/action_bottom_button_color</item>
+        <item name="actionButtonColor">@color/action_button_color</item>
+        <item name="actionButtonColorSelected">@color/action_button_color_selected</item>
+        <item name="actionButtonColorStateList">@color/action_button_theme_color</item>
+        <item name="immersionTextColor">@color/miuix_appcompat_immersion_text_dark</item>
+        <item name="immersionViewItemBackground">@drawable/miuix_appcompat_immersion_item_bg_dark</item>
+        <item name="immersionWindowBackground">@drawable/miuix_appcompat_immersion_window_bg_dark</item>
+        <item name="miuixAppcompatColorPrimary">@color/homepage_primary_color</item>
+        <item name="popupWindowElevation">@dimen/miuix_appcompat_drop_down_menu_elevation</item>
+        <item name="richTextToolBottomColor">@color/rich_text_tool_bottom_color</item>
+        <item name="toolbarDivideMidColor">#26000000</item>
+        <item name="toolbarDivideStartColor">#14000000</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowSearchMask">@drawable/search_mask</item>
+        <item name="windowSplitActionBar">true</item>
+    </style>
+    <style name="NoteTheme.Root" parent="@style/MiuixTheme.DayNight.NoTitle">
+        <item name="android:actionModeStyle">@style/NoteTheme.ActionMode</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="actionBarBackground">@color/homepage_primary_color</item>
+        <item name="immersionTextColor">@color/miuix_appcompat_immersion_text_dark</item>
+        <item name="immersionViewItemBackground">@drawable/miuix_appcompat_immersion_item_bg_dark</item>
+        <item name="immersionWindowBackground">@drawable/miuix_appcompat_immersion_window_bg_dark</item>
+        <item name="miuixAppcompatColorPrimary">@color/homepage_primary_color</item>
+        <item name="popupWindowElevation">@dimen/miuix_appcompat_drop_down_menu_elevation</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowSplitActionBar">true</item>
+    </style>
+    <style name="NotesNavigatorContentTheme" parent="@style/Theme.DayNight.Content">
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="actionBarBackground">@color/page_bg</item>
+        <item name="actionbarSearchMaskColor">@color/search_mask_color</item>
+        <item name="bgBlurOptions">splitActionBar</item>
+        <item name="miuixAppcompatColorPrimary">@color/page_bg</item>
+        <item name="responsiveActionMenuViewStyle">@style/DefaultDarkPhoneActionMenu</item>
+    </style>
+    <style name="RecyclerViewCardStyle.DayNight" parent="@style/RecyclerViewCardStyle.Dark" />
+    <style name="Theme.AISearch.Fragment" parent="@style/Theme.DayNight">
+        <item name="android:windowBackground">@drawable/miuix_preference_card_page_background_dark</item>
+        <item name="android:homeAsUpIndicator">@drawable/ic_arrow_back</item>
+        <item name="endActionMenuEnabled">true</item>
+    </style>
+    <style name="Theme.AndroidAIAgenticDemo.Main" parent="@style/Theme.DayNight.Navigator">
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:textSelectHandleLeft">@drawable/text_select_handle_left_for_webview</item>
+        <item name="android:textSelectHandleRight">@drawable/text_select_handle_right_for_webview</item>
+        <item name="android:textSelectHandle">@drawable/text_select_handle_middle_for_webview</item>
+        <item name="android:listChoiceBackgroundIndicator">@android:drawable/list_selector_background</item>
+        <item name="android:textCursorDrawable">@drawable/cursor_yellow</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="bottomSheetStyle">@style/NoteDetailBottomSheet</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="navigationFragmentStyle">@style/Theme.NoteList.NavigationFragment.Dark</item>
+        <item name="navigatorContentStyle">@style/Theme.NoteList.NavigatorContent</item>
+        <item name="navigatorLayoutStyle">@style/Theme.NoteList.NavigatorLayout</item>
+        <item name="navigatorSecondaryContentStyle">@style/Theme.NoteEditor.NavigatorSecondaryContent</item>
+        <item name="roundCornerRadius">24.0dp</item>
+        <item name="textHandleAndCursorColor">@color/theme_main_color</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowActionBarOverlay">false</item>
+    </style>
+    <style name="Theme.AppCompat.DayNight" parent="@style/Theme.AppCompat" />
+    <style name="Theme.AppCompat.DayNight.DarkActionBar" parent="@style/Theme.AppCompat" />
+    <style name="Theme.AppCompat.DayNight.Dialog" parent="@style/Theme.AppCompat.Dialog" />
+    <style name="Theme.AppCompat.DayNight.Dialog.Alert" parent="@style/Theme.AppCompat.Dialog.Alert" />
+    <style name="Theme.AppCompat.DayNight.Dialog.MinWidth" parent="@style/Theme.AppCompat.Dialog.MinWidth" />
+    <style name="Theme.AppCompat.DayNight.DialogWhenLarge" parent="@style/Theme.AppCompat.DialogWhenLarge" />
+    <style name="Theme.AppCompat.DayNight.NoActionBar" parent="@style/Theme.AppCompat.NoActionBar" />
+    <style name="Theme.ChatHistory.Fragment" parent="@style/MiuixFloatTheme.DayNight">
+        <item name="android:windowBackground">@drawable/float_panel_background_dark</item>
+        <item name="android:actionModeBackground">@android:color/transparent</item>
+        <item name="android:homeAsUpIndicator">@drawable/ic_arrow_back</item>
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="actionBarFloatingMaskColor">@color/miuix_default_color_surface_high_dark</item>
+        <item name="bgBlurOptions">none</item>
+        <item name="bottomMenuMode">suspension</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="roundCornerRadius">24.0dp</item>
+        <item name="windowActionBarOverlay">true</item>
+        <item name="windowSplitActionBar">true</item>
+    </style>
+    <style name="Theme.DayNight" parent="@style/Theme.Dark" />
+    <style name="Theme.DayNight.ActionBar.NoTitle" parent="@style/Theme.Dark.ActionBar.NoTitle" />
+    <style name="Theme.DayNight.Compact" parent="@style/Theme.Dark.Compact" />
+    <style name="Theme.DayNight.Compact.Detail" parent="@style/Theme.Dark.Compact.Detail" />
+    <style name="Theme.DayNight.Content" parent="@style/Theme.Dark.Content" />
+    <style name="Theme.DayNight.Content.Compact" parent="@style/Theme.Dark.Content.Compact" />
+    <style name="Theme.DayNight.Content.Traditional" parent="@style/Theme.Dark.Content.Traditional" />
+    <style name="Theme.DayNight.ContentChild" parent="@style/Theme.Dark.ContentChild" />
+    <style name="Theme.DayNight.Dialog" parent="@style/Theme.Dark.Dialog" />
+    <style name="Theme.DayNight.Dialog.Alert" parent="@style/Theme.Dark.Dialog.Alert" />
+    <style name="Theme.DayNight.Dialog.Edit" parent="@style/Theme.Dark.Dialog.Edit" />
+    <style name="Theme.DayNight.Dialog.Edit.Default" parent="@style/Theme.Dark.Dialog.Edit.Default" />
+    <style name="Theme.DayNight.Dialog.FixedSize" parent="@style/Theme.Dark.Dialog.FixedSize" />
+    <style name="Theme.DayNight.Dialog.FixedSize.Small" parent="@style/Theme.Dark.Dialog.FixedSize.Small" />
+    <style name="Theme.DayNight.Dialog.NoTitle" parent="@style/Theme.Dark.Dialog.NoTitle" />
+    <style name="Theme.DayNight.FloatingWindow" parent="@style/Theme.Dark.FloatingWindow" />
+    <style name="Theme.DayNight.Navigation" parent="@style/Theme.Dark.Navigation" />
+    <style name="Theme.DayNight.NavigationFragment" parent="@style/Theme.Dark.NavigationFragment" />
+    <style name="Theme.DayNight.Navigator" parent="@style/Theme.Dark.Navigator" />
+    <style name="Theme.DayNight.NoTitle" parent="@style/Theme.Dark.NoTitle" />
+    <style name="Theme.DayNight.SecondaryContent" parent="@style/Theme.Dark.SecondaryContent" />
+    <style name="Theme.DayNight.SecondaryContent.Compact" parent="@style/Theme.Dark.SecondaryContent.Compact" />
+    <style name="Theme.DayNight.SecondaryContent.Traditional" parent="@style/Theme.Dark.SecondaryContent.Traditional" />
+    <style name="Theme.DayNight.Settings" parent="@style/Theme.Dark.Settings" />
+    <style name="Theme.DayNight.Settings.NoTitle" parent="@style/Theme.Dark.Settings.NoTitle" />
+    <style name="Theme.DayNight.Traditional" parent="@style/Theme.Dark.Traditional" />
+    <style name="Theme.DayNight.Traditional.Detail" parent="@style/Theme.Dark.Traditional.Detail" />
+    <style name="Theme.ExternalShare.Dispatch" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/page_bg_pure</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+    <style name="Theme.FolderList.Fragment" parent="@style/MiuixFloatTheme.DayNight">
+        <item name="android:windowBackground">@drawable/float_panel_background_dark</item>
+        <item name="android:actionModeBackground">@android:color/transparent</item>
+        <item name="android:homeAsUpIndicator">@drawable/ic_arrow_back</item>
+        <item name="android:actionModeStyle">@style/Widget.NoteList.ActionMode</item>
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="actionBarFloatingMaskColor">@color/miuix_default_color_surface_high_dark</item>
+        <item name="actionMenuTextColor">@color/text_primary</item>
+        <item name="actionModeSplitBackground">@color/menubar_bg</item>
+        <item name="bgBlurOptions">none</item>
+        <item name="bottomMenuMode">suspension</item>
+        <item name="colorControlNormal">@color/icon_primary</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="endActionMenuEnabled">true</item>
+        <item name="roundCornerRadius">24.0dp</item>
+        <item name="windowActionBarOverlay">true</item>
+        <item name="windowSplitActionBar">true</item>
+    </style>
+    <style name="Theme.Material3.DayNight" parent="@style/Theme.Material3.Dark" />
+    <style name="Theme.Material3.DayNight.BottomSheetDialog" parent="@style/Theme.Material3.Dark.BottomSheetDialog" />
+    <style name="Theme.Material3.DayNight.Dialog" parent="@style/Theme.Material3.Dark.Dialog" />
+    <style name="Theme.Material3.DayNight.Dialog.Alert" parent="@style/Theme.Material3.Dark.Dialog.Alert" />
+    <style name="Theme.Material3.DayNight.Dialog.MinWidth" parent="@style/Theme.Material3.Dark.Dialog.MinWidth" />
+    <style name="Theme.Material3.DayNight.DialogWhenLarge" parent="@style/Theme.Material3.Dark.DialogWhenLarge" />
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="@style/Theme.Material3.Dark.NoActionBar" />
+    <style name="Theme.Material3.DayNight.SideSheetDialog" parent="@style/Theme.Material3.Dark.SideSheetDialog" />
+    <style name="Theme.Material3.DynamicColors.DayNight" parent="@style/Theme.Material3.DynamicColors.Dark" />
+    <style name="Theme.Material3.DynamicColors.DayNight.NoActionBar" parent="@style/Theme.Material3.DynamicColors.Dark.NoActionBar" />
+    <style name="Theme.MaterialComponents.DayNight" parent="@style/Theme.MaterialComponents" />
+    <style name="Theme.MaterialComponents.DayNight.BottomSheetDialog" parent="@style/Theme.MaterialComponents.BottomSheetDialog" />
+    <style name="Theme.MaterialComponents.DayNight.Bridge" parent="@style/Theme.MaterialComponents.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.DarkActionBar" parent="@style/Theme.MaterialComponents" />
+    <style name="Theme.MaterialComponents.DayNight.DarkActionBar.Bridge" parent="@style/Theme.MaterialComponents.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog" parent="@style/Theme.MaterialComponents.Dialog" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert" parent="@style/Theme.MaterialComponents.Dialog.Alert" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert.Bridge" parent="@style/Theme.MaterialComponents.Dialog.Alert.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Bridge" parent="@style/Theme.MaterialComponents.Dialog.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.FixedSize" parent="@style/Theme.MaterialComponents.Dialog.FixedSize" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.FixedSize.Bridge" parent="@style/Theme.MaterialComponents.Dialog.FixedSize.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.MinWidth" parent="@style/Theme.MaterialComponents.Dialog.MinWidth" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.MinWidth.Bridge" parent="@style/Theme.MaterialComponents.Dialog.MinWidth.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.DialogWhenLarge" parent="@style/Theme.MaterialComponents.DialogWhenLarge" />
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar" parent="@style/Theme.MaterialComponents.NoActionBar" />
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar.Bridge" parent="@style/Theme.MaterialComponents.NoActionBar.Bridge" />
+    <style name="Theme.Miuix.BottomSheetDialog.DayNight" parent="@style/Theme.Miuix.BottomSheetDialog.Dark" />
+    <style name="Theme.MiuixSearch.DayNight" parent="@style/Theme.MiuixSearch.Dark" />
+    <style name="Theme.NoteDetail.Fragment" parent="@style/Theme.DayNight">
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="bottomSheetStyle">@style/NoteDetailBottomSheet</item>
+        <item name="endActionMenuEnabled">true</item>
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.NoteDetail.Fragment.activity" parent="@style/Theme.DayNight.ActionBar.NoTitle">
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="bottomSheetStyle">@style/NoteDetailBottomSheet</item>
+        <item name="endActionMenuEnabled">false</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.NoteEditor" parent="@style/Theme.DayNight.ActionBar.NoTitle">
+        <item name="android:windowBackground">@color/page_bg_pure</item>
+        <item name="android:textSelectHandleLeft">@drawable/text_select_handle_left_for_webview</item>
+        <item name="android:textSelectHandleRight">@drawable/text_select_handle_right_for_webview</item>
+        <item name="android:textSelectHandle">@drawable/text_select_handle_middle_for_webview</item>
+        <item name="android:listChoiceBackgroundIndicator">@android:drawable/list_selector_background</item>
+        <item name="android:textCursorDrawable">@drawable/cursor_yellow</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="bottomSheetStyle">@style/NoteDetailBottomSheet</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="endActionMenuEnabled">true</item>
+        <item name="textHandleAndCursorColor">@color/theme_main_color</item>
+        <item name="windowActionBar">true</item>
+        <item name="windowActionBarOverlay">true</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.NoteEditor.Fragment" parent="@style/Theme.DayNight">
+        <item name="android:listChoiceBackgroundIndicator">@android:drawable/list_selector_background</item>
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="actionBarTitleEnableEllipsis">true</item>
+        <item name="bgBlurOptions">none</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="endActionMenuEnabled">true</item>
+        <item name="windowActionBarOverlay">true</item>
+    </style>
+    <style name="Theme.NoteList.ContentChild" parent="@style/Theme.DayNight.ContentChild">
+        <item name="filterSortTabView2Style">@style/Widget.NoteList.FilterSortTabView2.Dark</item>
+    </style>
+    <style name="Theme.NoteList.Fragment" parent="@style/Theme.DayNight">
+        <item name="android:windowBackground">@drawable/miuix_preference_card_page_background_dark</item>
+        <item name="android:actionModeBackground">@android:color/transparent</item>
+        <item name="android:homeAsUpIndicator">@drawable/ic_btn_task</item>
+        <item name="android:actionModeStyle">@style/Widget.NoteList.ActionMode</item>
+        <item name="actionBarButtonMaterial">true</item>
+        <item name="actionMenuTextColor">@color/text_primary</item>
+        <item name="actionModeSplitBackground">@color/menubar_bg</item>
+        <item name="bgBlurOptions">splitActionBar</item>
+        <item name="bottomMenuMode">suspension</item>
+        <item name="colorControlNormal">@color/icon_primary</item>
+        <item name="contentAutoFitSystemWindow">false</item>
+        <item name="endActionMenuEnabled">true</item>
+        <item name="filterSortTabView2Style">@style/Widget.NoteList.FilterSortTabView2.Dark</item>
+        <item name="windowActionBarOverlay">true</item>
+        <item name="windowSplitActionBar">true</item>
+    </style>
+    <style name="Theme.NoteList.NavigationFragment.Dark" parent="@style/Theme.Dark.NavigationFragment">
+        <item name="floatingPanelMarginTop">@dimen/page_horizontal_padding</item>
+    </style>
+    <style name="Theme.PreferenceOverlay.DayNight" parent="@style/Theme.PreferenceOverlay.Dark" />
+    <style name="Theme.PreferenceOverlay.Floating.DayNight" parent="@style/Theme.PreferenceOverlay.Floating.Dark" />
+    <style name="Theme.PreferenceOverlay.NoneCard.DayNight" parent="@style/Theme.PreferenceOverlay.NoneCard.Dark" />
+    <style name="Theme.PreferenceOverlay.Traditional.DayNight" parent="@style/Theme.PreferenceOverlay.Traditional.Dark" />
+    <style name="ThemeOverlay.AppCompat.DayNight" parent="@style/ThemeOverlay.AppCompat.Dark" />
+    <style name="ThemeOverlay.Material3.DynamicColors.DayNight" parent="@style/ThemeOverlay.Material3.DynamicColors.Dark" />
+    <style name="ThemeOverlay.NoteList.FilterSortView2" parent="">
+        <item name="filterSortTabView2Style">@style/Widget.NoteList.FilterSortTabView2.Dark</item>
+    </style>
+    <style name="Widget.ActionBar.TabText.Secondary.DayNight" parent="@style/Widget.ActionBar.TabText.Secondary.Dark" />
+    <style name="Widget.ArrowPopupView.DayNight" parent="@style/Widget.ArrowPopupView.Dark" />
+    <style name="Widget.Button.Checkbox.Temporary" parent="@style/Miuix.AppCompat.CheckBoxStyle">
+        <item name="android:checkboxStyle">@style/Widget.CompoundButton.CheckBox</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/miuix_appcompat_btn_checkbox_dark</item>
+        <item name="checkBoxButtonCompat">@drawable/miuix_appcompat_btn_checkbox_dark</item>
+        <item name="checkBoxOnDrawableBackgroundColor">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="checkBoxOnDrawableForegroundColor">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+        <item name="checkWidgetBackgroundDisableAlpha">@integer/checkwidget_background_disable_alpha_dark</item>
+        <item name="checkWidgetBackgroundNormalAlpha">@integer/checkwidget_background_normal_alpha_dark</item>
+        <item name="checkWidgetDisableDrawableBackgroundColor">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="checkWidgetOnAlphaDrawableBackgroundColor">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="checkWidgetStrokeColor">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="checkWidgetStrokeDisableAlpha">@integer/checkwidget_stroke_disable_alpha_dark</item>
+        <item name="checkWidgetStrokeNormalAlpha">@integer/checkwidget_stroke_normal_alpha_dark</item>
+        <item name="checkWidgetStrokeStyle">temporary</item>
+        <item name="checkboxStyle">@style/Widget.CompoundButton.CheckBox</item>
+    </style>
+    <style name="Widget.DateTimePicker.Big.DayNight" parent="@style/Widget.DateTimePicker.Big.Dark" />
+    <style name="Widget.EditText.DayNight" parent="@style/Widget.EditText.Dark" />
+    <style name="Widget.FilterSortTabView.DayNight" parent="@style/Widget.FilterSortTabView.Dark" />
+    <style name="Widget.FilterSortTabView2.DayNight" parent="@style/Widget.FilterSortTabView2.Dark" />
+    <style name="Widget.FilterSortView.DayNight" parent="@style/Widget.FilterSortView.Dark" />
+    <style name="Widget.FilterSortView2.DayNight" parent="@style/Widget.FilterSortView2.Dark" />
+    <style name="Widget.GuidePopupView.DayNight" parent="@style/Widget.GuidePopupView.Dark" />
+    <style name="Widget.HyperScrollBar.DayNight" parent="@style/Widget.HyperScrollBar.Dark" />
+    <style name="Widget.MessageView.Default.DayNight" parent="@style/Widget.MessageView.Default.Dark" />
+    <style name="Widget.NoteList.FilterSortTabView2.Dark" parent="@style/Widget.FilterSortTabView2.Dark">
+        <item name="filterSortTabViewBackground">@drawable/filter_tab_bg_selector_dark</item>
+        <item name="filterSortTabViewTabActivatedTextAppearance">@style/NoteList.FilterTabTextAppearance.Activated.Dark</item>
+    </style>
+    <style name="Widget.NumberPicker.DayNight" parent="@style/Widget.NumberPicker.Dark" />
+    <style name="Widget.PageIndicator.DayNight" parent="@style/Widget.PageIndicator.Dark" />
+    <style name="Widget.PopupWindow.DayNight" parent="@style/Widget.PopupWindow.Dark" />
+    <style name="Widget.ProgressBar.Horizontal.DayNight" parent="@style/Widget.ProgressBar.Horizontal.Dark" />
+    <style name="Widget.SeekBar.DayNight" parent="@style/Widget.SeekBar.Dark" />
+    <style name="Widget.SlidingButton.DayNight" parent="@style/Widget.SlidingButton.Dark" />
+    <style name="Widget.StateEditText.DayNight" parent="@style/Widget.StateEditText.Dark" />
+    <style name="Widget.TextInputLayout.Error.DayNight" parent="@style/Widget.TextInputLayout.Error.Dark" />
+</resources>

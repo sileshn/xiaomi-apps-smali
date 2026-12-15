@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/todo_edit_remind_w_color" android:pathData="M5.05,5.05L14.95,14.95" android:strokeColor="@color/todo_edit_remind_w_color" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="@color/todo_edit_remind_w_color" android:pathData="M14.95,5.05L5.05,14.95" android:strokeColor="@color/todo_edit_remind_w_color" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+</vector>

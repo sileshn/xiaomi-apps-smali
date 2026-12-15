@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.miui.pad.feature.notes.multihandwrite.LeaveBlankWhiteCropView android:id="@id/cropView" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="36.0dp" android:paddingEnd="36.0dp" />
+    <CheckBox android:textSize="@dimen/leave_blank_white_checkbox_text_size" android:textColor="?android:textColorPrimary" android:layout_gravity="start|bottom" android:id="@id/checkboxKeepRatio" android:paddingLeft="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" android:paddingStart="8.0dp" android:layout_marginStart="36.0dp" />
+</FrameLayout>

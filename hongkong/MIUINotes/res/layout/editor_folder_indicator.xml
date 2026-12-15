@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/folder_indicator_capsule" android:background="@drawable/bg_folder_indicator" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/folder_indicator_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_folder_indicator" android:importantForAccessibility="no" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/folder_indicator_text_color" android:ellipsize="end" android:id="@id/folder_indicator_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="misans" android:layout_marginStart="0.0dp" />
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scale android:drawable="@drawable/pad_land_settings_icon" android:scaleWidth="80%" android:scaleHeight="80%"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

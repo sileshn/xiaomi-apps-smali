@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_menu_pick_image" android:id="@id/action_pick_image" android:title="@string/creation_tool_panel_pick_image" />
+    <item android:icon="@drawable/ic_menu_camera" android:id="@id/action_take_photo" android:title="@string/creation_tool_panel_take_photo" />
+</menu>

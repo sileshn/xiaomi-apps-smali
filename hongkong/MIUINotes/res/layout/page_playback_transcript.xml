@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ai_content" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:id="@id/transcript_springback" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical" app:scrollableView="@id/ai_recognition_list" app:springBackMode="top|bottom">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/ai_recognition_list" android:paddingTop="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="24.0dp" />
+    </miuix.springback.view.SpringBackLayout>
+    <ImageView android:layout_gravity="end|bottom" android:id="@id/back_playback" android:visibility="gone" android:layout_width="54.0dp" android:layout_height="46.0dp" android:src="@drawable/img_location" android:contentDescription="@string/playback_back_to_position" android:layout_marginEnd="16.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/state_decoding" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <miuix.androidbasewidget.widget.ProgressBar android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminate="true" android:layout_marginEnd="8.0dp" android:indeterminateTint="@color/text_tertiary" style="?progressBarStyleSmall" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/playback_transcribing" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/state_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <miuix.androidbasewidget.widget.ProgressBar android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminate="true" android:layout_marginEnd="8.0dp" android:indeterminateTint="@color/text_tertiary" style="?progressBarStyleSmall" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/playback_transcribing" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/asr_fail_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_quaternary" android:gravity="center" android:layout_gravity="center" android:id="@id/no_network_text_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/playback_asr_fail" />
+        <Button android:textColor="@color/text_secondary" android:id="@id/btn_recognize_retry" android:background="@drawable/bg_playback_local_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" android:minWidth="96.0dp" android:minHeight="36.0dp" android:text="@string/retry" android:stateListAnimator="@null" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp" app:backgroundTint="@null" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:id="@id/empty_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/playback_transcript_empty" />
+        <Button android:textColor="@color/text_secondary" android:layout_gravity="center" android:id="@id/btn_local_action" android:background="@drawable/bg_playback_local_action" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:minWidth="96.0dp" android:minHeight="36.0dp" android:stateListAnimator="@null" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp" app:backgroundTint="@null" />
+    </LinearLayout>
+</FrameLayout>

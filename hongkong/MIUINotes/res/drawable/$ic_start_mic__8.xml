@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:ordering="together"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@drawable/$ic_start_mic__9" android:duration="1350" android:startOffset="450" android:repeatCount="infinite" android:repeatMode="restart">
+        <propertyValuesHolder android:valueType="floatType" android:propertyName="scaleX">
+            <keyframe android:value="0" android:fraction="0.0" />
+            <keyframe android:value="0.78" android:fraction="0.3333" />
+            <keyframe android:value="1.0" android:fraction="0.6667" />
+            <keyframe android:value="1.0" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_start_mic__10" android:duration="1350" android:startOffset="450" android:repeatCount="infinite" android:repeatMode="restart">
+        <propertyValuesHolder android:valueType="floatType" android:propertyName="scaleY">
+            <keyframe android:value="0" android:fraction="0.0" />
+            <keyframe android:value="0.78" android:fraction="0.3333" />
+            <keyframe android:value="1.0" android:fraction="0.6667" />
+            <keyframe android:value="1.0" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+</set>

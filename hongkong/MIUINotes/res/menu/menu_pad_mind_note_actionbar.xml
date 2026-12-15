@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/ic_action_undo_40dp" android:id="@id/action_mind_undo" android:visible="false" android:title="@string/undo" android:showAsAction="always" />
+        <item android:icon="@drawable/ic_action_redo_40dp" android:id="@id/action_mind_redo" android:visible="false" android:title="@string/redo" android:showAsAction="always" />
+        <item android:icon="@drawable/miui_ic_layers" android:id="@id/action_mind_switch_view" android:title="@string/mind_note_outline_view" android:showAsAction="always" />
+        <item android:icon="@drawable/miui_ic_more" android:id="@id/action_mind_more" android:title="@string/more" android:showAsAction="always" />
+    </group>
+</menu>

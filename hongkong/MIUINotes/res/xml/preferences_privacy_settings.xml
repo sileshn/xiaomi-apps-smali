@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory>
+        <Preference android:title="@string/settings_privacy_policy" android:key="pref_privacy_policy" />
+        <Preference android:title="@string/settings_revoke_privacy_consent" android:key="pref_revoke_privacy" />
+        <Preference android:title="@string/settings_permission" android:key="pref_permission" />
+    </PreferenceCategory>
+</PreferenceScreen>

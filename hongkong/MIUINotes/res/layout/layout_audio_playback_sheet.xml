@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:background="@color/playback_sheet_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/fixed_size_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="10.0dp" android:layout_above="@id/playback_seekbar_unit">
+        <FrameLayout android:id="@id/fl_drag_handle" android:layout_width="match_parent" android:layout_height="24.0dp">
+            <View android:layout_gravity="center" android:id="@id/drag_handle" android:background="@drawable/shape_drag_handle" android:layout_width="60.0dp" android:layout_height="3.0dp" />
+        </FrameLayout>
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/title_bar" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56.0dp" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp">
+            <ImageView android:id="@id/btn_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_playback_close" android:layout_centerVertical="true" android:contentDescription="@string/cd_btn_close" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/action_buttons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                <ImageView android:id="@id/btn_translate" android:padding="6.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/btn_translate" android:contentDescription="@string/playback_translate" />
+                <ImageView android:id="@id/btn_more" android:padding="6.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_more_vert" android:contentDescription="@string/playback_more_menu" />
+            </LinearLayout>
+            <Space android:id="@id/title_spacer_start" android:layout_width="80.0dp" android:layout_height="0.0dp" android:layout_alignParentStart="true" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/action_buttons" android:layout_toEndOf="@id/title_spacer_start">
+                <TextView android:textSize="18.0sp" android:textColor="@color/text_primary" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:fontFamily="sans-serif-medium" />
+                <ImageView android:id="@id/btn_rename_speaker" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_edit_speaker" android:contentDescription="@string/cd_playback_rename_speaker" android:layout_marginStart="4.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/tab_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:paddingHorizontal="16.0dp">
+            <miuix.miuixbasewidget.widget.FilterSortView android:id="@id/tab_filter_sort_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="40.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_quaternary" android:layout_gravity="center_horizontal" android:id="@id/tv_ai_disclaimer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/playback_ai_generated_short" />
+        <miuix.viewpager2.widget.ViewPager2 android:id="@id/text_page_view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/playback_seekbar_unit" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/button_layout" android:paddingStart="28.0dp" android:paddingEnd="28.0dp">
+        <com.miui.notes.notesui.ui.components.audio.SpeakerFilterSeekBar android:id="@id/playback_seek_bar" android:background="@null" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="20.0dp" android:maxHeight="6.0dp" android:max="1000" android:progressDrawable="@drawable/layer_progress_playback" android:minHeight="6.0dp" android:thumb="@null" android:paddingStart="0.0dp" android:paddingEnd="0.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_quaternary" android:gravity="start" android:id="@id/playback_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/time_placeholder_hh_mm_ss" android:lines="1" android:singleLine="true" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/playback_seek_bar" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_quaternary" android:gravity="end" android:id="@id/playback_total_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/time_placeholder_hh_mm_ss" android:lines="1" android:singleLine="true" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/playback_seek_bar" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/button_layout" android:paddingTop="20.0dp" android:paddingBottom="32.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="108.0dp" android:layout_alignParentBottom="true" android:paddingHorizontal="28.0dp">
+        <FrameLayout android:id="@id/text_btn" android:background="@drawable/bg_playback_btn_flag" android:layout_width="56.0dp" android:layout_height="56.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:duplicateParentState="true" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_playback_bookmark" android:contentDescription="@string/voice_record_btn_flag" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/center_pill" android:background="@drawable/bg_playback_center_pill" android:layout_width="168.0dp" android:layout_height="56.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <FrameLayout android:id="@id/btn_back_seconds" android:layout_width="56.0dp" android:layout_height="match_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/btn_back_seconds_icon" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_playback_rewind" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/rl_play_pause" android:layout_width="56.0dp" android:layout_height="match_parent" android:contentDescription="@string/playback_play">
+                <ImageView android:layout_gravity="center" android:id="@id/btn_play_icon" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_playback_play" android:importantForAccessibility="no" />
+                <ImageView android:layout_gravity="center" android:id="@id/btn_play_pause_icon" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_playback_pause" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/btn_forward_seconds" android:layout_width="56.0dp" android:layout_height="match_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/btn_forward_seconds_icon" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_playback_forward" android:importantForAccessibility="no" />
+            </FrameLayout>
+        </LinearLayout>
+        <FrameLayout android:id="@id/btn_change_speed_container" android:background="@drawable/bg_playback_btn_flag" android:layout_width="56.0dp" android:layout_height="56.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:id="@id/btn_change_speed_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_speed_1x" android:importantForAccessibility="no" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

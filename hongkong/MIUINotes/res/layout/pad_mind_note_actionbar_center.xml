@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/mind_note_actionbar_center_root" android:layout_width="wrap_content" android:layout_height="44.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/mind_note_center_button_container" android:layout_width="wrap_content" android:layout_height="44.0dp" android:paddingHorizontal="8.0dp">
+        <ImageButton android:id="@id/btn_add_child_node" android:background="@android:color/transparent" android:padding="8.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_pad_mind_actionbar_add_child" android:scaleType="fitCenter" android:contentDescription="@string/mind_note_toolbar_add_child_node" />
+        <ImageButton android:id="@id/btn_add_brother_node" android:background="@android:color/transparent" android:padding="8.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_pad_mind_actionbar_add_brother" android:scaleType="fitCenter" android:contentDescription="@string/mind_note_toolbar_add_brother_node" android:layout_marginStart="8.0dp" />
+        <ImageButton android:id="@id/btn_delete_node" android:background="@android:color/transparent" android:padding="8.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_pad_mind_actionbar_delete" android:scaleType="fitCenter" android:contentDescription="@string/mind_note_toolbar_delete_node" android:layout_marginStart="8.0dp" />
+        <ImageButton android:id="@id/btn_mind_overflow" android:background="@android:color/transparent" android:padding="8.0dp" android:visibility="gone" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_pad_toolbar_overflow" android:scaleType="fitCenter" android:contentDescription="@string/more" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

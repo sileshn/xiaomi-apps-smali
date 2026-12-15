@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator android:interpolator="@drawable/$avd_richtext_reverse__6" android:duration="300" android:valueFrom="M 8 9 L 28 9" android:valueTo="M 9 9 L 27 9" android:valueType="pathType" android:propertyName="pathData"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" />

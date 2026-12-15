@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/card_container" android:background="@drawable/bg_chat_ai_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="8.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="20.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <TextView android:textSize="18.0sp" android:textColor="@color/note_detail_text_primary" android:ellipsize="end" android:id="@id/tv_card_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" android:layout_marginEnd="12.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/note_detail_text_primary" android:gravity="center" android:id="@id/btn_copy_full" android:background="@drawable/bg_sub_content_copy_btn" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="36.0dp" android:text="@string/sub_content_copy_full" android:fontFamily="sans-serif-medium" android:paddingHorizontal="16.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_insert_note" android:background="@drawable/bg_insert_note_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="76.0dp" android:paddingHorizontal="16.0dp">
+                <ImageView android:id="@id/iv_insert_icon" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/ic_insert_note" android:importantForAccessibility="no" />
+                <TextView android:textSize="@dimen/miuix_font_size_subtitle" android:textColor="@color/note_detail_text_primary" android:id="@id/tv_insert_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/todo_insert_note" android:fontFamily="@string/miuix_font_weight_subtitle" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/divider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/note_detail_text_primary" android:ellipsize="end" android:id="@id/tv_content" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="12" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+        <RelativeLayout android:paddingTop="12.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/note_detail_text_secondary" android:id="@id/tv_view_hint" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sub_content_view_full" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/penpicker_float_background" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="matrix" />
+    <com.xiaomi.penpicker.floatingpicker.FloatingPickerView android:layout_gravity="center" android:id="@id/penpicker_float_picker" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="@dimen/creation_color_picker_floating_picker_border_width_height" android:layout_height="@dimen/creation_color_picker_floating_picker_border_width_height" android:contentDescription="@string/pk_color_pick_pen_talkback" android:importantForAccessibility="yes" />
+</FrameLayout>

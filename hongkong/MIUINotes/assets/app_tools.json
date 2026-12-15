@@ -1,0 +1,800 @@
+[
+  {
+    "name": "note_read",
+    "description": "读取指定笔记的完整文本内容,返回标题、正文与字数。【触发场景】用户想查看一条笔记里写了什么(如\"这篇笔记写了啥\"、\"打开/读一下这篇笔记\"、\"看看 ID=123 的笔记内容\"),或后续操作(总结/翻译/编辑)依赖完整原文时调用。【不适用场景】只想要笔记列表/标题/时间等元数据时改用 note_list 或 note_search;查询子笔记/卡片用 note_children_list;读取文件夹列表用 folder_list。",
+    "method": "noteRead",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 2,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID;别名 note_id 任一即可",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 笔记 ID,与 noteId 等价",
+        "required": false,
+        "index": 1
+      }
+    ]
+  },
+  {
+    "name": "note_write",
+    "description": "写入或替换指定笔记的文本内容,传入完整文本会覆盖原有正文。【触发场景】用户要求修改/编辑/替换/追加笔记正文(如\"把这篇笔记改一下\"\"在笔记里加一段\"\"帮我改下第二段\"),需先 note_read 拿到原文再拼接后调用。【不适用场景】创建全新笔记用 note_create;只在末尾插入图片用 note_insert_image(不要用本工具写图片 URL);创建附属卡片用 card_create。",
+    "method": "noteWrite",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 3,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID;别名 note_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "content",
+        "type": "string",
+        "description": "要写入的完整文本内容",
+        "required": true,
+        "index": 1
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 noteId 等价",
+        "required": false,
+        "index": 2
+      }
+    ]
+  },
+  {
+    "name": "note_append",
+    "description": "在指定笔记末尾追加内容(增量写入,不复述原文)。【触发场景】用户要求 \"在笔记里加一段\" \"继续帮我扩写\" \"补充一段\" \"末尾加上\",只 emit 要追加的新内容即可。【相比 note_write 的优势】不用 note_read 拿原文,不用复述整篇,LLM 只输出新增段落,极大减少 output tokens。【不适用场景】中间替换 / 整篇重写 → note_write;新建笔记 → note_create;插入图片 → note_insert_image。",
+    "method": "noteAppend",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID;别名 note_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "append_content",
+        "type": "string",
+        "description": "要追加到笔记末尾的新内容(不含原文)。工具自动在原文和新内容间加两个换行符。",
+        "required": true,
+        "index": 1
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 noteId 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "appendContent",
+        "type": "string",
+        "description": "(camelCase 别名) 与 append_content 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "note_update",
+    "description": "部分更新笔记的标题和/或正文(PATCH 语义)。【触发场景】用户要改标题(如\"把蔬菜改成水果\"\"重命名这条笔记\")或同时改标题+正文。至少传入 title 或 content 之一,只传 title 不动正文,只传 content 等价于 note_write 但语义更明确。【不适用场景】只改正文用 note_write 即可;创建新笔记用 note_create;改类型/移动文件夹/置顶等用对应专门工具。",
+    "method": "noteUpdate",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 3,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID",
+        "required": true,
+        "index": 0
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "description": "新标题(可选,不传则保留原标题)",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "content",
+        "type": "string",
+        "description": "新正文(可选,不传则保留原正文;传则全量覆盖)",
+        "required": false,
+        "index": 2
+      }
+    ]
+  },
+  {
+    "name": "note_list",
+    "description": "列出所有主笔记(不含子笔记/卡片),返回笔记 ID、标题、类型、创建/更新时间。【触发场景】用户想浏览全部笔记或近期笔记(如\"我有哪些笔记\"、\"列一下所有笔记\"、\"看下最近写的笔记\")。【不适用场景】带关键字查找用 note_search;按时间/类型/标签筛选用 note_search_by_time / note_search_by_type / note_search_by_tag;某文件夹内的笔记用 folder_notes;子笔记/卡片用 note_children_list。",
+    "method": "noteList",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 0,
+    "params": []
+  },
+  {
+    "name": "note_children_list",
+    "description": "获取指定主笔记下的子笔记/附属卡片列表,返回子笔记 ID、标题、类型、时间。【触发场景】用户想看某篇笔记下挂了哪些卡片(如\"这篇笔记下有哪些待办\"\"看看会议纪要下面的卡片\"),或需要定位 schedule 类型子卡片以便调用 note_sync_schedule。【不适用场景】查看所有主笔记用 note_list;搜索笔记用 note_search;读取笔记正文用 note_read。",
+    "method": "noteChildrenList",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "parentId",
+        "type": "integer",
+        "description": "父笔记 ID;别名 parent_id / noteId / note_id 任一即可",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "parent_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 parentId 等价",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "(别名) 与 parentId 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 parentId 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "note_search",
+    "description": "根据关键词模糊搜索笔记(同时匹配标题和正文),返回命中的笔记列表。【触发场景】用户给出明确关键字/主题词想找笔记(如\"搜一下含'读书'的笔记\"、\"找下我写过的关于会议的笔记\"、\"有没有提到 XX 的笔记\")。【不适用场景】只是想浏览全部用 note_list;按时间区间筛选用 note_search_by_time;按类型(待办/思维导图等)筛选用 note_search_by_type;按标签筛选用 note_search_by_tag;搜某个文件夹内的笔记用 folder_notes。",
+    "method": "noteSearch",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 2,
+    "params": [
+      {
+        "name": "query",
+        "type": "string",
+        "description": "搜索关键词",
+        "required": true,
+        "index": 0
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "description": "最大返回数量，默认 20",
+        "required": false,
+        "index": 1
+      }
+    ]
+  },
+  {
+    "name": "note_create",
+    "description": "创建一篇全新的独立主笔记(非附属卡片),支持可选图片插入。返回新笔记 ID。【触发场景】用户明确表达\"新建/创建/记一条笔记/写一篇笔记/帮我记下来\"等创建独立笔记的意图。【不适用场景】在已有笔记下追加待办/日程/思维导图/会议/课堂/访谈/脑暴等附属卡片时改用 card_create;创建独立待办(直接出现在待办页)用 todo_create;向已存在笔记追加或替换正文用 note_write;只在已有笔记中插入图片用 note_insert_image。",
+    "method": "noteCreate",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "title",
+        "type": "string",
+        "description": "笔记标题（必填），必须是有意义的中文标题，禁止传占位符如--title/untitled/新笔记",
+        "required": true,
+        "index": 0
+      },
+      {
+        "name": "content",
+        "type": "string",
+        "description": "笔记正文内容",
+        "required": true,
+        "index": 1
+      },
+      {
+        "name": "imageUri",
+        "type": "string",
+        "description": "图片的 content:// URI、本地文件绝对路径或网络 URL，可选。传入则在笔记末尾插入图片;别名 image_uri 也接受",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "image_uri",
+        "type": "string",
+        "description": "(snake_case 别名) 与 imageUri 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "card_create",
+    "description": "在指定主笔记下创建附属卡片(待办/日程/思维导图/会议纪要/课堂笔记/访谈/脑暴),7 种类型靠 noteType 参数区分。【触发场景】用户在某篇笔记的上下文中要求\"整理成思维导图/提取待办/排个日程/写个会议纪要/做课堂笔记/整理访谈/做脑暴\",或明确说\"建个 XX 卡片\"。【不适用场景】创建不依附任何笔记的独立待办用 todo_create;创建独立主笔记用 note_create;编辑已有正文用 note_write。",
+    "method": "cardCreate",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 12,
+    "params": [
+      {
+        "name": "parentId",
+        "type": "integer",
+        "description": "父笔记 ID(目标笔记的 ID,从'## 当前场景'的'目标笔记 ID'字段取);别名 noteId / parent_id / note_id 任一即可。注意:本字段在 dispatcher 层非强制,由方法体校验,以便别名生效。",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "description": "卡片标题",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "content",
+        "type": "string",
+        "description": "卡片内容(最多 2000 字符,超出会按行截断)。只 emit 核心结构,**禁止**写完整正文复述。待办类型用 '- [ ] 要点' 一行一条不带解释;思维导图(mindmap)2-3 级子节点;日程/会议/课堂/访谈列结构性关键信息(建议 400-800 字);脑暴可达 1000 字。详细内容请保留在原笔记。",
+        "required": false,
+        "maxLength": 2000,
+        "index": 2
+      },
+      {
+        "name": "noteType",
+        "type": "string",
+        "description": "卡片类型,必须是枚举值之一: todo/schedule/mindmap/meeting/classroom/interview/brainstorm。⚠ 不要传 \"main\"(那是普通笔记类型,卡片场景用 todo)。别名 cardType / note_type / card_type 任一即可。注意:本字段在 dispatcher 层非强制,由方法体校验,以便别名生效。",
+        "required": false,
+        "index": 3
+      },
+      {
+        "name": "skip",
+        "type": "boolean",
+        "description": "为 true 时不创建卡片，表示内容与模板类型完全不匹配的强拦截场景。默认 false",
+        "required": false,
+        "index": 4
+      },
+      {
+        "name": "contentMismatch",
+        "type": "boolean",
+        "description": "为 true 时表示内容可能不匹配，正常创建卡片但标记为弱提示场景。默认 false",
+        "required": false,
+        "index": 5
+      },
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "(别名) 与 parentId 含义相同,即父笔记 ID。主参数 parentId 缺省时用此别名。",
+        "required": false,
+        "index": 6
+      },
+      {
+        "name": "cardType",
+        "type": "string",
+        "description": "(别名) 与 noteType 含义相同。主参数 noteType 缺省时用此别名。枚举: todo/schedule/mindmap/meeting/classroom/interview/brainstorm",
+        "required": false,
+        "index": 7
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 parentId 含义相同,即父笔记 ID。",
+        "required": false,
+        "index": 8
+      },
+      {
+        "name": "card_type",
+        "type": "string",
+        "description": "(snake_case 别名) 与 noteType 含义相同。枚举: todo/schedule/mindmap/meeting/classroom/interview/brainstorm",
+        "required": false,
+        "index": 9
+      },
+      {
+        "name": "parent_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 parentId 含义相同。",
+        "required": false,
+        "index": 10
+      },
+      {
+        "name": "note_type",
+        "type": "string",
+        "description": "(snake_case 别名) 与 noteType 含义相同。",
+        "required": false,
+        "index": 11
+      }
+    ]
+  },
+  {
+    "name": "card_template",
+    "description": "按需返回指定卡片类型的内容模板和格式规范。card_create 之前先调本工具拿模板,确保 content 格式符合 UI 渲染要求。【触发场景】card_create 任何卡片(todo/schedule/mindmap/meeting/classroom/interview/brainstorm)前。【不适用场景】无需创建卡片或已知模板时跳过。",
+    "method": "cardTemplate",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "noteType",
+        "type": "string",
+        "description": "卡片类型,枚举: todo/schedule/mindmap/meeting/classroom/interview/brainstorm;别名 cardType/note_type/card_type 任一即可",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "cardType",
+        "type": "string",
+        "description": "(别名) 与 noteType 等价",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_type",
+        "type": "string",
+        "description": "(snake_case 别名) 与 noteType 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "card_type",
+        "type": "string",
+        "description": "(snake_case 别名) 与 noteType 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "time_now",
+    "description": "获取当前日期/时间/星期/时间戳。无参数。【触发场景】用户询问含时间相对/绝对引用(如\"昨天/上周/2024 年/今天早上\"),配合 note_search_by_time 计算时间区间;或对话中需要当前日期作为基准。【不适用场景】无时间相关问题时不需要调用。",
+    "method": "timeNow",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 0,
+    "params": []
+  },
+  {
+    "name": "note_search_by_time",
+    "description": "按时间范围搜索笔记:区间内**新建**或**修改过**的笔记都会返回(默认排除独立待办与私密笔记,与笔记主列表口径一致),时间戳单位毫秒(东八区)。【触发场景】用户用时间维度找笔记(如\"上周写的笔记\"\"昨天记了什么\"\"2024 年的笔记\"\"今天早上写的那篇\")。【不适用场景】有明确关键词用 note_search;按类型筛选(待办/导图等)用 note_search_by_type;按标签筛选用 note_search_by_tag;浏览全部用 note_list。【返回值 changeType 口径·必须遵守】每条笔记带 changeType 字段:created=区间内新建,可正常概述其内容;modified=区间之前创建、区间内只是被修改过,此类笔记**只能提一句\"这篇有更新/改过\"**,**严禁**描述改了什么、新增了哪些内容、改了几处。原因:系统只记录整篇笔记的最后修改时间,不记录逐行改动,任何具体改动描述都是编造。统计条数时可把两类合并计数,但逐条说明时必须按上述口径区分。",
+    "method": "noteSearchByTime",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 5,
+    "params": [
+      {
+        "name": "startTime",
+        "type": "integer",
+        "description": "起始时间戳（毫秒）;别名 start_time 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "endTime",
+        "type": "integer",
+        "description": "结束时间戳（毫秒）;别名 end_time 也接受",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "description": "最大返回数量，默认 50",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "start_time",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 startTime 等价",
+        "required": false,
+        "index": 3
+      },
+      {
+        "name": "end_time",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 endTime 等价",
+        "required": false,
+        "index": 4
+      }
+    ]
+  },
+  {
+    "name": "note_search_by_type",
+    "description": "按笔记类型筛选,可用类型:main/todo/mindmap/schedule/meeting/classroom/interview/brainstorm。【触发场景】用户按类型找笔记(如\"我的待办笔记有哪些\"\"看看思维导图\"\"找下会议纪要\")。【不适用场景】有关键词用 note_search;按时间找用 note_search_by_time;按标签找用 note_search_by_tag;浏览全部用 note_list。",
+    "method": "noteSearchByType",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 3,
+    "params": [
+      {
+        "name": "noteType",
+        "type": "string",
+        "description": "笔记类型：main/todo/mindmap/schedule/meeting/classroom/interview/brainstorm;别名 note_type 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "description": "最大返回数量，默认 50",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_type",
+        "type": "string",
+        "description": "(snake_case 别名) 与 noteType 等价",
+        "required": false,
+        "index": 2
+      }
+    ]
+  },
+  {
+    "name": "note_search_by_tag",
+    "description": "按标签搜索笔记(默认排除独立待办与私密笔记,与笔记主列表口径一致),标签为固定枚举:工作/学习/生活/创意/其他,传其他值会失败。【触发场景】用户按标签/分类找笔记(如\"工作相关的笔记\"\"学习标签下的\"\"生活类笔记有哪些\")。【不适用场景】有关键词用 note_search;按时间找用 note_search_by_time;按类型找用 note_search_by_type;按文件夹找用 folder_notes。",
+    "method": "noteSearchByTag",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 2,
+    "params": [
+      {
+        "name": "tag",
+        "type": "string",
+        "description": "标签名称：工作/学习/生活/创意/其他",
+        "required": true,
+        "index": 0
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "description": "最大返回数量，默认 50",
+        "required": false,
+        "index": 1
+      }
+    ]
+  },
+  {
+    "name": "podcast_search",
+    "description": "查询用户笔记里已生成完成的 AI 播客(播客子笔记),支持按关键词/时间范围过滤,返回列表含播客摘要、所属主笔记 ID 及所有资源 URI。【触发场景】用户询问自己保存的播客(如\"我笔记里保存的播客有哪些\"\"上周生成的播客\"\"深度分析类播客\"\"最近听的播客\")。【不适用场景】读取某条播客所属主笔记的正文用 note_read(传 parentId);按类型/标签/时间搜普通笔记用对应 note_search_by_*;查看主笔记下的播客卡片列表用 note_children_list。【返回字段】除通用 id/title/noteType/updatedAt 外,额外含: parentId(主笔记 ID,可直接传给 note_read)、podcastId、summary(播客摘要文本)、durationMs(音频时长,毫秒)、category(分类源字符串)、playState(unplayed|in_progress|completed)、source、created_at(生成时间毫秒,与 Provider Cursor 同名 snake_case)、audioUrl(音频 content:// URI)、coverThumbUrl(封面缩略图 content:// URI)、transcriptUrl(完整文稿 content:// URI)、lrcUrl(LRC 字幕 content:// URI)、noteUrl(主笔记 content:// URI,跳转编辑器用)。URI 需通过 ContentProvider openFile 打开,访问方需在 PodcastCallerVerifier 白名单内。",
+    "method": "podcastSearch",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 6,
+    "params": [
+      {
+        "name": "keyword",
+        "type": "string",
+        "description": "关键词,匹配标题或分类;为空/不传则返回全部",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "startTime",
+        "type": "integer",
+        "description": "起始时间戳(毫秒);别名 start_time 也接受",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "endTime",
+        "type": "integer",
+        "description": "结束时间戳(毫秒);别名 end_time 也接受",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "description": "最大返回数量,默认 20,硬上限 100(传入更大值静默降为 100)",
+        "required": false,
+        "index": 3
+      },
+      {
+        "name": "start_time",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 startTime 等价",
+        "required": false,
+        "index": 4
+      },
+      {
+        "name": "end_time",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 endTime 等价",
+        "required": false,
+        "index": 5
+      }
+    ]
+  },
+  {
+    "name": "folder_list",
+    "description": "获取笔记应用中所有文件夹列表,返回文件夹 ID 和名称。【触发场景】用户想了解自己有哪些文件夹/分类(如\"我有哪些文件夹\"、\"列一下所有分类\");以及在调用 note_move_to_folder 移动笔记前,必须先用本工具拿到目标文件夹 ID。【不适用场景】查看某个文件夹**内**的笔记用 folder_notes;查看未归类的笔记用 folder_uncategorized;查看所有笔记(跨文件夹)用 note_list。",
+    "method": "folderList",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 0,
+    "params": []
+  },
+  {
+    "name": "folder_notes",
+    "description": "获取指定文件夹内的笔记列表。【触发场景】用户想看某个文件夹里有什么(如\"工作文件夹里有哪些笔记\"\"旅行分类下有几篇\")。【不适用场景】查看所有文件夹列表用 folder_list;查看全部笔记(跨文件夹)用 note_list;查看未归类的用 folder_uncategorized。",
+    "method": "folderNotes",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 2,
+    "params": [
+      {
+        "name": "folderId",
+        "type": "integer",
+        "description": "文件夹 ID;别名 folder_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "folder_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 folderId 等价",
+        "required": false,
+        "index": 1
+      }
+    ]
+  },
+  {
+    "name": "folder_uncategorized",
+    "description": "获取所有未归入任何文件夹的主笔记列表。【触发场景】用户想看哪些笔记还没分类(如\"哪些笔记没有归类\"\"未分类的笔记有哪些\"\"还有多少没整理的\")。【不适用场景】查看某个文件夹内的笔记用 folder_notes;查看全部笔记用 note_list;查看文件夹列表用 folder_list。",
+    "method": "folderUncategorized",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 0,
+    "params": []
+  },
+  {
+    "name": "folder_create",
+    "description": "创建文件夹。如果同名文件夹已存在则直接返回已有文件夹的 ID（幂等）。",
+    "method": "folderCreate",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 1,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "description": "文件夹名称",
+        "required": true,
+        "index": 0
+      }
+    ]
+  },
+  {
+    "name": "note_batch_move_to_folder",
+    "description": "批量移动多篇笔记到指定文件夹。适用于一次性将多篇笔记归入同一文件夹的场景。",
+    "method": "noteBatchMoveToFolder",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "noteIds",
+        "type": "string",
+        "description": "笔记 ID 列表，逗号分隔（如 \"123,456,789\"）;别名 note_ids 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "folderId",
+        "type": "integer",
+        "description": "目标文件夹 ID（通过 folder_list 或 folder_create 获取）;别名 folder_id 也接受",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_ids",
+        "type": "string",
+        "description": "(snake_case 别名) 与 noteIds 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "folder_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 folderId 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "note_move_to_folder",
+    "description": "把笔记移入指定文件夹或移出(放到未分类)。folderId 不传则移出当前文件夹。【触发场景】用户要求移动/归档/分类笔记(如\"把这篇放到工作文件夹\"\"归到旅行分类里\"\"从文件夹移出来\")。调用前需先 folder_list 获取目标文件夹 ID。【不适用场景】只是查看文件夹列表用 folder_list;置顶笔记用 note_pin。",
+    "method": "noteMoveToFolder",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID;别名 note_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "folderId",
+        "type": "integer",
+        "description": "目标文件夹 ID。不传或为空则从当前文件夹移出，放到未分类;别名 folder_id 也接受",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 noteId 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "folder_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 folderId 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "note_pin",
+    "description": "将指定笔记置顶或取消置顶,等同于在笔记列表长按笔记选择置顶。【触发场景】用户明确表达置顶/取消置顶意图(如\"把这条笔记置顶\"、\"钉在最上面\"、\"置顶这条笔记\"、\"取消这篇的置顶\")。【不适用场景】移动笔记到其他文件夹用 note_move_to_folder;本工具仅影响列表排序,不能用于收藏、加密或长期保护内容。",
+    "method": "notePin",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID;别名 note_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "isPinned",
+        "type": "boolean",
+        "description": "true 置顶，false 取消置顶;别名 is_pinned 也接受",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 noteId 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "is_pinned",
+        "type": "boolean",
+        "description": "(snake_case 别名) 与 isPinned 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  },
+  {
+    "name": "todo_create",
+    "description": "创建独立待办卡片,直接出现在待办页面(不依附于任何笔记)。内容每行一条 '- [ ] 文本' 格式。【触发场景】用户想建独立的待办/任务/清单,且不是基于某篇笔记(如\"建个待办买牛奶\"\"加条待办周五交报告\"\"帮我列个购物清单\")。【不适用场景】在某篇笔记下追加待办卡片用 card_create(noteType=todo);创建独立笔记用 note_create;创建日程/提醒走日历工具而非本工具。",
+    "method": "todoCreate",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 2,
+    "params": [
+      {
+        "name": "title",
+        "type": "string",
+        "description": "待办标题",
+        "required": true,
+        "index": 0
+      },
+      {
+        "name": "content",
+        "type": "string",
+        "description": "待办内容，使用 '- [ ] 文本' 格式，多项用换行分隔",
+        "required": true,
+        "index": 1
+      }
+    ]
+  },
+  {
+    "name": "note_sync_schedule",
+    "description": "将行程规划卡片(noteType=schedule)中的日程同步到系统日历,或取消已同步日程。cancel=true 时取消。【触发场景】用户要把笔记里的日程同步到手机日历(如\"把这个行程加到日历\"\"同步到日历\"\"从日历取消这个日程\")。调用前需通过 note_children_list 找到 schedule 类型的子卡片 ID。【不适用场景】直接创建系统日历日程用日历工具(calendar__create_event);创建日程卡片用 card_create(noteType=schedule);本工具只做\"笔记→日历\"的同步。",
+    "method": "noteSyncSchedule",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 3,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "行程规划卡片的笔记 ID（noteType 为 schedule 的子笔记）;别名 note_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "cancel",
+        "type": "boolean",
+        "description": "true 取消已同步的日程，false 或不传则同步到日历",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 noteId 等价",
+        "required": false,
+        "index": 2
+      }
+    ]
+  },
+  {
+    "name": "rollback_operation",
+    "description": "查看或恢复 AI 之前对笔记的修改历史。action=list 列出版本,action=restore 恢复指定版本,action=restore_latest 恢复最近一次。【触发场景】用户想撤销 AI 的改动(如\"撤销刚才的修改\"\"回到上一版\"\"恢复之前那版笔记\")。【不适用场景】编辑/重写正文用 note_write;本工具只能恢复 AI 的修改历史,用户手动编辑的不在范围内。",
+    "method": "rollbackOperation",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 3,
+    "params": [
+      {
+        "name": "action",
+        "type": "string",
+        "description": "list = 列出可恢复的历史版本；restore = 恢复到指定版本；restore_latest = 直接恢复最近一次修改（用户说撤销上一次/上一条/上回等指向最近一次时使用）",
+        "required": true,
+        "index": 0
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "笔记 ID，传入则只返回该笔记的历史版本",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "snapshot_id",
+        "type": "string",
+        "description": "要恢复的版本 ID，action 为 restore 时必填，从 list 结果中获取",
+        "required": false,
+        "index": 2
+      }
+    ]
+  },
+  {
+    "name": "note_insert_image",
+    "description": "向指定笔记中插入图片,支持本地文件绝对路径和网络 URL,图片追加到笔记末尾。【触发场景】用户要往已有笔记里加图片(如\"把这张图插到笔记里\"\"往这篇笔记加张照片\")。【不适用场景】创建新笔记同时带图片用 note_create(image_uri 参数);编辑/替换正文用 note_write(不要用 write 写图片 URL);创建卡片用 card_create。",
+    "method": "noteInsertImage",
+    "class": "com.miui.notes.agent.tool.provider.NoteToolService",
+    "paramCount": 4,
+    "params": [
+      {
+        "name": "noteId",
+        "type": "integer",
+        "description": "笔记 ID;别名 note_id 也接受",
+        "required": false,
+        "index": 0
+      },
+      {
+        "name": "imageSource",
+        "type": "string",
+        "description": "图片来源：本地文件绝对路径（如 /sdcard/Download/photo.jpg）或网络 URL（如 https://example.com/image.jpg）;别名 image_source 也接受",
+        "required": false,
+        "index": 1
+      },
+      {
+        "name": "note_id",
+        "type": "integer",
+        "description": "(snake_case 别名) 与 noteId 等价",
+        "required": false,
+        "index": 2
+      },
+      {
+        "name": "image_source",
+        "type": "string",
+        "description": "(snake_case 别名) 与 imageSource 等价",
+        "required": false,
+        "index": 3
+      }
+    ]
+  }
+]

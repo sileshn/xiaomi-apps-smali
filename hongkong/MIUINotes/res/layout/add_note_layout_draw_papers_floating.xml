@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ll_papers" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/add_handwrite_floating_paper_margin_top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/creation_tool_more_action_bg_solid" android:layout_width="62.0dp" android:layout_height="80.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_gravity="center" android:id="@id/fl_check_solid" android:padding="6.0dp" android:layout_width="62.0dp" android:layout_height="80.0dp">
+            <ImageView android:id="@id/iv_paper_solid" android:layout_width="50.0dp" android:layout_height="68.0dp" android:src="@drawable/bg_papar_solid_no" android:contentDescription="@string/creation_setting_show_solid" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/creation_tool_more_action_bg_dot" android:layout_width="62.0dp" android:layout_height="80.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/creation_tool_more_action_bg_line" app:layout_constraintStart_toEndOf="@id/creation_tool_more_action_bg_solid" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_gravity="center" android:id="@id/fl_check_dot" android:padding="6.0dp" android:layout_width="62.0dp" android:layout_height="80.0dp">
+            <ImageView android:id="@id/iv_paper_dot" android:layout_width="50.0dp" android:layout_height="68.0dp" android:src="@drawable/bg_paper_dot_no" android:contentDescription="@string/creation_setting_show_dot" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/creation_tool_more_action_bg_line" android:layout_width="62.0dp" android:layout_height="80.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/creation_tool_more_action_bg_grid" app:layout_constraintStart_toEndOf="@id/creation_tool_more_action_bg_dot" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_gravity="center" android:id="@id/fl_check_line" android:padding="6.0dp" android:layout_width="62.0dp" android:layout_height="80.0dp">
+            <ImageView android:id="@id/iv_paper_line" android:layout_width="50.0dp" android:layout_height="68.0dp" android:src="@drawable/bg_paper_line_no" android:contentDescription="@string/creation_setting_show_line" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/creation_tool_more_action_bg_grid" android:layout_width="62.0dp" android:layout_height="80.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_gravity="center" android:id="@id/fl_check_grid" android:padding="6.0dp" android:layout_width="62.0dp" android:layout_height="80.0dp">
+            <ImageView android:id="@id/iv_paper_grid" android:layout_width="50.0dp" android:layout_height="68.0dp" android:src="@drawable/bg_paper_grid_no" android:contentDescription="@string/creation_setting_show_grid" />
+        </FrameLayout>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_start" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_begin="58.0dp" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_end" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_end="58.0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

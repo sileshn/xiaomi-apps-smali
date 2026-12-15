@@ -1,0 +1,13 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+import "point-data.proto";
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "PageFileIndexSectionProto";
+
+message PageFileIndexSection {
+  map<int32, string> page = 1;
+}

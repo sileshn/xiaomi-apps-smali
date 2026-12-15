@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="?actionBarShareIcon" android:id="@id/action_share" android:title="分享" android:showAsAction="always" />
+        <item android:icon="?actionBarSettingIcon" android:id="@id/action_more" android:title="更多" android:showAsAction="always" />
+    </group>
+</menu>

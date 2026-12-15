@@ -1,0 +1,14 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "FileHeaderSectionProto";
+
+message FileHeaderSection {
+  int32 version = 1;
+  int64 lastModifyTime = 2;
+  int64 createdTime = 3;
+}

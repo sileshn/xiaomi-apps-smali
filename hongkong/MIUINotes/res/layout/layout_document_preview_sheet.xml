@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:background="@color/document_preview_sheet_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56.0dp" android:layout_alignParentTop="true" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:paddingVertical="8.0dp">
+        <TextView android:textSize="18.0sp" android:textColor="@color/document_preview_tab_text_selected" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" android:layout_marginStart="48.0dp" android:layout_marginEnd="48.0dp" />
+        <ImageView android:id="@id/btn_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_document_preview_close" android:layout_centerVertical="true" android:contentDescription="@string/creation_tool_back" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/preview_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_bar" />
+</RelativeLayout>

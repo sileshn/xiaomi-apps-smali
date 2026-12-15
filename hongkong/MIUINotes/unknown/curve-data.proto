@@ -1,0 +1,25 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+import "point-data.proto";
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "CurveDataProto";
+
+message CurveData {
+  int32 penType = 1;
+  int32 penColor = 2;
+  float curveSaveWidth = 3;
+  float tipSize = 4;
+  float rotateDegrees = 5;
+  int32 penAlpha = 6;
+  int32 id = 7;
+  int32 penColorWheel = 8;
+  float sensitivity = 9;
+  bool isMathResult = 10;
+  repeated PointData point = 11;
+  string strokeId = 12;
+  string mathBlockId = 13;
+}

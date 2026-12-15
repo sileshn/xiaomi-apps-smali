@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="attachment_chooser">
+        <item>Cámara</item>
+        <item>Galería</item>
+    </string-array>
+    <string-array name="big_screen_layouts">
+        <item>@string/setting_big_screen_layout_columns</item>
+        <item>@string/setting_big_screen_layout_flat</item>
+    </string-array>
+    <string-array name="contact_entries">
+        <item>Nombre</item>
+        <item>Alias</item>
+        <item>Teléfono</item>
+        <item>Email</item>
+        <item>Empresa</item>
+        <item>MI</item>
+        <item>Teléfono SIP</item>
+        <item>Cumpleaños</item>
+        <item>Página web</item>
+        <item>Dirección</item>
+        <item>Nota</item>
+    </string-array>
+    <string-array name="font_size_names">
+        <item>Pequeña</item>
+        <item>Mediana</item>
+        <item>Grande</item>
+        <item>Enorme</item>
+    </string-array>
+    <string-array name="note_sort_way">
+        <item>Por fecha de creación</item>
+        <item>Por fecha de modificación</item>
+    </string-array>
+    <string-array name="setting_phone_note_layout_way">
+        <item>@string/action_mode_switcher_list_description</item>
+        <item>@string/action_mode_switcher_grid_description</item>
+    </string-array>
+    <string-array name="translate_language_array">
+        <item>Chino simplificado</item>
+        <item>Inglés</item>
+        <item>Azerbaiyano</item>
+        <item>Malayo</item>
+        <item>Checo</item>
+        <item>Alemán</item>
+        <item>Español</item>
+        <item>Francés</item>
+        <item>Indonesio</item>
+        <item>Italiano</item>
+        <item>Húngaro</item>
+        <item>Holandés</item>
+        <item>Uzbeko</item>
+        <item>Pulir</item>
+        <item>Portugués</item>
+        <item>Rumano</item>
+        <item>Eslovaco</item>
+        <item>Vietnamita</item>
+        <item>Turco</item>
+        <item>Griego</item>
+        <item>Kazajo</item>
+        <item>Ruso</item>
+        <item>Árabe</item>
+        <item>Hindi</item>
+        <item>Tailandés</item>
+        <item>Birmano</item>
+        <item>Coreano</item>
+        <item>Japonés</item>
+        <item>Traditional Chinese (Taiwan region)</item>
+        <item>Traditional Chinese (Hong Kong)</item>
+        <item>Filipino</item>
+    </string-array>
+</resources>

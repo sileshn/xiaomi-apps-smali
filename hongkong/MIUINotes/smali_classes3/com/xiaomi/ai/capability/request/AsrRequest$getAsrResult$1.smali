@@ -1,0 +1,90 @@
+.class final Lcom/xiaomi/ai/capability/request/AsrRequest$getAsrResult$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ltt/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/xiaomi/ai/capability/request/AsrRequest;->getAsrResult(Ljava/lang/String;Ljava/util/List;ZLjava/lang/String;JZIJZLcom/xiaomi/ai/capability/request/TransCallback;)Lcom/xiaomi/ai/capability/request/Cancelable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ltt/f;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0010\u0004\u001a\u00020\u00002\u0006\u0010\u0001\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0002\u0010\u0003"
+    }
+    d2 = {
+        "Lru/e0;",
+        "it",
+        "accept",
+        "(Lru/e0;)V",
+        "<anonymous>"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $callback:Lcom/xiaomi/ai/capability/track/FileTranscribeTrackCallback;
+
+
+# direct methods
+.method public constructor <init>(Lcom/xiaomi/ai/capability/track/FileTranscribeTrackCallback;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/xiaomi/ai/capability/request/AsrRequest$getAsrResult$1;->$callback:Lcom/xiaomi/ai/capability/track/FileTranscribeTrackCallback;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic accept(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lru/e0;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/ai/capability/request/AsrRequest$getAsrResult$1;->accept(Lru/e0;)V
+
+    return-void
+.end method
+
+.method public final accept(Lru/e0;)V
+    .locals 1
+
+    const-string v0, "it"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    iget-object p0, p0, Lcom/xiaomi/ai/capability/request/AsrRequest$getAsrResult$1;->$callback:Lcom/xiaomi/ai/capability/track/FileTranscribeTrackCallback;
+
+    invoke-virtual {p0}, Lcom/xiaomi/ai/capability/track/FileTranscribeTrackCallback;->onStart()V
+
+    return-void
+.end method

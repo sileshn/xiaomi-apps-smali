@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/import_menu_root" android:paddingTop="4.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/menu_import_image" android:background="@drawable/bg_list_item_pressable_rect" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="28.0dp" android:paddingVertical="10.0dp">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_import_image" android:importantForAccessibility="no" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+            <TextView android:textSize="17.0sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/handwrite_insert_photo" android:textFontWeight="500" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/handwrite_insert_photo_subtitle" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/menu_import_audio" android:background="@drawable/bg_list_item_pressable_rect" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingHorizontal="28.0dp" android:paddingVertical="10.0dp">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_menu_voice" android:importantForAccessibility="no" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+            <TextView android:textSize="17.0sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/handwrite_insert_audio" android:textFontWeight="500" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/handwrite_insert_audio_subtitle" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/menu_import_file" android:background="@drawable/bg_list_item_pressable_rect" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingHorizontal="28.0dp" android:paddingVertical="10.0dp">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_import_file" android:importantForAccessibility="no" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+            <TextView android:textSize="17.0sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu_import_file" android:textFontWeight="500" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/import_menu_file_desc" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/menu_import_url" android:background="@drawable/bg_list_item_pressable_rect" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingHorizontal="28.0dp" android:paddingVertical="10.0dp">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_import_url" android:importantForAccessibility="no" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp">
+            <TextView android:textSize="17.0sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu_import_url" android:textFontWeight="500" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/import_menu_url_desc" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

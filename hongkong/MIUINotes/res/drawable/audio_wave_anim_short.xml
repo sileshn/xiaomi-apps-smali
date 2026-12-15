@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/$audio_wave_anim_short__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="1_1" android:animation="@drawable/$audio_wave_anim_short__1" />
+    <target android:name="1_5" android:animation="@drawable/$audio_wave_anim_short__2" />
+    <target android:name="1_4" android:animation="@drawable/$audio_wave_anim_short__3" />
+    <target android:name="1_3" android:animation="@drawable/$audio_wave_anim_short__4" />
+    <target android:name="1_2" android:animation="@drawable/$audio_wave_anim_short__5" />
+</animated-vector>

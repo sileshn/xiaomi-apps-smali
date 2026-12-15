@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/settings_footer_brand_padding_top" android:paddingBottom="@dimen/settings_footer_brand_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:baselineAligned="false" android:minHeight="@dimen/settings_footer_brand_icon_box_height">
+        <FrameLayout android:layout_gravity="center_vertical" android:layout_width="@dimen/settings_footer_brand_icon_box_width" android:layout_height="@dimen/settings_footer_brand_icon_box_height" android:importantForAccessibility="no">
+            <ImageView android:layout_gravity="start|top" android:id="@id/settings_footer_brand_icon" android:layout_width="@dimen/settings_footer_brand_icon_size" android:layout_height="@dimen/settings_footer_brand_icon_size" android:src="@drawable/ic_settings_footer_brand" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/settings_footer_brand_text_size" android:textColor="@color/settings_footer_brand_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/settings_footer_brand_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/settings_footer_brand_icon_box_height" android:text="@string/settings_footer_brand_text" android:maxLines="2" android:includeFontPadding="false" android:layout_marginStart="@dimen/settings_footer_brand_icon_gap" />
+    </LinearLayout>
+</LinearLayout>

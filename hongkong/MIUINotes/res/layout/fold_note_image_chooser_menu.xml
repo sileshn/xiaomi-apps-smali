@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:background="@color/dialog_root_bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.support.cardview.CardView android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/pad_pop_menu_bg_color" app:cardCornerRadius="16.0dp" app:cardElevation="10.0dp">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/pad_note_pop_menu_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:minWidth="186.0dp">
+            <TextView android:enabled="true" android:textSize="@dimen/pop_menu_item_text_size" android:textColor="@color/pad_note_popmenu_item_text_color" android:gravity="start|center" android:id="@id/chooser_gallery" android:background="@drawable/pad_note_pop_menu_item_head_bg" android:paddingTop="16.0dp" android:layout_width="match_parent" android:layout_height="66.0dp" android:text="@string/pad_insert_image_menu_select_from_pad_gallery" android:fontFamily="mipro-medium" android:paddingStart="27.0dp" android:paddingEnd="27.0dp" />
+            <TextView android:enabled="true" android:textSize="@dimen/pop_menu_item_text_size" android:textColor="@color/pad_note_popmenu_item_text_color" android:gravity="start|center" android:id="@id/chooser_camera" android:background="@drawable/pad_note_pop_menu_item_foot_bg" android:paddingBottom="18.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="66.0dp" android:text="@string/pad_insert_image_menu_take_photo_by_pad" android:fontFamily="mipro-medium" android:paddingStart="27.0dp" android:paddingEnd="27.0dp" />
+        </LinearLayout>
+    </com.miui.support.cardview.CardView>
+</FrameLayout>

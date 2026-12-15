@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="4.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/table_container" android:background="@drawable/bg_open_source_table" android:clipChildren="true" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_gravity="center_vertical" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Component" android:layout_weight="1.0" android:lineSpacingMultiplier="1.5" />
+            <View android:background="@color/divider" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_gravity="center_vertical" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="License" android:layout_weight="0.7" android:lineSpacingMultiplier="1.5" />
+        </LinearLayout>
+        <View android:background="@color/divider" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_open_source_components" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</LinearLayout>

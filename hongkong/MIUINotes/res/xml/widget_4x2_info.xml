@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:minWidth="@dimen/widget_4x2_width" android:minHeight="@dimen/widget_4x2_height" android:initialLayout="@layout/widget_note_4x2" android:previewImage="@drawable/desktop_widget"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

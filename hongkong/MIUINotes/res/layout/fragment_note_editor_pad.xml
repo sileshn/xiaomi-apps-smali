@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/pad_editor_split_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/pad_editor_content_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/fragment_note_editor" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="end" android:id="@id/ai_chat_panel_container" android:background="@drawable/bg_ai_chat_panel" android:visibility="gone" android:clipChildren="true" android:layout_width="@dimen/ai_chat_panel_width" android:layout_height="match_parent" android:layout_marginTop="?android:actionBarSize" android:layout_marginBottom="@dimen/ai_chat_panel_margin_bottom" android:layout_marginEnd="@dimen/ai_chat_panel_margin_bottom" />
+</FrameLayout>

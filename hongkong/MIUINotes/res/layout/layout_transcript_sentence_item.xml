@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/speaker_header" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textColor="#000000" android:gravity="center" android:id="@id/tv_speaker_tag" android:background="@drawable/bg_speaker_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:fontFeatureSettings="tnum" android:paddingHorizontal="8.0dp" android:paddingVertical="2.5dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_tertiary" android:id="@id/tv_timestamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" />
+        <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_bookmark_flag" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_bookmark_flag_inactive" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/text_primary" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="firstStrong" android:textAlignment="viewStart" android:lineHeight="24.0sp" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:id="@id/tv_translation" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:textDirection="firstStrong" android:textAlignment="viewStart" android:lineHeight="24.0sp" />
+    <com.google.android.flexbox.FlexboxLayout android:id="@id/ll_photos" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:flexWrap="wrap" app:justifyContent="flex_start" />
+</LinearLayout>

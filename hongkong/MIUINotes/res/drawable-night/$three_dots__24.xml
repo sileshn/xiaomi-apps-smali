@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:ordering="together"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@drawable/$three_dots__25" android:duration="200" android:startOffset="0" android:repeatCount="infinite" android:valueFrom="1" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleX" />
+    <objectAnimator android:interpolator="@drawable/$three_dots__26" android:duration="200" android:startOffset="0" android:repeatCount="infinite" android:valueFrom="1" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleY" />
+    <objectAnimator android:interpolator="@drawable/$three_dots__27" android:duration="259" android:startOffset="200" android:repeatCount="infinite" android:valueFrom="1" android:valueTo="1.1" android:valueType="floatType" android:propertyName="scaleX" />
+    <objectAnimator android:interpolator="@drawable/$three_dots__28" android:duration="259" android:startOffset="200" android:repeatCount="infinite" android:valueFrom="1" android:valueTo="1.1" android:valueType="floatType" android:propertyName="scaleY" />
+    <objectAnimator android:interpolator="@drawable/$three_dots__29" android:duration="407" android:startOffset="459" android:repeatCount="infinite" android:valueFrom="1.1" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleX" />
+    <objectAnimator android:interpolator="@drawable/$three_dots__30" android:duration="407" android:startOffset="459" android:repeatCount="infinite" android:valueFrom="1.1" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleY" />
+</set>

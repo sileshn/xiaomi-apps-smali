@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_cover_selection" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/creation_page_select_bg_color" android:id="@id/tv_cover_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/creation_setting_select_cover" android:fontFamily="sans-serif" />
+    <HorizontalScrollView android:id="@id/hsv_covers" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:overScrollMode="never">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_covers_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+</LinearLayout>

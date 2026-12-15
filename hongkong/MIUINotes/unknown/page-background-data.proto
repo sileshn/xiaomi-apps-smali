@@ -1,0 +1,24 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "PageBackgroundDataProto";
+
+message PageBackgroundData {
+  bool bgGridConfig = 1;
+  int32 bgLineColor = 2;
+  int32 bgPointColor = 3;
+  int32 bgLineInterval = 4;
+  int32 bgPointInterval = 5;
+  int32 bgLineWidth = 6;
+  int32 bgPointRadius = 7;
+  bool isDottedLine = 8;
+  int64 bgDottedLine = 9;
+  int64 bgLineMargin = 10;
+  int64 bgPointMargin = 11;
+  string bgImage = 12;
+  int32 bgImageMode = 13;
+}

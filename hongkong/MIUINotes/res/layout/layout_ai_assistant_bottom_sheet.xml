@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ai_bottom_sheet_root" android:background="@color/note_detail_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ai_panel_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/text_quaternary" android:ellipsize="end" android:gravity="center" android:id="@id/tv_ai_disclaimer_single_line_anchor" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="33.0dp" android:text="@string/ai_generated_disclaimer" android:maxLines="1" android:singleLine="true" android:fontFamily="@string/miuix_font_style_misans_regular_font_family" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/text_quaternary" android:gravity="center" android:id="@id/tv_ai_disclaimer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="33.0dp" android:text="@string/ai_generated_disclaimer" android:fontFamily="@string/miuix_font_style_misans_regular_font_family" app:layout_constraintEnd_toStartOf="@id/btn_ai_panel_close" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageButton android:id="@id/btn_ai_panel_close" android:background="@android:color/transparent" android:padding="6.0dp" android:visibility="gone" android:layout_width="@dimen/ai_chat_panel_close_btn_size" android:layout_height="@dimen/ai_chat_panel_close_btn_size" android:src="@drawable/ic_close" android:contentDescription="@string/cd_btn_close" app:layout_constraintBottom_toBottomOf="@id/tv_ai_disclaimer_single_line_anchor" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tv_ai_disclaimer_single_line_anchor" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_chat" android:background="@color/note_detail_bg" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:paddingHorizontal="16.0dp" />
+            </LinearLayout>
+            <TextView android:textSize="16.0sp" android:textColor="@color/note_detail_text_tertiary" android:layout_gravity="center" android:id="@id/tv_empty_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_assistant_empty_hint" />
+            <include layout="@layout/layout_empty_state_guide" />
+        </FrameLayout>
+        <HorizontalScrollView android:id="@id/template_tags_scroll" android:background="@color/note_detail_bg" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+            <LinearLayout android:orientation="horizontal" android:id="@id/template_tags_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="8.0dp" />
+        </HorizontalScrollView>
+        <com.miui.notes.notesui.feature.common.voicemodule.InputBarView android:id="@id/input_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="24.0dp" android:layout_marginHorizontal="16.0dp" />
+    </LinearLayout>
+    <com.miui.notes.notesui.feature.common.voicemodule.SpeechOverlayView android:id="@id/speech_overlay" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

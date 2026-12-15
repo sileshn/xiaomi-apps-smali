@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_pad_bottombar_create_text" android:id="@id/menu_create_text" android:title="@string/handwrite_insert_text" />
+    <item android:icon="@drawable/ic_pad_bottombar_create_handwrite" android:id="@id/menu_create_handwrite" android:title="@string/handwrite_insert_handwrite" />
+    <item android:icon="@drawable/ic_pad_bottombar_create_canvas" android:id="@id/menu_create_canvas" android:title="@string/handwrite_insert_canvas" />
+</menu>

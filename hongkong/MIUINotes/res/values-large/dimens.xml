@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_config_prefDialogWidth">440.0dp</dimen>
+    <dimen name="abc_dialog_fixed_height_major">60.000004%</dimen>
+    <dimen name="abc_dialog_fixed_height_minor">90.0%</dimen>
+    <dimen name="abc_dialog_fixed_width_major">60.000004%</dimen>
+    <dimen name="abc_dialog_fixed_width_minor">90.0%</dimen>
+    <dimen name="abc_dialog_min_width_major">55.000008%</dimen>
+    <dimen name="abc_dialog_min_width_minor">79.99999%</dimen>
+    <dimen name="miuix_search_cancel_button_size">14.0sp</dimen>
+    <dimen name="miuix_search_cancel_padding_bottom">9.779999dp</dimen>
+    <dimen name="miuix_search_compose_divider_height">41.78dp</dimen>
+    <dimen name="miuix_search_compose_divider_width">0.44000006dp</dimen>
+    <dimen name="miuix_search_container_margin_start">23.109985dp</dimen>
+    <dimen name="miuix_search_edit_text_size">13.0sp</dimen>
+    <dimen name="miuix_search_flexbox_height">36.439972dp</dimen>
+    <dimen name="miuix_search_flexbox_item_marginEnd">13.329987dp</dimen>
+    <dimen name="miuix_search_flexbox_margin_vertical">6.669983dp</dimen>
+    <dimen name="miuix_search_flexbox_padding_horizontal">20.449982dp</dimen>
+    <dimen name="miuix_search_flexbox_text_size">13.329987dp</dimen>
+    <dimen name="miuix_search_history_item_padding">18.21997dp</dimen>
+    <dimen name="miuix_search_history_item_text_size">17.0dp</dimen>
+    <dimen name="miuix_search_input_bg_height">42.0dp</dimen>
+    <dimen name="miuix_search_input_bg_radius">68.0dp</dimen>
+    <dimen name="miuix_search_list_padding_horizontal">23.109985dp</dimen>
+    <dimen name="miuix_search_recommendation_group_title_text_size">@dimen/miuix_font_size_footnote2</dimen>
+    <dimen name="miuix_search_recommendation_item_del_height">22.21997dp</dimen>
+    <dimen name="miuix_search_recommendation_item_del_margin">4.4499817dp</dimen>
+    <dimen name="miuix_search_recommendation_item_del_padding">18.669983dp</dimen>
+    <dimen name="miuix_search_recommendation_item_del_width">22.21997dp</dimen>
+</resources>

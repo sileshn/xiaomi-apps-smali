@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/group_main">
+        <item android:icon="@drawable/ic_menu_switch_view" android:id="@id/menu_switch_view" android:title="@string/menu_switch_view">
+            <menu>
+                <item android:id="@id/menu_view_list" android:checked="true" android:title="@string/menu_view_list" android:checkable="true" />
+                <item android:id="@id/menu_view_grid" android:title="@string/menu_view_grid" android:checkable="true" />
+            </menu>
+        </item>
+        <item android:icon="@drawable/ic_menu_sort_method" android:id="@id/menu_sort_method" android:title="@string/menu_sort_method">
+            <menu>
+                <item android:id="@id/menu_sort_modified" android:checked="true" android:title="@string/menu_sort_modified" android:checkable="true" />
+                <item android:id="@id/menu_sort_created" android:title="@string/menu_sort_created" android:checkable="true" />
+                <item android:id="@id/menu_sort_newest_first" android:checked="true" android:title="@string/menu_sort_newest_first" android:checkable="true" />
+                <item android:id="@id/menu_sort_oldest_first" android:title="@string/menu_sort_oldest_first" android:checkable="true" />
+            </menu>
+        </item>
+        <item android:icon="@drawable/ic_menu_filter_source" android:id="@id/menu_filter_source" android:title="@string/menu_filter_source">
+            <menu>
+                <item android:id="@id/menu_filter_all" android:checked="true" android:title="@string/menu_filter_all" android:checkable="true" />
+                <item android:id="@id/menu_filter_user_created" android:title="@string/menu_filter_user_created" android:checkable="true" />
+                <item android:id="@id/menu_filter_ai_created" android:title="@string/menu_filter_ai_created" android:checkable="true" />
+                <item android:id="@id/menu_filter_podcast" android:title="@string/menu_filter_podcast" android:checkable="true" />
+            </menu>
+        </item>
+    </group>
+</menu>

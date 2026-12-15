@@ -1,0 +1,12 @@
+package todoappconfig;
+
+option optimize_for = LITE_RUNTIME;
+option java_package = "com.miui.notes.backup";
+option java_outer_classname = "TodoAppConfigProtos";
+
+message AppConfig {
+  optional string EnableFloatMode = 1;
+  optional string FinishShowMode = 2;
+  optional string AlertMode = 3;
+  optional int32 SortMode = 4;
+}

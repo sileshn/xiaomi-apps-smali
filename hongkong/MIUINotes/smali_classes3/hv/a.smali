@@ -1,0 +1,3 @@
+.class public interface abstract Lhv/a;
+.super Ljava/lang/Object;
+.source "SourceFile"

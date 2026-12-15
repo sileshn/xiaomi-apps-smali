@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+  MiSight DFX 日志携带契约(笔记应用) — 高通(qcom)平台
+  与 MiSight 仓库(platform/packages/apps/MiSight, dev-2609-26q2)change 10116781 的
+  native/config/event_upload.xml 保持一致,已推送。
+
+  MiSight 按芯片平台分发三份独立的 event_upload 文件(本文件对应高通;
+  另有 event_upload_mtk.xml 对应联发科、event_upload_xring.xml 对应小竹芯片),
+  三份各自随对应平台的 ROM 出。笔记应用 923500 域这次只用了跨平台通用的
+  TPL_BASE_LOGCAT_LOG(纯 logcat,不涉及 wifi dump/tcpdump 等平台专属模板),
+  故三份文件此域内容一致,但仍需三个独立文件对应三条真实分发路径。
+
+  规则(文档 §9.1 / §9.2):
+    - 仅 FAULT 故障码关联少量 breadcrumb;STATICS 聚合码(*051/*052/*151/*251/*351/*451)不关联日志。
+    - 不携带 284(系统 bugreport)、不携带应用 dump/heap。
+    - 商用阶段仅对 P1 故障触发设备上报日志(平台侧策略,非此文件)。
+
+  日志范围收窄记录(2026-08,同 change 10116781):
+    - 原方案对 201–206(云同步/换机)和 301–308(AI 能力)附加过网络诊断日志
+      (WLAN dump / tcpdump 等),用于定位真实网络传输失败。
+    - 因 923(application)域日志配额超支(月配额 9000KB,实测用量 33288KB,超 3.7x;
+      日配额超 28.3x),按用户决策将网络诊断日志全部去掉,201–206 与其余 FAULT 一样
+      仅保留纯 logcat。代价:201/202/204 这类真实网络传输失败码失去网络层取证能力,
+      仅能靠 errorCode/networkType/retryCount 等参数字段定位,已确认接受。
+    - 923500301-308 中仅 301(请求失败)+304(结果写回失败)保留日志抓取,
+      302/303/305-308 不再单独覆盖(与 MiSight 仓库最终范围一致)。
+    - 923500106(转写执行失败,未申报码,独立追踪项)不在此次同步范围内,
+      故 101–105 与 MiSight 侧 range2="923500101-923500105" 保持一致,不含 106。
+
+  ⚠️ 待确认:TPL_BASE_LOGCAT_LOG 是 MiSight 侧真实模板名(注意与本文件历史用过的
+     TPL_BASE_LOGCAT_LOG_ALL 不同后缀)。笔记侧 NoteLogger breadcrumb / 录音侧 LogUtils
+     若需专用模板,须在 DFX 平台注册后替换。
+-->
+<Upload>
+
+    <!-- FAULT 001–007(基础笔记)/ 101–105(录音音频,不含未申报的 106)/
+         201–206(云同步换机,已去除网络诊断日志)/ 301(AI请求失败)/ 304(AI结果写回失败)/
+         401–405(外部入口触达) — 均为纯 logcat breadcrumb,与 MiSight 仓库最终范围一致 -->
+    <Event range1="923500001-923500007" range2="923500101-923500105" range3="923500201-923500206" range4="923500301" range5="923500304" range6="923500401-923500405">
+        <Import template="TPL_BASE_LOGCAT_LOG"/>
+    </Event>
+
+    <!--
+      STATICS 聚合码不在此声明(不关联日志):
+        923500051 923500052 923500151 923500251 923500351 923500451
+
+      未覆盖的 FAULT(无日志抓取,与 MiSight 仓库一致):
+        923500106(未申报,独立追踪)
+        923500302/303/305/306/307/308(AI 能力,仅 301+304 保留日志)
+    -->
+
+</Upload>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="creation_brush_color_full_width">270.0dp</dimen>
+    <dimen name="creation_brush_color_half_width">270.0dp</dimen>
+    <dimen name="creation_brush_container_left_margin">5.0dp</dimen>
+    <dimen name="creation_brush_half_color_half_width">185.0dp</dimen>
+    <dimen name="creation_brush_half_color_width">225.0dp</dimen>
+    <dimen name="creation_brush_select_margin_start">3.0dp</dimen>
+    <dimen name="creation_brush_separate_margin_mid">12.0dp</dimen>
+    <dimen name="creation_color_box_margin_start">2.0dp</dimen>
+    <dimen name="creation_color_margin_end">5.0dp</dimen>
+    <dimen name="creation_color_margin_mid">5.0dp</dimen>
+    <dimen name="creation_tool_bar_left_margin">0.0dp</dimen>
+    <dimen name="creation_tool_separate_margin_end">8.0dp</dimen>
+    <dimen name="creation_tool_separate_margin_mid">2.0dp</dimen>
+    <dimen name="creation_tool_separate_margin_start">10.0dp</dimen>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/audio_recording_overlay" android:background="@drawable/bg_editor_toolbar" android:layout_width="match_parent" android:layout_height="56.0dp" android:elevation="8.0dp" android:outlineProvider="background" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="16.0dp" android:clipToOutline="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/recordingIndicator" android:background="@drawable/bg_recording_indicator" android:layout_width="8.0dp" android:layout_height="8.0dp" />
+    <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:id="@id/tvRecordingDuration" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/time_placeholder_mm_ss" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+    <ImageButton android:id="@id/btnCancelRecording" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_recording_cancel" android:scaleType="fitCenter" android:contentDescription="@string/editor_recording_cancel" />
+    <ImageButton android:id="@id/btnStopRecording" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_recording_stop" android:scaleType="fitCenter" android:contentDescription="@string/editor_recording_stop" android:layout_marginStart="12.0dp" />
+</LinearLayout>

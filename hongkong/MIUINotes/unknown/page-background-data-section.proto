@@ -1,0 +1,14 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+import "page-background-data.proto";
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "PageBackgroundDataSectionProto";
+
+message PageBackgroundDataSection {
+  // 若干个页面背景数据，组成页面背景数据区
+  repeated PageBackgroundData backgroundData = 1;
+}

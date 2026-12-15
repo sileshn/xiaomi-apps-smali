@@ -1,0 +1,192 @@
+package note;
+
+option optimize_for = LITE_RUNTIME;
+option java_package = "com.miui.notes.backup";
+option java_outer_classname = "NoteProtos";
+
+message NoteData {
+  optional string mimeType = 1;
+  optional int64 createdDate = 2;
+  optional int64 modifiedDate = 3;
+  optional string content = 4;
+  optional int64 data1 = 5;
+  optional int64 data2 = 6;
+  optional string data3 = 7;
+  optional string data4 = 8;
+  optional string data5 = 9;
+  optional string data_content_type = 10;
+}
+
+message NoteEntity {
+  optional string guid = 1;
+  optional string luid = 2;
+
+  optional int64 alertDate = 3;
+  optional int32 bgColorId = 4;
+  optional int64 createdDate = 5;
+  optional int64 modifiedDate = 6;
+  optional bool hasAttachment = 7;
+  optional string snippet = 8;
+  repeated NoteData data = 9;
+
+  optional string folderTitle = 10;
+  optional int32 folderType = 11;
+  optional int64 stickDate = 12;
+
+  optional int32 themeId = 13;
+  optional string title = 14;
+  optional string note_content_type = 15;
+  optional string mind_content = 16;
+  optional string mind_content_plain_text = 17;
+
+  optional string ent_name = 18;
+  optional string images = 19;
+  optional string thumbnail = 20;
+  optional string recognized_file_names = 21;
+  optional int32 is_empty = 22;
+
+  // ===== 新版扩展字段（100 起始，避免与旧版冲突）=====
+  // 旧版解析器遇到未知 field 编号自动跳过（Protobuf 向前兼容特性）
+  optional string contentMarkdown = 100;   // Markdown 格式内容
+  optional string noteType = 101;          // main/todo/summary/mindmap/outline/flashcard/dialogue_blog/schedule
+  optional int64 parentId = 102;           // 父笔记 ID（派生笔记）
+  optional string tags = 103;              // 标签 JSON 数组
+  optional string audioPath = 104;         // 音频路径
+  optional int64 legacyId = 105;           // 旧版迁移 ID
+  optional string uuid = 106;             // 全局唯一标识（UUID v4，去重用，预留）
+  optional bool isPinned = 107;            // 置顶状态
+  optional int64 folderLegacyId = 108;     // 所属文件夹的 legacyId（跨设备映射用）
+  optional int64 sourceId = 109;           // 源设备 Room ID（恢复时建立 parentId 映射用）
+  optional int64 deletedAt = 110;          // 软删除时间戳（回收站笔记）
+  optional bool isPrivate = 111;            // 是否为私密笔记
+  optional int64 noteAlertDate = 112;        // 提醒时间戳（毫秒），避免与旧版 field 3 alertDate 同名
+  optional string transcriptText = 113;      // 原始转录文本（录音 ASR 识别原话）
+  optional string transcriptSentencesJson = 114; // 结构化转录句子 JSON（含说话人标签和时间戳）
+  optional string cardId = 115;                  // 卡片引用 ID（主笔记 content 中引用子笔记的标识）
+  optional string mpfName = 116;                   // 手写笔记 MPF 文件相对路径（相对于 filesDir）
+  optional string hwThumbnail = 117;               // 手写笔记缩略图文件名
+  optional string recognizedFiles = 118;           // 手写笔记 OCR 识别结果文件列表（JSON 数组）
+  optional int64 legacySyncId = 119;             // 旧版 v3 服务端 sync_id（跨设备一致），迁移去重用
+  optional string legacyContentSha1 = 120;       // 旧笔记内容指纹 SHA-1(created_date+snippet)，迁移去重用
+
+  // ===== AI 标识与同源副作用字段（field 121+，修复 ISS-202606-00009944A）=====
+  // 备份/恢复链路缺失会导致恢复后 AI 来源图标消失等问题
+  optional string source = 121;                  // 笔记创建来源标识（如 "MiClaw"、"OSbot"），列表 AI 来源图标依据
+  optional bool showAiGeneratedTag = 122;        // AI 生成 tag，编辑页 metadata bar 展示用
+  optional string derivedSource = 123;           // 子笔记创建来源（如 "voice_scribe"）
+  optional string doodleEntMap = 124;            // 涂鸦图片 ID ↔ ENT 文件路径映射（JSON Map）
+  optional int64 callDate = 125;                 // 通话笔记：通话时间戳（毫秒）
+  optional string callNumber = 126;              // 通话笔记：电话号码
+  optional int32 importState = 127;              // 导入处理状态：0=无/已完成，1=处理中
+  optional int32 widgetId = 128;                 // 桌面小部件 ID（0=未绑定）
+  optional int32 deletionTag = 129;              // 待永久删除标记：0=正常，1=待永久删除
+
+  // ===== AI 播客字段（field 130+，技术设计文档 §12.2）=====
+  // 播客生命周期 100% 跟随笔记，需要跨设备同步 + 换机备份/恢复
+  optional string podcastId = 130;               // 全局唯一播客 ID（"PC" + UUID v4 hex，34 字符）
+  optional string lrcPath = 131;                 // 字幕 LRC 相对路径
+  optional string transcriptPath = 132;          // 文稿 TXT 相对路径
+  optional string category = 133;                // 云端 Miclaw 下发的分类源头字符串（如"深度分析"）
+  optional int64 durationMs = 134;               // 音频时长（毫秒）
+  optional string podcastStatus = 135;           // pending / completed / failed
+}
+
+message NoteFolder {
+  optional string guid = 1;
+  optional string luid = 2;
+  optional int64 alertDate = 3;
+  optional int32 bgColorId = 4;
+  optional int64 createdDate = 5;
+  optional int64 modifiedDate = 6;
+  optional bool hasAttachment = 7;
+  optional string snippet = 8;
+  optional string subject = 9;
+
+  // ===== 新版扩展字段 =====
+  optional int64 legacyId = 100;           // 旧版迁移 ID
+  optional int64 stickAt = 101;            // 置顶时间戳
+}
+
+// ===== AI 对话数据 =====
+
+message ChatItemProto {
+  optional int64 sourceNoteId = 1;
+  optional string type = 2;
+  optional string text = 3;
+  optional int64 timestamp = 4;
+  optional string stepsJson = 5;
+  optional bool isCompleted = 6;
+}
+
+message ConversationMessageProto {
+  optional int64 sourceNoteId = 1;
+  optional string role = 2;
+  optional string content = 3;
+  optional string toolCalls = 4;
+  optional string toolCallId = 5;
+  optional string toolName = 6;
+  optional int64 timestamp = 7;
+}
+
+message ContextSummaryProto {
+  optional int64 sourceNoteId = 1;
+  optional string summary = 2;
+  optional int64 updatedAt = 3;
+}
+
+message SearchSessionProto {
+  optional int64 sourceSessionId = 1;
+  optional string title = 2;
+  optional string scopeNoteIds = 3;
+  optional int64 createdAt = 4;
+  optional int64 updatedAt = 5;
+  optional int32 messageCount = 6;
+  repeated SearchSessionMessageProto messages = 7;
+  repeated SearchConversationMessageProto conversationMessages = 8;
+}
+
+message SearchSessionMessageProto {
+  optional string type = 1;
+  optional string text = 2;
+  optional string linkedNoteIds = 3;
+  optional string stepsJson = 4;
+  optional string folderName = 5;
+  optional int32 orderIndex = 6;
+  optional int64 timestamp = 7;
+}
+
+message SearchConversationMessageProto {
+  optional string role = 1;
+  optional string content = 2;
+  optional string toolCalls = 3;
+  optional string toolCallId = 4;
+  optional string toolName = 5;
+  optional int64 timestamp = 6;
+}
+
+message AudioSummaryProto {
+  optional string audioFileName = 1;
+  optional int64 sourceNoteId = 2;
+  optional string summary = 3;
+  optional string transcriptText = 4;
+  optional string aiContent = 5;
+  optional int32 status = 6;
+  optional int64 durationMs = 7;
+  optional int64 updatedAt = 8;
+  optional string audioSource = 9;
+  optional string originalFileName = 10;
+  optional string transcriptSentencesJson = 11; // 结构化转录句子 JSON（含说话人标签和时间戳）
+  optional string personalFocus = 12;           // 个人关注重点（基于书签+转录由 LLM 生成）
+}
+
+message Notes {
+  repeated NoteFolder folder = 1;
+  repeated NoteEntity note = 2;
+  optional int32 version = 3;
+  // AI 对话数据
+  repeated ChatItemProto chatItems = 4;
+  repeated ConversationMessageProto conversationMessages = 5;
+  repeated ContextSummaryProto contextSummaries = 6;
+  repeated SearchSessionProto searchSessions = 7;
+  repeated AudioSummaryProto audioSummaries = 8;
+}

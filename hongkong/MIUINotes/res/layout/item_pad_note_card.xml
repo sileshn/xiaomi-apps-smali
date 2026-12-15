@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.notes.notesui.feature.note.presentation.list.pad.SquareFrameLayout android:clipChildren="true" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/padCardView" android:background="@drawable/bg_list_item_pressable" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/padCardContentLayout" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16.0dp" android:paddingVertical="14.0dp">
+            <TextView android:textSize="@dimen/text_headline1" android:textStyle="normal" android:textColor="@color/text_primary" android:ellipsize="end" android:id="@id/tvPadCardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:fontFamily="@string/miuix_font_style_misans_medium_font_family" android:textAlignment="viewStart" android:letterSpacing="0.0" />
+            <TextView android:textSize="@dimen/text_body2" android:textColor="@color/text_tertiary" android:ellipsize="end" android:id="@id/tvPadCardBody" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="2.0dp" android:includeFontPadding="false" android:layout_weight="1.0" android:fontFamily="@string/miuix_font_style_misans_regular_font_family" android:textAlignment="viewStart" android:letterSpacing="0.0" android:lineHeight="@dimen/text_body2_line_height" />
+            <ImageView android:id="@id/ivPadCardImagePreview" android:visibility="gone" android:layout_width="match_parent" android:layout_height="120.0dp" android:layout_marginTop="8.0dp" android:scaleType="centerCrop" android:contentDescription="@null" android:importantForAccessibility="no" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/padCardInfoRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <TextView android:textSize="11.0sp" android:textColor="@color/text_hint" android:ellipsize="end" android:id="@id/tvPadCardDate" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:textAlignment="viewStart" />
+                <ImageView android:id="@id/ivPadCardPinIcon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_pin" android:contentDescription="@null" android:importantForAccessibility="no" android:layout_marginStart="4.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</com.miui.notes.notesui.feature.note.presentation.list.pad.SquareFrameLayout>

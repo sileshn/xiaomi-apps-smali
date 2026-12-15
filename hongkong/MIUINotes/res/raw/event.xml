@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+  MiSight DFX 故障打点事件定义(笔记应用) — 脚手架初稿,占位待评审
+  来源:飞书《DFX-笔记应用-故障大数据 TR4 评审》Ws6Hd81c7o331uxIC2pcLD3Rngf
+  参考:MiTransfer change 5849376 [BugFix]Misight打点
+
+  schema 取值均已对 DFX 官方文档校验(wiki CCAdwPydLivNmXkW2vQcpV4znBf §xml参数详解):
+    - FaultType 合法枚举:FAULT(故障) / STATICS(统计) / SUBCLASS(公共结构)。本文件用 FAULT + STATICS + SUBCLASS。
+    - FaultLevel 合法枚举(由低到高):DEBUG / INFORMATIVE / GENERAL / IMPORTANT / CRITICAL。
+      业务优先级映射:P1 → CRITICAL、P2 → IMPORTANT、P3 → GENERAL。
+    - Param type 合法枚举:string / bool / short / int / float / long / class。本文件用 string/bool/int/long/class。
+      (64 位整型用 long,对应 SDK putLong(int64_t) 与 Kotlin addLong;无 int64 这一取值。)
+      (class 用于引用 SUBCLASS 公共结构,由 SDK addMiEvent(key, MiEvent) 挂载,classID 指向被引用事件 id。)
+    - PrivacyLevel:L1–L4。len 仅 string 类型有效。
+    - Region 合法取值:common / cn / oversea / eea(小写)。不带该属性 = 缺省「全部区域支持」。
+      本文件全部 Event 均为编码表登记的「区域=COMMON」(国内+国际通用),但**一律不写该属性**
+      ——common 即缺省值。依据:MiSight 仓 dev-2608-26q2 基线 1414 个 Event 中 99 个写 Region,
+      取值只有 cn(91)/oversea(8),无一写 common(change 9952768 评审意见,yangjing26)。
+      Param 层同理不写。
+    - PrivacyLevel 在 Param 层**只在与所属 Event 不同时才写**,相同则省略(缺省继承事件级)。
+      依据:同一基线 6894 个 Param 中 463 个写 PrivacyLevel,其中 462 个都与事件级不同。
+      本文件目前只有 noteIdHash(×6) 与 targetPkgHash(×1) 显式写 L2——它们是哈希后的 ID,
+      比所属事件的 L1 更严一档。
+    - 属性之间只用单空格,不做列对齐(同一基线 6894 个 Param 行里「属性间 2+ 空格」为 0)。
+      以上三条由 build/dfx/align-notes-event-xml.ps1 机械保证,新增 Event 后可重跑。
+
+  全局公参(设计文档 §1.4):
+    - 7 个基础公参(track_id/apk/model_type/phone_type/screen_type/screen_direction/device_level)
+      属 OneTrack 埋点方案 V12,由 NoteTracker.buildCommonParams() 产出 Bundle 只进
+      oneTrack.track(...),**不流向 MiSight 通道**,故本文件不声明它们。
+      (§1.4 原文写"由 buildCommonParams 自动附加"对 MiSight 侧不成立;但也不该补进
+       923500900——3 个是空壳值[screen_type=""/phone_type="straight"/device_level="miui"]、
+       2 个已被 OneTrack H 段的 model/ot_device_type/market_name 覆盖,且 OS4.0 ROM 的
+       1398 个 Event/33 个域中这 7 个参数名出现次数均为 0。设备维度一律由平台侧
+       event_su[密文 SN,云端关联设备库]+hw_lvl+version 承载。详见 NoteMiSightUtils.CommonExt。)
+    - 4 个业务态新公参(schemaVersion/upgradedIn24H/isBackground/processImportance)MiSight 平台
+      无法自动获取,以下方 923500900 SUBCLASS 公共结构声明,每个事件以 type=class 引用(name=commonExt),
+      由 NoteMiSightUtils.trackMiEvent() 经 commonExtProvider 中心注入,故各 typed 工厂无需重复填写。
+
+  ⛔ 本文件不是运行时生效路径 —— 改这里不会让线上生效!
+    MiSight Server 只读设备上的 /system_ext/etc/misight/event.xml(Android U 及以后;
+    U 之前为 /system/etc/misight/),该文件随 ROM 携带,代码仓是
+    project:platform/packages/apps/MiSight —— 与本仓库是两个仓。
+    APK 内的 res/raw 不会被 MiSight Server 加载。
+
+    本文件的定位是「契约设计源 + 本地调试用」:
+      - 设计源:与 typed 工厂逐字段对照,由 scripts/dfx-contract-check.ps1 机械校验一致性
+      - 本地调试:scripts/dfx-push-event-xml.ps1 把它 push 到设备 /system_ext/etc/misight/
+        并重启 misight,故本机真机验证能通过
+
+    ⚠️ 直接后果:任何没手动 push 过本文件的设备(测试同学、其他开发者、OTA 机器),
+    其上报事件会因「event.xml 未配置」被 MiSight Server 丢弃,eventinfo 无任何记录
+    (官方 FAQ「事件上报后 eventinfo 没有记录」排查 2)。
+    → 上线前必须把本文件内容提交到 MiSight 仓库并随 ROM 出。
+
+  ⚠️ 仍待处理(非 schema,属平台/上线约束):
+    - 所有 923500xxx 为占位码,需在 DFX 管理平台申请录入后替换。
+    - 上线过滤:商用稳定版仅上报 FaultLevel > GENERAL(即 IMPORTANT/CRITICAL)的事件。
+      本文件 7 个 GENERAL 事件为 6 个 STATICS(051/052/151/251/351/451)+ 1 个 FAULT(923500306),
+      商用版会被过滤,若需商用统计需提级。研发版门槛是 > INFORMATIVE,故研发阶段可正常上报
+      ——已由 923500151 真机验证(FaultLevel=GENERAL,daily_cnt 0→1 成功)。
+    - STATICS 事件不抓日志(即便 event_upload.xml 配置也不抓),故 upload 仅覆盖 FAULT 段。
+    - Extend 属性:**本文件一概不写**,由 build/dfx/port-to-misight.ps1 在移植到 MiSight 仓时
+      按编码表登记的上传周期补 U 子项(唯一事实源是该脚本的 $PERIOD_8H_NO_EXTEND)。
+      这样做的原因:本文件仍含未申报码,给它们写周期等于替评审下结论。
+      申报进度(本文件共 39 个 Event):
+        已批准 16 个  101-105 / 151 / 301-308 / 351 / 900
+        申请中 22 个  001-007 / 051 / 052 / 201-206 / 251 / 401-405 / 451
+                      (2026-08-27 提交,全部登记 8 小时;已随 change 10116781 提交至
+                       MiSight 仓库 native/config/event.xml,dev-2609-26q2 分支,
+                       等待审批通过后随 ROM 出;审批通过前不接入真实埋点调用)
+        未申报  1 个  923500106
+        U(upload)  上传周期。缺省 8 小时(不写 Extend);2 小时写 Extend="U:2"。
+                   2026-08-27 经与 DFX 评审沟通,101/102/103/105/151/305/351 由 2 小时
+                   改为 8 小时(即不写);保留 2 小时的是 104/301/302/303/304/306/307/308。
+                   申请中那 22 个登记的是 8 小时,故移植时同样不写 Extend。
+                   923500900 是 SUBCLASS,参数结构非事件,永不参与上传调度,恒无 Extend。
+      以下三个子项仍全部未配,取缺省值,需逐项确认:
+        S(subscribe) 缺省=不订阅 → 可能端侧落库正常但 MiSightService 不上云
+        V(visible)   缺省=0 面向用户和服务均不可见 → DFS 远程诊断/售后门店取不到该故障
+        E(expire)    缺省=0 不长期保存 → 存储超额时仅保留 7 天(配 1 可留 6 个月)
+    - 缺 event_quota.xml:未配时按平台默认额度(单事件 200/天、1 小时内 5 个、日志间隔 300s)。
+      923500351(AI 问答耗时)频次远高于录音,需评估是否单独配额。
+    - 缺 hpl_fault.xml:商用环境高概率故障的日志自动上传需要它,且须过隐私安全 TMG 审核。
+-->
+<EventRoot version="">
+
+    <!-- ========== 公共结构 (SUBCLASS, 900–999) ========== -->
+    <!-- 923500900 全局公参扩展结构:升级维度 + 进程存活维度(设计文档 §1.4 基于 OS3 反馈新增)。
+         非独立事件,由各事件以 <Param type="class" classID="923500900"/> 引用,
+         NoteMiSightUtils.commonExtProvider 注入后经 addMiEvent("commonExt", ...) 中心挂载。 -->
+    <Event id="923500900" FaultType="SUBCLASS" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="schemaVersion" type="string" len="32"/>
+        <!-- 参数名以 DFX 平台编码表登记值为准:审核时由 appUpgradedRecently 改为 upgradedIn24H,
+             窗口语义(24h)因此写进了名字里。改名要同时改 NoteMiSightUtils.CommonExt 的字段名与
+             buildCommonExtEvent 的 addBool 字面量,否则 C8 会报参数链不一致。 -->
+        <Param id="1" name="upgradedIn24H" type="bool"/>
+        <Param id="2" name="isBackground" type="bool"/>
+        <!-- processImportance 取 ActivityManager.RunningAppProcessInfo 的 IMPORTANCE_* 常量,
+             **取值越小越重要**。常用档:100 FOREGROUND(前台,用户正在交互)/
+             125 FOREGROUND_SERVICE(有前台服务)/ 200 VISIBLE(可见非焦点)/
+             230 PERCEPTIBLE(用户可感知)/ 300 SERVICE(仅后台服务)/
+             400 CACHED(缓存态,随时可被回收)/ 1000 GONE(进程已不存在)。
+             取不到时上报 0。实现用 ActivityManager.getMyMemoryState()——静态方法、只查本进程、
+             无权限要求、任意线程可调;不用 getRunningAppProcesses() 遍历(高版本对非自身进程受限)。 -->
+        <Param id="3" name="processImportance" type="int"/>
+    </Event>
+
+    <!-- ========== 场景一:基础笔记数据链路 (001–099) ========== -->
+    <!-- P1 -->
+    <Event id="923500001" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="noteType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="noteIdHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="6" name="sizeBucket" type="string" len="16"/>
+        <Param id="7" name="userAction" type="string" len="32"/>
+        <Param id="8" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500002" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="noteType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="noteIdHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="6" name="sizeBucket" type="string" len="16"/>
+        <Param id="7" name="fallbackEmpty" type="bool"/>
+        <Param id="8" name="dbHasContent" type="bool"/>
+        <Param id="9" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500003" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="noteType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="noteIdHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="6" name="userAction" type="string" len="32"/>
+        <Param id="7" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 -->
+    <Event id="923500004" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="noteType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="noteIdHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500005" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="noteIdHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 -->
+    <Event id="923500006" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500007" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="noteType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="noteIdHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · STATICS 慢操作趋势 -->
+    <Event id="923500051" FaultType="STATICS" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="noteType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="durationMs" type="long"/>
+        <Param id="5" name="sizeBucket" type="string" len="16"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · STATICS 编辑器交互异常计数 -->
+    <Event id="923500052" FaultType="STATICS" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- ========== 场景二:录音与音频链路 (100–199) ========== -->
+    <!-- P1 -->
+    <Event id="923500101" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="stateCode" type="int"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500102" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="durationMs" type="long"/>
+        <Param id="5" name="fileSizeBucket" type="string" len="16"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 -->
+    <Event id="923500103" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 -->
+    <Event id="923500104" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="asrType" type="string" len="32"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500105" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="interruptionType" type="string" len="32"/>
+        <Param id="5" name="recoverable" type="bool"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 转写执行失败(任务已提交给 ASR SDK 之后)。与 923500104 严格互斥:
+         104 = 没提交出去(文件缺失/时长无效/无网),106 = 提交了但没拿到可用文本。
+         互斥判据是「任务有没有交给 SDK」,故两码相加即为转写总失败数。
+         stage 取 submit / recognize / network_lost / timeout / empty_result;
+         errorCode 在 stage=recognize 时为 asr_{SDK error code}——SDK 的整型错误码
+         原先只进日志,鉴权失败/配额超限这类原因在大盘上完全不可见。 -->
+    <Event id="923500106" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="asrType" type="string" len="32"/>
+        <!-- 音频时长:超时归因要用它区分「音频本来就长」与「链路真的卡住」 -->
+        <Param id="5" name="audioDurationMs" type="long"/>
+        <Param id="6" name="elapsedMs" type="long"/>
+        <!-- 已用重试次数。由发起重试的调用方回填,实现方不知道自己是第几次 -->
+        <Param id="7" name="retryCount" type="int"/>
+        <!-- 是否已降级取用实时 ASR 文本兜底:true 时用户仍看到文字,严重度低一档 -->
+        <Param id="8" name="fallbackUsed" type="bool"/>
+        <Param id="9" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · STATICS 录音质量统计 -->
+    <Event id="923500151" FaultType="STATICS" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="durationMs" type="long"/>
+        <Param id="3" name="fileSizeBucket" type="string" len="16"/>
+        <Param id="4" name="interruptionType" type="string" len="32"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- ========== 场景三:云同步 / 换机 / 备份 (200–299) ========== -->
+    <!-- P1 -->
+    <Event id="923500201" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="syncDirection" type="string" len="16"/>
+        <Param id="3" name="objectType" type="string" len="32"/>
+        <Param id="4" name="stage" type="string" len="32"/>
+        <Param id="5" name="errorCode" type="string" len="128"/>
+        <Param id="6" name="networkType" type="string" len="16"/>
+        <Param id="7" name="retryCount" type="int"/>
+        <Param id="8" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 -->
+    <Event id="923500202" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="syncDirection" type="string" len="16"/>
+        <Param id="3" name="objectType" type="string" len="32"/>
+        <Param id="4" name="stage" type="string" len="32"/>
+        <Param id="5" name="errorCode" type="string" len="128"/>
+        <Param id="6" name="networkType" type="string" len="16"/>
+        <Param id="7" name="retryCount" type="int"/>
+        <Param id="8" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 · 冲突合并 -->
+    <Event id="923500203" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="objectType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="conflictType" type="string" len="32"/>
+        <Param id="6" name="resolution" type="string" len="32"/>
+        <Param id="7" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 附件同步 -->
+    <Event id="923500204" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="syncDirection" type="string" len="16"/>
+        <Param id="3" name="objectType" type="string" len="32"/>
+        <Param id="4" name="stage" type="string" len="32"/>
+        <Param id="5" name="errorCode" type="string" len="128"/>
+        <Param id="6" name="retryCount" type="int"/>
+        <Param id="7" name="mediaSizeBucket" type="string" len="16"/>
+        <Param id="8" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 · 账号 / E2EE -->
+    <Event id="923500205" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="networkType" type="string" len="16"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 · 换机迁移 -->
+    <Event id="923500206" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="objectType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · STATICS 同步延迟 / 堆积 -->
+    <Event id="923500251" FaultType="STATICS" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="syncType" type="string" len="32"/>
+        <Param id="2" name="consecutiveFailures" type="int"/>
+        <Param id="3" name="networkType" type="string" len="16"/>
+        <Param id="4" name="durationMs" type="long"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- ========== 场景四:AI 相关能力 (300–399) ========== -->
+    <!-- P2 · 请求失败 -->
+    <Event id="923500301" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="serverTraceId" type="string" len="64"/>
+        <Param id="2" name="aiSessionId" type="string" len="64"/>
+        <Param id="3" name="aiFeature" type="string" len="32"/>
+        <Param id="4" name="source" type="string" len="32"/>
+        <Param id="5" name="transport" type="string" len="32"/>
+        <Param id="6" name="stage" type="string" len="32"/>
+        <Param id="7" name="errorCode" type="string" len="128"/>
+        <Param id="8" name="httpCode" type="int"/>
+        <Param id="9" name="firstTokenMs" type="long"/>
+        <Param id="10" name="durationMs" type="long"/>
+        <Param id="11" name="userCanceled" type="bool"/>
+        <Param id="12" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 流式中断 -->
+    <Event id="923500302" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="serverTraceId" type="string" len="64"/>
+        <Param id="2" name="aiFeature" type="string" len="32"/>
+        <Param id="3" name="source" type="string" len="32"/>
+        <Param id="4" name="transport" type="string" len="32"/>
+        <Param id="5" name="stage" type="string" len="32"/>
+        <Param id="6" name="errorCode" type="string" len="128"/>
+        <Param id="7" name="finishReason" type="string" len="16"/>
+        <Param id="8" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 能力不可用 -->
+    <Event id="923500303" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiFeature" type="string" len="32"/>
+        <Param id="2" name="source" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 · 结果写回失败 -->
+    <Event id="923500304" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiFeature" type="string" len="32"/>
+        <Param id="2" name="source" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 搜索 / 索引 -->
+    <Event id="923500305" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiFeature" type="string" len="32"/>
+        <Param id="2" name="source" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · 回答截断 -->
+    <Event id="923500306" FaultType="FAULT" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiFeature" type="string" len="32"/>
+        <Param id="2" name="finishReason" type="string" len="16"/>
+        <Param id="3" name="totalTokens" type="int"/>
+        <Param id="4" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 工具调用失败 -->
+    <Event id="923500307" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiFeature" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="round" type="int"/>
+        <Param id="5" name="toolName" type="string" len="64"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 会话重建失败 -->
+    <Event id="923500308" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiSessionId" type="string" len="64"/>
+        <Param id="2" name="aiFeature" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="retried" type="bool"/>
+        <Param id="6" name="recovered" type="bool"/>
+        <Param id="7" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · STATICS 问答耗时 / token 趋势 -->
+    <Event id="923500351" FaultType="STATICS" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="aiFeature" type="string" len="32"/>
+        <Param id="2" name="firstTokenMs" type="long"/>
+        <Param id="3" name="durationMs" type="long"/>
+        <Param id="4" name="totalTokens" type="int"/>
+        <Param id="5" name="inputSizeBucket" type="string" len="16"/>
+        <Param id="6" name="outputSizeBucket" type="string" len="16"/>
+        <Param id="7" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- ========== 场景五:外部入口与触达 (400–499) ========== -->
+    <!-- P2 · 导入 -->
+    <Event id="923500401" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="mediaType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="fileSizeBucket" type="string" len="16"/>
+        <Param id="6" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 导出 / 分享 -->
+    <Event id="923500402" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="mediaType" type="string" len="32"/>
+        <Param id="3" name="stage" type="string" len="32"/>
+        <Param id="4" name="errorCode" type="string" len="128"/>
+        <Param id="5" name="shareFormat" type="string" len="16"/>
+        <Param id="6" name="targetPkgHash" type="string" len="64" PrivacyLevel="L2"/>
+        <Param id="7" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P1 · 提醒 / 通知 -->
+    <Event id="923500403" FaultType="FAULT" FaultLevel="CRITICAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · 小组件刷新 -->
+    <Event id="923500404" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P2 · DeepLink / Handoff / TapShare -->
+    <Event id="923500405" FaultType="FAULT" FaultLevel="IMPORTANT" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="stage" type="string" len="32"/>
+        <Param id="3" name="errorCode" type="string" len="128"/>
+        <Param id="4" name="tapShareCode" type="int"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+    <!-- P3 · STATICS 导入导出耗时 -->
+    <Event id="923500451" FaultType="STATICS" FaultLevel="GENERAL" PrivacyLevel="L1">
+        <Param id="0" name="traceId" type="string" len="64"/>
+        <Param id="1" name="source" type="string" len="32"/>
+        <Param id="2" name="mediaType" type="string" len="32"/>
+        <Param id="3" name="durationMs" type="long"/>
+        <Param id="4" name="fileSizeBucket" type="string" len="16"/>
+        <Param id="5" name="commonExt" type="class" classID="923500900"/>
+    </Event>
+
+</EventRoot>

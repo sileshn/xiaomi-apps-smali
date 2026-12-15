@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/card_container" android:background="@drawable/bg_chat_ai_card" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="8.0dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_insert_note" android:background="@drawable/bg_insert_note_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="76.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="16.0dp">
+                <ImageView android:id="@id/iv_insert_icon" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/ic_insert_note" android:importantForAccessibility="no" />
+                <TextView android:textSize="@dimen/miuix_font_size_subtitle" android:textColor="@color/note_detail_text_primary" android:id="@id/tv_insert_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mindmap_insert_note" android:fontFamily="@string/miuix_font_weight_subtitle" />
+            </LinearLayout>
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/note_detail_text_primary" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mindmap_title" android:maxLines="1" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/btn_insert_note" android:layout_alignParentStart="true" />
+        </RelativeLayout>
+        <com.miui.notes.notesui.ui.components.mindmap.MindMapThumbnailView android:id="@id/mindmap_thumbnail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/note_detail_text_secondary" android:id="@id/tv_view_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/mindmap_click_to_view" />
+    </LinearLayout>
+</LinearLayout>

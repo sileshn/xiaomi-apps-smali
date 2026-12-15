@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nestedHeaderLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:headerView="@id/historyHeaderView" app:maskBackground="@android:color/transparent" app:rangeOffset="0.0px" app:scrollableView="@id/rvHistory"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/historyHeaderView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvHistory" android:paddingBottom="16.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16.0dp" />
+</miuix.nestedheader.widget.NestedHeaderLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="v13_widget2x_text_size">12.0dp</dimen>
+    <dimen name="v13_widget4x_text_size">13.0dp</dimen>
+    <dimen name="v13_widget_title_text_size">14.0dp</dimen>
+    <dimen name="widget_mind_list_margin_top">4.0dp</dimen>
+    <dimen name="widget_mind_note_item_height">21.0dp</dimen>
+    <dimen name="widget_mind_note_item_height_4x4">25.0dp</dimen>
+    <dimen name="widget_note_title_height">20.0dp</dimen>
+</resources>

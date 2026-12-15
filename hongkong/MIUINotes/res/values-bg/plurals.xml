@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Преди %d час</item>
+        <item quantity="other">Преди %d часа</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Преди половин час</item>
+        <item quantity="other">Преди половин час</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">След %d час</item>
+        <item quantity="other">След %d часа</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">След половин час</item>
+        <item quantity="other">След половин час</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Всеки момент</item>
+        <item quantity="other">Всеки момент</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">След %d мин</item>
+        <item quantity="other">След %d мин</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Току що</item>
+        <item quantity="other">Току що</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Преди %d мин</item>
+        <item quantity="other">Преди %d мин</item>
+    </plurals>
+    <plurals name="ai_cannot_add_content_toast_text">
+        <item quantity="one">Всяка бележка не може да надхвърля %1$s знак. Не можете да добавяте повече съдържание.</item>
+        <item quantity="other">Всяка бележка не може да надхвърля %1$s знака. Не можете да добавяте повече съдържание.</item>
+    </plurals>
+    <plurals name="ai_cannot_useAI_toast_text">
+        <item quantity="one">Не можете да използвате AI Писане за бележки над %1$s знак</item>
+        <item quantity="other">Не можете да използвате AI Писане за бележки над %1$s знакa</item>
+    </plurals>
+    <plurals name="ai_content_exceeded_warn">
+        <item quantity="one">Съдържанието на тази бележка надхвърля ограниченията за обработка на AI. Въведете до %1$s знак и опитайте отново.</item>
+        <item quantity="other">Съдържанието на тази бележка надхвърля ограниченията за обработка на AI. Въведете до %1$s знака и опитайте отново.</item>
+    </plurals>
+    <plurals name="ai_correct_mistakes">
+        <item quantity="one">Поправена е %1$s грешка</item>
+        <item quantity="other">Поправени са %1$s грешки</item>
+    </plurals>
+    <plurals name="ai_tag_words_more_than">
+        <item quantity="one">%1$s+ символ</item>
+        <item quantity="other">%1$s+ символа</item>
+    </plurals>
+    <plurals name="ai_word_count_exceed_title">
+        <item quantity="one">Не можете да генерирате съдържание над %1$s знак</item>
+        <item quantity="other">Не можете да генерирате съдържание над %1$s знака</item>
+    </plurals>
+    <plurals name="alert_message_batch_delete">
+        <item quantity="one">Изтрий %1$d избрана бележка?</item>
+        <item quantity="other">Изтрий %1$d избрани бележки?</item>
+    </plurals>
+    <plurals name="alert_message_delete">
+        <item quantity="one">Изтрий %1$s елемент?</item>
+        <item quantity="other">Изтрий %1$s елемента?</item>
+    </plurals>
+    <plurals name="batch_pin_success">
+        <item quantity="one">Закачена е %1$d бележка</item>
+        <item quantity="other">Закачени са %1$d бележки</item>
+    </plurals>
+    <plurals name="batch_unpin_success">
+        <item quantity="one">Откачена е %1$d бележка</item>
+        <item quantity="other">Откачени са %1$d бележки</item>
+    </plurals>
+    <plurals name="cd_folder_note_count">
+        <item quantity="one">%d бележка</item>
+        <item quantity="other">%d бележки</item>
+    </plurals>
+    <plurals name="cd_photo_index">
+        <item quantity="one">Изображение %d</item>
+        <item quantity="other">Изображения %d</item>
+    </plurals>
+    <plurals name="cd_photo_total">
+        <item quantity="one">Общо %d изображение</item>
+        <item quantity="other">Общо %d изображения</item>
+    </plurals>
+    <plurals name="cd_playback_forward">
+        <item quantity="one">Превърти напред %d секунда</item>
+        <item quantity="other">Превърти напред %d секунди</item>
+    </plurals>
+    <plurals name="cd_playback_rewind">
+        <item quantity="one">Превърти назад %d секунда</item>
+        <item quantity="other">Превърти назад %d секунди</item>
+    </plurals>
+    <plurals name="cd_playback_speed_float">
+        <item quantity="one">Скорост на възпроизвеждане %.1fX</item>
+        <item quantity="other">Скорост на възпроизвеждане %.1fX</item>
+    </plurals>
+    <plurals name="cd_playback_speed_int">
+        <item quantity="one">Скорост на възпроизвеждане %dX</item>
+        <item quantity="other">Скорост на възпроизвеждане %dX</item>
+    </plurals>
+    <plurals name="cd_time_hours">
+        <item quantity="one">%d час</item>
+        <item quantity="other">%d часа</item>
+    </plurals>
+    <plurals name="cd_time_minutes">
+        <item quantity="one">%d минута</item>
+        <item quantity="other">%d минути</item>
+    </plurals>
+    <plurals name="cd_time_seconds">
+        <item quantity="one">%d секунда</item>
+        <item quantity="other">%d секунди</item>
+    </plurals>
+    <plurals name="chat_history_batch_delete_message">
+        <item quantity="one">Няма да можеш да възстановиш %1$d избран елемент, ако го изтриеш. Изтрий въпреки това?</item>
+        <item quantity="other">Няма да можеш да възстановиш %1$d избрани елемента, ако ги изтриеш. Изтрий въпреки това?</item>
+    </plurals>
+    <plurals name="chat_history_message_count">
+        <item quantity="one">%1$d известие</item>
+        <item quantity="other">%1$d известия</item>
+    </plurals>
+    <plurals name="cloud_banner_notes_unsync">
+        <item quantity="one">%1$d бележка не е синхронизирана с Xiaomi Cloud</item>
+        <item quantity="other">%1$d бележки не са синхронизирани с Xiaomi Cloud</item>
+    </plurals>
+    <plurals name="cloud_banner_sync_done_notes">
+        <item quantity="one">%d бележка</item>
+        <item quantity="other">%d бележки</item>
+    </plurals>
+    <plurals name="cloud_banner_sync_done_todos">
+        <item quantity="one">%d задача</item>
+        <item quantity="other">%d задачи</item>
+    </plurals>
+    <plurals name="cloud_banner_todos_unsync">
+        <item quantity="one">%1$d задача не е синхронизирана с Xiaomi Cloud</item>
+        <item quantity="other">%1$d задачи не са синхронизирани с Xiaomi Cloud</item>
+    </plurals>
+    <plurals name="cloud_state_unsynced_count">
+        <item quantity="one">%1$s елемент не е синхронизиран</item>
+        <item quantity="other">%1$s елемента не са синхронизирани</item>
+    </plurals>
+    <plurals name="corrected_title">
+        <item quantity="one">%1$s корекция</item>
+        <item quantity="other">%1$s корекции</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_limit_mm">
+        <item quantity="one">Височината не може да надвишава %1$d милиметър. Въведи отново.</item>
+        <item quantity="other">Височината не може да надвишава %1$d милиметра. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_limit_px">
+        <item quantity="one">Височината не може да надвишава %1$d пиксел. Въведи отново.</item>
+        <item quantity="other">Височината не може да надвишава %1$d пиксела. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_lower_limit_mm">
+        <item quantity="one">Височината трябва да бъде поне %1$d милиметър. Въведи отново.</item>
+        <item quantity="other">Височината трябва да бъде поне %1$d милиметра. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_height_lower_limit_px">
+        <item quantity="one">Височината трябва да бъде поне %1$d пиксел. Въведи отново.</item>
+        <item quantity="other">Височината трябва да бъде поне %1$d пиксела. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_limit_mm">
+        <item quantity="one">Широчината не може да надвишава %1$d милиметър. Въведи отново.</item>
+        <item quantity="other">Широчината не може да надвишава %1$d милиметра. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_limit_px">
+        <item quantity="one">Широчината не може да надвишава %1$d пиксел. Въведи отново.</item>
+        <item quantity="other">Широчината не може да надвишава %1$d пиксела. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_lower_limit_mm">
+        <item quantity="one">Широчината трябва да бъде поне %1$d милиметър. Въведи отново.</item>
+        <item quantity="other">Широчината трябва да бъде поне %1$d милиметра. Въведи отново.</item>
+    </plurals>
+    <plurals name="creation_page_size_custom_width_lower_limit_px">
+        <item quantity="one">Широчината трябва да бъде поне %1$d пиксел. Въведи отново.</item>
+        <item quantity="other">Широчината трябва да бъде поне %1$d пиксела. Въведи отново.</item>
+    </plurals>
+    <plurals name="date_calculate_days_after">
+        <item quantity="one">%1$d ден след</item>
+        <item quantity="other">%1$d дни след</item>
+    </plurals>
+    <plurals name="date_calculate_days_ago">
+        <item quantity="one">Преди %1$d ден</item>
+        <item quantity="other">Преди %1$d дни</item>
+    </plurals>
+    <plurals name="fold_num">
+        <item quantity="one">%d папка</item>
+        <item quantity="other">%d папки</item>
+    </plurals>
+    <plurals name="folder_batch_delete_message">
+        <item quantity="one">Изтрий %1$d избрана папка?</item>
+        <item quantity="other">Изтрий %1$d избрани папки?</item>
+    </plurals>
+    <plurals name="folder_selected_count">
+        <item quantity="one">Избран е %d елемент</item>
+        <item quantity="other">Избрани са %d елемента</item>
+    </plurals>
+    <plurals name="format_move_notes_out_folder">
+        <item quantity="one">Премахната е %1$s бележка от папката</item>
+        <item quantity="other">Премахнати са %1$s бележки от папката</item>
+    </plurals>
+    <plurals name="format_move_notes_to_folder">
+        <item quantity="one">Преместена е %1$s бележка в %2$s</item>
+        <item quantity="other">Преместени са %1$s бележки в %2$s</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="one">Преди половин час</item>
+        <item quantity="other">Преди половин час</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">След 1 час</item>
+        <item quantity="other">След 1 час</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">След половин час</item>
+        <item quantity="other">След половин час</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Всеки момент</item>
+        <item quantity="other">Всеки момент</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">след 1 минута</item>
+        <item quantity="other">след %d минути</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Току що</item>
+        <item quantity="other">Току що</item>
+    </plurals>
+    <plurals name="migration_banner_sync_text">
+        <item quantity="one">Открита е %d бележка. Преобразувай я в новия формат, за да я прегледаш и да отключиш AI функциите.</item>
+        <item quantity="other">Открити са %d бележки. Преобразувай ги в новия формат, за да ги прегледаш и да отключиш AI функциите.</item>
+    </plurals>
+    <plurals name="migration_completed">
+        <item quantity="one">Успешно е прехвърлен %1$d елемент</item>
+        <item quantity="other">Успешно са прехвърлени %1$d елемента</item>
+    </plurals>
+    <plurals name="migration_completed_fail_count">
+        <item quantity="one">Не можа да се прехвърли %d елемент</item>
+        <item quantity="other">Не можаха да се прехвърлят %d елемента</item>
+    </plurals>
+    <plurals name="migration_completed_success_count">
+        <item quantity="one">Успешно е прехвърлен %d елемент</item>
+        <item quantity="other">Успешно са прехвърлени %d елемента</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Избран е %d елемент</item>
+        <item quantity="other">Избрани са %d елемента</item>
+    </plurals>
+    <plurals name="move_to_folder_success">
+        <item quantity="one">%1$d бележка е преместена в „%2$s“</item>
+        <item quantity="other">%1$d бележки са преместени в „%2$s“</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">Избран е %d елемент</item>
+        <item quantity="other">Избрани са %d елемента</item>
+    </plurals>
+    <plurals name="note_num">
+        <item quantity="one">%d бележка</item>
+        <item quantity="other">%d бележки</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Преди 1 минута</item>
+        <item quantity="other">Преди %d минути</item>
+    </plurals>
+    <plurals name="pc_todo_search_result">
+        <item quantity="one">Открита е %1$s задача</item>
+        <item quantity="other">Открити са %1$s задачи</item>
+    </plurals>
+    <plurals name="private_notes_selected_count">
+        <item quantity="one">Избран е %d елемент</item>
+        <item quantity="other">Избрани са %d елемента</item>
+    </plurals>
+    <plurals name="recently_deleted_confirm_delete_message">
+        <item quantity="one">Изтрий окончателно %1$d бележка?</item>
+        <item quantity="other">Да се изтрият ли окончателно %1$d бележки?</item>
+    </plurals>
+    <plurals name="recently_deleted_selected_count">
+        <item quantity="one">Избран е %d елемент</item>
+        <item quantity="other">Избрани са %d елемента</item>
+    </plurals>
+    <plurals name="recently_deleted_subtitle">
+        <item quantity="one">Изтритите елементи могат да бъдат възстановени за %d ден</item>
+        <item quantity="other">Изтритите елементи могат да бъдат възстановени за %d дни</item>
+    </plurals>
+    <plurals name="record_last_ten_seconds_reminder">
+        <item quantity="one">остава %d секунда</item>
+        <item quantity="other">остават %d секунди</item>
+    </plurals>
+    <plurals name="search_found_notes">
+        <item quantity="one">Открит е %1$d резултат</item>
+        <item quantity="other">Открити са %1$d резултата</item>
+    </plurals>
+    <plurals name="search_match_count">
+        <item quantity="one">Открит е %1$d резултат</item>
+        <item quantity="other">Открити са %1$d резултата</item>
+    </plurals>
+    <plurals name="sync_all_done_1">
+        <item quantity="one">%d бележка</item>
+        <item quantity="other">%d бележки</item>
+    </plurals>
+    <plurals name="sync_all_done_2">
+        <item quantity="one">%d задача</item>
+        <item quantity="other">%d задачи</item>
+    </plurals>
+    <plurals name="sync_notes_and_todos_unsync_1">
+        <item quantity="one">%d бележка</item>
+        <item quantity="other">%d бележки</item>
+    </plurals>
+    <plurals name="sync_notes_and_todos_unsync_2">
+        <item quantity="one">%d задача</item>
+        <item quantity="other">%d задачи</item>
+    </plurals>
+    <plurals name="sync_notes_unsync">
+        <item quantity="one">%1$d бележка не е синхронизирана с Xiaomi Cloud</item>
+        <item quantity="other">%1$d бележки не са синхронизирани с Xiaomi Cloud</item>
+    </plurals>
+    <plurals name="sync_todos_unsync">
+        <item quantity="one">%1$d задача не е синхронизирана с Xiaomi Cloud</item>
+        <item quantity="other">%1$d задачи не са синхронизирани с Xiaomi Cloud</item>
+    </plurals>
+    <plurals name="toast_notes_unhidden_count">
+        <item quantity="one">%1$s бележка е разкрита успешно</item>
+        <item quantity="other">%1$s бележки са разкрити успешно</item>
+    </plurals>
+    <plurals name="todo_N_days_after">
+        <item quantity="one">След %1$d ден</item>
+        <item quantity="other">След %1$d дни</item>
+    </plurals>
+    <plurals name="todo_N_days_ago">
+        <item quantity="one">Преди %1$d ден</item>
+        <item quantity="other">Преди %1$d дни</item>
+    </plurals>
+    <plurals name="todo_alert_message_delete">
+        <item quantity="one">Изтриване на %1$s задача?</item>
+        <item quantity="other">Изтриване на %1$s задачи?</item>
+    </plurals>
+    <plurals name="todo_count_format">
+        <item quantity="one">%1$d задача</item>
+        <item quantity="other">%1$d задачи</item>
+    </plurals>
+    <plurals name="todo_event_description_days_ago">
+        <item quantity="one">Преди %1$d ден</item>
+        <item quantity="other">Преди %1$d дни</item>
+    </plurals>
+    <plurals name="todo_event_description_days_later">
+        <item quantity="one">След %1$d ден</item>
+        <item quantity="other">След %1$d дни</item>
+    </plurals>
+    <plurals name="todo_terms">
+        <item quantity="one">%1$s задача</item>
+        <item quantity="other">%1$s задачи</item>
+    </plurals>
+    <plurals name="wearable_completion_title">
+        <item quantity="one">Създадена %d бележка</item>
+        <item quantity="other">Създадени %d бележки</item>
+    </plurals>
+    <plurals name="word_count">
+        <item quantity="one">%d символ</item>
+        <item quantity="other">%d символа</item>
+    </plurals>
+    <plurals name="wv_note_editor_word_count">
+        <item quantity="one">%1$d символ</item>
+        <item quantity="other">%1$d символа</item>
+    </plurals>
+</resources>

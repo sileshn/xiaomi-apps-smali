@@ -1,0 +1,26 @@
+version: 3.0.3
+apkFileName: MIUINotes.apk
+usesFramework:
+  ids:
+  - 1
+  - 18
+sdkInfo:
+  minSdkVersion: 29
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 3281
+  versionName: 3.2.8.1
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- gif
+- jpg
+- ogg
+- png
+- so
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- res/raw/tezan_aigc_filing.pdf

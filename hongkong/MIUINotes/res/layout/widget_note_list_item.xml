@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/list_item_margin_bottom"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/widget_item_list_note_group" />
+    <CheckBox android:theme="@style/Note.MultiCheckBox" android:layout_gravity="end|center" android:id="@android:id/checkbox" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/list_item_content_margin_start" />
+</FrameLayout>

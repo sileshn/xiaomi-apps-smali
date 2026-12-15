@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/rvContent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nestedheaderlayout" android:layout_width="match_parent" android:layout_height="match_parent" app:headerView="@id/header_view" app:maskBackground="@android:color/transparent" app:rangeOffset="0.0px" app:scrollableView="@id/springbacklayout">
+        <LinearLayout android:orientation="vertical" android:id="@id/header_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <miuix.springback.view.SpringBackLayout android:id="@id/springbacklayout" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical" app:scrollableView="@id/rvDeletedNotes">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvDeletedNotes" android:paddingTop="8.0dp" android:paddingBottom="120.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16.0dp" />
+        </miuix.springback.view.SpringBackLayout>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <miuix.miuixbasewidget.widget.EmptyStateView android:icon="@drawable/ic_empty_note" android:layout_gravity="center" android:id="@id/tvEmpty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="80.0dp" android:title="@string/recently_deleted_empty" />
+</FrameLayout>

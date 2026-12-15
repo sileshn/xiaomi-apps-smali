@@ -1,0 +1,21 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "ImageDataProto";
+
+message ImageData {
+  float left = 1;
+  float top = 2;
+  float width = 3;
+  float height = 4;
+  string bitmapPath = 5;
+  float degrees = 6;
+  float cropRectLeft = 7;
+  float cropRectTop = 8;
+  float cropRectWidth = 9;
+  float cropRectHeight = 10;
+}

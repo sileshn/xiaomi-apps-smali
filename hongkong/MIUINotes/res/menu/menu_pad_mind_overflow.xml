@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_pad_mind_actionbar_add_child" android:id="@id/btn_add_child_node" android:title="@string/mind_note_toolbar_add_child_node" />
+    <item android:icon="@drawable/ic_pad_mind_actionbar_add_brother" android:id="@id/btn_add_brother_node" android:title="@string/mind_note_toolbar_add_brother_node" />
+    <item android:icon="@drawable/ic_pad_mind_actionbar_delete" android:id="@id/btn_delete_node" android:title="@string/mind_note_toolbar_delete_node" />
+</menu>

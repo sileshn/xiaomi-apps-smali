@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/tab_time_radius" />
+            <solid android:color="@color/todo_edit_remind_group_bg_expired_color" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/tab_time_radius" />
+            <solid android:color="@color/btn_normal_bg" />
+        </shape>
+    </item>
+</selector>

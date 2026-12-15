@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/card_container" android:background="@drawable/bg_chat_ai_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="8.0dp" android:paddingHorizontal="@dimen/note_detail_bubble_padding_h" android:paddingVertical="@dimen/note_detail_bubble_padding_v">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/note_detail_ai_card_icon_size" android:layout_height="@dimen/note_detail_ai_card_icon_size" android:importantForAccessibility="no" />
+            <TextView android:textSize="@dimen/note_detail_bubble_text_size" android:textStyle="bold" android:textColor="@color/note_detail_text_primary" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/markdown_body_text_size" android:textColor="@color/note_detail_text_primary" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/note_detail_chat_item_margin_v" android:textAlignment="viewStart" />
+    </LinearLayout>
+</LinearLayout>

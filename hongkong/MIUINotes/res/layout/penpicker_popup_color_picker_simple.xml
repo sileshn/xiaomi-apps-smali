@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:background="@drawable/penpicker_popup_bg" android:padding="20.0dp" android:layout_width="@dimen/penpicker_small_popup_window_width" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/alpha_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="28.0dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/penpicker_colorpicker_text_title" android:id="@id/tv_alpha_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pk_color_picker_popup_alpha_label" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/penpicker_pen_set_text" android:id="@id/tv_alpha_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <com.xiaomi.penpicker.popup.SelectAlphaView android:id="@id/alpha_seekbar" android:layout_width="match_parent" android:layout_height="@dimen/pk_seekbar_height" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/color_preset_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

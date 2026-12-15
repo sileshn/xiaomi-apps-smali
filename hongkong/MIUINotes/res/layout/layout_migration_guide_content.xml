@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/migration_dialog_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:id="@id/drag_handle" android:background="@drawable/bg_voice_drag_handle" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="10.0dp" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0" android:overScrollMode="never">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/migration_title_text" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/migration_welcome_title" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/migration_desc_text" android:gravity="start" android:id="@id/tv_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/migration_welcome_description_pad" android:lineSpacingMultiplier="1.1" android:fontFamily="sans-serif" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_migration_images" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="392:442" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <miuix.miuixbasewidget.widget.PageIndicator android:id="@id/page_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" app:sizeLevel="large" app:totalCount="3" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/migration_tip_text" android:gravity="center" android:id="@id/tv_migration_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:text="@string/migration_guide_tip" android:lineSpacingMultiplier="1.5" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <FrameLayout android:id="@id/container_bottom" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+            <Button android:layout_gravity="center_horizontal" android:id="@id/btn_migrate" android:paddingTop="8.0dp" android:paddingBottom="12.0dp" android:layout_width="328.0dp" android:layout_height="50.0dp" android:maxWidth="336.0dp" android:text="@string/migration_convert_now" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" android:backgroundTint="#3482ff" style="?buttonBarPrimaryButtonStyle" />
+            <Button android:textColor="@color/migration_btn_secondary_text" android:layout_gravity="center_horizontal" android:id="@id/btn_later" android:layout_width="328.0dp" android:layout_height="50.0dp" android:layout_marginTop="12.0dp" android:text="@string/migration_later" style="?android:buttonBarButtonStyle" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_progress" android:visibility="gone" android:layout_width="328.0dp" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/migration_title_text" android:layout_gravity="center_horizontal" android:id="@id/tv_progress_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="" />
+            <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="6.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="16.0dp" android:max="100" android:progress="0" android:progressTint="#4a7bf7" android:progressBackgroundTint="#e0e0e0" style="?android:progressBarStyleHorizontal" />
+            <Button android:textColor="@color/migration_btn_secondary_text" android:id="@id/btn_background" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/migration_background" style="?android:buttonBarButtonStyle" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

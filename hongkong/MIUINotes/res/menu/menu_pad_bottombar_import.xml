@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_pad_bottombar_import_image" android:id="@id/menu_pick_image" android:title="@string/handwrite_insert_photo" app:hyperMenuItemSubtitle="@string/handwrite_insert_photo_subtitle" />
+    <item android:icon="@drawable/ic_pad_bottombar_import_audio" android:id="@id/menu_import_audio" android:title="@string/handwrite_insert_audio" app:hyperMenuItemSubtitle="@string/handwrite_insert_audio_subtitle" />
+</menu>

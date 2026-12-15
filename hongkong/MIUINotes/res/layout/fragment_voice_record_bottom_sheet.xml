@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_voice_record_gradient" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.notes.core.ui.components.audio.AudioVisualizer android:layout_gravity="center_horizontal" android:id="@id/audioVisualizer" android:layout_width="360.0dp" android:layout_height="360.0dp" android:layout_marginTop="120.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <LinearLayout android:gravity="center" android:layout_gravity="end" android:orientation="horizontal" android:id="@id/btnToggleTranscript" android:background="@drawable/bg_voice_toggle_btn" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="40.0dp" android:minWidth="80.0dp" android:paddingHorizontal="16.0dp">
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_voice_chat" app:tint="@color/text_secondary" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_secondary" android:id="@id/tvToggleTranscript" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_hide_transcript" android:layout_marginStart="6.0dp" />
+            </LinearLayout>
+        </FrameLayout>
+        <View android:layout_width="match_parent" android:layout_height="187.0dp" />
+        <TextView android:textSize="54.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tvTimer" android:layout_width="match_parent" android:layout_height="65.0dp" android:text="@string/time_placeholder_mm_ss_ms" android:fontFeatureSettings="tnum" />
+        <View android:layout_width="match_parent" android:layout_height="19.0dp" />
+        <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:gravity="center_horizontal" android:id="@id/tvTranscript" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_start_speaking" android:lineSpacingExtra="4.0dp" android:paddingHorizontal="16.0dp" />
+        </ScrollView>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+            <RelativeLayout android:id="@id/btnFlag" android:background="@drawable/bg_voice_flag_button" android:focusable="true" android:clickable="true" android:layout_width="96.0dp" android:layout_height="40.0dp">
+                <ImageView android:id="@id/ivFlagIcon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_voice_flag" android:layout_centerVertical="true" android:layout_marginStart="22.0dp" android:clipToOutline="true" app:tint="@color/text_secondary" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/playback_add_mark" android:layout_centerVertical="true" android:layout_marginStart="3.0dp" android:layout_toEndOf="@id/ivFlagIcon" />
+            </RelativeLayout>
+            <View android:layout_width="32.0dp" android:layout_height="0.0dp" />
+            <RelativeLayout android:id="@id/btnCamera" android:background="@drawable/bg_voice_camera_button" android:focusable="true" android:clickable="true" android:layout_width="96.0dp" android:layout_height="40.0dp">
+                <ImageView android:id="@id/ivCameraIcon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_voice_camera" android:layout_centerVertical="true" android:layout_marginStart="22.0dp" app:tint="@color/text_secondary" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/image_menu_take_photo" android:layout_centerVertical="true" android:layout_marginStart="3.0dp" android:layout_toEndOf="@id/ivCameraIcon" />
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/btnBackgroundProcess" android:background="@drawable/bg_voice_flag_button" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginBottom="16.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <ImageView android:id="@id/ivBackgroundProcessIcon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_audio_background_progress" android:layout_centerVertical="true" android:clipToOutline="true" app:tint="@color/text_secondary" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_background_process" android:layout_centerVertical="true" android:layout_marginStart="4.0dp" android:layout_toEndOf="@id/ivBackgroundProcessIcon" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="48.0dp">
+            <FrameLayout android:id="@id/btnClose" android:background="@drawable/bg_voice_close_btn" android:focusable="true" android:clickable="true" android:layout_width="56.0dp" android:layout_height="56.0dp" android:contentDescription="@string/editor_recording_cancel">
+                <ImageView android:layout_gravity="center" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_voice_close" />
+            </FrameLayout>
+            <View android:layout_width="36.0dp" android:layout_height="0.0dp" />
+            <FrameLayout android:id="@id/btnStop" android:background="@drawable/bg_voice_stop_btn" android:focusable="true" android:clickable="true" android:layout_width="96.0dp" android:layout_height="56.0dp" android:contentDescription="@string/editor_recording_stop">
+                <View android:layout_gravity="center" android:id="@id/ivStop" android:background="@drawable/ic_voice_stop" android:layout_width="22.0dp" android:layout_height="22.0dp" />
+            </FrameLayout>
+            <View android:layout_width="36.0dp" android:layout_height="0.0dp" />
+            <FrameLayout android:id="@id/btnPause" android:background="@drawable/bg_voice_close_btn" android:focusable="false" android:clickable="false" android:layout_width="56.0dp" android:layout_height="56.0dp" android:contentDescription="@string/voice_record_paused_hint">
+                <ImageView android:layout_gravity="center" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_voice_pause" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

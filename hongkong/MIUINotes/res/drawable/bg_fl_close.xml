@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:state_hovered="true">
+        <shape android:shape="oval">
+            <solid android:color="#2e000000" />
+            <size android:height="40.0dp" android:width="40.0dp" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#24000000" />
+            <size android:height="40.0dp" android:width="40.0dp" />
+        </shape>
+    </item>
+    <item android:state_hovered="true">
+        <shape android:shape="oval">
+            <solid android:color="#14000000" />
+            <size android:height="40.0dp" android:width="40.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#0a000000" />
+            <size android:height="40.0dp" android:width="40.0dp" />
+        </shape>
+    </item>
+</selector>

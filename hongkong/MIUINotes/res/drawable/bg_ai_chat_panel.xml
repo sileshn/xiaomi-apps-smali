@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/page_bg_pure" />
+    <corners android:radius="@dimen/ai_chat_panel_corner_radius" />
+    <stroke android:width="@dimen/ai_chat_panel_border_width" android:color="@color/note_detail_glass_border" />
+</shape>

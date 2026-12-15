@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="linear" android:startX="196.0" android:startY="0.0" android:endX="196.0" android:endY="98.5"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:color="@color/ai_sidebar_gradient_start" android:offset="0.0" />
+    <item android:color="@color/ai_sidebar_gradient_15" android:offset="0.15" />
+    <item android:color="@color/ai_sidebar_gradient_26" android:offset="0.26" />
+    <item android:color="@color/ai_sidebar_gradient_48" android:offset="0.48" />
+    <item android:color="@color/ai_sidebar_gradient_end" android:offset="1.0" />
+</gradient>

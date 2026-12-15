@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/v12_theme_arty_bg_frame_color" />
+    <padding android:left="@dimen/v8_theme_arty_fg_inset_left" android:top="10.0dp" android:right="@dimen/v8_theme_arty_fg_inset_right" android:bottom="28.0dp" />
+</shape>

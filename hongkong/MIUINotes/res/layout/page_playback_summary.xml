@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/summary_tab_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.springback.view.SpringBackLayout android:id="@id/summary_springback" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical" app:scrollableView="@id/summary_content_list" app:springBackMode="top|bottom">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/summary_content_list" android:paddingBottom="32.0dp" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="24.0dp" />
+    </miuix.springback.view.SpringBackLayout>
+    <miuix.androidbasewidget.widget.ProgressBar android:layout_gravity="center" android:id="@id/summary_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/summary_tip_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/summary_analyzing_row" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <miuix.androidbasewidget.widget.ProgressBar android:id="@id/summary_analyzing_progress" android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminate="true" android:layout_marginEnd="8.0dp" android:indeterminateTint="@color/text_tertiary" style="?progressBarStyleSmall" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:id="@id/summary_analyzing_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/playback_ai_analyzing" />
+        </LinearLayout>
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_tertiary" android:gravity="center" android:layout_gravity="center" android:id="@id/summary_tip_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:textColor="@color/text_secondary" android:layout_gravity="center" android:id="@id/summary_tip_btn" android:background="@drawable/bg_playback_local_action" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:minWidth="96.0dp" android:minHeight="36.0dp" android:text="@string/retry" android:stateListAnimator="@null" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp" app:backgroundTint="@null" />
+    </LinearLayout>
+</FrameLayout>

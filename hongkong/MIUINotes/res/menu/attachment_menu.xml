@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_import_file" android:id="@id/action_add_document" android:title="@string/note_attachment_add_document" />
+    <item android:icon="@drawable/ic_menu_voice" android:id="@id/action_add_audio" android:title="@string/note_attachment_add_audio" />
+</menu>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/card_container" android:background="@drawable/bg_chat_ai_card" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="8.0dp" android:paddingHorizontal="16.0dp">
+        <TextView android:textSize="17.0sp" android:textColor="@color/note_detail_text_primary" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_confirm_title" android:lineSpacingMultiplier="1.326" />
+        <View android:id="@id/divider" android:background="@color/divider" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="12.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_diff_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/edit_confirm_result_text" android:gravity="center" android:layout_gravity="end" android:id="@id/tv_result" android:background="@drawable/bg_edit_reject_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dp" android:layout_marginTop="16.0dp" android:paddingHorizontal="20.0dp" />
+        <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/layout_buttons" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/edit_confirm_confirm_text" android:gravity="center" android:id="@id/btn_confirm" android:background="@drawable/bg_edit_confirm_button" android:layout_width="wrap_content" android:layout_height="36.0dp" android:text="@string/edit_confirm_btn_confirm" android:paddingHorizontal="20.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

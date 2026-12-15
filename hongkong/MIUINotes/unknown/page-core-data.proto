@@ -1,0 +1,23 @@
+// 指定语言版本为proto3
+syntax = "proto3";
+package engine;
+import "curve-data.proto";
+import "shape-data.proto";
+import "image-data.proto";
+import "richtext-data.proto";
+import "audio-data.proto";
+import "document-data.proto";
+
+// 指定生成的java源文件的包名
+option java_package = "xc.engine.protobuf";
+// 指定生成的java类名称
+option java_outer_classname = "PageCoreDataProto";
+
+message PageCoreData {
+  repeated CurveData curve = 1;
+  repeated ShapeData shape = 2;
+  repeated RichTextData richText = 3;
+  repeated ImageData image = 4;
+  repeated AudioData audio = 5;
+  repeated DocumentData document = 6;
+}

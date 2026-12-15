@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:headerView="@id/header_view" app:scrollableView="@id/scroll_view">
+        <View android:id="@id/header_view" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:paddingBottom="80.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/spacing_m" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_m">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/settings_header_height">
+                    <ImageView android:id="@id/iv_app_icon" android:layout_width="@dimen/about_icon_size" android:layout_height="@dimen/about_icon_size" android:src="@drawable/icon_app_new" android:contentDescription="@string/about_osbot_app_name" />
+                    <View android:layout_width="0.0dp" android:layout_height="@dimen/spacing_xl" />
+                    <TextView android:textSize="@dimen/text_xxl" android:textStyle="bold" android:textColor="?android:textColorPrimary" android:gravity="center" android:id="@id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_osbot_app_name" />
+                    <View android:layout_width="0.0dp" android:layout_height="@dimen/spacing_xs" />
+                    <TextView android:textSize="@dimen/text_s" android:textColor="?android:textColorHint" android:gravity="center" android:id="@id/tv_version" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/spacing_l" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_l" android:paddingEnd="@dimen/spacing_l">
+                    <TextView android:textSize="@dimen/text_headline1" android:textStyle="bold" android:textColor="?android:textColorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_check_frequency_title" />
+                    <View android:layout_width="0.0dp" android:layout_height="@dimen/spacing_s" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/option_weekly" android:background="@drawable/bg_frequency_top" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:paddingHorizontal="@dimen/spacing_l" android:paddingVertical="@dimen/voice_option_padding_vertical">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="@dimen/text_headline1" android:textStyle="bold" android:textColor="@color/text_primary" android:id="@id/tv_weekly_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_frequency_weekly" />
+                            <TextView android:textSize="@dimen/text_body2" android:textColor="@color/text_tertiary" android:id="@id/tv_weekly_desc" android:paddingTop="@dimen/spacing_xxs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_frequency_weekly_desc" />
+                        </LinearLayout>
+                        <ImageView android:id="@id/ic_weekly_check" android:visibility="gone" android:layout_width="@dimen/icon_sm" android:layout_height="@dimen/icon_sm" android:src="@drawable/ic_check_blue" android:importantForAccessibility="no" />
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="@dimen/spacing_xxs" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/option_daily" android:background="@drawable/bg_frequency_bottom" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:paddingHorizontal="@dimen/spacing_l" android:paddingVertical="@dimen/voice_option_padding_vertical">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="@dimen/text_headline1" android:textStyle="bold" android:textColor="@color/text_primary" android:id="@id/tv_daily_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_frequency_daily" />
+                            <TextView android:textSize="@dimen/text_body2" android:textColor="@color/text_tertiary" android:id="@id/tv_daily_desc" android:paddingTop="@dimen/spacing_xxs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_frequency_daily_desc" />
+                        </LinearLayout>
+                        <ImageView android:id="@id/ic_daily_check" android:visibility="gone" android:layout_width="@dimen/icon_sm" android:layout_height="@dimen/icon_sm" android:src="@drawable/ic_check_blue" android:importantForAccessibility="no" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="0.0dp" android:layout_height="@dimen/spacing_l" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/bottom_bar" android:background="@color/page_bg" android:paddingTop="16.0dp" android:paddingBottom="52.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="28.0dp">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/text_secondary" android:gravity="center" android:id="@id/btn_check_update" android:background="@drawable/bg_check_update_button" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/about_osbot_check_update" />
+    </FrameLayout>
+</FrameLayout>
