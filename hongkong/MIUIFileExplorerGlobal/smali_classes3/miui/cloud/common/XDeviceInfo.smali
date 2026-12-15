@@ -361,7 +361,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    const/16 v0, 0x0
 
     if-eqz v0, :cond_0
 

@@ -487,7 +487,7 @@
     :cond_0
     const-string v0, "ro.miui.restrict_imei"
 
-    invoke-static {v0}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Landroid/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -508,7 +508,7 @@
     return v3
 
     :cond_1
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    const/16 v0, 0x0
 
     if-eqz v0, :cond_2
 

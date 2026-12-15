@@ -54,7 +54,7 @@
 
     iget-object v0, p0, Lcom/micloud/midrive/task/MiDriveCloudUsageEmptyCheckTask;->mAppContext:Landroid/content/Context;
 
-    invoke-static {v0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
+    invoke-static {v0}, Lcom/miui/compat/AospCompat;->xiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
 
     move-result-object v0
 

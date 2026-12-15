@@ -147,7 +147,7 @@
 
     invoke-interface {p2, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    const/16 v0, 0x0
 
     if-nez v0, :cond_0
 

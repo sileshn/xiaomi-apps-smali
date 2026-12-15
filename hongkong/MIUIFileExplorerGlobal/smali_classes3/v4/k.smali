@@ -36,7 +36,7 @@
 .method public final b(Landroid/content/Context;)Landroid/accounts/Account;
     .locals 1
 
-    invoke-static {p1}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
+    invoke-static {p1}, Lcom/miui/compat/AospCompat;->xiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
 
     move-result-object p1
 
@@ -86,7 +86,7 @@
 
     const-string v1, "ro.product.marketname"
 
-    invoke-static {v1}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Landroid/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 

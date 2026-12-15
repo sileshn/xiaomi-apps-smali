@@ -11,7 +11,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    const/16 v0, 0x0
 
     sput-boolean v0, Lcom/micloud/midrive/constants/Config;->IS_PAD:Z
 
@@ -33,7 +33,7 @@
 
     const-string v1, ""
 
-    invoke-static {v0, v1}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -53,7 +53,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lmiui/cloud/os/SystemProperties;->getInt(Ljava/lang/String;I)I
+    invoke-static {v0, v1}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
 
     move-result v0
 

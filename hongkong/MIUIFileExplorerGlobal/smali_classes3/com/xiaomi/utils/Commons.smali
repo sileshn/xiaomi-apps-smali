@@ -1225,65 +1225,9 @@
 .end method
 
 .method public static getRegion()Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "ro.miui.region"
-
-    invoke-static {v0}, Lcom/xiaomi/utils/Commons;->getSystemProperties(Ljava/lang/String;)Ljava/lang/String;
-
+    .locals 1
+    invoke-static {}, Lcom/miui/compat/AospCompat;->region()Ljava/lang/String;
     move-result-object v0
-
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    invoke-static {}, Landroid/os/LocaleList;->getDefault()Landroid/os/LocaleList;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/os/LocaleList;->size()I
-
-    move-result v2
-
-    if-lez v2, :cond_0
-
-    const/4 v0, 0x0
-
-    invoke-virtual {v1, v0}, Landroid/os/LocaleList;->get(I)Ljava/util/Locale;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/util/Locale;->getCountry()Ljava/lang/String;
-
-    move-result-object v0
-
-    :cond_0
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/util/Locale;->getCountry()Ljava/lang/String;
-
-    move-result-object v0
-
-    :cond_1
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    const-string v0, "unknown"
-
-    :cond_2
     return-object v0
 .end method
 

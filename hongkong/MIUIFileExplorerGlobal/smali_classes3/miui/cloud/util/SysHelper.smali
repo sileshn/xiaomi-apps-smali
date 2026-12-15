@@ -191,7 +191,7 @@
 
     const-string v1, "ro.radio.noril"
 
-    invoke-static {v1, v0}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -666,7 +666,7 @@
 .method public static showInvalidDeviceIdWarning(Landroid/content/Context;Ljava/lang/String;)V
     .locals 1
 
-    sget-boolean p1, Lmiui/os/Build;->IS_STABLE_VERSION:Z
+    const/16 p1, 0x1
 
     if-eqz p1, :cond_0
 

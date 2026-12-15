@@ -2360,7 +2360,7 @@
 
     const-string v0, "flac/ogg"
 
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2435,7 +2435,7 @@
 
     sget-object v0, Lcom/android/fileexplorer/util/MimeUtils;->extensionToMimeTypeMap:Ljava/util/Map;
 
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2467,7 +2467,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2583,7 +2583,7 @@
     return v1
 
     :cond_0
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2673,7 +2673,7 @@
     return p0
 
     :cond_0
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2837,7 +2837,7 @@
     return p0
 
     :cond_0
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->lowerRoot(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

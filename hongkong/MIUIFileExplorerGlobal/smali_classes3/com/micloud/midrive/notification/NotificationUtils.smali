@@ -21,7 +21,7 @@
 .method public static cancelCancelableNotificationIfNoXiaomiAccount(Landroid/content/Context;)V
     .locals 1
 
-    invoke-static {p0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
+    invoke-static {p0}, Lcom/miui/compat/AospCompat;->xiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
 
     move-result-object v0
 
