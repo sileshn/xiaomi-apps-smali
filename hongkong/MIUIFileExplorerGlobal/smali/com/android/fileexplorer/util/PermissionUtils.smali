@@ -518,7 +518,8 @@
 .method public static startNewAppPermsManager(Landroid/content/Context;)V
     .locals 3
 
-    sget-boolean v0, Lcom/android/fileexplorer/model/Config;->IS_GLOBAL:Z
+    # PixelOS is not a MIUI global build; always use the AOSP app-details screen.
+    const/4 v0, 0x1
 
     if-eqz v0, :cond_0
 
