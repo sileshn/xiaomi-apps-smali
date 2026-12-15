@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@android:color/black" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/fl_video_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/iv_video_img" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_icon_pause" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/rl_completed" android:background="#66000000" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:id="@id/ll_play_controller" android:layout_width="200.0dp" android:layout_height="120.0dp" android:weightSum="2.0" android:layout_centerInParent="true">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_replay" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/columbus_player_finish_replay" />
+                <TextView android:textSize="13.0dp" android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/tv_replay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Watch Again" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_learn_more" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/columbus_player_finish_more" />
+                <TextView android:textSize="13.0dp" android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/tv_learn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Learn More" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_top" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp">
+        <ImageView android:id="@id/iv_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/columbus_player_back" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_top_time" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_toRightOf="@id/iv_back" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/iv_back">
+            <TextView android:textSize="15.0dp" android:textColor="@android:color/white" android:id="@id/tv_time_remain" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="15.0dp" android:textColor="@android:color/white" android:id="@id/tv_time_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/columbus_player_unit_sec" android:layout_marginStart="5.0dp" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_mute" android:visibility="visible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/columbus_video_silent" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/lr_bottom" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp">
+        <ImageView android:id="@id/iv_full_screen" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/columbus_player_enlarge" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_play_pause" android:visibility="visible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="10.0dp" android:src="@drawable/columbus_player_play" android:layout_toRightOf="@id/iv_full_screen" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/iv_full_screen" />
+        <RelativeLayout android:gravity="center" android:id="@id/rl_normal_learn_more" android:background="@drawable/columbus_player_more_bg_round_corner_4" android:visibility="visible" android:layout_width="120.0dp" android:layout_height="38.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <TextView android:textSize="15.0dp" android:textColor="@color/columbus_player_color_more" android:id="@id/tv_normal_learn_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/columbus_player_learn_more" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

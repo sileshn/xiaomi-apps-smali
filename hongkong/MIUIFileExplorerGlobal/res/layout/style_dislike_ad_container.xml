@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/adx_container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="9.0dp" android:textColor="#c3c3c3" android:gravity="center" android:id="@id/tv_ady" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="13.0dp" android:text="" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+    <TextView android:textSize="9.0dp" android:textColor="#c3c3c3" android:gravity="center" android:id="@id/tv_adx" android:background="@drawable/mint_adx_gray_bg" android:paddingBottom="1.0dp" android:layout_width="27.699982dp" android:layout_height="13.0dp" android:text="AD ×" android:layout_toRightOf="@id/tv_ady" android:layout_toEndOf="@id/tv_ady" />
+</RelativeLayout>

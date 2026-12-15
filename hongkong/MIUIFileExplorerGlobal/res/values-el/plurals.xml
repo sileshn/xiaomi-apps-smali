@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Πριν %d ώρα</item>
+        <item quantity="other">Πριν %d ώρες</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Μισή ώρα πριν</item>
+        <item quantity="other">Μισή ώρα πριν</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Σε %d ώρα</item>
+        <item quantity="other">Σε %d ώρες</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Σε μισή ώρα</item>
+        <item quantity="other">Σε μισή ώρα</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Αμέσως</item>
+        <item quantity="other">Αμέσως</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Σε %d λεπ</item>
+        <item quantity="other">Σε %d λεπ</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Μόλις τώρα</item>
+        <item quantity="other">Μόλις τώρα</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d λεπ πριν</item>
+        <item quantity="other">%d λεπ πριν</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Μπορείτε να προσθέσετε μέχρι και %d φάκελο</item>
+        <item quantity="other">Μπορείτε να προσθέσετε μέχρι και %d φακέλους</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Έγινε έλεγχος %1$s συνεχόμενη ημέρα, συνεχίστε!</item>
+        <item quantity="other">Έγινε έλεγχος %1$s συνεχόμενες ημέρες, συνεχίστε!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Έγινε έλεγχος %1$s συνεχόμενη ημέρα</item>
+        <item quantity="other">Έγινε έλεγχος %1$s συνεχόμενες ημέρες</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Αποκτήσατε &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> πόντο</item>
+        <item quantity="other">Αποκτήσατε &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> πόντους</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d ημέρα πριν</item>
+        <item quantity="other">%1$d ημέρες πριν</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Διαγραφή %1$d επιλεγμένου στοιχείου από όλες τις συσκευές, το σύννεφο, και το Xiaomi SmartStorage; Θα μπορείτε να επαναφέρετε προσφάτως διαγραμμένα στοιχεία στο Xiaomi Cloud και στην εφαρμογή Xiaomi SmartStorage.</item>
+        <item quantity="other">Διαγραφή %1$d επιλεγμένων στοιχείων από όλες τις συσκευές, το σύννεφο, και το Xiaomi SmartStorage; Θα μπορείτε να επαναφέρετε προσφάτως διαγραμμένα στοιχεία στο Xiaomi Cloud και στην εφαρμογή Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Διαγραφή %1$d αρχείου από όλες τις συσκευές σας και το σύννεφο; Τα αρχεία Mi Drive μπορούν να ανακτηθούν από τα προσφάτως διαγραμμένα στοιχεία σας.</item>
+        <item quantity="other">Διαγραφή %1$d αρχείων από όλες τις συσκευές σας και το σύννεφο; Τα αρχεία Mi Drive μπορούν να ανακτηθούν από τα προσφάτως διαγραμμένα στοιχεία σας.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Διαγραφή %1$d αρχείου;</item>
+        <item quantity="other">Διαγραφή %1$d αρχείων;</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Διαγραφή %1$d αρχείου</item>
+        <item quantity="other">Διαγραφή %1$d αρχείων</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Διαγραφή %1$d φακέλου;</item>
+        <item quantity="other">Διαγραφή %1$d φακέλων;</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" και %1$d φακέλου;"</item>
+        <item quantity="other">" και %1$d φακέλων;"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Τα διαγραμμένα στοιχεία θα διατηρηθούν στα \"Προσφάτως διαγραμμένα στοιχεία\" για %1$d ημέρα</item>
+        <item quantity="other">Τα διαγραμμένα στοιχεία θα διατηρηθούν στα \"Προσφάτως διαγραμμένα στοιχεία\" για %1$d ημέρες</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Τα διαγραμμένα αρχεία θα διατηρηθούν στα \"Προσφάτως διαγραμμένα στοιχεία\" για %1$d ημέρα</item>
+        <item quantity="other">Τα διαγραμμένα αρχεία θα διατηρηθούν στα \"Προσφάτως διαγραμμένα στοιχεία\" για %1$d ημέρες</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Οι διαγραμμένοι φάκελοι θα διατηρηθούν στα \"Προσφάτως διαγραμμένα στοιχεία\" για %1$d ημέρα</item>
+        <item quantity="other">Οι διαγραμμένοι φάκελοι θα διατηρηθούν στα \"Προσφάτως διαγραμμένα στοιχεία\" για %1$d ημέρες</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Τα επιλεγμένα στοιχεία περιέχουν αρχεία συστήματος. Θα μετακινηθούν στα Προσφάτως διαγραμμένα στοιχεία και μπορούν να επαναφερθούν για %1$d ημέρα.</item>
+        <item quantity="other">Τα επιλεγμένα στοιχεία περιέχουν αρχεία συστήματος. Θα μετακινηθούν στα Προσφάτως διαγραμμένα στοιχεία και μπορούν να επαναφερθούν για %1$d ημέρες.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Διαγραφή %1$d επιλεγμένου στοιχείου από όλες τις συσκευές και το Xiaomi SmartStorage; Θα μπορείτε να επαναφέρετε προσφάτως διαγραμμένα στοιχεία στην εφαρμογή Xiaomi SmartStorage.</item>
+        <item quantity="other">Διαγραφή %1$d επιλεγμένων στοιχείων από όλες τις συσκευές και το Xiaomi SmartStorage; Θα μπορείτε να επαναφέρετε προσφάτως διαγραμμένα στοιχεία στην εφαρμογή Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Οριστική διαγραφή %2$d αρχείου από %1$s τώρα;</item>
+        <item quantity="other">Οριστική διαγραφή %2$d αρχείων από %1$s τώρα;</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Διαγραφή %1$d στοιχείου;</item>
+        <item quantity="other">Διαγραφή %1$d στοιχείων;</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Διαγραφή %1$d αρχείου;</item>
+        <item quantity="other">Διαγραφή %1$d αρχείων;</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Διαγραφή %1$d φακέλου;</item>
+        <item quantity="other">Διαγραφή %1$d φακέλων;</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d αντικείμενο</item>
+        <item quantity="other">%d αντικείμενα</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d αντικείμενο</item>
+        <item quantity="other"> %1$d αντικείμενα</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Αδυναμία μεταφοράς %s στοιχείου</item>
+        <item quantity="other">Αδυναμία μεταφοράς %s στοιχείων</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d αρχείο μαζί με %1$s</item>
+        <item quantity="other">%2$d αρχεία μαζί με %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">Μεταφέρθηκε %s στοιχείο</item>
+        <item quantity="other">Μεταφέρθηκαν %s στοιχεία</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Βρέθηκε %1$d νέο αρχείο</item>
+        <item quantity="other">Βρέθηκαν %1$d νέα αρχεία</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s πολύτιμος λίθος</item>
+        <item quantity="other">%1$s πολύτιμοι λίθοι</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Σε 1 ώρα</item>
+        <item quantity="other">Σε 1 ώρα</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Σε μισή ώρα</item>
+        <item quantity="other">Σε μισή ώρα</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Αμέσως</item>
+        <item quantity="other">Αμέσως</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">σε 1 λεπτό</item>
+        <item quantity="other">σε %d λεπτά</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d αντικείμενο)</item>
+        <item quantity="other"> (%1$d αντικείμενα)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Μόλις τώρα</item>
+        <item quantity="other">Μόλις τώρα</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d λεπτό πριν</item>
+        <item quantity="other">%1$d λεπτά πριν</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d αντικείμενο επιλέχθηκε</item>
+        <item quantity="other">%d αντικείμενα επιλέχθηκαν</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Συλλέξτε &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> περισσότερο πολύτιμο λίθο για συμμετοχή στην κλήρωση.</item>
+        <item quantity="other">Συλλέξτε &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> περισσότερους πολύτιμους λίθους για συμμετοχή στην κλήρωση.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Αδυναμία συγχρονισμού %1$s αρχείου</item>
+        <item quantity="other">Αδυναμία συγχρονισμού %1$s αρχείων</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Συγχρονίστηκε %1$s αρχείο | "</item>
+        <item quantity="other">"Συγχρονίστηκαν %1$s αρχεία | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Αναμονή για σύνδεση στο δίκτυο. Απομένει %1$s αρχείο.</item>
+        <item quantity="other">Αναμονή για σύνδεση στο δίκτυο. Απομένουν %1$s αρχεία.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">Επιλέχθηκε %1$d στοιχείο</item>
+        <item quantity="other">Επιλέχθηκαν %1$d στοιχεία</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 λεπτό πριν</item>
+        <item quantity="other">%d λεπτά πριν</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s σχόλιο</item>
+        <item quantity="other">%1$s σχόλια</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d αρχείο</item>
+        <item quantity="other">%1$d αρχεία</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d φάκελος</item>
+        <item quantity="other">%1$d φάκελοι</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> ημέρα"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> ημέρες"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Αποκτήσατε &lt;font color=#fc7050>%1$s&lt;/font> ακόλουθο!"</item>
+        <item quantity="other">" • Αποκτήσατε &lt;font color=#fc7050>%1$s&lt;/font> ακόλουθους!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Ανεβάσατε &lt;font color=#fc7050>%1$s&lt;/font> βίντεο. "</item>
+        <item quantity="other">" • Ανεβάσατε &lt;font color=#fc7050>%1$s&lt;/font> βίντεο. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Κάνατε &lt;font color=#fc7050>%1$s&lt;/font> άτομο χαρούμενο!</item>
+        <item quantity="other">Κάνατε &lt;font color=#fc7050>%1$s&lt;/font> άτομα χαρούμενα!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Αδυναμία επιλογής πάνω από %1$s στοιχείου</item>
+        <item quantity="other">Αδυναμία επιλογής πάνω από %1$s στοιχείων</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Προβολή (%1$s/%2$s)</item>
+        <item quantity="other">Προβολή (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Ανάκληση (%d)</item>
+        <item quantity="other">Ανάκληση (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Βρέθηκε %1$s νέο βίντεο</item>
+        <item quantity="other">Βρέθηκαν %1$s νέα βίντεο</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Αποτελέσματα (%1$d σελίδα)</item>
+        <item quantity="other">Αποτελέσματα (%1$d σελίδες)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Αρχεία σχετικά με την εφαρμογή \"%1$s\" (%2$d αντικείμενο)</item>
+        <item quantity="other">Αρχεία σχετικά με την εφαρμογή \"%1$s\" (%2$d αντικείμενα)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Αρχεία που περιέχουν \"%1$s\" (%2$d στοιχείο)</item>
+        <item quantity="other">Αρχεία που περιέχουν \"%1$s\" (%2$d στοιχεία)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Αρχεία σχετικά με την ετικέτα \"%1$s\" (%2$d αντικείμενο)</item>
+        <item quantity="other">Αρχεία σχετικά με την ετικέτα \"%1$s\" (%2$d αντικείμενα)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Αδυναμία αποστολής. Επιλέχθηκε πάνω από %d στοιχείο.</item>
+        <item quantity="other">Αδυναμία αποστολής. Επιλέχθηκαν πάνω από %d στοιχεία.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d αντικείμενο</item>
+        <item quantity="other">%d αντικείμενα</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s θέμα</item>
+        <item quantity="other">%1$s θέματα</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s άτομο</item>
+        <item quantity="other">%1$s άτομα</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s αρχείο θα διαγραφεί οριστικά. Διαγραφή τώρα;</item>
+        <item quantity="other">%1$s αρχεία θα διαγραφούν οριστικά. Διαγραφή τώρα;</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d μέρα</item>
+        <item quantity="other">%1$d μέρες</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Τα αρχεία θα διατηρηθούν για %1$d ημέρα και στη συνέχεια θα διαγραφούν οριστικά</item>
+        <item quantity="other">Τα αρχεία θα διατηρηθούν για %1$d ημέρες και στη συνέχεια θα διαγραφούν οριστικά</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Εάν διαγράψετε τον φάκελο %1$s, όλα τα αρχεία συστήματος θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρα. Διαγραφή τώρα;</item>
+        <item quantity="other">Εάν διαγράψετε τον φάκελο %1$s, όλα τα αρχεία συστήματος θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρες. Διαγραφή τώρα;</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Εάν διαγράψετε τον φάκελο %1$s, όλα τα στοιχεία Συλλογής θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρα. Διαγραφή τώρα;</item>
+        <item quantity="other">Εάν διαγράψετε τον φάκελο %1$s, όλα τα στοιχεία Συλλογής θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρες. Διαγραφή τώρα;</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Εάν διαγράψετε τον φάκελο %1$s, όλα τα αρχεία της εφαρμογής συστήματος θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρα. Διαγραφή τώρα;</item>
+        <item quantity="other">Εάν διαγράψετε τον φάκελο %1$s, όλα τα αρχεία της εφαρμογής συστήματος θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρες. Διαγραφή τώρα;</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Εάν διαγράψετε τον φάκελο %1$s, τα αρχεία του θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρα. Διαγραφή τώρα;</item>
+        <item quantity="other">Εάν διαγράψετε τον φάκελο %1$s, τα αρχεία του θα μεταφερθούν στα Προσφάτως διαγραμμένα στοιχεία και θα μπορούν να επαναφερθούν για %2$d ημέρες. Διαγραφή τώρα;</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Ο φάκελος δεν είναι διαθέσιμος. Δεν ήταν δυνατή η επαναφορά %1$d αρχείου.</item>
+        <item quantity="other">Ο φάκελος δεν είναι διαθέσιμος. Δεν ήταν δυνατή η επαναφορά %1$d αρχείων.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Μπορείτε να εισαγάγετε %d χαρακτήρα</item>
+        <item quantity="other">Μπορείτε να εισαγάγετε %d χαρακτήρες</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Λήψη</item>
+        <item quantity="other"> Λήψεις</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> βίντεο</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> βίντεο</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d αντικείμενο</item>
+        <item quantity="other"> %1$d αντικείμενα</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s προβολή</item>
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Αποκτήστε %1$d περισσότερο ακόλουθο για να αναβαθμίσετε την κατάστασή σας</item>
+        <item quantity="other">Αποκτήστε %1$d περισσότερους ακόλουθους για να αναβαθμίσετε την κατάστασή σας</item>
+    </plurals>
+</resources>

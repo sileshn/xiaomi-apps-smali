@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/file_browse_frame" android:background="@color/setting_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/content_margin_top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:headerAutoClose="false" app:headerView="@id/header" app:maskBackground="@color/transparent" app:scrollType="offset" app:scrollableView="@id/view_pager" app:selfScrollFirst="false" app:stickyView="@id/sticky_layout">
+        <View android:id="@id/header" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <com.android.fileexplorer.view.ScrollControlViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/sticky_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <miuix.springback.view.SpringBackLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="@dimen/tab_layout_height" android:layout_marginTop="10.0dp" android:layout_marginHorizontal="12.0dp" app:scrollOrientation="horizontal|angle" app:scrollableView="@id/tab_layout">
+                <miuix.miuixbasewidget.widget.FilterSortView2 android:id="@id/tab_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </miuix.springback.view.SpringBackLayout>
+        </LinearLayout>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+</FrameLayout>

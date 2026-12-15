@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/ic_actionbar_search" android:id="@id/action_search" android:title="@string/menu_item_search" android:contentDescription="@string/search_title_hint" android:showAsAction="always" />
+        <item android:icon="@drawable/ic_create_folder" android:id="@id/action_create_folder" android:visible="false" android:title="@string/operation_create_folder" android:contentDescription="@string/operation_create_folder" android:showAsAction="always" />
+        <item android:icon="@drawable/icon_function_setting_normal" android:id="@id/action_display_mode" android:visible="false" android:title="@string/func_settings" android:contentDescription="@string/func_settings" android:showAsAction="always" />
+        <item android:id="@id/action_pick_more" android:visible="false" android:title="@string/pick_select_more_files" android:contentDescription="@string/pick_select_more_files" android:showAsAction="never" />
+    </group>
+</menu>

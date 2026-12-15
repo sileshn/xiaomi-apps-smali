@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d ঘণ্টা আগে</item>
+        <item quantity="other">%d ঘণ্টা আগে</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">আধ ঘণ্টা আগে</item>
+        <item quantity="other">আধ ঘণ্টা আগে</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d ঘণ্টায়</item>
+        <item quantity="other">%d ঘণ্টায়</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">আধ ঘণ্টার মধ্যে</item>
+        <item quantity="other">আধ ঘণ্টার মধ্যে</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">অবিলম্বে</item>
+        <item quantity="other">অবিলম্বে</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d মিনিটে</item>
+        <item quantity="other">%d মিনিটে</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">এইমাত্র</item>
+        <item quantity="other">এইমাত্র</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d মিন আগে</item>
+        <item quantity="other">%d মিন আগে</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">আপনি %d টি ফোল্ডার যোগ করতে পারবেন</item>
+        <item quantity="other">আপনি %d টি ফোল্ডার যোগ করতে পারবেন</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">%1$s দিন পর পর চেক ইন করেছেন, চালিয়ে যান!</item>
+        <item quantity="other">%1$s দিন পর পর চেক ইন করেছেন, চালিয়ে যান!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">%1$s দিনে পর পর চেক ইন করেছেন</item>
+        <item quantity="other">%1$s দিনে পর পর চেক ইন করেছেন</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">আপনি &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> পয়েন্ট পয়েছেন</item>
+        <item quantity="other">আপনি &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> পয়েন্ট পয়েছেন</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d দিন আগে</item>
+        <item quantity="other">%1$d দিন আগে</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">%1$dটি বেছে নেওয়া আইটেম ক্লাউড এবং Xiaomi SmartStorage থেকে মুছে ফেলতে চান? Xiaomi ক্লাউড এবং Xiaomi SmartStorage অ্যাপ থেকে আপনি সম্প্রতি মুছে ফেলা আইটেম ফিরিয়ে আনতে পারবেন।</item>
+        <item quantity="other">%1$dটি বেছে নেওয়া আইটেম ক্লাউড এবং Xiaomi SmartStorage থেকে মুছে ফেলতে চান? Xiaomi ক্লাউড এবং Xiaomi SmartStorage অ্যাপ থেকে আপনি সম্প্রতি মুছে ফেলা আইটেম ফিরিয়ে আনতে পারবেন।</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">%1$dটি ফাইল আপনার সব ডিভাইস ও ক্লাউড থেকে সরাতে চান? Mi ড্রাইভ ফাইল আপনার সম্প্রতি মুছে ফেলা ফাইল থেকে ফিরিয়ে আনতে পারবেন।</item>
+        <item quantity="other">%1$dটি ফাইল আপনার সব ডিভাইস ও ক্লাউড থেকে সরাতে চান? Mi ড্রাইভ ফাইল আপনার সম্প্রতি মুছে ফেলা ফাইল থেকে ফিরিয়ে আনতে পারবেন।</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">%1$dটি ফাইল মুছবেন?</item>
+        <item quantity="other">%1$dটি ফাইল মুছবেন?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">%1$dটি ফাইল মুছুন</item>
+        <item quantity="other">%1$dটি ফাইল মুছুন</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">%1$d টি ফোল্ডার মুছে ফেলবেন?</item>
+        <item quantity="other">%1$d টি ফোল্ডার মুছে ফেলবেন?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">"এবং %1$d টি ফোল্ডার  মুছে দেবেন?"</item>
+        <item quantity="other">"এবং %1$d টি ফোল্ডার  মুছে দেবেন?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">মুছে ফেলা আইটেম \"সম্প্রতি মুছে ফেলা আইটেমে\" %1$d দিনের জন্য রাখা হবে</item>
+        <item quantity="other">মুছে ফেলা আইটেম \"সম্প্রতি মুছে ফেলা আইটেমে\" %1$d দিনের জন্য রাখা হবে</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">মুছে ফেলা ফাইল \"সম্প্রতি মুছে ফেলা আইটেমে\" %1$d দিনের জন্য রাখা হবে</item>
+        <item quantity="other">মুছে ফেলা ফাইল \"সম্প্রতি মুছে ফেলা আইটেমে\" %1$d দিনের জন্য রাখা হবে</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">মুছে ফেলা ফোল্ডার \"সম্প্রতি মুছে ফেলা আইটেমে\" %1$d দিনের জন্য রাখা হবে</item>
+        <item quantity="other">মুছে ফেলা ফোল্ডার \"সম্প্রতি মুছে ফেলা আইটেমে\" %1$d দিনের জন্য রাখা হবে</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">বেছে নেওয়া আইটেমে সিস্টেম ফাইল আছে। সেগুলি সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %1$d দিনের মধ্য়ে ফিরিয়ে আনতে পারবেন।</item>
+        <item quantity="other">বেছে নেওয়া আইটেমে সিস্টেম ফাইল আছে। সেগুলি সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %1$d দিনের মধ্য়ে ফিরিয়ে আনতে পারবেন।</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">%1$d টি বেছে নেওয়া আইটেম সব ডিভাইস এবং Xiaomi SmartStorage থেকে মুছে দেবেন? আপনি Xiaomi SmartStorage অ্যাপ থেকে মুছে ফেলা আইটেম ফিরিয়ে আনতে পারবেন।</item>
+        <item quantity="other">%1$d টি বেছে নেওয়া আইটেম সব ডিভাইস এবং Xiaomi SmartStorage থেকে মুছে দেবেন? আপনি Xiaomi SmartStorage অ্যাপ থেকে মুছে ফেলা আইটেম ফিরিয়ে আনতে পারবেন।</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">%1$s থেকে এখনই %2$d টি ফাইল চিরকালের জন্য মুছবেন?</item>
+        <item quantity="other">%1$s থেকে এখনই %2$d টি ফাইল চিরকালের জন্য মুছবেন?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">%1$d টি আইটেম মুছবেন?</item>
+        <item quantity="other">%1$d টি আইটেম মুছবেন?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">%1$d টি ফাইল মুছবেন?</item>
+        <item quantity="other">%1$d টি ফাইল মুছবেন?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">%1$d টি ফোল্ডার মুছবেন?</item>
+        <item quantity="other">%1$d টি ফোল্ডার মুছবেন?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d টি আইটেম</item>
+        <item quantity="other">%d টি আইটেম</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$dটি আইটেম</item>
+        <item quantity="other">%1$dটি আইটেম</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s টি আইটেম ট্রান্সফার করা হয় নি</item>
+        <item quantity="other">%s টি আইটেম ট্রান্সফার করা হয় নি</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d টি ফাইল %1$s সহ</item>
+        <item quantity="other">%2$d টি ফাইল %1$s সহ</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s টি আইটেম ট্রান্সফার করা হয়েছে</item>
+        <item quantity="other">%s টি আইটেম ট্রান্সফার করা হয়েছে</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d দিন আগে</item>
+        <item quantity="other">%1$d দিন আগে</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s টি জেম</item>
+        <item quantity="other">%1$s টি জেম</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 ঘণ্টার মধ্যে</item>
+        <item quantity="other">1 ঘণ্টার মধ্যে</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">আধ ঘণ্টার মধ্যে</item>
+        <item quantity="other">আধ ঘণ্টার মধ্যে</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">অবিলম্বে</item>
+        <item quantity="other">অবিলম্বে</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 মিনিটের মধ্যে</item>
+        <item quantity="other">%d মিনিটের মধ্যে</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d টি আইটেম)</item>
+        <item quantity="other"> (%1$d টি আইটেম)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">এইমাত্র</item>
+        <item quantity="other">এইমাত্র</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d মিনিট আগে</item>
+        <item quantity="other">%1$d মিনিট আগে</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d আইটেম বেছে নিয়েছেন</item>
+        <item quantity="other">%d আইটেম বেছে নিয়েছেন</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">আরও&lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> টি জেম সংগ্রহ করুন লাকি ড্রতে অংশগ্রহণ করতে।</item>
+        <item quantity="other">আরও&lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> টি জেম সংগ্রহ করুন লাকি ড্রতে অংশগ্রহণ করতে।</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s টি ফাইল সিঙ্ক করা যায় নি</item>
+        <item quantity="other">%1$s টি ফাইল সিঙ্ক করা যায় নি</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s টি ফাইল সিঙ্ক করা হয়েছে | "</item>
+        <item quantity="other">"%1$s টি ফাইল সিঙ্ক করা হয়েছে | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">নেটওয়ার্ক কানেকশনের জন্য অপেক্ষা করা হচ্ছে। %1$s টি ফাইল বাকি আছে।</item>
+        <item quantity="other">নেটওয়ার্ক কানেকশনের জন্য অপেক্ষা করা হচ্ছে। %1$s টি ফাইল বাকি আছে।</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d টি আইটেম বেছে নেওয়া হয়েছে</item>
+        <item quantity="other">%1$d টি আইটেম বেছে নেওয়া হয়েছে</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 মিনিট আগে</item>
+        <item quantity="other">%d মিনিট আগে</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s টি মন্তব্য</item>
+        <item quantity="other">%1$s টি মন্তব্য</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d টি ফাইল</item>
+        <item quantity="other">%1$d টি ফাইল</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d টি ফোল্ডার</item>
+        <item quantity="other">%1$d টি ফোল্ডার</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> দিন"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> দিন"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • আপনার &lt;font color=#fc7050>%1$s&lt;/font> জন ফলোয়ার আছে!"</item>
+        <item quantity="other">" • আপনার &lt;font color=#fc7050>%1$s&lt;/font> জন ফলোয়ার আছে!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • আপনি &lt;font color=#fc7050>%1$s&lt;/font> টি ভিডিও আপলোড করেছেন। "</item>
+        <item quantity="other">" • আপনি &lt;font color=#fc7050>%1$s&lt;/font> টি ভিডিও আপলোড করেছেন। "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">আপনি &lt;font color=#fc7050>%1$s&lt;/font> জন কে খুশি করেছেন!</item>
+        <item quantity="other">আপনি &lt;font color=#fc7050>%1$s&lt;/font> জন কে খুশি করেছেন!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">%1$s টি আইটেমের বেশি বেছে নেওয়া যাবে না</item>
+        <item quantity="other">%1$s টি আইটেমের বেশি বেছে নেওয়া যাবে না</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">প্রিভিউ (%1$s/%2$s)</item>
+        <item quantity="other">প্রিভিউ (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">(%d) প্রত্যাহার করুন</item>
+        <item quantity="other">(%d) প্রত্যাহার করুন</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$sটি নতুন ভিডিও পাওয়া গিয়েছে</item>
+        <item quantity="other">%1$sটি নতুন ভিডিও পাওয়া গিয়েছে</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">ফলাফল (%1$d টি পৃষ্ঠা)</item>
+        <item quantity="other">ফলাফল (%1$d টি পৃষ্ঠা)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">অ্যাপ \"%1$s\" এর সাথে সম্পর্কিত ফাইল (%2$d টি আইটেম)</item>
+        <item quantity="other">অ্যাপ \"%1$s\" এর সাথে সম্পর্কিত ফাইল (%2$d টি আইটেম)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">\"%1$s\" রয়েছে ফাইলে (%2$d টি আইটেম)</item>
+        <item quantity="other">\"%1$s\" রয়েছে ফাইলে (%2$d টি আইটেম)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">\"%1$s\"টি সম্পর্কিত ফাইল ট্যাগ করুন (%2$d টি আইটেম)</item>
+        <item quantity="other">\"%1$s\"টি সম্পর্কিত ফাইল ট্যাগ করুন (%2$d টি আইটেম)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">পাঠানো যায়নি। %dটি আইটেম বেছে নেওয়া হয়েছে।</item>
+        <item quantity="other">পাঠানো যায়নি। %dটি আইটেম বেছে নেওয়া হয়েছে।</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d টি আইটেম</item>
+        <item quantity="other">%d টি আইটেম</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s টি বিষয়</item>
+        <item quantity="other">%1$s টি বিষয়</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s জন</item>
+        <item quantity="other">%1$s জন</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s টি ফাইল চিরকালের জন্য মুছে ফেলা হবে। এখনই মুছতে চান?</item>
+        <item quantity="other">%1$s টি ফাইল চিরকালের জন্য মুছে ফেলা হবে। এখনই মুছতে চান?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d দিন</item>
+        <item quantity="other">%1$d দিন</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">ফাইল %1$d দিনের জন্য রেখে দিয়ে তারপর চিরকালের জন্য মুছে ফেলা হবে</item>
+        <item quantity="other">ফাইল %1$d দিনের জন্য রেখে দিয়ে তারপর চিরকালের জন্য মুছে ফেলা হবে</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব সিস্টেম ফাইল সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+        <item quantity="other">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব সিস্টেম ফাইল সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব গ্যালারি আইটেম সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+        <item quantity="other">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব গ্যালারি আইটেম সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব সিস্টেম অ্যাপ্স সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+        <item quantity="other">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব সিস্টেম অ্যাপ্স সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব ফাইল সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+        <item quantity="other">আপনি যদি %1$s ফোল্ডার মুছে ফেলেন, সব ফাইল সম্প্রতি মুছে ফেলা আইটেমে সরানো হবে এবং %2$d দিনের মধ্যে সেগুলি ফিরিয়ে আনতে পারেন। এখনই মুছতে চান?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">ফোল্ডার পাওয়া যায় নি। %1$d টি ফাইল রিস্টোর করা যায় নি।</item>
+        <item quantity="other">ফোল্ডার পাওয়া যায় নি। %1$d টি ফাইল রিস্টোর করা যায় নি।</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">আপনি %dটি অক্ষর লিখতে পারেন</item>
+        <item quantity="other">আপনি %dটি অক্ষর লিখতে পারেন</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> টি ডাউনলোড</item>
+        <item quantity="other"> টি ডাউনলোড</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> টি ভিডিও</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> টি ভিডিও</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d টি আইটেম</item>
+        <item quantity="other"> %1$d টি আইটেম</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s বার দেখা হয়েছে</item>
+        <item quantity="other">%1$s বার দেখা হয়েছে</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">আপনার স্টেটাস আপগ্রেড করতে %1$d জন ফলোয়ার পান</item>
+        <item quantity="other">আপনার স্টেটাস আপগ্রেড করতে %1$d জন ফলোয়ার পান</item>
+    </plurals>
+</resources>

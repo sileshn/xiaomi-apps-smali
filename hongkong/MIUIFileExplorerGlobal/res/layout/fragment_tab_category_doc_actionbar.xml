@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/file_browse_frame" android:background="@color/setting_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/content_margin_top"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.fileexplorer.view.ScrollControlViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

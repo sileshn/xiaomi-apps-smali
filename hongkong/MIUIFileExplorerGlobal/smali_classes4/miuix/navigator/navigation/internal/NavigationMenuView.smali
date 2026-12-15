@@ -1,0 +1,90 @@
+.class public Lmiuix/navigator/navigation/internal/NavigationMenuView;
+.super Lmiuix/recyclerview/widget/RecyclerView;
+.source "SourceFile"
+
+# interfaces
+.implements Lmiuix/appcompat/view/menu/MenuView;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, v0}, Lmiuix/navigator/navigation/internal/NavigationMenuView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, p1, p2, v0}, Lmiuix/navigator/navigation/internal/NavigationMenuView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 0
+
+    .line 3
+    invoke-direct {p0, p1, p2, p3}, Lmiuix/recyclerview/widget/RecyclerView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 4
+    new-instance p1, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    const/4 p2, 0x1
+
+    const/4 p3, 0x0
+
+    invoke-direct {p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(IZ)V
+
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/h1;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public filterLeftoverView(I)Z
+    .locals 0
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public getWindowAnimations()I
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public hasBackgroundView()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public hasBlurBackgroundView()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public initialize(Lmiuix/appcompat/view/menu/MenuBuilder;)V
+    .locals 0
+
+    return-void
+.end method

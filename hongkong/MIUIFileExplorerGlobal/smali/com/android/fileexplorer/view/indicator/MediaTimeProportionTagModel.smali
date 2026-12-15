@@ -1,0 +1,171 @@
+.class public Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/android/fileexplorer/view/indicator/ProportionTagModel;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/android/fileexplorer/view/indicator/ProportionTagModel<",
+        "Ljava/lang/Integer;",
+        "Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private mIsAscOrder:Z
+
+.field private mProportion:F
+
+.field private mTag:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public compareTo(Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;)I
+    .locals 1
+
+    .line 2
+    iget-boolean v0, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mIsAscOrder:Z
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    iget v0, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mTag:I
+
+    invoke-virtual {p1}, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->getTag()Ljava/lang/Integer;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    sub-int/2addr v0, p1
+
+    return v0
+
+    .line 4
+    :cond_0
+    invoke-virtual {p1}, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->getTag()Ljava/lang/Integer;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iget v0, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mTag:I
+
+    sub-int/2addr p1, v0
+
+    return p1
+.end method
+
+.method public bridge synthetic compareTo(Ljava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;
+
+    invoke-virtual {p0, p1}, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->compareTo(Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public getProportion()F
+    .locals 1
+
+    iget v0, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mProportion:F
+
+    return v0
+.end method
+
+.method public getTag()Ljava/lang/Integer;
+    .locals 1
+
+    .line 2
+    iget v0, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mTag:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic getTag()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->getTag()Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public isIsAscOrder()Z
+    .locals 1
+
+    iget-boolean v0, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mIsAscOrder:Z
+
+    return v0
+.end method
+
+.method public setIsAscOrder(Z)V
+    .locals 0
+
+    iput-boolean p1, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mIsAscOrder:Z
+
+    return-void
+.end method
+
+.method public setProportion(F)V
+    .locals 0
+
+    iput p1, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mProportion:F
+
+    return-void
+.end method
+
+.method public setTag(Ljava/lang/Integer;)V
+    .locals 0
+
+    .line 2
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iput p1, p0, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->mTag:I
+
+    return-void
+.end method
+
+.method public bridge synthetic setTag(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1}, Lcom/android/fileexplorer/view/indicator/MediaTimeProportionTagModel;->setTag(Ljava/lang/Integer;)V
+
+    return-void
+.end method

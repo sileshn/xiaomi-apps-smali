@@ -1,0 +1,65 @@
+.class Lcom/micloud/midrive/session/helper/UploadSessionHelper$5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/micloud/midrive/session/helper/ActionResultCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/micloud/midrive/session/helper/UploadSessionHelper;->removeTask(Landroid/content/Context;Ljava/util/List;Lcom/micloud/midrive/session/helper/ActionResultCallback;)Landroid/os/AsyncTask;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/micloud/midrive/session/helper/UploadSessionHelper;
+
+.field final synthetic val$callback:Lcom/micloud/midrive/session/helper/ActionResultCallback;
+
+.field final synthetic val$context:Landroid/content/Context;
+
+
+# direct methods
+.method public constructor <init>(Lcom/micloud/midrive/session/helper/UploadSessionHelper;Landroid/content/Context;Lcom/micloud/midrive/session/helper/ActionResultCallback;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/micloud/midrive/session/helper/UploadSessionHelper$5;->this$0:Lcom/micloud/midrive/session/helper/UploadSessionHelper;
+
+    iput-object p2, p0, Lcom/micloud/midrive/session/helper/UploadSessionHelper$5;->val$context:Landroid/content/Context;
+
+    iput-object p3, p0, Lcom/micloud/midrive/session/helper/UploadSessionHelper$5;->val$callback:Lcom/micloud/midrive/session/helper/ActionResultCallback;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onActionResult(Landroid/os/AsyncTask;Z)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/micloud/midrive/session/helper/UploadSessionHelper$5;->val$context:Landroid/content/Context;
+
+    invoke-static {v0}, Lcom/micloud/midrive/session/helper/UploadSessionHelper;->a(Landroid/content/Context;)V
+
+    iget-object v0, p0, Lcom/micloud/midrive/session/helper/UploadSessionHelper$5;->val$callback:Lcom/micloud/midrive/session/helper/ActionResultCallback;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2}, Lcom/micloud/midrive/session/helper/ActionResultCallback;->onActionResult(Landroid/os/AsyncTask;Z)V
+
+    :cond_0
+    return-void
+.end method

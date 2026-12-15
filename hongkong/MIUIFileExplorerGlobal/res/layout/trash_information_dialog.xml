@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/info_dialog_padding" android:paddingEnd="@dimen/info_dialog_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:gravity="end" android:id="@id/file_size_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trash_file_folder_size" style="@style/dialog_file_info_title_style" />
+            <TextView android:id="@id/trash_information_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textIsSelectable="true" style="@style/dialog_file_info_title_style" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete_time" style="@style/dialog_file_info_title_style" />
+            <TextView android:id="@id/trash_information_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textIsSelectable="true" android:textDirection="locale" style="@style/dialog_file_info_title_style" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/original_path" style="@style/dialog_file_info_title_style" />
+            <TextView android:id="@id/trash_information_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" style="@style/dialog_file_info_title_style" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,108 @@
+.class Lcom/android/cloud/fragment/CloudFileFragment$4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/activity/result/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/cloud/fragment/CloudFileFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Landroidx/activity/result/b;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/cloud/fragment/CloudFileFragment;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/cloud/fragment/CloudFileFragment;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/cloud/fragment/CloudFileFragment$4;->this$0:Lcom/android/cloud/fragment/CloudFileFragment;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onActivityResult(Landroidx/activity/result/ActivityResult;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/android/cloud/fragment/CloudFileFragment$4;->this$0:Lcom/android/cloud/fragment/CloudFileFragment;
+
+    iget-object v0, v0, Lcom/android/cloud/fragment/BaseCloudFragment;->mActivity:Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;->getRealActivity()Lmiuix/appcompat/app/AppCompatActivity;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lmiuix/appcompat/app/AppCompatActivity;->isFinishing()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/android/cloud/fragment/CloudFileFragment$4;->this$0:Lcom/android/cloud/fragment/CloudFileFragment;
+
+    iget-object v0, v0, Lcom/android/cloud/fragment/BaseCloudFragment;->mActivity:Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;
+
+    .line 3
+    invoke-interface {v0}, Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;->getRealActivity()Lmiuix/appcompat/app/AppCompatActivity;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/app/Activity;->isDestroyed()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    iget p1, p1, Landroidx/activity/result/ActivityResult;->a:I
+
+    const/4 v0, -0x1
+
+    if-ne p1, v0, :cond_1
+
+    .line 5
+    iget-object p1, p0, Lcom/android/cloud/fragment/CloudFileFragment$4;->this$0:Lcom/android/cloud/fragment/CloudFileFragment;
+
+    invoke-static {p1}, Lcom/android/cloud/fragment/CloudFileFragment;->z(Lcom/android/cloud/fragment/CloudFileFragment;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public bridge synthetic onActivityResult(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroidx/activity/result/ActivityResult;
+
+    invoke-virtual {p0, p1}, Lcom/android/cloud/fragment/CloudFileFragment$4;->onActivityResult(Landroidx/activity/result/ActivityResult;)V
+
+    return-void
+.end method

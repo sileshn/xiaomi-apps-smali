@@ -1,0 +1,46 @@
+.class public Lcom/android/fileexplorer/adapter/search/SearchResultData;
+.super Lcom/android/fileexplorer/mirror/model/MirrorBaseItemInfo;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lcom/android/fileexplorer/mirror/model/MirrorBaseItemInfo;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final SEARCH_TEXT:Ljava/lang/String; = "searchText"
+
+
+# instance fields
+.field public extra:Landroid/os/Bundle;
+
+.field public fileInfo:Lcom/android/fileexplorer/model/FileInfo;
+
+.field public item:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+.field public type:I
+
+.field public viewType:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/fileexplorer/mirror/model/MirrorBaseItemInfo;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d ساعت پیش</item>
+        <item quantity="other">%d ساعت پیش</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">نیم ساعت پیش</item>
+        <item quantity="other">نیم ساعت پیش</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">تا %d ساعت دیگر</item>
+        <item quantity="other">تا %d ساعت دیگر</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">در نیم ساعت</item>
+        <item quantity="other">در نیم ساعت</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">بلافاصله</item>
+        <item quantity="other">بلافاصله</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">تا %d دقیقه دیگر</item>
+        <item quantity="other">تا %d دقیقه دیگر</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">هم اکنون</item>
+        <item quantity="other">هم اکنون</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d دقیقه پیش</item>
+        <item quantity="other">%d دقیقه پیش</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">می‌توانید تا %d پوشه اضافه کنید</item>
+        <item quantity="other">می‌توانید تا %d پوشه اضافه کنید</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">%1$s روز پیاپی اعلام ورود شد. ادامه دهید!</item>
+        <item quantity="other">%1$s روز پیاپی اعلام ورود شد. ادامه دهید!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">%1$s روز پیاپی اعلام حضور شد</item>
+        <item quantity="other">%1$s روز پیاپی اعلام حضور شد</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">شما &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> امتیاز گرفتید</item>
+        <item quantity="other">شما &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> امتیاز گرفتید</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d روز پیش</item>
+        <item quantity="other">%1$d روز پیش</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">%1$d مورد انتخاب شده از همه دستگاه‌ها، فضای ابری و Xiaomi SmartStorage حذف شود؟ می‌توانید موارد حذف شده تازه را در فضای ابری Xiaomi و برنامه Xiaomi SmartStorage بازیابی کنید.</item>
+        <item quantity="other">%1$d مورد انتخاب شده از همه دستگاه‌ها، فضای ابری و Xiaomi SmartStorage حذف شوند؟ می‌توانید موارد حذف شده تازه را در فضای ابری Xiaomi و برنامه Xiaomi SmartStorage بازیابی کنید.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">%1$d فایل از همه دستگاه‌ها و فضای ابری شما حذف شود؟ فایل‌های Mi Drive را می‌توان از مواردی که اخیراً حذف کرده‌اید بازیابی کرد.</item>
+        <item quantity="other">%1$d فایل از همه دستگاه‌ها و فضای ابری شما حذف شوند؟ فایل‌های Mi Drive را می‌توان از مواردی که اخیراً حذف کرده‌اید بازیابی کرد.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">%1$d فایل حذف شود؟</item>
+        <item quantity="other">%1$d فایل حذف شوند؟</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">حذف %1$d فایل</item>
+        <item quantity="other">حذف %1$d فایل</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">%1$d پوشه حذف شود؟</item>
+        <item quantity="other">%1$d پوشه حذف شوند؟</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" و %1$d پوشه انجام شود؟"</item>
+        <item quantity="other">" و %1$d پوشه انجام شود؟"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">موارد حذف شده به مدت %1$d روز در «اموارد اخیراً حذف شده» محفوظ خواهند ماند</item>
+        <item quantity="other">موارد حذف شده به مدت %1$d روز در «اموارد اخیراً حذف شده» محفوظ خواهند ماند</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">فایل‌های حذف‌شده به مدت %1$d روز در «موارد حذف‌شده اخیر» نگهداری می‌شوند</item>
+        <item quantity="other">فایل‌های حذف‌شده به مدت %1$d روز در «موارد حذف‌شده اخیر» نگهداری می‌شوند</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">پوشه‌های حذف‌شده به مدت %1$d روز در «موارد حذف‌شده اخیر» نگهداری می‌شوند</item>
+        <item quantity="other">پوشه‌های حذف‌شده به مدت %1$d روز در «موارد حذف‌شده اخیر» نگهداری می‌شوند</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">موارد انتخاب شده حاوی فایل‌های سیستمی هستند. آن‌ها به موارد اخیراً حذف شده منتقل خواهند شد و می‌توانند برای %1$d روز بازیابی شوند.</item>
+        <item quantity="other">موارد انتخاب شده حاوی فایل‌های سیستمی هستند. آنها به موارد اخیراً حذف شده منتقل خواهند شد و می‌توانند برای %1$d روز بازیابی شوند.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">%1$d مورد انتخاب شده از همه دستگاه‌ها و Xiaomi SmartStorage حذف شود؟ می‌توانید موارد تازه حذف شده را در برنامه Xiaomi SmartStorage بازیابی کنید.</item>
+        <item quantity="other">%1$d مورد انتخاب شده از همه دستگاه‌ها و Xiaomi SmartStorage حذف شوند؟ می‌توانید موارد تازه حذف شده را در برنامه Xiaomi SmartStorage بازیابی کنید.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">حالا %2$d فایل را برای همیشه از %1$s حذف می‌کنید؟</item>
+        <item quantity="other">حالا %2$d فایل را برای همیشه از %1$s حذف می‌کنید؟</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">آیا مورد %1$d حذف شود؟</item>
+        <item quantity="other">آیا مورد %1$d حذف شود؟</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">فایل %1$d حذف شود؟</item>
+        <item quantity="other">فایل %1$d حذف شود؟</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">پوشه %1$d حذف شود؟</item>
+        <item quantity="other">پوشه %1$d حذف شود؟</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d مورد</item>
+        <item quantity="other">%d مورد</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d مورد</item>
+        <item quantity="other"> %1$d مورد</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">انتقال %s مورد امکان‌پذیر نبود</item>
+        <item quantity="other">انتقال %s مورد امکان‌پذیر نبود</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">فایل %2$d حاوی %1$s است</item>
+        <item quantity="other">فایل %2$d حاوی %1$s است</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s مورد منتقل شد</item>
+        <item quantity="other">%s مورد منتقل شد</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d فایل جدید یافت شد</item>
+        <item quantity="other">%1$d فایل جدید یافت شد</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s جواهر</item>
+        <item quantity="other">%1$s جواهر</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">در ۱ ساعت</item>
+        <item quantity="other">در ۱ ساعت</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">در نیم ساعت</item>
+        <item quantity="other">در نیم ساعت</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">بلافاصله</item>
+        <item quantity="other">بلافاصله</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">در ۱ دقیقه</item>
+        <item quantity="other">در %d دقیقه</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d مورد)</item>
+        <item quantity="other"> (%1$d مورد)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">هم اکنون</item>
+        <item quantity="other">هم اکنون</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d دقیقه پیش</item>
+        <item quantity="other">%1$d دقیقه پیش</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d مورد انتخاب شده</item>
+        <item quantity="other">%d مورد انتخاب شده</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">با به دست آوردن &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> جواهر دیگر در قرعه‌کشی شرکت کنید.</item>
+        <item quantity="other">با به دست آوردن &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> جواهر دیگر در قرعه‌کشی شرکت کنید.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s فایل همگام‌سازی نشد</item>
+        <item quantity="other">%1$s فایل همگام‌سازی نشدند</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s فایل همگام‌سازی شد | "</item>
+        <item quantity="other">"%1$s فایل همگام‌سازی شدند | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">در انتظار اتصال به شبکه. %1$s فایل باقی مانده است.</item>
+        <item quantity="other">در انتظار اتصال به شبکه. %1$s فایل باقی مانده‌اند.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d مورد انتخاب شد</item>
+        <item quantity="other">%1$d مورد انتخاب شد</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">۱ دقیقه پیش</item>
+        <item quantity="other">%d دقیقه پیش</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s نظر</item>
+        <item quantity="other">%1$s نظر</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">فایل %1$d</item>
+        <item quantity="other">فایل %1$d</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">پوشه %1$d</item>
+        <item quantity="other">پوشه %1$d</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> روز"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> روز"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • شما &lt;font color=#fc7050>%1$s&lt;/font> دنبال‌کننده پیدا کردید!"</item>
+        <item quantity="other">" • شما &lt;font color=#fc7050>%1$s&lt;/font> دنبال‌کننده پیدا کردید!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • شما &lt;font color=#fc7050>%1$s&lt;/font> ویدئو بارگذاری کرده‌اید. "</item>
+        <item quantity="other">" • شما &lt;font color=#fc7050>%1$s&lt;/font> ویدئو بارگذاری کرده‌اید. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">شما &lt;font color=#fc7050>%1$s&lt;/font> نفر را خوشحال کرده‌اید!</item>
+        <item quantity="other">شما &lt;font color=#fc7050>%1$s&lt;/font> نفر را خوشحال کرده‌اید!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">بیش از %1$s مورد انتخاب نمی‌شود</item>
+        <item quantity="other">بیش از %1$s مورد انتخاب نمی‌شود</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">پیش‌نمایش (%1$s/%2$s)</item>
+        <item quantity="other">پیش‌نمایش (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">برداشتن (%d)</item>
+        <item quantity="other">برداشتن (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s ویدئوی جدید یافت شد</item>
+        <item quantity="other">%1$s ویدئوی جدید یافت شد</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">نتایج (%1$d صفحه)</item>
+        <item quantity="other">نتایج (%1$d صفحه)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">فایل‌های مربوط به برنامه «%1$s» (%2$d مورد)</item>
+        <item quantity="other">فایل‌های مربوط به برنامه «%1$s» (%2$d مورد)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">فایل‌های حاوی «%1$s» (%2$d مورد)</item>
+        <item quantity="other">فایل‌های حاوی «%1$s» (%2$d مورد)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">فایل‌های مربوط به برچسب «%1$s» (%2$d مورد)</item>
+        <item quantity="other">فایل‌های مربوط به برچسب «%1$s» (%2$d مورد)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">ارسال نشد. بیش از %d مورد انتخاب شد.</item>
+        <item quantity="other">ارسال نشد. بیش از %d مورد انتخاب شد.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d مورد</item>
+        <item quantity="other">%d مورد</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s موضوع</item>
+        <item quantity="other">%1$s موضوع</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s نفر</item>
+        <item quantity="other">%1$s نفر</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">فایل %1$s برای همیشه حذف خواهد شد. اکنون حذف شود؟</item>
+        <item quantity="other">فایل %1$s برای همیشه حذف خواهد شد. اکنون حذف شود؟</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d روز</item>
+        <item quantity="other">%1$d روز</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">فایل‌ها برای %1$d روز نگهداری می‌شوند و سپس برای همیشه حذف می‌شوند</item>
+        <item quantity="other">فایل‌ها برای %1$d روز نگهداری می‌شوند و سپس برای همیشه حذف می‌شوند</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">چنانچه فایل %1$s را حذف کنید، همه فایل‌های سیستمی به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+        <item quantity="other">چنانچه فایل %1$s را حذف کنید، همه فایل‌های سیستمی به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">چنانچه فایل %1$s را حذف کنید، همه موارد گالری به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+        <item quantity="other">چنانچه فایل %1$s را حذف کنید، همه موارد گالری به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">چنانچه فایل %1$s را حذف کنید، همه برنامه‌های سیستمی به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+        <item quantity="other">چنانچه فایل %1$s را حذف کنید، همه برنامه‌های سیستمی به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">چنانچه فایل %1$s را حذف کنید، فایل‌های ‌آن به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+        <item quantity="other">چنانچه فایل %1$s را حذف کنید، فایل‌های ‌آن به موارد اخیراً حذف شده منتقل خواهد شد و می‌توانند برای%2$d روز بازیابی شوند. اکنون حذف شود؟</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">این پوشه در دسترس نیست. فایل %1$d بازیابی نشد.</item>
+        <item quantity="other">این پوشه در دسترس نیست. %1$d فایل بازیابی نشد.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">شما می‌توانید %d نویسه وارد کنید</item>
+        <item quantity="other">شما می‌توانید %d نویسه وارد کنید</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> دانلود</item>
+        <item quantity="other"> دانلود</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> ویدئو</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> ویدئو</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d مورد</item>
+        <item quantity="other"> %1$d مورد</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s بازدید</item>
+        <item quantity="other">%1$s بازدید</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">%1$d دنبال‌کننده دیگر گرفته تا وضعیت شما ارتقاء یابد</item>
+        <item quantity="other">%1$d دنبال‌کننده دیگر گرفته تا وضعیت شما ارتقاء یابد</item>
+    </plurals>
+</resources>

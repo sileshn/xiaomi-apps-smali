@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d மணிநேரம் முன்பு</item>
+        <item quantity="other">%d மணிநேரம் முன்பு</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">அரை மணி நேரம் முன்பு</item>
+        <item quantity="other">அரை மணி நேரம் முன்பு</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">I%d மணிநேரத்தில்</item>
+        <item quantity="other">%d மணிநேரத்தில்</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">அரை மணி நேரத்தில்</item>
+        <item quantity="other">அரை மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">உடனடியாக</item>
+        <item quantity="other">உடனடியாக</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d நிமிடத்தில்</item>
+        <item quantity="other">%d நிமிடங்களில்</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">இப்போது</item>
+        <item quantity="other">இப்போது</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d நிமிடம் முன்பு</item>
+        <item quantity="other">%d நிமிடங்கள் முன்பு</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">%d கோப்புறைகள் வரை சேர்க்கலாம்</item>
+        <item quantity="other">%d கோப்புறைகள் வரை சேர்க்கலாம்</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">தொடர்ந்து, %1$s நாள் செக்-இன் செய்திருக்கிறீர்கள், தொடர்ந்திடுங்கள்!</item>
+        <item quantity="other">தொடர்ந்து, %1$s நாட்கள் செக்-இன் செய்திருக்கிறீர்கள், தொடர்ந்திடுங்கள்!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">தொடர்ந்து, %1$s நாள் செக்-இன் செய்திருக்கிறீர்கள்</item>
+        <item quantity="other">தொடர்ந்து, %1$s நாட்கள் செக்-இன் செய்திருக்கிறீர்கள்</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">&lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> பாயிண்ட் பெற்றிருக்கிறீர்கள்</item>
+        <item quantity="other">&lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> பாயிண்ட்கள் பெற்றிருக்கிறீர்கள்</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d நாள் முன்பு</item>
+        <item quantity="other">%1$d நாட்கள் முன்பு</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">அனைத்து சாதனங்கள், கிளவுட் மற்றும் Xiaomi SmartStorage இலிருந்து தேர்ந்தெடுக்கப்பட்ட %1$d பொருளை நீக்கவா? சமீபத்தில் நீக்கப்பட்டவற்றை Xiaomi கிளவுட் மற்றும் Xiaomi SmartStorage ஆப்பில் மீட்டெடுக்க முடியும்.</item>
+        <item quantity="other">அனைத்து சாதனங்கள், கிளவுட் மற்றும் Xiaomi SmartStorage இலிருந்து தேர்ந்தெடுக்கப்பட்ட %1$d பொருட்களையும் நீக்கவா? சமீபத்தில் நீக்கப்பட்டவற்றை Xiaomi கிளவுட் மற்றும் Xiaomi SmartStorage ஆப்பில் மீட்டெடுக்க முடியும்.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">%1$d கோப்பை உங்கள் எல்லா சாதனங்களிலிருந்தும் கிளவுடிலிருந்தும் நீக்கவா? Mi Drive கோப்புகளை நீங்கள் சமீபத்தில் நீக்கியவற்றிலிருந்து மீட்டெடுக்கலாம்.</item>
+        <item quantity="other">%1$d கோப்புகளை உங்கள் எல்லா சாதனங்களிலிருந்தும் கிளவுடிலிருந்தும் நீக்கவா? Mi Drive கோப்புகளை நீங்கள் சமீபத்தில் நீக்கியவற்றிலிருந்து மீட்டெடுக்கலாம்.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">இந்த %1$d கோப்பை நீக்கவா?</item>
+        <item quantity="other">%1$d கோப்புகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">%1$d கோப்பை நீக்கு</item>
+        <item quantity="other">%1$d கோப்புகளை நீக்கு</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">%1$d கோப்புறையை நீக்கவா?</item>
+        <item quantity="other">%1$d கோப்புறைகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" மற்றும் %1$d கோப்புறை?"</item>
+        <item quantity="other">" மற்றும் %1$d கோப்புறைகள்?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">நீக்கப்பட்ட உருப்படிகள் \"சமீபத்தில் நீக்கப்பட்ட உருப்படிகள்\" என்பதில் %1$d நாள் வைத்திருக்கப்படும்</item>
+        <item quantity="other">நீக்கப்பட்ட உருப்படிகள் \"சமீபத்தில் நீக்கப்பட்ட உருப்படிகள்\" என்பதில் %1$d நாட்களுக்கு வைத்திருக்கப்படும்</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">நீக்கப்பட்ட கோப்புகள் \"சமீபத்தில் நீக்கப்பட்ட உருப்படிகள்\" என்பதில் %1$d நாள் வைத்திருக்கப்படும்</item>
+        <item quantity="other">நீக்கப்பட்ட கோப்புகள் \"சமீபத்தில் நீக்கப்பட்ட உருப்படிகள்\" என்பதில் %1$d நாட்களுக்கு வைத்திருக்கப்படும்</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">நீக்கப்பட்ட கோப்புறைகள் \"சமீபத்தில் நீக்கப்பட்ட உருப்படிகள்\" என்பதில் %1$d நாள் வைத்திருக்கப்படும்</item>
+        <item quantity="other">நீக்கப்பட்ட கோப்புறைகள் \"சமீபத்தில் நீக்கப்பட்ட உருப்படிகள்\" என்பதில் %1$d நாட்களுக்கு வைத்திருக்கப்படும்</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">தேர்ந்தெடுக்கப்பட்ட உருப்படிகளில் சிஸ்டம் ஃபைல்கள் உள்ளன. அவை சமீபத்தில் நீக்கப்பட்ட உருப்படிகளுக்கு நகர்த்தப்படும் மற்றும் அவற்றை %1$d நாளுக்குள் மீட்டெடுக்கலாம்.</item>
+        <item quantity="other">தேர்ந்தெடுக்கப்பட்ட உருப்படிகளில் சிஸ்டம் ஃபைல்கள் உள்ளன. அவை சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %1$d நாட்களுக்குள் மீட்டெடுக்கலாம்.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">அனைத்து சாதனங்கள் மற்றும் Xiaomi SmartStorage இலிருந்து தேர்ந்தெடுக்கப்பட்ட %1$d பொருளை நீக்கவா? சமீபத்தில் நீக்கப்பட்டவற்றை Xiaomi SmartStorage ஆப்பில் மீட்டெடுக்க முடியும்.</item>
+        <item quantity="other">அனைத்து சாதனங்கள் மற்றும் Xiaomi SmartStorage இலிருந்து தேர்ந்தெடுக்கப்பட்ட %1$d பொருட்களையும் நீக்கவா? சமீபத்தில் நீக்கப்பட்டவற்றை Xiaomi SmartStorage ஆப்பில் மீட்டெடுக்க முடியும்.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">இப்போதே %1$s இலிருந்து %2$d கோப்பை நிரந்தரமாக நீக்கவா?</item>
+        <item quantity="other">இப்போதே %1$s இலிருந்து %2$d கோப்புகளை நிரந்தரமாக நீக்கவா?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">%1$d உருப்படியை நீக்கவா?</item>
+        <item quantity="other">%1$d உருப்படிகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">%1$d கோப்பை நீக்கவா?</item>
+        <item quantity="other">%1$d கோப்புகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">%1$d கோப்புறையை நீக்கவா?</item>
+        <item quantity="other">%1$d கோப்புறைகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">" %d உருப்படி"</item>
+        <item quantity="other">%d உருப்படிகள்</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d உருப்படி</item>
+        <item quantity="other"> %1$d உருப்படிகள்</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s உருப்படியை இடமாற்ற முடியவில்லை</item>
+        <item quantity="other">%s உருப்படிகளை இடமாற்ற இயலவில்லை</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d கோப்பு, %1$s உட்பட</item>
+        <item quantity="other">%2$d கோப்புகள், %1$s உட்பட</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s உருப்படி இடமாற்றப்பட்டது</item>
+        <item quantity="other">%s உருப்படிகள் இடமாற்றப்பட்டன</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d புதிய கோப்பு கண்டறியப்பட்டது</item>
+        <item quantity="other">%1$d புதிய கோப்புகள் கண்டறியப்பட்டன</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s ஜெம்</item>
+        <item quantity="other">%1$s ஜெம்ஸ்</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 மணி நேரத்தில்</item>
+        <item quantity="other">1 மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">அரை மணி நேரத்தில்</item>
+        <item quantity="other">அரை மணி நேரத்தில்</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">உடனடியாக</item>
+        <item quantity="other">உடனடியாக</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 நிமிடத்தில்</item>
+        <item quantity="other">%d நிமிடங்களில்</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d உருப்படி)</item>
+        <item quantity="other"> (%1$d உருப்படிகள்)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">இப்போது</item>
+        <item quantity="other">இப்போது</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d நிமிடம் முன்பு</item>
+        <item quantity="other">%1$d நிமிடங்கள் முன்பு</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d உருப்படி தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="other">%d உருப்படிகள் தேர்ந்தெடுக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">அதிர்ஷ்டக் குலுக்கலில் பங்கேற்க, மேலும் &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> ஜெம்மைச் சேகரிக்கவும்.</item>
+        <item quantity="other">அதிர்ஷ்டக் குலுக்கலில் பங்கேற்க, மேலும் &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> ஜெம்ஸைச் சேகரிக்கவும்.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s கோப்பை ஒத்திசைக்க முடியவில்லை</item>
+        <item quantity="other">%1$s கோப்புகளை ஒத்திசைக்க முடியவில்லை</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s கோப்பு ஒத்திசைக்கப்பட்டது | "</item>
+        <item quantity="other">"%1$s கோப்பு ஒத்திசைக்கப்பட்டன | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">நெட்வொர்க் இணைப்புக்காகக் காத்திருக்கிறது. %1$s கோப்பு மீதமுள்ளது.</item>
+        <item quantity="other">நெட்வொர்க் இணைப்புக்காகக் காத்திருக்கிறது. %1$s கோப்புகள் மீதமுள்ளன.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">" %1$d தேர்ந்தெடுக்கப்பட்டது"</item>
+        <item quantity="other">" %1$d தேர்ந்தெடுக்கப்பட்டன"</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 நிமிடம் முன்பு</item>
+        <item quantity="other">%d நிமிடங்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s கருத்து</item>
+        <item quantity="other">%1$s கருத்துகள்</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d கோப்பு</item>
+        <item quantity="other">%1$d கோப்புகள்</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d கோப்புறை</item>
+        <item quantity="other">%1$d கோப்புறைகள்</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">&lt;font color=#fc7050>%1$d&lt;/font> நாள்</item>
+        <item quantity="other">&lt;font color=#fc7050>%1$d&lt;/font> நாட்கள்</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • உங்களிடம் &lt;font color=#fc7050>%1$s&lt;/font> பின்தொடர்பவர் உள்ளார்!"</item>
+        <item quantity="other">" • உங்களிடம் &lt;font color=#fc7050>%1$s&lt;/font> பின்தொடர்பவர்கள் உள்ளனர்!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • நீங்கள் &lt;font color=#fc7050>%1$s&lt;/font> வீடியோவைப் பதிவேற்றியிருக்கிறீர்கள். "</item>
+        <item quantity="other">" • நீங்கள் &lt;font color=#fc7050>%1$s&lt;/font> வீடியோக்களைப் பதிவேற்றியிருக்கிறீர்கள். "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">நீங்கள் &lt;font color=#fc7050>%1$s&lt;/font> நபரை சந்தோஷப்படுத்தியிருக்கிறீர்கள்!</item>
+        <item quantity="other">நீங்கள் &lt;font color=#fc7050>%1$s&lt;/font> பேரை சந்தோஷப்படுத்தியிருக்கிறீர்கள்!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">%1$s உருப்படிக்கு மேல் தேர்ந்தெடுக்க இயலாது</item>
+        <item quantity="other">%1$s உருப்படிகளுக்கு மேல் தேர்ந்தெடுக்க இயலாது</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">முன்னோட்டம் (%1$s/%2$s)</item>
+        <item quantity="other">முன்னோட்டம் (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">திரும்பப் பெறவும் %d</item>
+        <item quantity="other">திரும்பப் பெறவும் %d</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s புதிய வீடியோ கண்டறியப்பட்டது</item>
+        <item quantity="other">%1$s புதிய வீடியோக்கள் கண்டறியப்பட்டன</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">முடிவுகள் (%1$d பக்கம்)</item>
+        <item quantity="other">முடிவுகள் (%1$d பக்கம்)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">செயலி \"%1$s\" தொடர்பான கோப்புகள் (%2$d உருப்படி)</item>
+        <item quantity="other">செயலி \"%1$s\" தொடர்பான கோப்புகள் (%2$d உருப்படிகள்)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">\"%1$s\" இருக்கும் கோப்புகள் (%2$d உருப்படி)</item>
+        <item quantity="other">\"%1$s\" இருக்கும் கோப்புகள் (%2$d உருப்படிகள்)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">\"%1$s\" தொடர்பான கோப்புகளைக் குறியிடவும் (%2$d உருப்படி)</item>
+        <item quantity="other">\"%1$s\" தொடர்பான கோப்புகளைக் குறியிடவும் (%2$d உருப்படிகள்)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">அனுப்ப இயலவில்லை. %dக்கு மேற்பட்ட பொருள் தேர்ந்தெடுக்கப்பட்டது.</item>
+        <item quantity="other">அனுப்ப இயலவில்லை. %dக்கு மேற்பட்ட பொருட்கள் தேர்ந்தெடுக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d உருப்படி</item>
+        <item quantity="other">%d உருப்படிகள்</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s தலைப்பு</item>
+        <item quantity="other">%1$s தலைப்புகள்</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s நபர்</item>
+        <item quantity="other">%1$s பேர்</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s கோப்பானது நிரந்தரமாக நீக்கப்படும். இப்போது நீக்கவா?</item>
+        <item quantity="other">%1$s கோப்புகள் நிரந்தரமாக நீக்கப்படும். இப்போது நீக்கவா?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d நாள்</item>
+        <item quantity="other">%1$d நாட்கள்</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">%1$d நாள் வரை கோப்புகள் வைத்திருக்கப்பட்டு, பிறகு நிரந்தரமாக நீக்கப்படும்</item>
+        <item quantity="other">%1$d நாட்கள் வரை கோப்புகள் வைத்திருக்கப்பட்டு, பிறகு நிரந்தரமாக நீக்கப்படும்</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">நீங்கள் %1$s கோப்புறையை நீக்கினால், அனைத்து சிஸ்டம் ஃபைல்களும் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாளுக்குள் மீட்டெடுக்கலாம். இப்போது நீக்கவா?</item>
+        <item quantity="other">நீங்கள் %1$s கோப்புறையை நீக்கினால், அனைத்து சிஸ்டம் ஃபைல்களும் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாட்களுக்குள் மீட்டெடுக்கலாம். இப்போது நீக்கவா?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">நீங்கள் %1$s கோப்புறையை நீக்கினால், அனைத்து கேலரி உருப்படிகளும் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாளுக்குள் மீட்டெடுக்க முடியும். இப்போது நீக்கவா?</item>
+        <item quantity="other">நீங்கள் %1$s கோப்புறையை நீக்கினால், அனைத்து கேலரி உருப்படிகளும் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாட்களுக்குள் மீட்டெடுக்க முடியும். இப்போது நீக்கவா?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">நீங்கள் %1$s கோப்புறையை நீக்கினால், அனைத்து சிஸ்டம் ஆப் கோப்புகளும் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாளுக்குள் மீட்டெடுக்கலாம். இப்போது நீக்கவா?</item>
+        <item quantity="other">நீங்கள் %1$s கோப்புறையை நீக்கினால், அனைத்து சிஸ்டம் ஆப் கோப்புகளும் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாட்களுக்குள் மீட்டெடுக்கலாம். இப்போது நீக்கவா?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">நீங்கள் %1$s கோப்புறையை நீக்கினால், அதன் ஃபைல்கள் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாளுக்குள் மீட்டெடுக்கலாம். இப்போது நீக்கவா?</item>
+        <item quantity="other">நீங்கள் %1$s கோப்புறையை நீக்கினால், அதன் ஃபைல்கள் சமீபத்தில் நீக்கப்பட்ட உருப்படிகள் என்பதற்கு நகர்த்தப்படும், அவற்றை %2$d நாட்களுக்குள் மீட்டெடுக்கலாம். இப்போது நீக்கவா?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">இந்தக் கோப்புறை கிடைக்கவில்லை. %1$d கோப்பை மீட்டெடுக்க இயலவில்லை.</item>
+        <item quantity="other">இந்தக் கோப்புறை கிடைக்கவில்லை. %1$d கோப்புகளை மீட்டெடுக்க முடியவில்லை.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">%d எழுத்து வரை உள்ளிடலாம்</item>
+        <item quantity="other">%d எழுத்துகள் வரை உள்ளிடலாம்</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> பதிவிறக்கம்</item>
+        <item quantity="other"> பதிவிறக்கங்கள்</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> வீடியோ</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> வீடியோக்கள்</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d உருப்படி</item>
+        <item quantity="other"> %1$d உருப்படிகள்</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s பார்வை</item>
+        <item quantity="other">%1$s பார்வைகள்</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">உங்கள் நிலையை உயர்த்த, மேலும் %1$d பின்தொடர்வோரைப் பெறவும்</item>
+        <item quantity="other">உங்கள் நிலையை உயர்த்த, மேலும் %1$d பின்தொடர்வோரைப் பெறவும்</item>
+    </plurals>
+</resources>

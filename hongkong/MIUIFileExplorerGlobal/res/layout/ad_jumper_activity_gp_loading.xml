@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/ad_jumper_color_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:background="@color/ad_jumper_color_bg" android:paddingLeft="25.0dp" android:paddingTop="18.0dp" android:paddingRight="25.0dp" android:paddingBottom="74.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ad_jumper_gp_loading_bg" android:scaleType="fitCenter" />
+    <ImageView android:orientation="vertical" android:id="@id/ad_jumper_progress_bar" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/ad_jumper_gp_loading_progress" android:layout_centerInParent="true" />
+</RelativeLayout>

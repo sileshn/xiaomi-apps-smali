@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">ከ %d ሰዓት በፊት</item>
+        <item quantity="other">ከ %d ሰዓታት በፊት</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Half an hour ago</item>
+        <item quantity="other">Half an hour ago</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">በ %d ሰዓት ውስጥ</item>
+        <item quantity="other">በ %d ሰዓታት ውስጥ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">In half an hour</item>
+        <item quantity="other">In half an hour</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Immediately</item>
+        <item quantity="other">Immediately</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">በ %d ደቂቃ ውስጥ</item>
+        <item quantity="other">በ %d ደቂቃዎች ውስጥ</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Just now</item>
+        <item quantity="other">Just now</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">ከ %d ደቂቃ በፊት</item>
+        <item quantity="other">ከ %d ደቂቃዎች በፊት</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">እስከ %d ማህደርን ማከል ይችላሉ</item>
+        <item quantity="other">እስከ %d ማህደሮችን ማከል ይችላሉ</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">በተከታታይ %1$s ቀን ውስጥ ተጣርቷል፣ ይቀጥሉ!</item>
+        <item quantity="other">በተከታታይ %1$s ቀናት ውስጥ ተጣርቷል፣ ይቀጥሉ!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">በተከታታይ %1$s ቀን ውስጥ ተጣርቷል</item>
+        <item quantity="other">በተከታታይ %1$s ቀናት ውስጥ ተጣርቷል</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">&lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> ነጥብ አግኝተዋል</item>
+        <item quantity="other">&lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> ነጥቦች አግኝተዋል</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d ቀን በፊት</item>
+        <item quantity="other">%1$d ቀናት በፊት</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">የተመረጠ %1$d ንጥል ከሁሉም መሣሪያዎች፣ ከክላውድ እና Xiaomi SmartStorage ላይ ይሰረዝ? በቅርብ ጊዜ የተሰረዙ ነገሮች በXiaomi ክላውድ እና Xiaomi SmartStorage መተግበሪያ ውስጥ ወደነበሩበት መመለስ ይችላሉ።</item>
+        <item quantity="other">የተመረጠ %1$d ንጥሎች ከሁሉም መሣሪያዎች፣ ከክላውድ እና Xiaomi SmartStorage ላይ ይሰረዙ? በቅርብ ጊዜ የተሰረዙ ነገሮች በXiaomi ክላውድ እና Xiaomi SmartStorage መተግበሪያ ውስጥ ወደነበሩበት መመለስ ይችላሉ።</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">%1$d ፋይል ከሁሉም መሳሪያዎችዎ እና ከክላውድ ይሰረዝ? Mi Drive ፋይሎችን በቅርብ ጊዜ የተሰረዙ ነገሮች ውስጥ ገብተው ማግኘት ይችላሉ።</item>
+        <item quantity="other">%1$d ፋይሎች ከሁሉም መሳሪያዎችዎ እና ከክላውድ ይሰረዙ? Mi Drive ፋይሎችን በቅርብ ጊዜ የተሰረዙ ነገሮች ውስጥ ገብተው ማግኘት ይችላሉ።</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">%1$d ፋይል ይሰረዝ?</item>
+        <item quantity="other">%1$d ፋይሎች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">%1$d ፋይልን ሰርዝ</item>
+        <item quantity="other">%1$d ፋይሎችን ሰርዝ</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">%1$d ማህደር ይሰረዝ?</item>
+        <item quantity="other">%1$d ማህደሮች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" እና %1$d ማህደር?"</item>
+        <item quantity="other">" እና %1$d ማህደሮች?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">የተሰረዙ ንጥሎች በ\"በቅርብ ጊዜ የተሰረዙ ነገሮች\" ውስጥ ለ%1$d ቀን ይቆያሉ</item>
+        <item quantity="other">የተሰረዙ ንጥሎች በ\"በቅርብ ጊዜ የተሰረዙ ነገሮች\" ውስጥ ለ%1$d ቀናት ይቆያሉ</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">የተሰረዙ ፋይሎች በ\"በቅርብ ጊዜ የተሰረዙ ነገሮች\" ውስጥ ለ%1$d ቀን ይቆያሉ</item>
+        <item quantity="other">የተሰረዙ ፋይሎች በ\"በቅርብ ጊዜ የተሰረዙ ነገሮች\" ውስጥ ለ%1$d ቀናት ይቆያሉ</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">የተሰረዙ ማህደሮች በ\"በቅርብ ጊዜ የተሰረዙ ነገሮች\" ውስጥ ለ%1$d ቀን ይቆያሉ</item>
+        <item quantity="other">የተሰረዙ ማህደሮች በ\"በቅርብ ጊዜ የተሰረዙ ነገሮች\" ውስጥ ለ%1$d ቀናት ይቆያሉ</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">የተመረጡት ንጥሎች የስርዓት ፋይሎችን ይዘዋል። ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዳሉ እናም ለ%1$d ቀን ወደነበሩበት መመለስ ይቻላል።</item>
+        <item quantity="other">የተመረጡት ንጥሎች የስርዓት ፋይሎችን ይዘዋል። ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዳሉ እናም ለ%1$d ቀናት ወደነበሩበት መመለስ ይቻላል።</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">የተመረጠ %1$d ንጥል ከሁሉም መገልገያዎች እና Xiaomi SmartStorage ይሰረዝ? በቅርብ ጊዜ የተሰረዙ ነገሮች በXiaomi SmartStorage መተግበሪያ ውስጥ ወደነበሩበት መመለስ ይችላሉ።</item>
+        <item quantity="other">የተመረጠ %1$d ንጥሎች ከሁሉም መገልገያዎች እና Xiaomi SmartStorage ይሰረዙ? በቅርብ ጊዜ የተሰረዙ ነገሮች በXiaomi SmartStorage መተግበሪያ ውስጥ ወደነበሩበት መመለስ ይችላሉ።</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">%2$d ፋይል ከ%1$s አሁን በቋሚነት ይሰረዝ?</item>
+        <item quantity="other">%2$d ፋይሎች ከ%1$s አሁን በቋሚነት ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">%1$d ንጥል ይሰረዝ?</item>
+        <item quantity="other">%1$d ንጥሎች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">%1$d ፋይል ይሰረዝ?</item>
+        <item quantity="other">%1$d ፋይሎች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">%1$d ማህደር ይሰረዝ?</item>
+        <item quantity="other">%1$d ማህደሮች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d ንጥል</item>
+        <item quantity="other">%d ንጥሎች</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d ንጥል</item>
+        <item quantity="other"> %1$d ንጥሎች</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s ንጥልን ማስተላለፍ አልተቻለም</item>
+        <item quantity="other">%s ንጥሎችን ማስተላለፍ አልተቻለም</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%1$s ጨምሮ %2$d ፋይል</item>
+        <item quantity="other">%1$s ጨምሮ %2$d ፋይሎች</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s ንጥል ተላልፏል</item>
+        <item quantity="other">%s ንጥሎች ተላልፈዋል</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d አዲስ ፋይል ተገኝቷል</item>
+        <item quantity="other">%1$d አዲስ ፋይሎች ተገኝተዋል</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s ዕንቁ</item>
+        <item quantity="other">%1$s ዕንቁዎች</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">በ 1 ሰአት ውስጥ</item>
+        <item quantity="other">በ 1 ሰአት ውስጥ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">በግማሽ ሰአት ውስጥ</item>
+        <item quantity="other">በግማሽ ሰአት ውስጥ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">ወዲያውኑ</item>
+        <item quantity="other">ወዲያውኑ</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">በ 1 ደቂቃ ውስጥ</item>
+        <item quantity="other">በ %d ደቂቃ ውስጥ</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d ንጥል)</item>
+        <item quantity="other"> (%1$d ንጥሎች)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">አሁን</item>
+        <item quantity="other">አሁን</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d ደቂቃ በፊት</item>
+        <item quantity="other">%1$d ደቂቃዎች በፊት</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d ንጥል ተመርጧል</item>
+        <item quantity="other">%d ንጥሎች ተመርጠዋል</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">በዕድል እጣ ለመሳተፍ &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> ተጨማሪ ዕንቁን ይሰብስቡ።</item>
+        <item quantity="other">በዕድል እጣ ለመሳተፍ &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> ተጨማሪ ዕንቁዎችን ይሰብስቡ።</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s ፋይልን ማዋህድ አልተቻለም</item>
+        <item quantity="other">%1$s ፋይሎችን ማዋህድ አልተቻለም</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s ፋይል ተዋህዷል | "</item>
+        <item quantity="other">"%1$s ፋይሎች ተዋህደዋል | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">የአውታረ መረብ ግንኙነትን በመጠበቅ ላይ። %1$s ፋይል ይቀራል።</item>
+        <item quantity="other">የአውታረ መረብ ግንኙነትን በመጠበቅ ላይ። %1$s ፋይሎች ይቀራሉ።</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d ንጥል ተመርጠዋል</item>
+        <item quantity="other">%1$d ንጥሎች ተመርጠዋል</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">ከ 1 ደቂቃ በፊት</item>
+        <item quantity="other">ከ %d ደቂቃ በፊት</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s አስተያየት</item>
+        <item quantity="other">%1$s አስተያየቶች</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d ፋይል</item>
+        <item quantity="other">%1$d ፋይሎች</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d ማህደር</item>
+        <item quantity="other">%1$d ማህደሮች</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> ቀን"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> ቀናት"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$s&lt;/font> ተከታይ አግኝተዋል!"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$s&lt;/font> ተከታዮች አግኝተዋል!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$s&lt;/font> ቪዲዮ ሰቅለዋል። "</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$s&lt;/font> ቪዲዮዎች ሰቅለዋል። "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">&lt;font color=#fc7050>%1$s&lt;/font> ሰውን ደስተኛ አድርገዋል!</item>
+        <item quantity="other">&lt;font color=#fc7050>%1$s&lt;/font> ሰዎችን ደስተኛ አድርገዋል!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">ከ%1$s ንጥል በላይ መምረጥ አይቻልም</item>
+        <item quantity="other">ከ%1$s ንጥሎች በላይ መምረጥ አይቻልም</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">ቅድመ እይታ (%1$s/%2$s)</item>
+        <item quantity="other">ቅድመ እይታ (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">መውጣት (%d)</item>
+        <item quantity="other">መውጣት (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s አዲስ ቪዲዮ ተገኝቷል</item>
+        <item quantity="other">%1$s አዲስ ቪዲዮዎች ተገኝተዋል</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">ውጤቶች (%1$d ገጽ)</item>
+        <item quantity="other">ውጤቶች (%1$d ገጾች)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">መተግበሪያ \"%1$s\" ተዛማጅ ፋይሎች (%2$d ንጥል)</item>
+        <item quantity="other">መተግበሪያ \"%1$s\" ተዛማጅ ፋይሎች (%2$d ንጥሎች)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">\"%1$s\" የሚያካትቱ ፋይሎች (%2$d ንጥል)</item>
+        <item quantity="other">\"%1$s\" የሚያካትቱ ፋይሎች (%2$d ንጥሎች)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">\"%1$s\" ተዛማጅ ፋይሎች ምልክት አድርግ (%2$d ንጥል)</item>
+        <item quantity="other">\"%1$s\" ተዛማጅ ፋይሎች ምልክት አድርግ (%2$d ንጥሎች)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">መላክ አልተቻለም። ከ%d በላይ ንጥል ተመርጧል።</item>
+        <item quantity="other">መላክ አልተቻለም። ከ%d በላይ ንጥሎች ተመርጠዋል።</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d ንጥል</item>
+        <item quantity="other">%d ንጥሎች</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s ርዕስ</item>
+        <item quantity="other">%1$s ርዕሶች</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s ሰው</item>
+        <item quantity="other">%1$s ሰዎች</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s ፋይል በቋሚነት ይሰረዛል። አሁን ይሰረዙ?</item>
+        <item quantity="other">%1$s ፋይሎች በቋሚነት ይሰረዛሉ። አሁን ይሰረዙ?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d ቀን</item>
+        <item quantity="other">%1$d ቀናት</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">ፋይሎች ለ%1$d ቀን ይቆዩ እና ከዚያ በኋላ በቋሚነት ይሰረዛሉ</item>
+        <item quantity="other">ፋይሎች ለ%1$d ቀናት ይቆዩ እና ከዚያ በኋላ በቋሚነት ይሰረዛሉ</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">%1$s ማህደርን ከሰረዙ፣ ሁሉም የስርዓት ፋይሎች ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀን ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+        <item quantity="other">%1$s ማህደርን ከሰረዙ፣ ሁሉም የስርዓት ፋይሎች ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀናት ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">%1$s ማህደርን ከሰረዙ፣ ሁሉም የጋለሪ ፋይሎች ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀን ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+        <item quantity="other">%1$s ማህደርን ከሰረዙ፣ ሁሉም የጋለሪ ፋይሎች ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀናት ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">%1$s ማህደርን ከሰረዙ፣ ሁሉም የስርዓት መተግበሪያዎች ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀን ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+        <item quantity="other">%1$s ማህደርን ከሰረዙ፣ ሁሉም የስርዓት መተግበሪያዎች ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀናት ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">%1$s ማህደርን ከሰረዙ፣ ፋይሎቹ ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀን ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+        <item quantity="other">%1$s ማህደርን ከሰረዙ፣ ፋይሎቹ ወደ በቅርብ ጊዜ የተሰረዙ ነገሮች ይወሰዱ ለ%2$d ቀናት ወደነበሩበት መመለስ ይቻላል። አሁን ይሰረዙ?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">ማህደሩ አይገኝም። %1$d ፋይልን ወደነበረበት መመለስ አልተቻለም።</item>
+        <item quantity="other">ማህደሩ አይገኝም። %1$d ፋይሎችን ወደነበሩበት መመለስ አልተቻለም።</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">%d ቁምፊ ማስገባት ይችላሉ</item>
+        <item quantity="other">%d ቁምፊዎችን ማስገባት ይችላሉ</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> አውርድ</item>
+        <item quantity="other"> ማውረዶች</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> ቪዲዮ</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> ቪዲዮ</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d ንጥል</item>
+        <item quantity="other"> %1$d ንጥሎች</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s እይታ</item>
+        <item quantity="other">%1$s እይታዎች</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">ሁኔታዎን ለማሻሻል ተጨማሪ %1$d ተከታይ ያግኙ</item>
+        <item quantity="other">ሁኔታዎን ለማሻሻል ተጨማሪ %1$d ተከታዮች ያግኙ</item>
+    </plurals>
+</resources>

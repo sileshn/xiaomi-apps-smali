@@ -1,0 +1,104 @@
+.class public final Landroidx/viewpager2/widget/i;
+.super Landroidx/viewpager2/widget/n;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Landroidx/viewpager2/widget/u;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroidx/viewpager2/widget/u;I)V
+    .locals 0
+
+    iput p2, p0, Landroidx/viewpager2/widget/i;->a:I
+
+    iput-object p1, p0, Landroidx/viewpager2/widget/i;->b:Landroidx/viewpager2/widget/u;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onPageScrollStateChanged(I)V
+    .locals 1
+
+    iget v0, p0, Landroidx/viewpager2/widget/i;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    invoke-super {p0, p1}, Landroidx/viewpager2/widget/n;->onPageScrollStateChanged(I)V
+
+    return-void
+
+    :pswitch_0
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Landroidx/viewpager2/widget/i;->b:Landroidx/viewpager2/widget/u;
+
+    invoke-virtual {p1}, Landroidx/viewpager2/widget/u;->updateCurrentItem()V
+
+    :cond_0
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onPageSelected(I)V
+    .locals 2
+
+    iget v0, p0, Landroidx/viewpager2/widget/i;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object p1, p0, Landroidx/viewpager2/widget/i;->b:Landroidx/viewpager2/widget/u;
+
+    invoke-virtual {p1}, Landroid/view/View;->clearFocus()V
+
+    invoke-virtual {p1}, Landroid/view/View;->hasFocus()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p1, p1, Landroidx/viewpager2/widget/u;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->requestFocus(I)Z
+
+    :cond_0
+    return-void
+
+    :pswitch_0
+    iget-object v0, p0, Landroidx/viewpager2/widget/i;->b:Landroidx/viewpager2/widget/u;
+
+    iget v1, v0, Landroidx/viewpager2/widget/u;->mCurrentItem:I
+
+    if-eq v1, p1, :cond_1
+
+    iput p1, v0, Landroidx/viewpager2/widget/u;->mCurrentItem:I
+
+    iget-object p1, v0, Landroidx/viewpager2/widget/u;->mAccessibilityProvider:Landroidx/viewpager2/widget/k;
+
+    invoke-virtual {p1}, Landroidx/viewpager2/widget/k;->o()V
+
+    :cond_1
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

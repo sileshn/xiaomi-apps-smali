@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingTop="@dimen/trash_popup_window_padding_top" android:paddingBottom="@dimen/trash_popup_window_padding_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/trash_popup_window_padding_left" android:paddingEnd="@dimen/trash_popup_window_padding_left"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/trash_popup_content_text_color" android:id="@id/trash_popup_window" android:layout_width="@dimen/trash_popup_window_width" android:layout_height="wrap_content" android:text="@string/recent_deleted_function_tip" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xiaomi.miglobaladsdk.nativead.view.AdView android:orientation="vertical" android:id="@id/ll_adView" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.miglobaladsdk.nativead.view.BannerViewPager android:id="@id/vp" android:layout_width="match_parent" android:layout_height="wrap_content" app:banner_isAutoLoop="true" app:banner_switch_time="600" />
+    <com.xiaomi.miglobaladsdk.nativead.view.CircleIndicator android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/rect_indicator" android:layout_width="wrap_content" android:layout_height="@dimen/view_dimen_62" app:cir_horizon_margin="@dimen/view_dimen_17" app:cir_normalColor="#d9d9d9" app:cir_rect_width="@dimen/view_dimen_35" app:cir_selectedColor="#0496ff" app:cir_size="@dimen/view_dimen_15" app:cir_type="cirToRect" />
+</com.xiaomi.miglobaladsdk.nativead.view.AdView>

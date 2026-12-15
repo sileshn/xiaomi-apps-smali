@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d tunti sitten</item>
+        <item quantity="other">%d tunti sitten</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Puoli tuntia sitten</item>
+        <item quantity="other">Puoli tuntia sitten</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d tunnin päästä</item>
+        <item quantity="other">%d tunnin päästä</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Puolen tunnin kuluttua</item>
+        <item quantity="other">Puolen tunnin kuluttua</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Heti</item>
+        <item quantity="other">Heti</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d min päästä</item>
+        <item quantity="other">%d min päästä</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Juuri nyt</item>
+        <item quantity="other">Juuri nyt</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d min sitten</item>
+        <item quantity="other">%d min sitten</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Voit lisätä enintään %d kansion</item>
+        <item quantity="other">Voit lisätä enintään %d kansiota</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Kirjautunut sisään %1$s päivä peräkkäin, jatka samaan malliin!</item>
+        <item quantity="other">Kirjautunut sisään %1$s päivää peräkkäin, jatka samaan malliin!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Kirjautunut sisään %1$s päivä peräkkäin</item>
+        <item quantity="other">Kirjautunut sisään %1$s päivää peräkkäin</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Sait &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> pisteen</item>
+        <item quantity="other">Sait &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> pistettä</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d päivä sitten</item>
+        <item quantity="other">%1$d päivää sitten</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Poistetaanko %1$d valittu kohde kaikista laitteista, Xiaomi Cloudista ja Xiaomi SmartStoragesta? Voit palauttaa äskettäin poistetut kohteet Xiaomi Cloudissa ja Xiaomi SmartStorage -sovelluksessa.</item>
+        <item quantity="other">Poistetaanko %1$d valittua kohdetta kaikista laitteista, Xiaomi Cloudista ja Xiaomi SmartStoragesta? Voit palauttaa äskettäin poistetut kohteet Xiaomi Cloudissa ja Xiaomi SmartStorage -sovelluksessa.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Poistetaanko %1$d tiedosto kaikista laitteistasi ja pilvestä? Mi Drive -tiedostot voidaan palauttaa äskettäin poistetuista kohteista.</item>
+        <item quantity="other">Poistetaanko %1$d tiedostoa kaikista laitteistasi ja pilvestä? Mi Drive -tiedostot voidaan palauttaa äskettäin poistetuista kohteista.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Poistetaanko %1$d tiedosto?</item>
+        <item quantity="other">Poistetaanko %1$d tiedostoa?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Poista %1$d tiedosto</item>
+        <item quantity="other">Poista %1$d tiedostoa</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Poistetaanko %1$d kansio?</item>
+        <item quantity="other">Poistetaanko %1$d kansiota?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" ja %1$d kansio?"</item>
+        <item quantity="other">" ja %1$d kansiota?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Poistetut kohteet säilytetään \"Äskettäin poistetut kohteet\" -kansiossa %1$d päivän ajan</item>
+        <item quantity="other">Poistetut kohteet säilytetään \"Äskettäin poistetut kohteet\" -kansiossa %1$d päivän ajan</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Poistetut tiedostot säilytetään \"Äskettäin poistetut kohteet\" -kansiossa %1$d päivän ajan</item>
+        <item quantity="other">Poistetut tiedostot säilytetään \"Äskettäin poistetut kohteet\" -kansiossa %1$d päivän ajan</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Poistetut kansiot säilytetään \"Äskettäin poistetut kohteet\" -kansiossa %1$d päivän ajan</item>
+        <item quantity="other">Poistetut kansiot säilytetään \"Äskettäin poistetut kohteet\" -kansiossa %1$d päivän ajan</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Valitut kohteet sisältävät järjestelmätiedostoja. Ne siirretään Äskettäin poistettuihin kohteisiin, ja ne voidaan palauttaa %1$d päivän ajan.</item>
+        <item quantity="other">Valitut kohteet sisältävät järjestelmätiedostoja. Ne siirretään Äskettäin poistettuihin kohteisiin, ja ne voidaan palauttaa %1$d päivän ajan.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Poistetaanko %1$d valittu kohde kaikista laitteista ja Xiaomi SmartStoragesta? Voit palauttaa äskettäin poistetut kohteet Xiaomi SmartStorage -sovelluksessa.</item>
+        <item quantity="other">Poistetaanko %1$d valittua kohdetta kaikista laitteista ja Xiaomi SmartStoragesta? Voit palauttaa äskettäin poistetut kohteet Xiaomi SmartStorage -sovelluksessa.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Poistetaanko %2$d tiedosto pysyvästi kohteesta %1$s nyt?</item>
+        <item quantity="other">Poistetaanko %2$d tiedostoa pysyvästi kohteesta %1$s nyt?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Poista %1$d kohde?</item>
+        <item quantity="other">Poista %1$d kohdetta?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Poista %1$d tiedosto?</item>
+        <item quantity="other">Poista %1$d tiedostoa?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Poista %1$d kansio?</item>
+        <item quantity="other">Poista %1$d kansiota?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d kohde</item>
+        <item quantity="other">%d kohdetta</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d kohde</item>
+        <item quantity="other"> %1$d kohdetta</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s kohteen siirtäminen ei onnistunut</item>
+        <item quantity="other">%s kohteen siirtäminen ei onnistunut</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d tiedosto mukaan lukien %1$s</item>
+        <item quantity="other">%2$d tiedostoa mukaan lukien %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s kohde siirretty</item>
+        <item quantity="other">%s kohdetta siirretty</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Löytyi %1$d uusi tiedosto</item>
+        <item quantity="other">Löytyi %1$d uutta tiedostoa</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s jalokivi</item>
+        <item quantity="other">%1$s jalokiveä</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 tunnin kuluttua</item>
+        <item quantity="other">1 tunnin kuluttua</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Puolen tunnin kuluttua</item>
+        <item quantity="other">Puolen tunnin kuluttua</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Heti</item>
+        <item quantity="other">Heti</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 minuutin kuluttua</item>
+        <item quantity="other">%d minuutin kuluttua</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d kohde)</item>
+        <item quantity="other"> (%1$d kohdetta)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Juuri nyt</item>
+        <item quantity="other">Juuri nyt</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d minuutti sitten</item>
+        <item quantity="other">%1$d minuuttia sitten</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d kohde valittu</item>
+        <item quantity="other">%d kohdetta valittu</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Kerää vielä &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> jalokivi osallistuaksesi arvontaan.</item>
+        <item quantity="other">Kerää vielä &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> jalokiveä osallistuaksesi arvontaan.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s tiedosto ei voitu synkronoida</item>
+        <item quantity="other">%1$s tiedostoa ei voitu synkronoida</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Synkronoitu %1$s tiedosto | "</item>
+        <item quantity="other">"Synkronoitu %1$s tiedostoa | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Odotetaan verkkoyhteyttä. %1$s tiedosto jäljellä.</item>
+        <item quantity="other">Odotetaan verkkoyhteyttä. %1$s tiedostoa jäljellä.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">" %1$d valittu kohde"</item>
+        <item quantity="other">" %1$d valittua kohdetta"</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minuutti sitten</item>
+        <item quantity="other">%d minuuttia sitten</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s kommentti</item>
+        <item quantity="other">%1$s kommenttia</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d tiedosto</item>
+        <item quantity="other">%1$d tiedostoa</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d kansio</item>
+        <item quantity="other">%1$d kansiota</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> päivä"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> päivää"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Sait &lt;font color=#fc7050>%1$s&lt;/font> seuraajan!"</item>
+        <item quantity="other">" • Sait &lt;font color=#fc7050>%1$s&lt;/font> seuraajaa!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Latasit &lt;font color=#fc7050>%1$s&lt;/font> videon. "</item>
+        <item quantity="other">" • Latasit &lt;font color=#fc7050>%1$s&lt;/font> videota. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Teit &lt;font color=#fc7050>%1$s&lt;/font> henkilön iloiseksi!</item>
+        <item quantity="other">Teit &lt;font color=#fc7050>%1$s&lt;/font> henkilöä iloiseksi!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Ei voi valita enempää kuin %1$s kohteen</item>
+        <item quantity="other">Ei voi valita enempää kuin %1$s kohdetta</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Esikatselu (%1$s/%2$s)</item>
+        <item quantity="other">Esikatselu (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Peruuta (%d)</item>
+        <item quantity="other">Peruuta (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Löytyi %1$s uusi video</item>
+        <item quantity="other">Löytyi %1$s uutta videota</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Tulokset (%1$d sivu)</item>
+        <item quantity="other">Tulokset (%1$d sivua)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Sovellukseen \"%1$s\" liittyvä tiedosto (%2$d kohde)</item>
+        <item quantity="other">Sovellukseen \"%1$s\" liittyvät tiedostot (%2$d kohdetta)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Tiedostot, jotka sisältävät \"%1$s\" (%2$d kohde)</item>
+        <item quantity="other">Tiedostot, jotka sisältävät \"%1$s\" (%2$d kohdetta)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Merkitse \"%1$s\" liittyvät tiedostot (%2$d kohde)</item>
+        <item quantity="other">Merkitse \"%1$s\" liittyvät tiedostot (%2$d kohdetta)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Ei voitu lähettää. Valittu yli %d kohde.</item>
+        <item quantity="other">Ei voitu lähettää. Valittu yli %d kohdetta.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d kohde</item>
+        <item quantity="other">%d kohdetta</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s aihe</item>
+        <item quantity="other">%1$s aihetta</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s henkilö</item>
+        <item quantity="other">%1$s henkilöä</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s tiedosto poistetaan pysyvästi. Poistetaanko nyt?</item>
+        <item quantity="other">%1$s tiedostoa poistetaan pysyvästi. Poistetaanko nyt?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d päivä</item>
+        <item quantity="other">%1$d päivää</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Tiedostot säilytetään %1$d päivän ajan, minkä jälkeen ne poistetaan pysyvästi</item>
+        <item quantity="other">Tiedostot säilytetään %1$d päivän ajan, minkä jälkeen ne poistetaan pysyvästi</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Jos poistat kansion %1$s, kaikki järjestelmätiedostot siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+        <item quantity="other">Jos poistat kansion %1$s, kaikki järjestelmätiedostot siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Jos poistat kansion %1$s, kaikki Galleria-kohteet siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+        <item quantity="other">Jos poistat kansion %1$s, kaikki Galleria-kohteet siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Jos poistat kansion %1$s, kaikki järjestelmäsovellustiedostot siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+        <item quantity="other">Jos poistat kansion %1$s, kaikki järjestelmäsovellustiedostot siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Jos poistat kansion %1$s, sen tiedostot siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+        <item quantity="other">Jos poistat kansion %1$s, sen tiedostot siirretään Äskettäin poistettuihin kohteisiin ja ne voidaan palauttaa %2$d päivän ajan. Poistetaanko nyt?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Kansio ei ole käytettävissä. %1$d tiedoston palauttaminen epäonnistui.</item>
+        <item quantity="other">Kansio ei ole käytettävissä. %1$d tiedoston palauttaminen epäonnistui.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Voit syöttää enintään %d merkin</item>
+        <item quantity="other">Voit syöttää enintään %d merkkiä</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Lataus</item>
+        <item quantity="other"> Latausta</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> video</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> videota</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d kohde</item>
+        <item quantity="other"> %1$d kohdetta</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s katselu</item>
+        <item quantity="other">%1$s katselua</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Hanki %1$d seuraaja lisää päivittääksesi tilasi</item>
+        <item quantity="other">Hanki %1$d seuraajaa lisää päivittääksesi tilasi</item>
+    </plurals>
+</resources>

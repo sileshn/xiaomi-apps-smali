@@ -1,0 +1,172 @@
+.class Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmiuix/view/MiuiBlurUiHelper$BlurStateCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->initBlurUiHelper()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+
+# direct methods
+.method public constructor <init>(Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;)V
+    .locals 0
+
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getBackground()Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    iget-object v0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->mActionBarTop:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->getPrimaryBackground()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public getBackgroundColor()I
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public getBlurConfig(Z)Lmiuix/core/util/MaterialConfig$BlurConfig;
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-static {v0}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->access$500(Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;)Lmiuix/core/util/MaterialDayNightConfig;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, Lmiuix/core/util/MaterialDayNightConfig;->getBlurConfig(Z)Lmiuix/core/util/MaterialConfig$BlurConfig;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public isLightTheme()Z
+    .locals 3
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    sget v1, Lmiuix/appcompat/R$attr;->isLightTheme:I
+
+    const/4 v2, 0x1
+
+    invoke-static {v0, v1, v2}, Lmiuix/internal/util/AttributeResolver;->resolveBoolean(Landroid/content/Context;IZ)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public onBlurApplyStateChanged(Z)V
+    .locals 3
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-static {v0, p1}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->access$600(Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;Z)V
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-static {p1}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->access$500(Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;)Lmiuix/core/util/MaterialDayNightConfig;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-static {p1}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->access$500(Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;)Lmiuix/core/util/MaterialDayNightConfig;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    sget v1, Lmiuix/appcompat/R$attr;->isLightTheme:I
+
+    const/4 v2, 0x1
+
+    invoke-static {v0, v1, v2}, Lmiuix/internal/util/AttributeResolver;->resolveBoolean(Landroid/content/Context;IZ)Z
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lmiuix/core/util/MaterialDayNightConfig;->getBloomStrokeConfig(Z)Lmiuix/core/util/MaterialConfig$BloomStrokeConfig;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-static {v0, p1}, Lmiuix/core/util/HyperBloomStrokeUtils;->setBloomStrokeConfig(Landroid/view/View;Lmiuix/core/util/MaterialConfig$BloomStrokeConfig;)Z
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$3;->this$0:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    invoke-static {p1}, Lmiuix/core/util/HyperBloomStrokeUtils;->clearBloomStroke(Landroid/view/View;)Z
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public onBlurEnableStateChanged(Z)V
+    .locals 0
+
+    return-void
+.end method

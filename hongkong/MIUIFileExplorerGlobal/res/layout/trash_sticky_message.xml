@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vip_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/trash_vip_container_margin_top" android:layout_marginBottom="@dimen/trash_vip_container_margin_bottom"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.miuixbasewidget.widget.MessageView android:id="@id/trash_info" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.MessageView.Guide.DayNight" />
+</LinearLayout>

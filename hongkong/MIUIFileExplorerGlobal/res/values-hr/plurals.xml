@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Pred %d sat</item>
+        <item quantity="few">Pred %d sata</item>
+        <item quantity="other">Pred %d sati</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Prije pola sata</item>
+        <item quantity="few">Prije pola sata</item>
+        <item quantity="other">Prije pola sata</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Za %d sat</item>
+        <item quantity="few">Za %d sata</item>
+        <item quantity="other">Za %d sati</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Za pola sata</item>
+        <item quantity="few">Za pola sata</item>
+        <item quantity="other">Za pola sata</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Odmah</item>
+        <item quantity="few">Odmah</item>
+        <item quantity="other">Odmah</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Za %d min</item>
+        <item quantity="few">Za %d min</item>
+        <item quantity="other">Za %d min</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Upravo sada</item>
+        <item quantity="few">Upravo sada</item>
+        <item quantity="other">Upravo sad</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Prije %d min</item>
+        <item quantity="few">Prije %d min</item>
+        <item quantity="other">Prije %d min</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Možete dodati do %d mapu</item>
+        <item quantity="few">Možete dodati do %d mape</item>
+        <item quantity="other">Možete dodati do %d mapa</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Prijavljeni ste %1$s dan u nizu, samo tako dalje!</item>
+        <item quantity="few">Prijavljeni ste %1$s dana u nizu, samo tako dalje!</item>
+        <item quantity="other">Prijavljeni ste %1$s dana u nizu, samo tako dalje!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Prijava %1$s dan za redom</item>
+        <item quantity="few">Prijava %1$s dana za redom</item>
+        <item quantity="other">Prijava %1$s dana za redom</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Dobili ste &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> bod</item>
+        <item quantity="few">Dobili ste &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> boda</item>
+        <item quantity="other">Dobili ste &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> bodova</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">prije %1$d dan</item>
+        <item quantity="few">prije %1$d dana</item>
+        <item quantity="other">prije %1$d dana</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Izbrisati %1$d odabranu stavku sa svih uređaja, oblaka i Xiaomi SmartStoragea? Moći ćete vratiti nedavno izbrisane stavke u Xiaomi Cloudu i aplikaciji Xiaomi SmartStorage.</item>
+        <item quantity="few">Izbrisati %1$d odabrane stavke sa svih uređaja, oblaka i Xiaomi SmartStoragea? Moći ćete vratiti nedavno izbrisane stavke u Xiaomi Cloudu i aplikaciji Xiaomi SmartStorage.</item>
+        <item quantity="other">Izbrisati %1$d odabranih stavki sa svih uređaja, oblaka i Xiaomi SmartStoragea? Moći ćete vratiti nedavno izbrisane stavke u Xiaomi Cloudu i aplikaciji Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Izbrisati %1$d datoteku sa svih svojih uređaja i iz oblaka? Datoteke Mi Drivea mogu se vratiti iz nedavno izbrisanih stavki.</item>
+        <item quantity="few">Izbrisati %1$d datoteke sa svih svojih uređaja i iz oblaka? Datoteke Mi Drivea mogu se vratiti iz nedavno izbrisanih stavki.</item>
+        <item quantity="other">Izbrisati %1$d datoteka sa svih svojih uređaja i iz oblaka? Datoteke Mi Drivea mogu se vratiti iz nedavno izbrisanih stavki.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Obrisati %1$d datoteku?</item>
+        <item quantity="few">Obriši %1$d datoteke?</item>
+        <item quantity="other">Obrisati %1$d datoteka?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Izbrisati %1$d datoteku</item>
+        <item quantity="few">Izbrisati %1$d datoteke</item>
+        <item quantity="other">Izbrisati %1$d datoteka</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Obrisati %1$d mapu?</item>
+        <item quantity="few">Obrisati %1$d mape?</item>
+        <item quantity="other">Obrisati %1$d mapa?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" i %1$d mapu?"</item>
+        <item quantity="few">" i %1$d mape?"</item>
+        <item quantity="other">" i %1$d mapa?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Izbrisane stavke bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dan</item>
+        <item quantity="few">Izbrisane stavke bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dana</item>
+        <item quantity="other">Izbrisane stavke bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dana</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Izbrisane datoteke bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dan</item>
+        <item quantity="few">Izbrisane datoteke bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dana</item>
+        <item quantity="other">Izbrisane datoteke bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dana</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Izbrisane mape bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dan</item>
+        <item quantity="few">Izbrisane mape bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dana</item>
+        <item quantity="other">Izbrisane mape bit će zadržane u \"Nedavno obrisanim stavkama\" %1$d dana</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Odabrane stavke sadrže sistemske datoteke. Bit će premještene u Nedavno obrisane stavke i mogu se vratiti za %1$d dan.</item>
+        <item quantity="few">Odabrane stavke sadrže sistemske datoteke. Bit će premještene u Nedavno obrisane stavke i mogu se vratiti za %1$d dana.</item>
+        <item quantity="other">Odabrane stavke sadrže sistemske datoteke. Bit će premještene u Nedavno obrisane stavke i mogu se vratiti za %1$d dana.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Izbrisati %1$d odabranu stavku sa svih uređaja i Xiaomi SmartStoragea? Nedavno izbrisane stavke moći ćete vratiti u aplikaciji Xiaomi SmartStorage.</item>
+        <item quantity="few">Izbrisati %1$d odabrane stavke sa svih uređaja i Xiaomi SmartStoragea? Nedavno izbrisane stavke moći ćete vratiti u aplikaciji Xiaomi SmartStorage.</item>
+        <item quantity="other">Izbrisati %1$d odabranih stavki sa svih uređaja i Xiaomi SmartStoragea? Nedavno izbrisane stavke moći ćete vratiti u aplikaciji Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Trajno izbrisati %2$d datoteku iz %1$s?</item>
+        <item quantity="few">Trajno izbrisati %2$d datoteke iz %1$s?</item>
+        <item quantity="other">Trajno izbrisati %2$d datoteka iz %1$s?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Obrisati %1$d stavku?</item>
+        <item quantity="few">Obrisati %1$d stavke?</item>
+        <item quantity="other">Obrisati %1$d stavki?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Obrisati %1$d datoteku?</item>
+        <item quantity="few">Obrisati %1$d datoteke?</item>
+        <item quantity="other">Obrisati %1$d datoteka?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Obrisati %1$d mapu?</item>
+        <item quantity="few">Obrisati %1$d mape?</item>
+        <item quantity="other">Obrisati %1$d mapa?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d stavka</item>
+        <item quantity="few">%d stavke</item>
+        <item quantity="other">%d stavki</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d stavka</item>
+        <item quantity="few"> %1$d stavke</item>
+        <item quantity="other"> %1$d stavki</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Nije moguće prenijeti %s stavku</item>
+        <item quantity="few">Nije moguće prenijeti %s stavke</item>
+        <item quantity="other">Nije moguće prenijeti %s stavki</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d datoteka uključujući %1$s</item>
+        <item quantity="few">%2$d datoteke uključujući %1$s</item>
+        <item quantity="other">%2$d datoteka uključujući %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">Prenesena %s stavka</item>
+        <item quantity="few">Prenesene %s stavke</item>
+        <item quantity="other">Preneseno %s stavki</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Pronađena %1$d nova datoteka</item>
+        <item quantity="few">Pronađene %1$d nove datoteke</item>
+        <item quantity="other">Pronađeno %1$d novih datoteka</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s dragi kamen</item>
+        <item quantity="few">%1$s draga kamena</item>
+        <item quantity="other">%1$s dragih kamena</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Za 1 sat</item>
+        <item quantity="few">Za 1 sat</item>
+        <item quantity="other">Za 1 sat</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Za pola sata</item>
+        <item quantity="few">Za pola sata</item>
+        <item quantity="other">Za pola sata</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Odmah</item>
+        <item quantity="few">Odmah</item>
+        <item quantity="other">Odmah</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">Za 1 minutu</item>
+        <item quantity="few">za%d minute</item>
+        <item quantity="other">za%d minuta</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d stavka)</item>
+        <item quantity="few"> (%1$d stavke)</item>
+        <item quantity="other"> (%1$d stavki)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Upravo sada</item>
+        <item quantity="few">Upravo sada</item>
+        <item quantity="other">Upravo sada</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">prije %1$d minutu</item>
+        <item quantity="few">prije %1$d minute</item>
+        <item quantity="other">prije %1$d minuta</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d odabrana stavka</item>
+        <item quantity="few">%d odabrane stavke</item>
+        <item quantity="other">%d odabranih stavki</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Sakupite još &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> dragi kamen za sudjelovanje u izvlačenju.</item>
+        <item quantity="few">Sakupite još &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> draga kamena za sudjelovanje u izvlačenju.</item>
+        <item quantity="other">Sakupite još &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> dragih kamena za sudjelovanje u izvlačenju.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Sinkronizacija %1$s stavke nije moguća</item>
+        <item quantity="few">Sinkronizacija %1$s stavke nije moguća</item>
+        <item quantity="other">Sinkronizacija %1$s stavki nije moguća</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s datoteka sinkronizirana | "</item>
+        <item quantity="few">"%1$s datoteke sinkronizirane | "</item>
+        <item quantity="other">"%1$s datoteka sinkronizirano | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Čekanje na mrežnu vezu. %1$s preostala datoteka.</item>
+        <item quantity="few">Čekanje na mrežnu vezu. %1$s preostale datoteke.</item>
+        <item quantity="other">Čekanje na mrežnu vezu. %1$s preostalih datoteka.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">Odabrana %1$d stavka</item>
+        <item quantity="few">Odabrane %1$d stavke</item>
+        <item quantity="other">Odabrano %1$d stavki</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Prije 1 minute</item>
+        <item quantity="few">prije %d min</item>
+        <item quantity="other">prije %d min</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s komentar</item>
+        <item quantity="few">%1$s komentara</item>
+        <item quantity="other">%1$s komentara</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d datoteka</item>
+        <item quantity="few">%1$d datoteke</item>
+        <item quantity="other">%1$d datoteka</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d mapa</item>
+        <item quantity="few">%1$d mape</item>
+        <item quantity="other">%1$d mapa</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> dan"</item>
+        <item quantity="few">" • &lt;font color=#fc7050>%1$d&lt;/font> dana"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> dana"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Imate &lt;font color=#fc7050>%1$s&lt;/font> pratitelja!"</item>
+        <item quantity="few">" • Imate &lt;font color=#fc7050>%1$s&lt;/font> pratitelja!"</item>
+        <item quantity="other">" • Imate &lt;font color=#fc7050>%1$s&lt;/font> pratitelja!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Učitali ste &lt;font color=#fc7050>%1$s&lt;/font> videozapis. "</item>
+        <item quantity="few">" • Učitali ste &lt;font color=#fc7050>%1$s&lt;/font> videozapisa. "</item>
+        <item quantity="other">" • Učitali ste &lt;font color=#fc7050>%1$s&lt;/font> videozapisa. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Usrećili ste &lt;font color=#fc7050>%1$s&lt;/font> osobu!</item>
+        <item quantity="few">Usrećili ste &lt;font color=#fc7050>%1$s&lt;/font> osobe!</item>
+        <item quantity="other">Usrećili ste &lt;font color=#fc7050>%1$s&lt;/font> osoba!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Nije moguće odabrati više od %1$s ikone</item>
+        <item quantity="few">Nije moguće odabrati više od %1$s ikone</item>
+        <item quantity="other">Nije moguće odabrati više od %1$s ikona</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Pregled (%1$s/%2$s)</item>
+        <item quantity="few">Pregled (%1$s/%2$s)</item>
+        <item quantity="other">Pregled (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Povlačenje (%d)</item>
+        <item quantity="few">Povlačenje (%d)</item>
+        <item quantity="other">Povlačenje (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Pronađen %1$s novi videozapis</item>
+        <item quantity="few">Pronađena %1$s nova videozapisa</item>
+        <item quantity="other">Pronađeno %1$s novih videozapisa</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Rezultati (%1$d stranica)</item>
+        <item quantity="few">Rezultati (%1$d stranice)</item>
+        <item quantity="other">Rezultati (%1$d stranica)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Datoteke povezane s aplikacijom \"%1$s\" (%2$d stavka)</item>
+        <item quantity="few">Datoteke povezane s aplikacijom \"%1$s\" (%2$d stavke)</item>
+        <item quantity="other">Datoteke povezane s aplikacijom \"%1$s\" (%2$d stavki)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Datoteke koje sadrže \"%1$s\" (%2$d stavka)</item>
+        <item quantity="few">Datoteke koje sadrže \"%1$s\" (%2$d stavke)</item>
+        <item quantity="other">Datoteke koje sadrže \"%1$s\" (%2$d stavki)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Označi datoteke povezane s \"%1$s\" (%2$d stavka)</item>
+        <item quantity="few">Označi datoteke povezane s \"%1$s\" (%2$d stavke)</item>
+        <item quantity="other">Označi datoteke povezane s \"%1$s\" (%2$d stavki)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Nije moguće poslati. Odabrano više od %d stavke.</item>
+        <item quantity="few">Nije moguće poslati. Odabrane preko %d stavke.</item>
+        <item quantity="other">Nije moguće poslati. Odabrano preko %d stavki.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d stavka</item>
+        <item quantity="few">%d stavke</item>
+        <item quantity="other">%d stavki</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s tema</item>
+        <item quantity="few">%1$s teme</item>
+        <item quantity="other">%1$s tema</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s osoba</item>
+        <item quantity="few">%1$s osobe</item>
+        <item quantity="other">%1$s osoba</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s datoteka bit će trajno izbrisana. Izbrisati?</item>
+        <item quantity="few">%1$s datoteke bit će trajno izbrisane. Izbrisati?</item>
+        <item quantity="other">%1$s datoteka bit će trajno izbrisano. Izbrisati?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d dan</item>
+        <item quantity="few">%1$d dana</item>
+        <item quantity="other">%1$d dana</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Datoteke će se zadržati %1$d dan, a zatim će se trajno izbrisati</item>
+        <item quantity="few">Datoteke će se zadržati %1$d dana, a zatim će se trajno izbrisati</item>
+        <item quantity="other">Datoteke će se zadržati %1$d dana, a zatim će se trajno izbrisati</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Ako izbrišete mapu %1$s, sve datoteke sustava bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="few">Ako izbrišete mapu %1$s, sve datoteke sustava bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="other">Ako izbrišete mapu %1$s, sve datoteke sustava bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Ako izbrišete mapu %1$s, sve stavke Galerije bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="few">Ako izbrišete mapu %1$s, sve stavke Galerije bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="other">Ako izbrišete mapu %1$s, sve stavke Galerije bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Ako izbrišete mapu %1$s, sve datoteke aplikacija sustava bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="few">Ako izbrišete mapu %1$s, sve datoteke aplikacija sustava bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="other">Ako izbrišete mapu %1$s, sve datoteke aplikacija sustava bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Ako izbrišete mapu %1$s, sve njene datoteke bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="few">Ako izbrišete mapu %1$s, sve njene datoteke bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+        <item quantity="other">Ako izbrišete mapu %1$s, sve njene datoteke bit će premještene u Nedavno obrisane stavke i mogu biti vraćene unutar %2$d dana. Izbrisati sada?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Ova mapa nije dostupna. Ne mogu vratiti %1$d mapu.</item>
+        <item quantity="few">Ova mapa nije dostupna. Ne mogu vratiti %1$d mape.</item>
+        <item quantity="other">Ova mapa nije dostupna. Ne mogu vratiti %1$d mapa.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Možete unijeti do %d znak</item>
+        <item quantity="few">Možete unijeti do %d znaka</item>
+        <item quantity="other">Možete unijeti do %d znakova</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Preuzimanje</item>
+        <item quantity="few"> Preuzimanja</item>
+        <item quantity="other"> Preuzimanje</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> videozapis</item>
+        <item quantity="few">&lt;font color=#fc7050>%d&lt;/font> videozapisa</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> videozapisa</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d stavka</item>
+        <item quantity="few"> %1$d stavke</item>
+        <item quantity="other"> %1$d stavki</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s pregled</item>
+        <item quantity="few">%1$s pregleda</item>
+        <item quantity="other">%1$s pregleda</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Steknite još %1$d pratitelja za nadogradnju Vašeg statusa</item>
+        <item quantity="few">Steknite dodatna %1$d pratitelja za nadogradnju Vašeg statusa</item>
+        <item quantity="other">Steknite dodatnih %1$d pratitelja za nadogradnju Vašeg statusa</item>
+    </plurals>
+</resources>

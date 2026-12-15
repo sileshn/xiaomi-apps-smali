@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d-ਘੰਟਾ ਪਹਿਲੇ</item>
+        <item quantity="other">%d-ਘੰਟੇ ਪਹਿਲਾਂ</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">ਅੱਧਾ ਘੰਟਾ ਪਹਿਲਾਂ</item>
+        <item quantity="other">ਅੱਧਾ ਘੰਟਾ ਪਹਿਲਾਂ</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d ਘੰਟੇ ਵਿੱਚ</item>
+        <item quantity="other">%d ਘੰਟਿਆਂ ਵਿੱਚ</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ</item>
+        <item quantity="other">ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">ਤੁਰੰਤ</item>
+        <item quantity="other">ਤੁਰੰਤ</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d ਮਿੰਟ ਵਿੱਚ</item>
+        <item quantity="other">%d ਮਿੰਟਾਂ ਵਿੱਚ</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">ਹੁਣੇ ਹੀ</item>
+        <item quantity="other">ਹੁਣੇ ਹੀ</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d ਮਿੰਟ ਪਹਿਲਾਂ</item>
+        <item quantity="other">%d ਮਿੰਟ ਪਹਿਲਾਂ</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">ਤੁਸੀਂ ਵੱਧ ਤੋਂ ਵੱਧ %d ਫ਼ੋਲਡਰ ਸ਼ਾਮਲ ਕਰ ਸਕਦੇ ਹੋ</item>
+        <item quantity="other">ਤੁਸੀਂ ਵੱਧ ਤੋਂ ਵੱਧ %d ਫ਼ੋਲਡਰ ਸ਼ਾਮਲ ਕਰ ਸਕਦੇ ਹੋ</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">ਲਗਾਤਾਰ %1$s ਦਿਨ ਚੈੱਕ-ਇਨ ਕੀਤਾ ਗਿਆ, ਜੁੜੇ ਰਹੋ!</item>
+        <item quantity="other">ਲਗਾਤਾਰ %1$s ਦਿਨ ਚੈੱਕ-ਇਨ ਕੀਤਾ ਗਿਆ, ਜੁੜੇ ਰਹੋ!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">ਲਗਾਤਾਰ %1$s ਦਿਨ ਚੈਕ-ਇਨ ਕੀਤਾ ਗਿਆ</item>
+        <item quantity="other">ਲਗਾਤਾਰ %1$s ਦਿਨ ਚੈਕ-ਇਨ ਕੀਤਾ ਗਿਆ</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">ਤੁਹਾਨੂੰ &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> ਅੰਕ ਮਿਲਿਆ ਹੈ</item>
+        <item quantity="other">ਤੁਹਾਨੂੰ &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> ਅੰਕ ਮਿਲੇ ਹਨ</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d ਦਿਨ ਪਹਿਲਾਂ</item>
+        <item quantity="other">%1$d ਦਿਨ ਪਹਿਲਾਂ</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">%1$d ਚੁਣੀ ਗਈ ਆਈਟਮ ਨੂੰ ਕਲਾਉਡ ਅਤੇ Xiaomi SmartStorage ਤੋਂ ਮਿਟਾਉਣਾ ਹੈ? ਤੁਸੀਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ Xiaomi ਕਲਾਉਡ ਅਤੇ Xiaomi SmartStorage ਐਪ ਵਿੱਚ ਰੀਸਟੋਰ ਕਰ ਸਕੋਗੇ।</item>
+        <item quantity="other">%1$d ਚੁਣੀਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ ਕਲਾਉਡ ਅਤੇ Xiaomi SmartStorage ਤੋਂ ਮਿਟਾਉਣਾ ਹੈ? ਤੁਸੀਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ Xiaomi ਕਲਾਉਡ ਅਤੇ Xiaomi SmartStorage ਐਪ ਵਿੱਚ ਰੀਸਟੋਰ ਕਰ ਸਕੋਗੇ।</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">ਆਪਣੇ ਸਾਰੇ ਡੀਵਾਈਸਾਂ ਅਤੇ ਕਲਾਉਡ ਤੋਂ %1$d ਫ਼ਾਈਲ ਮਿਟਾਉਣੀ ਹੈ? Mi ਡ੍ਰਾਈਵ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਤੋਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।</item>
+        <item quantity="other">ਆਪਣੇ ਸਾਰੇ ਡੀਵਾਈਸਾਂ ਅਤੇ ਕਲਾਉਡ ਤੋਂ %1$d ਫ਼ਾਈਲਾਂ ਮਿਟਾਉਣੀਆਂ ਹਨ? Mi ਡ੍ਰਾਈਵ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਤੋਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">%1$d ਫ਼ਾਈਲ ਮਿਟਾਉਣੀ ਹੈ?</item>
+        <item quantity="other">%1$d ਫ਼ਾਈਲਾਂ ਮਿਟਾਉਣੀਆਂ ਹਨ?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">%1$d ਫ਼ਾਈਲ ਮਿਟਾਓ</item>
+        <item quantity="other">%1$d ਫ਼ਾਈਲਾਂ ਮਿਟਾਓ</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">%1$d ਫ਼ੋਲਡਰ ਮਿਟਾਉਣਾ ਹੈ?</item>
+        <item quantity="other">%1$d ਫ਼ੋਲਡਰ ਮਿਟਾਉਣੇ ਹਨ?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" ਅਤੇ %1$d ਫ਼ੋਲਡਰ?"</item>
+        <item quantity="other">" ਅਤੇ %1$d ਫ਼ੋਲਡਰ?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ %1$d ਦਿਨ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ</item>
+        <item quantity="other">ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ %1$d ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">ਮਿਟਾਈਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ %1$d ਦਿਨ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ</item>
+        <item quantity="other">ਮਿਟਾਈਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ %1$d ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">ਮਿਟਾਏ ਗਏ ਫ਼ੋਲਡਰਾਂ ਨੂੰ %1$d ਦਿਨ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ</item>
+        <item quantity="other">ਮਿਟਾਏ ਗਏ ਫ਼ੋਲਡਰਾਂ ਨੂੰ %1$d ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">ਚੁਣੀਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਸਿਸਟਮ ਫ਼ਾਈਲਾਂ ਹੁੰਦੀਆਂ ਹਨ। ਉਹਨਾਂ ਨੂੰ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤਾ ਜਾਵੇਗਾ ਅਤੇ ਉਹਨਾਂ ਨੂੰ %1$d ਦਿਨ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।</item>
+        <item quantity="other">ਚੁਣੀਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਸਿਸਟਮ ਫ਼ਾਈਲਾਂ ਹੁੰਦੀਆਂ ਹਨ। ਉਹਨਾਂ ਨੂੰ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤਾ ਜਾਵੇਗਾ ਅਤੇ ਉਹਨਾਂ ਨੂੰ %1$d ਦਿਨਾਂ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">%1$d ਚੁਣੀ ਗਈ ਆਈਟਮ ਨੂੰ ਸਾਰੇ ਡੀਵਾਈਸਾਂ ਅਤੇ Xiaomi SmartStorage ਤੋਂ ਮਿਟਾਉਣਾ ਹੈ? ਤੁਸੀਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ Xiaomi SmartStorage ਐਪ ਵਿੱਚ ਰੀਸਟੋਰ ਕਰ ਸਕੋਗੇ।</item>
+        <item quantity="other">%1$d ਚੁਣੀਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ ਸਾਰੇ ਡੀਵਾਈਸਾਂ ਅਤੇ Xiaomi SmartStorage ਤੋਂ ਮਿਟਾਉਣਾ ਹੈ? ਤੁਸੀਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਨੂੰ Xiaomi SmartStorage ਐਪ ਵਿੱਚ ਰੀਸਟੋਰ ਕਰ ਸਕੋਗੇ।</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">%2$d ਫ਼ਾਈਲ ਨੂੰ %1$s ਵਿੱਚੋਂ ਹੁਣੇ ਹਮੇਸ਼ਾਂ ਲਈ ਮਿਟਾਉਣਾ ਹੈ?</item>
+        <item quantity="other">%2$d ਫ਼ਾਈਲਾਂ ਨੂੰ %1$s ਵਿੱਚੋਂ ਹੁਣੇ ਹਮੇਸ਼ਾਂ ਲਈ ਮਿਟਾਉਣਾ ਹੈ?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">%1$d ਆਈਟਮ ਮਿਟਾਉਣੀ ਹੈ?</item>
+        <item quantity="other">%1$d ਆਈਟਮਾਂ ਮਿਟਾਉਣੀਆਂ ਹਨ?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">%1$d ਫ਼ਾਈਲ ਮਿਟਾਉਣੀ ਹੈ?</item>
+        <item quantity="other">%1$d ਫ਼ਾਈਲਾਂ ਮਿਟਾਉਣੀਆਂ ਹਨ?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">%1$d ਫ਼ੋਲਡਰ ਮਿਟਾਉਣਾ ਹੈ?</item>
+        <item quantity="other">%1$d ਫ਼ੋਲਡਰ ਮਿਟਾਉਣੇ ਹਨ?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d ਆਈਟਮ</item>
+        <item quantity="other">%d ਆਈਟਮਾਂ</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d ਆਈਟਮ</item>
+        <item quantity="other"> %1$d ਆਈਟਮਾਂ</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s ਆਈਟਮ ਟ੍ਰਾਂਸਫ਼ਰ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ</item>
+        <item quantity="other">%s ਆਈਟਮਾਂ ਟ੍ਰਾਂਸਫ਼ਰ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾ ਸਕੀਆਂ</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d ਫ਼ਾਈਲ, ਜਿਸ ਵਿੱਚ %1$s ਸ਼ਾਮਲ ਹੈ</item>
+        <item quantity="other">%2$d ਫ਼ਾਈਲਾਂ, ਜਿਸ ਵਿੱਚ %1$s ਸ਼ਾਮਲ ਹੈ</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s ਆਈਟਮ ਟ੍ਰਾਂਸਫ਼ਰ ਕੀਤੀ ਗਈ</item>
+        <item quantity="other">%s ਆਈਟਮਾਂ ਟ੍ਰਾਂਸਫ਼ਰ ਕੀਤੀਆਂ ਗਈਆਂ</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d ਨਵੀਂ ਫ਼ਾਈਲ ਮਿਲੀ</item>
+        <item quantity="other">%1$d ਨਵੀਂਆਂ ਫ਼ਾਈਲ ਮਿਲੀਆਂ</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s ਰਤਨ</item>
+        <item quantity="other">%1$s ਰਤਨ</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">1 ਘੰਟੇ ਵਿੱਚ</item>
+        <item quantity="other">1 ਘੰਟੇ ਵਿੱਚ</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ</item>
+        <item quantity="other">ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">ਤੁਰੰਤ</item>
+        <item quantity="other">ਤੁਰੰਤ</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 ਮਿੰਟ ਵਿੱਚ</item>
+        <item quantity="other">%d ਮਿੰਟਾਂ ਵਿੱਚ</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d ਆਈਟਮ)</item>
+        <item quantity="other"> (%1$d ਆਈਟਮਾਂ)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">ਬਸ ਹੁਣੇ ਹੀ</item>
+        <item quantity="other">ਬਸ ਹੁਣੇ ਹੀ</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d ਮਿੰਟ ਪਹਿਲਾਂ</item>
+        <item quantity="other">%1$d ਮਿੰਟ ਪਹਿਲਾਂ</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d ਆਈਟਮ ਚੁਣੀ ਗਈ</item>
+        <item quantity="other">%d ਆਈਟਮਾਂ ਚੁਣੀਆਂ ਗਈਆਂ</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">ਲੱਕੀ ਡ੍ਰਾ ਵਿੱਚ ਹਿੱਸਾ ਲੈਣ ਲਈ, &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> ਹੋਰ ਰਤਨ ਇਕੱਤਰ ਕਰੋ।</item>
+        <item quantity="other">ਲੱਕੀ ਡ੍ਰਾ ਵਿੱਚ ਹਿੱਸਾ ਲੈਣ ਲਈ, &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> ਹੋਰ ਰਤਨ ਇਕੱਤਰ ਕਰੋ।</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">%1$s ਫ਼ਾਈਲ ਦਾ ਸਮਕਾਲੀਕਰਨ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</item>
+        <item quantity="other">%1$s ਫ਼ਾਈਲਾਂ ਦਾ ਸਮਕਾਲੀਕਰਨ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s ਫ਼ਾਈਲ ਸਮਕਾਲੀਕਿਰਤ ਕੀਤੀ ਗਈ | "</item>
+        <item quantity="other">"%1$s ਫ਼ਾਈਲਾਂ ਸਮਕਾਲੀਕਿਰਤ ਕੀਤੀਆਂ ਗਈਆਂ | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਦੀ ਉਡੀਕ ਵਿੱਚ। %1$s ਫ਼ਾਈਲ ਬਾਕੀ।</item>
+        <item quantity="other">ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਦੀ ਉਡੀਕ ਵਿੱਚ। %1$s ਫ਼ਾਈਲਾਂ ਬਾਕੀ।</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d ਆਈਟਮ ਚੁਣੀ ਗਈ</item>
+        <item quantity="other">%1$d ਆਈਟਮਾਂ ਚੁਣੀਆਂ ਗਈਆਂ</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 ਮਿੰਟ ਪਹਿਲਾਂ</item>
+        <item quantity="other">%d ਮਿੰਟ ਪਹਿਲਾਂ</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s ਟਿੱਪਣੀ</item>
+        <item quantity="other">%1$s ਟਿੱਪਣੀਆਂ</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d ਫ਼ਾਈਲ</item>
+        <item quantity="other">%1$d ਫ਼ਾਈਲਾਂ</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d ਫ਼ੋਲਡਰ</item>
+        <item quantity="other">%1$d ਫ਼ੋਲਡਰ</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> ਦਿਨ"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> ਦਿਨ"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • ਤੁਹਾਡੇ ਕੋਲ &lt;font color=#fc7050>%1$s&lt;/font> ਫ਼ਾਲੋਅਰ ਹੈ!"</item>
+        <item quantity="other">" • ਤੁਹਾਡੇ ਕੋਲ &lt;font color=#fc7050>%1$s&lt;/font> ਫ਼ਾਲੋਅਰਸ ਹਨ!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • ਤੁਸੀਂ &lt;font color=#fc7050>%1$s&lt;/font> ਵੀਡੀਓ ਅੱਪਲੋਡ ਕੀਤਾ ਹੈ। "</item>
+        <item quantity="other">" • ਤੁਸੀਂ &lt;font color=#fc7050>%1$s&lt;/font> ਵੀਡੀਓ ਅੱਪਲੋਡ ਕੀਤੇ ਹਨ। "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">ਤੁਹਾਡੇ ਕਰਕੇ &lt;font color=#fc7050>%1$s&lt;/font> ਵਿਅਕਤੀ ਖੁਸ਼ ਹੋਇਆ!</item>
+        <item quantity="other">ਤੁਹਾਡੇ ਕਰਕੇ &lt;font color=#fc7050>%1$s&lt;/font> ਲੋਕ ਖੁਸ਼ ਹੋਏ!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">%1$s ਤੋਂ ਵੱਧ ਆਈਟਮ ਨਹੀਂ ਚੁਣ ਸਕਦੇ</item>
+        <item quantity="other">%1$s ਤੋਂ ਵੱਧ ਆਈਟਮਾਂ ਨਹੀਂ ਚੁਣ ਸਕਦੇ</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">ਝਲਕ (%1$s/%2$s)</item>
+        <item quantity="other">ਝਲਕ (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">ਵਾਪਸ ਲਓ (%d)</item>
+        <item quantity="other">ਵਾਪਸ ਲਓ (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s ਨਵਾਂ ਵੀਡੀਓ ਮਿਲਿਆ</item>
+        <item quantity="other">%1$s ਨਵੇਂ ਵੀਡੀਓ ਮਿਲੇ</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">ਨਤੀਜੇ (%1$d ਪੰਨਾ)</item>
+        <item quantity="other">ਨਤੀਜੇ (%1$d ਪੰਨੇ)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">ਐਪ \"%1$s\" ਨਾਲ ਸੰਬੰਧਿਤ ਫ਼ਾਈਲਾਂ (%2$d ਆਈਟਮ)</item>
+        <item quantity="other">ਐਪ \"%1$s\" ਨਾਲ ਸੰਬੰਧਿਤ ਫ਼ਾਈਲਾਂ (%2$d ਆਈਟਮਾਂ)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">ਫ਼ਾਈਲਾਂ ਵਿੱਚ \"%1$s\" ਹੈ (%2$d ਆਈਟਮ)</item>
+        <item quantity="other">ਫ਼ਾਈਲਾਂ ਵਿੱਚ \"%1$s\" ਹੈ (%2$d ਆਈਟਮਾਂ)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">\"%1$s\" ਨਾਲ ਸੰਬੰਧਿਤ ਫ਼ਾਈਲਾਂ ਟੈਗ ਕਰੋ (%2$d ਆਈਟਮ)</item>
+        <item quantity="other">\"%1$s\" ਨਾਲ ਸੰਬੰਧਿਤ ਫ਼ਾਈਲਾਂ ਟੈਗ ਕਰੋ (%2$d ਆਈਟਮਾਂ)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">ਭੇਜ ਨਹੀਂ ਸਕੇ। %d ਤੋਂ ਵੱਧ ਆਈਟਮ ਚੁਣੀ ਗਈ।</item>
+        <item quantity="other">ਭੇਜ ਨਹੀਂ ਸਕੇ। %d ਤੋਂ ਵੱਧ ਆਈਟਮਾਂ ਚੁਣੀਆਂ ਗਈਆਂ।</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d ਆਈਟਮ</item>
+        <item quantity="other">%d ਆਈਟਮਾਂ</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s ਵਿਸ਼ਾ</item>
+        <item quantity="other">%1$s ਵਿਸ਼ੇ</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s ਵਿਅਕਤੀ</item>
+        <item quantity="other">%1$s ਲੋਕ</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">"%1$s ਫ਼ਾਈਲ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੀ ਜਾਵੇਗੀ। ਹੁਣੇ ਮਿਟਾਉਣੀ ਹੈ?"</item>
+        <item quantity="other">"%1$s ਫ਼ਾਈਲਾਂ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ। ਹੁਣੇ ਮਿਟਾਉਣੀਆਂ ਹਨ?"</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d ਦਿਨ</item>
+        <item quantity="other">%1$d ਦਿਨ</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">"ਫ਼ਾਈਲ ਨੂੰ %1$d ਦਿਨ ਲਈ ਰੱਖਿਆ ਜਾਵੇਗਾ ਅਤੇ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ"</item>
+        <item quantity="other">"ਫ਼ਾਈਲ ਨੂੰ %1$d ਦਿਨਾਂ ਲਈ ਰੱਖਿਆ ਜਾਵੇਗਾ ਅਤੇ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ"</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਸਾਰੀਆਂ ਸਿਸਟਮ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+        <item quantity="other">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਸਾਰੀਆਂ ਸਿਸਟਮ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨਾਂ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਸਾਰੀਆਂ ਗੈਲਰੀ ਆਈਟਮਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+        <item quantity="other">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਸਾਰੀਆਂ ਗੈਲਰੀ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨਾਂ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਸਾਰੀਆਂ ਸਿਸਟਮ ਐਪ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+        <item quantity="other">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਸਾਰੀਆਂ ਸਿਸਟਮ ਐਪ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨਾਂ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਇਸ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+        <item quantity="other">ਜੇਕਰ ਤੁਸੀਂ %1$s ਫ਼ੋਲਡਰ ਮਿਟਾ ਦਿੰਦੇ ਹੋ, ਇਸ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਈਆਂ ਗਈਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ %2$d ਦਿਨਾਂ ਲਈ ਰੀਸਟੋਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਹੁਣੇ ਮਿਟਾਉਣਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">ਫ਼ੋਲਡਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। %1$d ਫ਼ਾਈਲ ਨੂੰ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</item>
+        <item quantity="other">ਫ਼ੋਲਡਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। %1$d ਫ਼ਾਈਲਾਂ ਨੂੰ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">ਤੁਸੀਂ %d ਅੱਖਰ ਦਾਖ਼ਲ ਕਰ ਸਕਦੇ ਹੋ</item>
+        <item quantity="other">ਤੁਸੀਂ %d ਅੱਖਰ ਦਾਖ਼ਲ ਕਰ ਸਕਦੇ ਹੋ</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> ਡਾਊਨਲੋਡ</item>
+        <item quantity="other"> ਡਾਊਨਲੋਡਾਂ</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> ਵੀਡੀਓ</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> ਵੀਡੀਓ</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d ਆਈਟਮ</item>
+        <item quantity="other"> %1$d ਆਈਟਮਾਂ</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s ਵਾਰ ਦੇਖਿਆ ਗਿਆ</item>
+        <item quantity="other">%1$s ਵਾਰ ਦੇਖੇ ਗਏ</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">ਆਪਣਾ ਸਟੇਟਸ ਅੱਪਗ੍ਰੇਡ ਕਰਨ ਲਈ %1$d ਹੋਰ ਫ਼ਾਲੋਅਰ ਬਣਾਓ</item>
+        <item quantity="other">ਆਪਣਾ ਸਟੇਟਸ ਅੱਪਗ੍ਰੇਡ ਕਰਨ ਲਈ %1$d ਹੋਰ ਫ਼ਾਲੋਅਰਸ ਬਣਾਓ</item>
+    </plurals>
+</resources>

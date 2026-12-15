@@ -1,0 +1,172 @@
+.class Lcom/xiaomi/onetrack/api/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field final synthetic a:Ljava/lang/String;
+
+.field final synthetic b:Ljava/util/Map;
+
+.field final synthetic c:Ljava/util/List;
+
+.field final synthetic d:J
+
+.field final synthetic e:Lcom/xiaomi/onetrack/api/c;
+
+
+# direct methods
+.method public constructor <init>(Lcom/xiaomi/onetrack/api/c;Ljava/lang/String;Ljava/util/Map;Ljava/util/List;J)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    iput-object p2, p0, Lcom/xiaomi/onetrack/api/f;->a:Ljava/lang/String;
+
+    iput-object p3, p0, Lcom/xiaomi/onetrack/api/f;->b:Ljava/util/Map;
+
+    iput-object p4, p0, Lcom/xiaomi/onetrack/api/f;->c:Ljava/util/List;
+
+    iput-wide p5, p0, Lcom/xiaomi/onetrack/api/f;->d:J
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 11
+
+    const-string v0, "BaseOneTrackImp"
+
+    const-string v1, "adEventAppId is null,Please configure,event name:"
+
+    :try_start_0
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    invoke-virtual {v2}, Lcom/xiaomi/onetrack/api/c;->i()Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    iget-object v3, p0, Lcom/xiaomi/onetrack/api/f;->a:Ljava/lang/String;
+
+    invoke-static {v2, v3}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/c;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    iget-object v2, v2, Lcom/xiaomi/onetrack/api/c;->d:Lcom/xiaomi/onetrack/Configuration;
+
+    invoke-virtual {v2}, Lcom/xiaomi/onetrack/Configuration;->getAdEventAppId()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/f;->a:Ljava/lang/String;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :catch_0
+    move-exception v1
+
+    goto :goto_1
+
+    :cond_1
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/f;->b:Ljava/util/Map;
+
+    const/4 v2, 0x1
+
+    invoke-static {v1, v2}, Lcom/xiaomi/onetrack/util/t;->a(Ljava/util/Map;Z)Lorg/json/JSONObject;
+
+    move-result-object v4
+
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/f;->c:Ljava/util/List;
+
+    invoke-static {v1}, Lcom/xiaomi/onetrack/util/t;->a(Ljava/util/List;)Lorg/json/JSONArray;
+
+    move-result-object v8
+
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/f;->a:Ljava/lang/String;
+
+    invoke-static {v1, v2}, Lcom/xiaomi/onetrack/api/c;->b(Lcom/xiaomi/onetrack/api/c;Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v6
+
+    iget-object v3, p0, Lcom/xiaomi/onetrack/api/f;->a:Ljava/lang/String;
+
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    iget-object v5, v1, Lcom/xiaomi/onetrack/api/c;->d:Lcom/xiaomi/onetrack/Configuration;
+
+    iget-object v7, v1, Lcom/xiaomi/onetrack/api/c;->f:Lcom/xiaomi/onetrack/util/x;
+
+    iget-wide v9, p0, Lcom/xiaomi/onetrack/api/f;->d:J
+
+    invoke-static/range {v3 .. v10}, Lcom/xiaomi/onetrack/api/ao;->a(Ljava/lang/String;Lorg/json/JSONObject;Lcom/xiaomi/onetrack/Configuration;Lorg/json/JSONObject;Lcom/xiaomi/onetrack/util/x;Lorg/json/JSONArray;J)Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/f;->e:Lcom/xiaomi/onetrack/api/c;
+
+    invoke-virtual {v2}, Lcom/xiaomi/onetrack/api/c;->j()Lcom/xiaomi/onetrack/api/at;
+
+    move-result-object v2
+
+    iget-object v3, p0, Lcom/xiaomi/onetrack/api/f;->a:Ljava/lang/String;
+
+    invoke-interface {v2, v3, v1}, Lcom/xiaomi/onetrack/api/at;->a(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_2
+
+    :cond_2
+    :goto_0
+    return-void
+
+    :goto_1
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "track map error: "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v1, v2, v0}, Lcom/xiaomi/onetrack/a;->B(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    :goto_2
+    return-void
+.end method

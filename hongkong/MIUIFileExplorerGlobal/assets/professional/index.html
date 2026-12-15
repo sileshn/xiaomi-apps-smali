@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title></title>
+    <script
+            src="https://com.android.filexplorer.file/assets/professional/lazysizes.min.js"></script>
+</head>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      font-size: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    img {
+      width: 100%;
+    }
+
+    @keyframes rotate360 {
+      0% {
+        transform: rotate(0);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .loading-wrap {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      display: block;
+      background-color: rgba(255, 255, 255, 1);
+      --loading-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .prefer-dark {
+      .loading-wrap {
+        background-color: rgba(0, 0, 0, 1) !important;
+        --loading-color: rgba(255, 255, 255, 0.8) !important;
+      }
+    }
+
+    .loading {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      margin-left: -13px;
+      margin-top: -13px;
+      width: 26px;
+      height: 26px;
+      display: block;
+      animation: rotate360 1s linear infinite;
+    }
+
+    .loading svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .image-content {
+      transition: opacity 0.5s;
+      opacity: 1;
+    }
+
+    .image-loading {
+      opacity: 0;
+    }
+</style>
+
+<body>
+
+<!-- 加载loading -->
+<div id="loading" class="loading-wrap">
+    <div class="loading">
+        <svg id="logo" width="26" height="26" viewBox="0 0 26 26" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_8391_151958)">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M26 13C26 20.1797 20.1797 26 13 26C5.8203 26 0 20.1797 0 13C0 5.8203 5.8203 0 13 0C20.1797 0 26 5.8203 26 13ZM23.5 13C23.5 18.799 18.799 23.5 13 23.5C7.20101 23.5 2.5 18.799 2.5 13C2.5 7.20101 7.20101 2.5 13 2.5C18.799 2.5 23.5 7.20101 23.5 13ZM7.5 15.5C8.88071 15.5 10 14.3807 10 13C10 11.6193 8.88071 10.5 7.5 10.5C6.11929 10.5 5 11.6193 5 13C5 14.3807 6.11929 15.5 7.5 15.5Z"
+                      style="fill: var(--loading-color);"/>
+            </g>
+            <defs>
+                <clipPath id="clip0_8391_151958">
+                    <rect width="26" height="26" fill="white"/>
+                </clipPath>
+            </defs>
+        </svg>
+    </div>
+</div>
+
+<div id="gallery">
+</div>
+
+<script type="text/javascript">
+    // 深色模式
+    document.body.classList.toggle('prefer-dark', window?.frontCallsClient?.isDarkMode() ?? false);
+
+    let imgHeight = 0;
+    let clientHeight = 0;
+    let loadingElement = null;
+    let loadingShow = true;
+    let imgNum = 0;
+    let onloadImgNum = 0;
+    // 加载并展示图片的函数
+    function loadImages() {
+      if (typeof frontCallsClient !== 'undefined') {
+        console.log("tagtag Calling getImages from JavaScript"); // 记录调用日志
+        const imagesJson = frontCallsClient.getImages();
+        const imagePaths = JSON.parse(imagesJson); // 使用 JSON.parse 解析
+        displayImages(imagePaths);
+      } else {
+        console.warn("tagtag frontCallsClient is not available");
+      }
+    }
+
+    // 展示图片
+    function displayImages(imagePaths) {
+      const gallery = document.getElementById('gallery');
+      gallery.innerHTML = ''; // 清空内容
+      imgNum = imagePaths.length;
+      for (let i = 0; i < imagePaths.length; i++) {
+        const img = document.createElement('img');
+        img.setAttribute('data-src', imagePaths[i]); // 设置懒加载路径
+        img.classList.add('lazyload'); // 添加 lazyload 类
+        img.classList.add('image-content');
+        img.classList.toggle('image-loading', true);
+        img.alt = window?.frontCallsClient?.getWebViewImageAlt(i+ 1, imagePaths.length);
+        img.onload = function (event) {
+          onloadImgNum++;
+          img.classList.toggle('image-loading', false);
+          if (loadingShow) {
+            clientHeight = document.body.clientHeight;
+            const height = event.target.clientHeight;
+            imgHeight += height;
+            if (imgHeight >= clientHeight || onloadImgNum === imgNum) {
+              loadingElement.style.display = "none";
+              loadingShow = false;
+            }
+          }
+        };
+        gallery.appendChild(img);
+      }
+    }
+
+    window.onload = function () {
+      loadingElement = document.getElementById("loading");
+      loadImages(); // 调用加载图片的方法
+    };
+</script>
+</body>
+</html>

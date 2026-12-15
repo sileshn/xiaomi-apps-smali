@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/miuix_action_end_menu_group">
+        <item android:icon="@drawable/ic_actionbar_search" android:id="@id/action_search" android:visible="false" android:title="@string/menu_item_search" android:contentDescription="@string/menu_item_search" android:showAsAction="always" />
+        <item android:icon="@drawable/ic_create_folder" android:id="@id/action_create_folder" android:title="@string/operation_create_folder" android:contentDescription="@string/operation_create_folder" android:showAsAction="always" />
+        <item android:icon="@drawable/icon_function_setting_normal" android:id="@id/action_display_mode" android:title="@string/func_settings" android:contentDescription="@string/func_settings" android:showAsAction="always" />
+        <item android:id="@id/manage_cloud_space" android:title="@string/manage_cloud_space" />
+        <item android:id="@id/cloud_recycle_bin" android:title="@string/cloud_recently_deleted" />
+        <item android:id="@id/immid_ftp" android:title="@string/menu_item_ftp" />
+        <item android:id="@id/menu_item_midrop" android:title="@string/menu_item_midrop" />
+        <item android:id="@id/menu_item_trash" android:title="@string/menu_item_trash" />
+        <item android:id="@id/immid_storage" android:title="@string/imm_str_storage" />
+        <item android:id="@id/clean" android:title="@string/menu_item_cleanup" />
+        <item android:id="@id/immid_settings" android:title="@string/settings" />
+    </group>
+</menu>

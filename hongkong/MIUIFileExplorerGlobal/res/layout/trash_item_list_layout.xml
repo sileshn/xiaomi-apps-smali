@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.fileexplorer.view.trash.TrashListItem android:paddingTop="@dimen/trash_list_file_name_padding_top" android:paddingBottom="@dimen/trash_list_file_name_padding_top" android:layout_height="wrap_content" android:layout_marginStart="@dimen/float_container_margin_left" android:layout_marginEnd="@dimen/float_container_margin_right" app:template="standard_button" style="@style/TrashListItemStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.fileexplorer.view.RoundedImageView android:id="@id/file_image" app:area_id="@id/area_head" style="@style/FileIconStylePhone" />
+    <com.android.fileexplorer.view.EllipsizeMiddleTextView android:id="@id/file_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:maxLines="2" app:area_id="@id/area_title" app:custom_params="marginBottom" style="@style/FileTextAppearance.FileName" />
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dp" app:area_id="@id/area_content" app:custom_params="marginTop">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/favorite" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_fav" android:importantForAccessibility="no" android:paddingEnd="4.0dp" />
+        <TextView android:ellipsize="end" android:id="@id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" style="@style/FileTextAppearance.FileInfoSize" />
+    </LinearLayout>
+    <TextView android:ellipsize="end" android:id="@id/trash_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:textDirection="locale" app:area_id="@id/area_text_button" style="@style/FileTextAppearance.FileInfoSize" />
+    <CheckBox android:theme="@style/Widget.Button.Checkbox.Temporary" android:id="@android:id/checkbox" android:focusable="false" android:visibility="visible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" app:area_id="@id/area_end" />
+</com.android.fileexplorer.view.trash.TrashListItem>

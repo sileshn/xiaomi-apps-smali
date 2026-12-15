@@ -1,0 +1,21 @@
+.class public interface abstract Lcom/android/fileexplorer/view/viewlarge/decoder/ImageDecoder;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract decode(Landroid/content/Context;Landroid/net/Uri;)Landroid/graphics/Bitmap;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+.end method
+
+.method public abstract decode(Landroid/content/Context;[B)Landroid/graphics/Bitmap;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/pick_third_app_bar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center_vertical" android:id="@id/pick_third_app_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/other_pick_header_height" android:text="@string/pick_browse_other_apps" android:layout_marginStart="@dimen/group_item_margin" style="@style/GroupHeaderTitle" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/pick_third_app_list" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginStart="@dimen/other_pick_list_margin" />
+</LinearLayout>

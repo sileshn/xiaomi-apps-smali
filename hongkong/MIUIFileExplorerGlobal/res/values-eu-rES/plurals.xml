@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">Duela ordu %d</item>
+        <item quantity="other">Duela %d ordu</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Duela ordu erdi</item>
+        <item quantity="other">Duela ordu erdi</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Ordu %d barru</item>
+        <item quantity="other">Ordu %d barru</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Ordu erdi barru</item>
+        <item quantity="other">Ordu erdi barru</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Berehala</item>
+        <item quantity="other">Berehala</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Minutu %d barru</item>
+        <item quantity="other">%d minutu barru</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Oraintxe bertan</item>
+        <item quantity="other">Oraintxe bertan</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">Duela min %d</item>
+        <item quantity="other">Duela %d min</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Gehienez %d karpeta gehi dezakezu</item>
+        <item quantity="other">Gehienez %d karpeta gehi ditzakezu</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Egun %1$s jarraian erregistratu da, horrela jarraitu!</item>
+        <item quantity="other">%1$s egun jarraian erregistratu dira, horrela jarraitu!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Egun %1$s jarraian erregistratu da</item>
+        <item quantity="other">%1$s egun jarraian erregistratu dira</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Puntu &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> lortu duzu</item>
+        <item quantity="other">&lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> puntu lortu dituzu</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">Duela egun %1$d</item>
+        <item quantity="other">Duela %1$d egun</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Hautatutako elementu %1$d ezabatu nahi duzu gailu guztietatik, hodeitik eta Xiaomi SmartStorage-tik? Duela gutxi ezabatutako elementuak leheneratu ahal izango dituzu Xiaomi Cloud-en eta Xiaomi SmartStorage aplikazioan.</item>
+        <item quantity="other">Hautatutako %1$d elementua ezabatu nahi dituzu gailu guztietatik, hodeitik eta Xiaomi SmartStorage-tik? Duela gutxi ezabatutako elementuak leheneratu ahal izango dituzu Xiaomi Cloud-en eta Xiaomi SmartStorage aplikazioan.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Fitxategi %1$d ezabatu zure gailu guztietatik eta hodeitik? Mi Drive fitxategiak zure duela gutxi ezabatutako elementuetatik berreskura daitezke.</item>
+        <item quantity="other">%1$d fitxategi ezabatu zure gailu guztietatik eta hodeitik? Mi Drive fitxategiak zure duela gutxi ezabatutako elementuetatik berreskura daitezke.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Fitxategi %1$d ezabatu?</item>
+        <item quantity="other">%1$d fitxategi ezabatu?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Fitxategi %1$d ezabatu</item>
+        <item quantity="other">Ezabatu %1$d fitxategi</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Karpeta %1$d ezabatu?</item>
+        <item quantity="other">%1$d karpeta ezabatu?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" eta karpeta %1$d?"</item>
+        <item quantity="other">eta %1$d karpeta?</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Ezabatutako elementuak \"Duela gutxi ezabatutako elementuak\" atalean mantenduko dira egun %1$dez</item>
+        <item quantity="other">Ezabatutako elementuak \"Duela gutxi ezabatutako elementuak\" atalean mantenduko dira %1$d egunez</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Ezabatutako fitxategiak \"Duela gutxi ezabatutako elementuak\" atalean mantenduko dira egun %1$dez</item>
+        <item quantity="other">Ezabatutako fitxategiak \"Duela gutxi ezabatutako elementuak\" atalean mantenduko dira %1$d egunez</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Ezabatutako karpetak \"Duela gutxi ezabatutako elementuak\" atalean mantenduko dira egun %1$dez</item>
+        <item quantity="other">Ezabatutako karpetak\"Duela gutxi ezabatutako elementuak\" atalean mantenduko dira %1$d egunez</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Hautatutako elementuek sistemaren fitxategiak dituzte. Duela gutxi ezabatutako elementuak atalera mugituko dira eta egun %1$dez berreskuratu ahal izango dira.</item>
+        <item quantity="other">Hautatutako elementuek sistemaren fitxategiak dituzte. Duela gutxi ezabatutako elementuak atalera mugituko dira eta %1$d egunez berreskuratu ahal izango dira</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Hautatutako elementu %1$d ezabatu nahi duzu gailu guztietatik eta Xiaomi SmartStorage-tik? Duela gutxi ezabatutako elementuak leheneratu ahal izango dituzu Xiaomi SmartStorage aplikazioan.</item>
+        <item quantity="other">Hautatutako %1$d elementu ezabatu nahi dituzu gailu guztietatik eta Xiaomi SmartStorage-tik? Duela gutxi ezabatutako elementuak leheneratu ahal izango dituzu Xiaomi SmartStorage aplikazioan.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">%2$d fitxategia betiko ezabatu nahi duzu %1$s-tik orain?</item>
+        <item quantity="other">Betiko ezabatu nahi dituzu %2$d fitxategi %1$s-tik orain?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Elementu %1$d ezabatu?</item>
+        <item quantity="other">%1$d elementu ezabatu?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Ezabatu fitxategi %1$d?</item>
+        <item quantity="other">Ezabatu %1$d fitxategi?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Ezabatu karpeta %1$d?</item>
+        <item quantity="other">Ezabatu %1$d karpeta?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">elementu %d</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">elementu %1$d</item>
+        <item quantity="other">%1$d elementu</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Ezin izan da elementu %s transferitu</item>
+        <item quantity="other">Ezin izan dira %s elementu transferitu</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">Fitxategi %2$d, %1$s barne</item>
+        <item quantity="other">%2$d fitxategi, %1$s barne</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s elementu transferitu da</item>
+        <item quantity="other">%s elementu transferitu dira</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Fitxategi berri %1$d aurkitu da</item>
+        <item quantity="other">%1$d fitxategi berri aurkitu dira</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">Gema %1$s</item>
+        <item quantity="other">%1$s gema</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Ordubete barru</item>
+        <item quantity="other">Ordubete barru</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Ordu erdi barru</item>
+        <item quantity="other">Ordu erdi barru</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Berehala</item>
+        <item quantity="other">Berehala</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">Minutu 1 barru</item>
+        <item quantity="other">%d minutu barru</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (elementu %1$d)</item>
+        <item quantity="other"> (%1$d elementu)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Oraintxe bertan</item>
+        <item quantity="other">Oraintxe bertan</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">Duela minutu %1$d</item>
+        <item quantity="other">Duela %1$d minutu</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d elementu aukeratuta</item>
+        <item quantity="other">%d elementu aukeratuta</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Gema &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> gehiago bildu zozketan parte hartzeko.</item>
+        <item quantity="other">&lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> gema gehiago bildu zozketan parte hartzeko.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Ezin izan da sinkronizatu fitxategi %1$s</item>
+        <item quantity="other">Ezin izan dira sinkronizatu %1$s fitxategi</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Fitxategi %1$s sinkronizatuta| "</item>
+        <item quantity="other">"%1$s fitxategi sinkronizatuta| "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Sarearen konexioaren zain. Fitxategi %1$s falta da.</item>
+        <item quantity="other">Sarearen konexioaren zain. %1$s fitxategi falta dira</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">Aukeratuta elementu %1$d</item>
+        <item quantity="other">%1$d elementu aukeratuta</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Duela minutu 1</item>
+        <item quantity="other">Duela %d minutu</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">Iruzkin %1$s</item>
+        <item quantity="other">%1$s iruzkin</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">Fitxategi %1$d</item>
+        <item quantity="other">%1$d fitxategi</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">Karpeta %1$d</item>
+        <item quantity="other">%1$d karpeta</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • Egun &lt;font color=#fc7050>%1$d&lt;/font>"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> egun"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" •Jarraitzaile &lt;font color=#fc7050>%1$s&lt;/font> duzu!"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$s&lt;/font> jarraitzaile dituzu!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Bideo &lt;font color=#fc7050>%1$s&lt;/font> igo duzu. "</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$s&lt;/font> bideo igo dituzu. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Pertsona &lt;font color=#fc7050>%1$s&lt;/font> zoriontsu egin duzu!</item>
+        <item quantity="other">&lt;font color=#fc7050>%1$s&lt;/font> pertsona zoriontsu egin dituzu!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Ezin da %1$s elementu baino gehiago aukeratu</item>
+        <item quantity="other">Ezin dira %1$s elementu baino gehiago aukeratu</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Aurrebista (%1$s/%2$s)</item>
+        <item quantity="other">Aurrebista (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Kendu (%d)</item>
+        <item quantity="other">Kendu (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Bideo berri %1$s aurkitu da</item>
+        <item quantity="other">%1$s bideo berri aurkitu dira</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Emaitzak (orrialde %1$d)</item>
+        <item quantity="other">Emaitzak (%1$d orrialde)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">\"%1$s\" aplikazioarekin loturiko fitxategiak (elementu %2$d)</item>
+        <item quantity="other">\"%1$s\" aplikazioarekin loturiko fitxategiak (%2$d elementu)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">\"%1$s\" duten fitxategiak (elementu %2$d)</item>
+        <item quantity="other">\"%1$s\" duten fitxategiak (%2$d elementu)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">\"%1$s\" etiketarekin loturiko fitxategiak (elementu %2$d)</item>
+        <item quantity="other">\"%1$s\" etiketarekin loturiko fitxategiak (%2$d elementu)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Ezin izan da bidali. Elementu %d baino gehiago gehitu da.</item>
+        <item quantity="other">Ezin izan da bidali. %d elementu baino gehiago gehitu dira.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">Elementu %d</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">Gai %1$s</item>
+        <item quantity="other">%1$s gai</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">Pertsona %1$s</item>
+        <item quantity="other">%1$s pertsona</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">Fitxategi %1$s behin betirako ezabatuko da. Ezabatu?</item>
+        <item quantity="other">%1$s fitxategi behin betirako ezabatuko dira. Ezabatu?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">Egun %1$d</item>
+        <item quantity="other">%1$d egun</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Fitxategiak egun %1$dez mantenduko dira eta gero behin betirako ezabatuko dira</item>
+        <item quantity="other">Fitxategiak %1$d egunez mantenduko dira eta gero behin betirako ezabatuko dira</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">%1$s fitxategiak ezabatzen baduzu, sistemaren fitxategi guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+        <item quantity="other">%1$s fitxategiak ezabatzen baduzu, sistemaren fitxategi guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">%1$s fitxategia ezabatzen baduzu, Galeriako elementu guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+        <item quantity="other">%1$s fitxategiak ezabatzen baduzu, Galeriako elementu guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">%1$s fitxategiak ezabatzen baduzu, sistemaren aplikazioen fitxategi guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+        <item quantity="other">%1$s fitxategiak ezabatzen baduzu, sistemaren aplikazioen fitxategi guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">%1$s fitxategiak ezabatzen baduzu, bere fitxategi guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+        <item quantity="other">%1$s fitxategiak ezabatzen baduzu, bere fitxategi guztiak Duela gutxi ezabatutako elementuetara mugitko dira eta %2$d egunez berreskuratu ahal izango dira. Ezabatu?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Karpeta ez dago erabilgarri. Ezin izan da %1$d fitxategia leheneratu.</item>
+        <item quantity="other">Karpeta ez dago erabilgarri. Ezin izan dira %1$d fitxategiak leheneratu.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Karaktere %d idatz dezakezu</item>
+        <item quantity="other">%d karaktere idatz ditzakezu</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one">Deskarga  </item>
+        <item quantity="other"> Deskarga</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">Bideo &lt;font color=#fc7050>%d&lt;/font></item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> bideo</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one">Elementu  %1$d</item>
+        <item quantity="other"> %1$d elementu</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">Ikuspegi %1$s</item>
+        <item quantity="other">%1$s ikuspegi</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Lortu jarraitzaile %1$d gehiago zure egoera hobetzeko</item>
+        <item quantity="other">Lortu %1$d jarraitzaile gehiago zure egoera hobetzeko</item>
+    </plurals>
+</resources>

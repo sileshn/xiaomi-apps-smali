@@ -1,0 +1,78 @@
+.class Lmiuix/preference/PreferenceGroupAdapter$3;
+.super Ll0/c;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lmiuix/preference/PreferenceGroupAdapter;->handleAccessibility(Landroidx/preference/Preference;Landroidx/preference/o0;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lmiuix/preference/PreferenceGroupAdapter;
+
+.field final synthetic val$preference:Landroidx/preference/Preference;
+
+
+# direct methods
+.method public constructor <init>(Lmiuix/preference/PreferenceGroupAdapter;Landroidx/preference/Preference;)V
+    .locals 0
+
+    iput-object p1, p0, Lmiuix/preference/PreferenceGroupAdapter$3;->this$0:Lmiuix/preference/PreferenceGroupAdapter;
+
+    iput-object p2, p0, Lmiuix/preference/PreferenceGroupAdapter$3;->val$preference:Landroidx/preference/Preference;
+
+    invoke-direct {p0}, Ll0/c;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onInitializeAccessibilityNodeInfo(Landroid/view/View;Lm0/f;)V
+    .locals 0
+
+    invoke-super {p0, p1, p2}, Ll0/c;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Lm0/f;)V
+
+    iget-object p1, p0, Lmiuix/preference/PreferenceGroupAdapter$3;->val$preference:Landroidx/preference/Preference;
+
+    invoke-virtual {p1}, Landroidx/preference/Preference;->isEnabled()Z
+
+    move-result p1
+
+    invoke-virtual {p2, p1}, Lm0/f;->i(Z)V
+
+    const-class p1, Landroid/widget/Switch;
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Lm0/f;->k(Ljava/lang/CharSequence;)V
+
+    iget-object p1, p0, Lmiuix/preference/PreferenceGroupAdapter$3;->val$preference:Landroidx/preference/Preference;
+
+    check-cast p1, Landroidx/preference/CheckBoxPreference;
+
+    invoke-virtual {p1}, Landroidx/preference/TwoStatePreference;->isChecked()Z
+
+    move-result p1
+
+    invoke-virtual {p2, p1}, Lm0/f;->j(Z)V
+
+    iget-object p1, p0, Lmiuix/preference/PreferenceGroupAdapter$3;->val$preference:Landroidx/preference/Preference;
+
+    invoke-virtual {p1}, Landroidx/preference/Preference;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Lm0/f;->o(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method

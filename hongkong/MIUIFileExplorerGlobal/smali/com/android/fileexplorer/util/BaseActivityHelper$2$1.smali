@@ -1,0 +1,55 @@
+.class Lcom/android/fileexplorer/util/BaseActivityHelper$2$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/fileexplorer/util/BaseActivityHelper$2;->run()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/fileexplorer/util/BaseActivityHelper$2;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/fileexplorer/util/BaseActivityHelper$2;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/fileexplorer/util/BaseActivityHelper$2$1;->this$0:Lcom/android/fileexplorer/util/BaseActivityHelper$2;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClick(Landroid/content/DialogInterface;I)V
+    .locals 0
+
+    iget-object p1, p0, Lcom/android/fileexplorer/util/BaseActivityHelper$2$1;->this$0:Lcom/android/fileexplorer/util/BaseActivityHelper$2;
+
+    iget-object p1, p1, Lcom/android/fileexplorer/util/BaseActivityHelper$2;->val$baseActivityOpInterface:Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;
+
+    invoke-interface {p1}, Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;->cancelProcessDialog()V
+
+    iget-object p1, p0, Lcom/android/fileexplorer/util/BaseActivityHelper$2$1;->this$0:Lcom/android/fileexplorer/util/BaseActivityHelper$2;
+
+    iget-object p2, p1, Lcom/android/fileexplorer/util/BaseActivityHelper$2;->val$baseActivityOpInterface:Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;
+
+    iget-object p1, p1, Lcom/android/fileexplorer/util/BaseActivityHelper$2;->val$listener:Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface$OnOverwriteButtonClickedListener;
+
+    invoke-interface {p2, p1}, Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface;->cancelOverWrite(Lcom/android/fileexplorer/listener/base/IBaseActivityOpInterface$OnOverwriteButtonClickedListener;)V
+
+    return-void
+.end method

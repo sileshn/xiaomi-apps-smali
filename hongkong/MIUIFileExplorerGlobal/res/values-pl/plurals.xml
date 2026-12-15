@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d godz. temu</item>
+        <item quantity="few">%d godz. temu</item>
+        <item quantity="many">%d godz. temu</item>
+        <item quantity="other">%d godz. temu</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Pół godziny temu</item>
+        <item quantity="few">Pół godziny temu</item>
+        <item quantity="many">Pół godziny temu</item>
+        <item quantity="other">Pół godziny temu</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Za %d godz.</item>
+        <item quantity="few">Za %d godz.</item>
+        <item quantity="many">Za %d godz.</item>
+        <item quantity="other">Za %d godz.</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Za pół godziny</item>
+        <item quantity="few">Za pół godziny</item>
+        <item quantity="many">Za pół godziny</item>
+        <item quantity="other">Za pół godziny</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Natychmiast</item>
+        <item quantity="few">Natychmiast</item>
+        <item quantity="many">Natychmiast</item>
+        <item quantity="other">Natychmiast</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Za %d min</item>
+        <item quantity="few">Za %d min</item>
+        <item quantity="many">Za %d min</item>
+        <item quantity="other">Za %d min</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Teraz</item>
+        <item quantity="few">Teraz</item>
+        <item quantity="many">Teraz</item>
+        <item quantity="other">Teraz</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d min temu</item>
+        <item quantity="few">%d min temu</item>
+        <item quantity="many">%d min temu</item>
+        <item quantity="other">%d min temu</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Możesz dodać maks. %d folder</item>
+        <item quantity="few">Możesz dodać maks. %d foldery</item>
+        <item quantity="many">Możesz dodać maks. %d folderów</item>
+        <item quantity="other">Możesz dodać maks. %d folderu</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Zameldowano %1$s dzień z rzędu, tak trzymaj!</item>
+        <item quantity="few">Zameldowano %1$s dni z rzędu, tak trzymaj!</item>
+        <item quantity="many">Zameldowano %1$s dni z rzędu, tak trzymaj!</item>
+        <item quantity="other">Zameldowano %1$s dnia z rzędu, tak trzymaj!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Zameldowano %1$s dzień z rzędu</item>
+        <item quantity="few">Zameldowano %1$s dni z rzędu</item>
+        <item quantity="many">Zameldowano %1$s dni z rzędu</item>
+        <item quantity="other">Zameldowano %1$s dnia z rzędu</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Otrzymano &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> punkt</item>
+        <item quantity="few">Otrzymano &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> punkty</item>
+        <item quantity="many">Otrzymano &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> punktów</item>
+        <item quantity="other">Otrzymano &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> punktu</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d dzień temu</item>
+        <item quantity="few">%1$d dni temu</item>
+        <item quantity="many">%1$d dni temu</item>
+        <item quantity="other">%1$d dnia temu</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Usunąć %1$d wybrany element ze wszystkich urządzeń, chmury oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w Chmurze Xiaomi lub aplikacji Xiaomi SmartStorage.</item>
+        <item quantity="few">Usunąć %1$d wybrane elementy ze wszystkich urządzeń, chmury oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w Chmurze Xiaomi lub aplikacji Xiaomi SmartStorage.</item>
+        <item quantity="many">Usunąć %1$d wybranych elementów ze wszystkich urządzeń, chmury oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w Chmurze Xiaomi lub aplikacji Xiaomi SmartStorage.</item>
+        <item quantity="other">Usunąć %1$d wybranego elementu ze wszystkich urządzeń, chmury oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w Chmurze Xiaomi lub aplikacji Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Usunąć %1$d plik ze wszystkich urządzeń i z chmury? Pliki Mi Drive można odzyskać z ostatnio usuniętych elementów.</item>
+        <item quantity="few">Usunąć %1$d pliki ze wszystkich urządzeń i z chmury? Pliki Mi Drive można odzyskać z ostatnio usuniętych elementów.</item>
+        <item quantity="many">Usunąć %1$d plików ze wszystkich urządzeń i z chmury? Pliki Mi Drive można odzyskać z ostatnio usuniętych elementów.</item>
+        <item quantity="other">Usunąć %1$d pliku ze wszystkich urządzeń i z chmury? Pliki Mi Drive można odzyskać z ostatnio usuniętych elementów.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Usunąć %1$d plik?</item>
+        <item quantity="few">Usunąć %1$d pliki?</item>
+        <item quantity="many">Usunąć %1$d plików?</item>
+        <item quantity="other">Usunąć %1$d pliku?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Usunąć %1$d plik</item>
+        <item quantity="few">Usunąć %1$d pliki</item>
+        <item quantity="many">Usunąć %1$d plików</item>
+        <item quantity="other">Usunąć %1$d pliku</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Usunąć %1$d folder?</item>
+        <item quantity="few">Usunąć %1$d foldery?</item>
+        <item quantity="many">Usunąć %1$d folderów?</item>
+        <item quantity="other">Usunąć %1$d folderu?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" i %1$d folder?"</item>
+        <item quantity="few">" i %1$d foldery?"</item>
+        <item quantity="many">" i %1$d folderów?"</item>
+        <item quantity="other">" i %1$d folderu?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Usunięte elementy będą przechowywane w ostatnio usuniętych elementach przez %1$d dzień</item>
+        <item quantity="few">Usunięte elementy będą przechowywane w ostatnio usuniętych elementach przez %1$d dni</item>
+        <item quantity="many">Usunięte elementy będą przechowywane w ostatnio usuniętych elementach przez %1$d dni</item>
+        <item quantity="other">Usunięte elementy będą przechowywane w ostatnio usuniętych elementach przez %1$d dnia</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Usunięte pliki będą przechowywane w ostatnio usuniętych elementach przez %1$d dzień</item>
+        <item quantity="few">Usunięte pliki będą przechowywane w ostatnio usuniętych elementach przez %1$d dni</item>
+        <item quantity="many">Usunięte pliki będą przechowywane w ostatnio usuniętych elementach przez %1$d dni</item>
+        <item quantity="other">Usunięte pliki będą przechowywane w ostatnio usuniętych elementach przez %1$d dnia</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Usunięte foldery będą przechowywane w ostatnio usuniętych elementach przez %1$d dzień</item>
+        <item quantity="few">Usunięte foldery będą przechowywane w ostatnio usuniętych elementach przez %1$d dni</item>
+        <item quantity="many">Usunięte foldery będą przechowywane w ostatnio usuniętych elementach przez %1$d dni</item>
+        <item quantity="other">Usunięte foldery będą przechowywane w ostatnio usuniętych elementach przez %1$d dnia</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Wybrane elementy zawierają pliki systemowe. Zostaną przeniesione do ostatnio usuniętych elementów i będzie je można przywrócić przez %1$d dzień.</item>
+        <item quantity="few">Wybrane elementy zawierają pliki systemowe. Zostaną przeniesione do ostatnio usuniętych elementów i będzie je można przywrócić przez %1$d dni.</item>
+        <item quantity="many">Wybrane elementy zawierają pliki systemowe. Zostaną przeniesione do ostatnio usuniętych elementów i będzie je można przywrócić przez %1$d dni.</item>
+        <item quantity="other">Wybrane elementy zawierają pliki systemowe. Zostaną przeniesione do ostatnio usuniętych elementów i będzie je można przywrócić przez %1$d dnia.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Usunąć %1$d wybrany element ze wszystkich urządzeń oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w aplikacji Xiaomi SmartStorage.</item>
+        <item quantity="few">Usunąć %1$d wybrane elementy ze wszystkich urządzeń oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w aplikacji Xiaomi SmartStorage.</item>
+        <item quantity="many">Usunąć %1$d wybranych elementów ze wszystkich urządzeń oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w aplikacji Xiaomi SmartStorage.</item>
+        <item quantity="other">Usunąć %1$d wybranego elementu ze wszystkich urządzeń oraz Xiaomi SmartStorage? Będziesz w stanie przywrócić ostatnio usunięte elementy w aplikacji Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Usunąć trwale %2$d plik z %1$s?</item>
+        <item quantity="few">Usunąć trwale %2$d pliki z %1$s?</item>
+        <item quantity="many">Usunąć trwale %2$d plików z %1$s?</item>
+        <item quantity="other">Usunąć trwale %2$d pliku z %1$s?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Usunąć %1$d element?</item>
+        <item quantity="few">Usunąć %1$d elementy?</item>
+        <item quantity="many">Usunąć %1$d elementów?</item>
+        <item quantity="other">Usunąć %1$d elementu?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Usunąć %1$d plik?</item>
+        <item quantity="few">Usunąć %1$d pliki?</item>
+        <item quantity="many">Usunąć %1$d plików?</item>
+        <item quantity="other">Usunąć %1$d pliku?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Usunąć %1$d folder?</item>
+        <item quantity="few">Usunąć %1$d foldery?</item>
+        <item quantity="many">Usunąć %1$d folderów?</item>
+        <item quantity="other">Usunąć %1$d folderu?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elementy</item>
+        <item quantity="many">%d elementów</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$d element</item>
+        <item quantity="few">%1$d elementy</item>
+        <item quantity="many">%1$d elementów</item>
+        <item quantity="other">%1$d elementu</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Nie udało się przesłać %s elementu</item>
+        <item quantity="few">Nie udało się przesłać %s elementów</item>
+        <item quantity="many">Nie udało się przesłać %s elementów</item>
+        <item quantity="other">Nie udało się przesłać %s elementu</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d plik, w tym %1$s</item>
+        <item quantity="few">%2$d pliki, w tym %1$s</item>
+        <item quantity="many">%2$d plików, w tym %1$s</item>
+        <item quantity="other">%2$d pliku, w tym %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">Przeniesiono %s element</item>
+        <item quantity="few">Przeniesiono %s elementy</item>
+        <item quantity="many">Przeniesiono %s elementów</item>
+        <item quantity="other">Przeniesiono %s elementu</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Znaleziono %1$d nowy plik</item>
+        <item quantity="few">Znaleziono %1$d nowe pliki</item>
+        <item quantity="many">Znaleziono %1$d nowych plików</item>
+        <item quantity="other">Znaleziono %1$d nowego pliku</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s klejnot</item>
+        <item quantity="few">%1$s klejnoty</item>
+        <item quantity="many">%1$s klejnotów</item>
+        <item quantity="other">%1$s klejnotu</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Za godzinę</item>
+        <item quantity="few">Za godzinę</item>
+        <item quantity="many">Za godzinę</item>
+        <item quantity="other">Za godzinę</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Za pół godziny</item>
+        <item quantity="few">Za pół godziny</item>
+        <item quantity="many">Za pół godziny</item>
+        <item quantity="other">Za pół godziny</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Natychmiast</item>
+        <item quantity="few">Natychmiast</item>
+        <item quantity="many">Natychmiast</item>
+        <item quantity="other">Natychmiast</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">za 1 minutę</item>
+        <item quantity="few">za %d minuty</item>
+        <item quantity="many">za %d minut</item>
+        <item quantity="other">za %d minut</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d element)</item>
+        <item quantity="few"> (%1$d elementy)</item>
+        <item quantity="many"> (%1$d elementów)</item>
+        <item quantity="other"> (%1$d elementu)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Teraz</item>
+        <item quantity="few">Teraz</item>
+        <item quantity="many">Teraz</item>
+        <item quantity="other">Teraz</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d minutę temu</item>
+        <item quantity="few">%1$d minuty temu</item>
+        <item quantity="many">%1$d minut temu</item>
+        <item quantity="other">%1$d minuty temu</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d zaznaczony element</item>
+        <item quantity="few">%d zaznaczone elementy</item>
+        <item quantity="many">%d zaznaczonych elementów</item>
+        <item quantity="other">%d zaznaczonych elementów</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">"Aby wziąć udział w losowaniu musisz zebrać jeszcze &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> klejnot. "</item>
+        <item quantity="few">Aby wziąć udział w losowaniu musisz zebrać jeszcze &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> klejnoty.</item>
+        <item quantity="many">Aby wziąć udział w losowaniu musisz zebrać jeszcze &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> klejnotów.</item>
+        <item quantity="other">Aby wziąć udział w losowaniu musisz zebrać jeszcze &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> klejnotu.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Nie udało się zsynchronizować %1$s pliku</item>
+        <item quantity="few">Nie udało się zsynchronizować %1$s plików</item>
+        <item quantity="many">Nie udało się zsynchronizować %1$s plików</item>
+        <item quantity="other">Nie udało się zsynchronizować %1$s pliku</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Zsynchronizowano %1$s plik | "</item>
+        <item quantity="few">"Zsynchronizowano %1$s pliki | "</item>
+        <item quantity="many">"Zsynchronizowano %1$s plików | "</item>
+        <item quantity="other">"Zsynchronizowano %1$s pliku | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Oczekiwanie na połączenie z siecią. Pozostał %1$s plik.</item>
+        <item quantity="few">Oczekiwanie na połączenie z siecią. Pozostały %1$s pliki.</item>
+        <item quantity="many">Oczekiwanie na połączenie z siecią. Pozostało %1$s plików.</item>
+        <item quantity="other">Oczekiwanie na połączenie z siecią. Pozostało %1$s pliku.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">Wybrano %1$d element</item>
+        <item quantity="few">Wybrano %1$d elementy</item>
+        <item quantity="many">Wybrano %1$d elementów</item>
+        <item quantity="other">Wybrano %1$d elementu</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minutę temu</item>
+        <item quantity="few">%d minuty temu</item>
+        <item quantity="many">%d minut temu</item>
+        <item quantity="other">%d minut temu</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s komentarz</item>
+        <item quantity="few">%1$s komentarze</item>
+        <item quantity="many">%1$s komentarzy</item>
+        <item quantity="other">%1$s komentarza</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d plik</item>
+        <item quantity="few">%1$d pliki</item>
+        <item quantity="many">%1$d plików</item>
+        <item quantity="other">%1$d pliku</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d folder</item>
+        <item quantity="few">%1$d foldery</item>
+        <item quantity="many">%1$d folderów</item>
+        <item quantity="other">%1$d folderu</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> dzień"</item>
+        <item quantity="few">" • &lt;font color=#fc7050>%1$d&lt;/font> dni"</item>
+        <item quantity="many">" • &lt;font color=#fc7050>%1$d&lt;/font> dni"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> dnia"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Masz &lt;font color=#fc7050>%1$s&lt;/font> obserwującego!"</item>
+        <item quantity="few">" • Masz &lt;font color=#fc7050>%1$s&lt;/font> obserwujących!"</item>
+        <item quantity="many">" • Masz &lt;font color=#fc7050>%1$s&lt;/font> obserwujących!"</item>
+        <item quantity="other">" • Masz &lt;font color=#fc7050>%1$s&lt;/font> obserwującego!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Przesłano &lt;font color=#fc7050>%1$s&lt;/font> film. "</item>
+        <item quantity="few">" • Przesłano &lt;font color=#fc7050>%1$s&lt;/font> filmy. "</item>
+        <item quantity="many">" • Przesłano &lt;font color=#fc7050>%1$s&lt;/font> filmów. "</item>
+        <item quantity="other">" • Przesłano &lt;font color=#fc7050>%1$s&lt;/font> filmu. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Sprawiłeś(-aś), że &lt;font color=#fc7050>%1$s&lt;/font> osoba jest szczęśliwa!</item>
+        <item quantity="few">Sprawiłeś(-aś), że &lt;font color=#fc7050>%1$s&lt;/font> osoby są szczęśliwe!</item>
+        <item quantity="many">Sprawiłeś(-aś), że &lt;font color=#fc7050>%1$s&lt;/font> osób jest szczęśliwych!</item>
+        <item quantity="other">Sprawiłeś(-aś), że &lt;font color=#fc7050>%1$s&lt;/font> osoby jest szczęśliwych!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Nie można wybrać więcej niż %1$s element</item>
+        <item quantity="few">Nie można wybrać więcej niż %1$s elementy</item>
+        <item quantity="many">Nie można wybrać więcej niż %1$s elementów</item>
+        <item quantity="other">Nie można wybrać więcej niż %1$s elementu</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Podgląd (%1$s/%2$s)</item>
+        <item quantity="few">Podgląd (%1$s/%2$s)</item>
+        <item quantity="many">Podgląd (%1$s/%2$s)</item>
+        <item quantity="other">Podgląd (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Wycofaj (%d)</item>
+        <item quantity="few">Wycofaj (%d)</item>
+        <item quantity="many">Wycofaj (%d)</item>
+        <item quantity="other">Wycofaj (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Znaleziono %1$s nowy film</item>
+        <item quantity="few">Znaleziono %1$s nowe filmy</item>
+        <item quantity="many">Znaleziono %1$s nowych filmów</item>
+        <item quantity="other">Znaleziono %1$s nowych filmu</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Wyniki (%1$d strona)</item>
+        <item quantity="few">Wyniki (%1$d strony)</item>
+        <item quantity="many">Wyniki (%1$d stron)</item>
+        <item quantity="other">Wyniki (%1$d strony)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Pliki powiązane z aplikacją \"%1$s\" (%2$d element)</item>
+        <item quantity="few">Pliki powiązane z aplikacją \"%1$s\" (%2$d elementy)</item>
+        <item quantity="many">Pliki powiązane z aplikacją \"%1$s\" (%2$d elementów)</item>
+        <item quantity="other">Pliki powiązane z aplikacją \"%1$s\" (%2$d elementu)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Pliki zawierające „%1$s” (%2$d element)</item>
+        <item quantity="few">Pliki zawierające „%1$s” (%2$d elementy)</item>
+        <item quantity="many">Pliki zawierające „%1$s” (%2$d elementów)</item>
+        <item quantity="other">Pliki zawierające „%1$s” (%2$d elementu)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Oznacz pliki powiązane z \"%1$s\" (%2$d element)</item>
+        <item quantity="few">Oznacz pliki powiązane z \"%1$s\" (%2$d elementy)</item>
+        <item quantity="many">Oznacz pliki powiązane z \"%1$s\" (%2$d elementów)</item>
+        <item quantity="other">Oznacz pliki powiązane z \"%1$s\" (%2$d elementu)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Nie udało się wysłać. Wybrano ponad %d element.</item>
+        <item quantity="few">Nie udało się wysłać. Wybrano ponad %d elementy.</item>
+        <item quantity="many">Nie udało się wysłać. Wybrano ponad %d elementów.</item>
+        <item quantity="other">Nie udało się wysłać. Wybrano ponad %d elementu.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elementy</item>
+        <item quantity="many">%d elementów</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s temat</item>
+        <item quantity="few">%1$s tematy</item>
+        <item quantity="many">%1$s tematów</item>
+        <item quantity="other">%1$s tematu</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s osoba</item>
+        <item quantity="few">%1$s osoby</item>
+        <item quantity="many">%1$s osób</item>
+        <item quantity="other">%1$s osoby</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s plik zostanie trwale usunięty. Usunąć?</item>
+        <item quantity="few">%1$s pliki zostaną trwale usunięte. Usunąć?</item>
+        <item quantity="many">%1$s plików zostanie trwale usuniętych. Usunąć?</item>
+        <item quantity="other">%1$s pliku zostanie trwale usunięte. Usunąć?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d dzień</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="many">%1$d dni</item>
+        <item quantity="other">%1$d dnia</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Pliki będą przechowywane przez %1$d dzień, a potem zostaną trwale usunięte</item>
+        <item quantity="few">Pliki będą przechowywane przez %1$d dni, a potem zostaną trwale usunięte</item>
+        <item quantity="many">Pliki będą przechowywane przez %1$d dni, a potem zostaną trwale usunięte</item>
+        <item quantity="other">Pliki będą przechowywane przez %1$d dnia, a potem zostaną trwale usunięte</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Jeśli usuniesz folder %1$s, wszystkie pliki systemowe zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dzień. Usunąć?</item>
+        <item quantity="few">Jeśli usuniesz folder %1$s, wszystkie pliki systemowe zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="many">Jeśli usuniesz folder %1$s, wszystkie pliki systemowe zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="other">Jeśli usuniesz folder %1$s, wszystkie pliki systemowe zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dnia. Usunąć?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Jeśli usuniesz folder %1$s, wszystkie pliki z Galerii zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dzień. Usunąć?</item>
+        <item quantity="few">Jeśli usuniesz folder %1$s, wszystkie pliki z Galerii zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="many">Jeśli usuniesz folder %1$s, wszystkie pliki z Galerii zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="other">Jeśli usuniesz folder %1$s, wszystkie pliki z Galerii zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dnia. Usunąć?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Jeśli usuniesz folder %1$s, wszystkie pliki z aplikacji systemowych zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dzień. Usunąć?</item>
+        <item quantity="few">Jeśli usuniesz folder %1$s, wszystkie pliki z aplikacji systemowych zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="many">Jeśli usuniesz folder %1$s, wszystkie pliki z aplikacji systemowych zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="other">Jeśli usuniesz folder %1$s, wszystkie pliki z aplikacji systemowych zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dnia. Usunąć?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Jeśli usuniesz folder %1$s, wszystkie pliki, które były w nim zapisane, zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dzień. Usunąć?</item>
+        <item quantity="few">Jeśli usuniesz folder %1$s, wszystkie pliki, które były w nim zapisane, zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="many">Jeśli usuniesz folder %1$s, wszystkie pliki, które były w nim zapisane, zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dni. Usunąć?</item>
+        <item quantity="other">Jeśli usuniesz folder %1$s, wszystkie pliki, które były w nim zapisane, zostaną przeniesione do ostatnio usuniętych elementów. Będzie można je przywrócić przez %2$d dnia. Usunąć?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Folder nie jest dostępny. Nie udało się przywrócić %1$d pliku.</item>
+        <item quantity="few">Folder nie jest dostępny. Nie udało się przywrócić %1$d plików.</item>
+        <item quantity="many">Folder nie jest dostępny. Nie udało się przywrócić %1$d plików.</item>
+        <item quantity="other">Folder nie jest dostępny. Nie udało się przywrócić %1$d pliku.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Możesz wprowadzić %d znak</item>
+        <item quantity="few">Możesz wprowadzić %d znaki</item>
+        <item quantity="many">Możesz wprowadzić %d znaków</item>
+        <item quantity="other">Możesz wprowadzić %d znaku</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Pobrane</item>
+        <item quantity="few"> Pobrane</item>
+        <item quantity="many"> Pobrane</item>
+        <item quantity="other"> Pobrane</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> film</item>
+        <item quantity="few">&lt;font color=#fc7050>%d&lt;/font> filmy</item>
+        <item quantity="many">&lt;font color=#fc7050>%d&lt;/font> filmów</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> filmu</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d element</item>
+        <item quantity="few"> %1$d elementy</item>
+        <item quantity="many"> %1$d elementów</item>
+        <item quantity="other"> %1$d elementu</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s wyświetlenie</item>
+        <item quantity="few">%1$s wyświetlenia</item>
+        <item quantity="many">%1$s wyświetleń</item>
+        <item quantity="other">%1$s wyświetlenia</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Zdobądź %1$d obserwującego więcej, aby zaktualizować swój status</item>
+        <item quantity="few">Zdobądź %1$d obserwujących więcej, aby zaktualizować swój status</item>
+        <item quantity="many">Zdobądź %1$d obserwujących więcej, aby zaktualizować swój status</item>
+        <item quantity="other">Zdobądź %1$d obserwującego więcej, aby zaktualizować swój status</item>
+    </plurals>
+</resources>

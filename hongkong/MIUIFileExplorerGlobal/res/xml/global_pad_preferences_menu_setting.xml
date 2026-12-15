@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/encrypt_setting" android:key="encrypt_setting">
+        <CheckBoxPreference android:title="@string/operation_encrypt_title" android:key="use_encrypt" android:summary="@string/operation_encrypt_summary" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/display_setting" android:key="display_setting">
+        <Preference android:title="@string/launcher_icon_add_description" android:key="restore_icon" />
+        <CheckBoxPreference android:title="@string/hide_system_and_app_files" android:key="hide_system_and_app_files" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/hide_album_and_screenshots" android:key="hide_camera_and_screenshots" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/operation_show_sys" android:key="show_hide_file" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory>
+        <CheckBoxPreference android:title="@string/revoke_title" android:key="privacy" android:summary="@string/revoke_desc" android:defaultValue="false" />
+    </PreferenceCategory>
+    <CheckBoxPreference android:title="@string/user_experience_title" android:key="experience" android:summary="@string/user_experience_desc" android:defaultValue="false" />
+    <PreferenceCategory>
+        <Preference android:title="@string/user_notice_privacy_policy" android:key="privacy_policy" />
+    </PreferenceCategory>
+    <PreferenceCategory>
+        <Preference android:title="@string/user_notice_term_of_service" android:key="user_agreement" />
+    </PreferenceCategory>
+</PreferenceScreen>

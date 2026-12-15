@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d hora atrás</item>
+        <item quantity="other">%d hora atrás</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Meia hora atrás</item>
+        <item quantity="other">Meia hora atrás</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Em %d hora</item>
+        <item quantity="other">Em %d hora</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Em meia hora</item>
+        <item quantity="other">Em meia hora</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Imediatamente</item>
+        <item quantity="other">Imediatamente</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Em %d min</item>
+        <item quantity="other">Em %d min</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Agora mesmo</item>
+        <item quantity="other">Agora mesmo</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d min atrás</item>
+        <item quantity="other">%d min atrás</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Pode adicionar até %d pasta</item>
+        <item quantity="other">Pode adicionar até %d pastas</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Fez o check in %1$s dia consecutivo, continue assim!</item>
+        <item quantity="other">Fez o check in %1$s dias consecutivos, continue assim!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Check in %1$s dia consecutivo</item>
+        <item quantity="other">Check in %1$s dias consecutivos</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Ganhou &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> ponto</item>
+        <item quantity="other">Ganhou &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> pontos</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d dia atrás</item>
+        <item quantity="other">%1$d dias atrás</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Eliminar %1$d item selecionado de todos os dispositivos, da nuvem e do Xiaomi SmartStorage? Poderá repor os itens recentemente eliminados na Xiaomi Cloud e na aplicação Xiaomi SmartStorage.</item>
+        <item quantity="other">Eliminar %1$d itens selecionados de todos os dispositivos, da nuvem e do Xiaomi SmartStorage? Poderá repor os itens recentemente eliminados na Xiaomi Cloud e na aplicação Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Eliminar %1$d ficheiro de todos os seus dispositivos e da nuvem? Os ficheiros do Mi Drive podem ser recuperados dos seus itens eliminados recentemente.</item>
+        <item quantity="other">Eliminar %1$d ficheiros de todos os seus dispositivos e da nuvem? Os ficheiros do Mi Drive podem ser recuperados dos seus itens eliminados recentemente.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Eliminar %1$d ficheiro?</item>
+        <item quantity="other">Eliminar %1$d ficheiros?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Eliminar %1$d ficheiro</item>
+        <item quantity="other">Eliminar %1$d ficheiros</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Eliminar %1$d pasta?</item>
+        <item quantity="other">Eliminar %1$d pastas?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" e %1$d pasta?"</item>
+        <item quantity="other">" e %1$d pastas?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Os itens eliminados serão retidos em \"Itens eliminados recentemente\" por %1$d dia</item>
+        <item quantity="other">Os itens eliminados serão retidos em \"Itens eliminados recentemente\" por %1$d dias</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Os ficheiros eliminados serão retidos em \"Itens eliminados recentemente\" por %1$d dia</item>
+        <item quantity="other">Os ficheiros eliminados serão retidos em \"Itens eliminados recentemente\" por %1$d dias</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">As pastas eliminadas serão retidas em \"Itens eliminados recentemente\" por %1$d dia</item>
+        <item quantity="other">As pastas eliminadas serão retidas em \"Itens eliminados recentemente\" por %1$d dias</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">Os itens selecionados contém ficheiros do sistema. Eles serão movidos para os Itens eliminados recentemente e podem ser repostos por %1$d dia.</item>
+        <item quantity="other">Os itens selecionados contém ficheiros do sistema. Eles serão movidos para os Itens eliminados recentemente e podem ser repostos por %1$d dias.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Eliminar %1$d item selecionado de todos os dispositivos e do Xiaomi SmartStorage? Poderá repor os itens recentemente eliminados na aplicação Xiaomi SmartStorage.</item>
+        <item quantity="other">Eliminar %1$d itens selecionados de todos os dispositivos e do Xiaomi SmartStorage? Poderá repor os itens recentemente eliminados na aplicação Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Eliminar permanentemente %2$d ficheiro de %1$s agora?</item>
+        <item quantity="other">Eliminar permanentemente %2$d ficheiros de %1$s agora?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Eliminar %1$d item?</item>
+        <item quantity="other">Eliminar %1$d itens?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Eliminar %1$d ficheiro?</item>
+        <item quantity="other">Eliminar %1$d ficheiros?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Eliminar %1$d pasta?</item>
+        <item quantity="other">Eliminar %1$d pastas?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d itens</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one"> %1$d item</item>
+        <item quantity="other"> %1$d itens</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Não foi possível transferir %s item</item>
+        <item quantity="other">Não foi possível transferir %s itens</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d ficheiro, incluindo %1$s</item>
+        <item quantity="other">%2$d ficheiros, incluindo %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s item transferido</item>
+        <item quantity="other">%s itens transferidos</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d novo ficheiro encontrado</item>
+        <item quantity="other">%1$d novos ficheiros encontrados</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s gema</item>
+        <item quantity="other">%1$s gemas</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Em 1 hora</item>
+        <item quantity="other">Em 1 hora</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Em meia hora</item>
+        <item quantity="other">Em meia hora</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Imediatamente</item>
+        <item quantity="other">Imediatamente</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">em 1 minuto</item>
+        <item quantity="other">em %d minutos</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d item)</item>
+        <item quantity="other"> (%1$d itens)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Agora mesmo</item>
+        <item quantity="other">Agora mesmo</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d minuto atrás</item>
+        <item quantity="other">%1$d minutos atrás</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d item selecionado</item>
+        <item quantity="other">%d itens selecionados</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Recolha mais &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> gema para participar do sorteio.</item>
+        <item quantity="other">Recolha mais &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> gemas para participar do sorteio.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Não foi possível sincronizar %1$s ficheiro</item>
+        <item quantity="other">Não foi possível sincronizar %1$s ficheiros</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s ficheiro sincronizado | "</item>
+        <item quantity="other">"%1$s ficheiros sincronizados | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">A aguardar ligação de rede. %1$s ficheiro restante.</item>
+        <item quantity="other">A aguardar ligação de rede. %1$s ficheiros restantes.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d item selecionado</item>
+        <item quantity="other">%1$d itens selecionados</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minuto atrás</item>
+        <item quantity="other">%d minutos atrás</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s comentário</item>
+        <item quantity="other">%1$s comentários</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d ficheiro</item>
+        <item quantity="other">%1$d ficheiros</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d pasta</item>
+        <item quantity="other">%1$d pastas</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> dia"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> dias"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Ganhou &lt;font color=#fc7050>%1$s&lt;/font> seguidor!"</item>
+        <item quantity="other">" • Ganhou &lt;font color=#fc7050>%1$s&lt;/font> seguidores!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Enviou &lt;font color=#fc7050>%1$s&lt;/font> vídeo. "</item>
+        <item quantity="other">" • Enviou &lt;font color=#fc7050>%1$s&lt;/font> vídeos. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Fez &lt;font color=#fc7050>%1$s&lt;/font> pessoa feliz!</item>
+        <item quantity="other">Fez &lt;font color=#fc7050>%1$s&lt;/font> pessoas felizes!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Não é possível selecionar mais de %1$s item</item>
+        <item quantity="other">Não é possível selecionar mais de %1$s itens</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Prévia (%1$s/%2$s)</item>
+        <item quantity="other">Prévia (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Retirar (%d)</item>
+        <item quantity="other">Retirar (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s novo vídeo encontrado</item>
+        <item quantity="other">%1$s novos vídeos encontrados</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Resultados (%1$d página)</item>
+        <item quantity="other">Resultados (%1$d páginas)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Ficheiros relacionados à aplicação \"%1$s\" (%2$d item)</item>
+        <item quantity="other">Ficheiros relacionados à aplicação \"%1$s\" (%2$d itens)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Ficheiros contendo \"%1$s\" (%2$d item)</item>
+        <item quantity="other">Ficheiros contendo \"%1$s\" (%2$d itens)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Ficheiros relacionados à tag \"%1$s\" (%2$d item)</item>
+        <item quantity="other">Ficheiros relacionados à tag \"%1$s\" (%2$d itens)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Não foi possível enviar. Mais de %d item selecionado.</item>
+        <item quantity="other">Não foi possível enviar. Mais de %d itens selecionados.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d itens</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s tópico</item>
+        <item quantity="other">%1$s tópicos</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s pessoa</item>
+        <item quantity="other">%1$s pessoas</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s ficheiro será eliminado permanentemente. Eliminar agora?</item>
+        <item quantity="other">%1$s ficheiros serão eliminados permanentemente. Eliminar agora?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d dia</item>
+        <item quantity="other">%1$d dias</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Os ficheiros serão retidos por %1$d dia e então serão eliminados permanentemente</item>
+        <item quantity="other">Os ficheiros serão retidos por %1$d dias e então serão eliminados permanentemente</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Se eliminar a pasta %1$s, todos os ficheiros de sistema serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dia. Eliminar agora?</item>
+        <item quantity="other">Se eliminar a pasta %1$s, todos os ficheiros de sistema serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dias. Eliminar agora?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Se eliminar a pasta %1$s, todos os itens da Galeria serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dia. Eliminar agora?</item>
+        <item quantity="other">Se eliminar a pasta %1$s, todos os itens da Galeria serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dias. Eliminar agora?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Se eliminar a pasta %1$s, todos os ficheiros de aplicações do sistema serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dia. Eliminar agora?</item>
+        <item quantity="other">Se eliminar a pasta %1$s, todos os ficheiros de aplicações do sistema serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dias. Eliminar agora?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Se eliminar a pasta %1$s, todos os ficheiros serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dia. Eliminar agora?</item>
+        <item quantity="other">Se eliminar a pasta %1$s, todos os ficheiros serão movidos para os Itens eliminados recentemente e poderão ser repostos por %2$d dias. Eliminar agora?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">A pasta não está disponível. Não foi possível repor %1$d ficheiro.</item>
+        <item quantity="other">A pasta não está disponível. Não foi possível repor %1$d ficheiros.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Pode introduzir %d caractere</item>
+        <item quantity="other">Pode introduzir %d caracteres</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Transferência</item>
+        <item quantity="other"> Transferências</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> vídeo</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> vídeos</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d item</item>
+        <item quantity="other"> %1$d itens</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s visualização</item>
+        <item quantity="other">%1$s visualizações</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Obtenha mais %1$d seguidor para atualizar o seu estado</item>
+        <item quantity="other">Obtenha mais %1$d seguidores para atualizar o seu estado</item>
+    </plurals>
+</resources>

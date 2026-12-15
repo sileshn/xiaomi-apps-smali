@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.mi.android.globalFileexplorer" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.GET_APP_GRANTED_URI_PERMISSIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.DELETE_PACKAGES"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <uses-permission android:name="android.permission.DELETE_CACHE_FILES"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.GET_ACCOUNTS_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_ALL_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_USERS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="com.xiaomi.permission.AUTH_SERVICE"/>
+    <uses-permission android:name="com.xiaomi.aicr.permission.NLS_CAPABILITY_PROVIDER"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.ACCESS_KEYGUARD_SECURE_STORAGE"/>
+    <uses-permission android:name="com.miui.cleanmaster.permission.InstallCleanMaster"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.miui.onehop.permission.MIRROR"/>
+    <uses-permission android:name="android.permission.SET_PREFERRED_APPLICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="com.miui.home.launcher.permission.UNINSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.miui.home.launcher.permission.INSTALL_SHORTCUT"/>
+    <permission android:name="com.android.fileexplorer.permission.DIRPARSE" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.android.fileexplorer.permission.ACCESS_FILE_CONTENT" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.miui.securitycenter.permission.SYSTEM_PERMISSION_DECLARE" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.PERM_USE_INFO"/>
+    <uses-permission android:name="com.xiaomi.gallery.permission.CLOUD"/>
+    <uses-permission android:name="com.miui.gallery.permission.USE_API"/>
+    <uses-permission android:name="com.android.fileexplorer.permission.DIRPARSE"/>
+    <uses-permission android:name="com.android.fileexplorer.permission.ACCESS_FILE_CONTENT"/>
+    <uses-permission android:name="com.cleanmaster.permission.sdk.clean"/>
+    <uses-permission android:name="miui.permission.USE_INTERNAL_GENERAL_API"/>
+    <uses-permission android:name="com.mi.android.globallauncher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.mi.android.globallauncher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.SYSTEM_PERMISSION_DECLARE"/>
+    <uses-permission android:name="cn.wps.moffice.lite.permission.BIND_SNAPSHOT_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.ACCESS_SECURITY_CENTER_PROVIDER"/>
+    <uses-permission android:name="com.xiaomi.permission.CLOUD_MANAGER"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND"/>
+    <uses-permission android:name="com.miui.cloudserive.permission.USE_KEYCHAIN"/>
+    <uses-permission android:name="com.xiaomi.permission.USE_KEYBOX"/>
+    <uses-permission android:name="com.xiaomi.dist.permission.DFS_CLIENT_SERVICE"/>
+    <uses-permission android:name="com.xiaomi.permission.BIND_CONTINUITY_SERVICE"/>
+    <queries>
+        <intent>
+            <action android:name="com.xiaomi.dist.file.client.action.MANAGER"/>
+        </intent>
+        <provider android:authorities="com.xiaomi.mi_connect_service.networking.provider"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="cn.wps.moffice_eng.xiaomi.lite"/>
+    </queries>
+    <uses-permission android:name="com.miui.gallery.permission.SEARCH"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.miui.systemAdSolution.LOCAL_AD_PROVIDER"/>
+    <uses-permission android:name="com.android.settings.permission.CLOUD_SETTINGS_PROVIDER" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.miui.systemAdSolution.adSwitch.PROVIDER"/>
+    <permission android:name="com.mi.android.globalFileexplorer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.mi.android.globalFileexplorer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.miui.bugreport.permission.DUMP_CACHED_LOG"/>
+    <uses-permission android:name="com.miui.mishare.PERMISSION.ALL"/>
+    <uses-permission android:name="com.miui.mishare.PERMISSION.NFC"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:backupAgent="com.android.fileexplorer.backup.FileExplorerBackupAgent" android:configChanges="screenSize" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:icon="@drawable/icon" android:label="@string/app_name" android:largeHeap="true" android:name="com.android.fileexplorer.FileExplorerApplication" android:networkSecurityConfig="@xml/network_security_config" android:preserveLegacyExternalStorage="true" android:requestLegacyExternalStorage="true" android:requestRawExternalStorageAccess="true" android:supportsRtl="true" android:theme="@style/Theme.FileExplorer" android:uiOptions="splitActionBarWhenNarrow">
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/security_title" android:launchMode="singleTop" android:name="com.android.fileexplorer.picker.PickMainNavigatorActivity" android:screenOrientation="behind" android:theme="@style/Theme.PickMainNavigator" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="@string/trash_title" android:name="com.android.fileexplorer.activity.TrashActivity" android:screenOrientation="behind" android:theme="@style/Theme.Trash.Floating.Close"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="" android:launchMode="singleTask" android:name="com.android.fileexplorer.activity.fileparse.FileParseConvertActivity" android:screenOrientation="behind"/>
+        <meta-data android:name="com.hyperos.AI_ACTION_DESCRIPTION" android:resource="@raw/aiaction_ddf_data"/>
+        <meta-data android:name="com.android.fileexplorer.SUPPORT_NAS" android:value="true"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="" android:launchMode="singleTask" android:name="com.android.fileexplorer.activity.fileparse.FileParsePreviewActivity" android:screenOrientation="behind" android:theme="@style/Theme.ProfessionalFileActivity">
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.fileparse.open"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.android.fileexplorer.service.FileParseService">
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.FileParseService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.android.nas.service.FileTaskService"/>
+        <property android:name="miui.blurRelaunch" android:value="true"/>
+        <meta-data android:name="android.max_aspect" android:value="3"/>
+        <meta-data android:name="miui.supportAppContinuity" android:value="true"/>
+        <meta-data android:name="required_permissions" android:value="android.permission.WRITE_EXTERNAL_STORAGE;android.permission.READ_EXTERNAL_STORAGE;android.permission.POST_NOTIFICATIONS;android.permission.READ_MEDIA_IMAGES;android.permission.READ_MEDIA_VIDEO;android.permission.READ_MEDIA_AUDIO;"/>
+        <meta-data android:name="miui.supportRequiredModifiable" android:value="true"/>
+        <meta-data android:name="app_hide_enable" android:value="true"/>
+        <meta-data android:name="global_app_hide_enable" android:value="true"/>
+        <meta-data android:name="app_description_title" android:resource="@string/launcher_icon_remove_description_title"/>
+        <meta-data android:name="app_description_content" android:resource="@string/launcher_icon_remove_description_content"/>
+        <meta-data android:name="miui.screenOrientation" android:value="1.unspecified,2.portrait,3.unspecified"/>
+        <meta-data android:name="is_support_miui_super_clipboard" android:value="true"/>
+        <meta-data android:name="is_support_aisearch" android:value="true"/>
+        <meta-data android:name="com.xiaomi.xms.APP_ID" android:value="\2882303761517225187"/>
+        <meta-data android:name="com.xiaomi.xms.BUILD_TYPE_DEBUG" android:value="false"/>
+        <property android:name="android.view.PROPERTY_MIUI_SMOOTH_CORNER_ENABLED" android:value="true"/>
+        <property android:name="android.view.PROPERTY_MIUI_LARGE_FONT_ENABLED" android:value="true"/>
+        <activity android:exported="true" android:label="@string/permission_description" android:launchMode="singleTop" android:name="com.android.fileexplorer.activity.PermissionPreferenceActivity" android:screenOrientation="behind" android:theme="@style/Theme.Preference" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.android.fileexplorer.FileExplorerTabActivity" android:screenOrientation="behind" android:theme="@style/Theme.FileExplorerTab" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustNothing">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.START_KUAIPAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.FORCE_TOUCH_CLEAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.search.DOC_PAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.export.VIEW_HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.export.VIEW_RECENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.export.CATEGORY_CHOICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.export.START_OEPN_FILE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.mi.android.globalFileexplorer.action.Apps"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.tapShare.START_TRANSFER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="functionindex" android:resource="@xml/functionindex"/>
+            <meta-data android:name="miui.dynamic_dpi_relaunch" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.search"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="fe.miui.com" android:scheme="fe"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/searchable"/>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.android.fileexplorer.MyAiActionActivity" android:targetActivity="com.android.fileexplorer.FileExplorerTabActivity">
+            <meta-data android:name="com.hyperos.AI_ACTION_PROPERTY" android:resource="@xml/aiaction_data_activity"/>
+            <intent-filter>
+                <action android:name="hyperos.action.AIACTION_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:label="@string/app_name" android:name="com.android.fileexplorer.MainActivity" android:targetActivity="com.android.fileexplorer.FileExplorerTabActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="true" android:label="@string/app_name" android:name="com.android.fileexplorer.mirror.MirrorFileExplorerTabActivity" android:process=":miuiplus" android:screenOrientation="landscape" android:showWhenLocked="true" android:theme="@style/Theme.FileExplorerTab" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustNothing">
+            <intent-filter>
+                <action android:name="miui.intent.action.OUTBOUND_APP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="miui.intent.category.OUTBOUND_APP"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/searchable"/>
+            <meta-data android:name="functionindex" android:resource="@xml/functionindex"/>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="" android:name="com.android.fileexplorer.picker.PickSelectPreviewActivity" android:screenOrientation="behind" android:theme="@style/Theme.PickMainNavigator" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.android.fileexplorer.activity.FileActivity" android:screenOrientation="behind">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:authorities="com.android.fileexplorer.fileprovider" android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*" android:scheme="file"/>
+                <data android:authorities="com.android.fileexplorer.fileprovider" android:mimeType="*/*" android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="audio/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_FOLDER"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_MULTIPLE"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.OPEN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:authorities="com.android.fileexplorer.fileprovider" android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.OPEN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:label="@string/extract" android:name="com.android.fileexplorer.activity.ExtractFileActivity" android:screenOrientation="behind" android:targetActivity="com.android.fileexplorer.activity.FileActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/zip" android:scheme="file"/>
+                <data android:mimeType="application/rar" android:scheme="file"/>
+                <data android:mimeType="application/x-7z-compressed" android:scheme="file"/>
+                <data android:mimeType="application/gzip" android:scheme="file"/>
+                <data android:mimeType="application/x-gtar-compressed" android:scheme="file"/>
+                <data android:mimeType="application/x-tar" android:scheme="file"/>
+                <data android:mimeType="application/x-rar-compressed" android:scheme="file"/>
+                <data android:authorities="com.android.fileexplorer.fileprovider" android:mimeType="application/zip" android:scheme="content"/>
+                <data android:authorities="com.android.fileexplorer.fileprovider" android:mimeType="application/rar" android:scheme="content"/>
+                <data android:authorities="com.android.fileexplorer.fileprovider" android:mimeType="application/x-rar-compressed" android:scheme="content"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.android.fileexplorer.activity.FileMoveOrCopyActivity" android:screenOrientation="behind" android:theme="@style/Theme.FileMoveOrCopyActivity"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.android.fileexplorer.activity.FileCategoryActivity" android:screenOrientation="behind" android:theme="@style/Theme.Preference.Settings.Floating.Close.File">
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_INSTALLED_APPS"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:label="@string/pick_file" android:name="com.android.fileexplorer.activity.PickFileActivity" android:targetActivity="com.android.fileexplorer.activity.FileCategoryActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="all/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="all/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:label="@string/select_pdf" android:name="com.android.fileexplorer.activity.PickPdfActivity" android:targetActivity="com.android.fileexplorer.activity.FileCategoryActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="pdf/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PDF_PICKER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@drawable/ic_pick_music" android:label="@string/local_music" android:name="com.android.fileexplorer.activity.PickAudioActivity" android:targetActivity="com.android.fileexplorer.activity.FileCategoryActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="audio/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.RINGTONE_PICKER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_MULTIPLE"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="audio/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@drawable/ic_pick_video" android:label="@string/local_video" android:name="com.android.fileexplorer.activity.PickVideoActivity" android:targetActivity="com.android.fileexplorer.activity.FileCategoryActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_MULTIPLE"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@drawable/ic_pick_image" android:label="@string/local_image" android:name="com.android.fileexplorer.activity.PickImageActivity" android:targetActivity="com.android.fileexplorer.activity.FileCategoryActivity">
+            <intent-filter>
+                <action android:name="miui.intent.action.PICK_MULTIPLE"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:label="@string/widget_choose_fragment_title" android:launchMode="singleTop" android:name="com.android.fileexplorer.activity.WidgetChooseActivity" android:resizeableActivity="false" android:screenOrientation="unspecified" android:taskAffinity="com.mi.android.globalFileexplorer.widgetTask" android:theme="@style/NoteTheme.WidgetList.Activity" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="widget_edit_page"/>
+            </intent-filter>
+            <meta-data android:name="miui.screenOrientation" android:value="1.unset,2.portrait"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:label="@string/widget_choose_fragment_title" android:launchMode="singleInstance" android:name="com.android.fileexplorer.activity.PadWidgetChooseActivity" android:resizeableActivity="false" android:screenOrientation="unspecified" android:taskAffinity="com.mi.android.globalFileexplorer.widgetTask" android:theme="@style/NoteTheme.WidgetList.Activity" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="pad_widget_edit_page"/>
+            </intent-filter>
+            <property android:name="miui.window.DOT_ENABLED" android:value="false"/>
+            <meta-data android:name="miui.screenOrientation" android:value="3.unset"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/menu_item_ftp" android:launchMode="singleTask" android:name="com.android.fileexplorer.activity.ServerControlActivity" android:screenOrientation="behind" android:theme="@style/Theme.Light.Activity.ServerControl"/>
+        <meta-data android:name="android.app.default_searchable" android:value=".FileExplorerTabActivity"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.android.fileexplorer.service.FTPServerService"/>
+        <service android:name="com.android.cloud.service.ReportCloudDriveSwitchStatusJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.android.fileexplorer.activity.ServerControlPreference" android:screenOrientation="behind" android:theme="@style/Theme.Preference"/>
+        <activity android:exported="true" android:name="com.android.fileexplorer.activity.AppTagActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Light.NoTitle.Activity"/>
+        <activity android:label="" android:name="com.android.fileexplorer.activity.SearchDetailActivity" android:screenOrientation="behind" android:theme="@style/Theme.Light.NoTitle.SearchActivity" android:windowSoftInputMode="adjustPan">
+            <meta-data android:name="miui.screenInnerOrientation" android:value="unspecified"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="@string/private_folder" android:name="com.android.fileexplorer.activity.PrivateFolderActivity" android:screenOrientation="behind" android:theme="@style/Theme.PrivateFolder"/>
+        <activity android:label="" android:name="com.android.fileexplorer.activity.StorageInfoActivity" android:theme="@style/StorageInfoActivityThemeStyle"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="" android:name="com.android.fileexplorer.activity.ViewLargeActivity" android:theme="@style/Theme.ViewLarge"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="" android:name="com.android.fileexplorer.activity.ImagePreviewActivity" android:screenOrientation="behind" android:theme="@style/ImagePreview.Theme"/>
+        <activity android:configChanges="orientation|screenSize" android:label="@string/upload_user_photo" android:name="com.android.fileexplorer.view.crop.CropImageActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize|smallestScreenSize" android:label="@string/settings" android:name="com.android.fileexplorer.activity.SettingActivity" android:screenOrientation="behind" android:theme="@style/Theme.Preference.Settings.Floating.Close"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/extend_service_setting" android:launchMode="singleTop" android:name="com.android.fileexplorer.activity.ExtendServiceActivity" android:screenOrientation="behind" android:theme="@style/Theme.Preference.Settings.Floating.Close"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.android.cloud.activity.RevokeOrLogoutActivity" android:screenOrientation="behind" android:theme="@style/Theme.Preference.Settings.Floating.Close.Revoke"/>
+        <activity android:exported="false" android:name="com.android.fileexplorer.activity.CategoryDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Light.Activity"/>
+        <provider android:authorities="com.android.fileexplorer.dao.filecontent.provider" android:exported="true" android:name="com.android.fileexplorer.provider.FileContentProvider" android:permission="com.android.fileexplorer.permission.ACCESS_FILE_CONTENT"/>
+        <provider android:authorities="com.android.fileexplorer.provider.searchexport" android:exported="true" android:name="com.android.fileexplorer.provider.SearchExportProvider"/>
+        <provider android:authorities="com.android.fileexplorer.miDriver" android:exported="true" android:name="com.android.fileexplorer.provider.MiDriverProvider" android:permission="miui.permission.USE_INTERNAL_GENERAL_API"/>
+        <provider android:authorities="com.android.fileexplorer.lazyfileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.android.fileexplorer.provider.LazyFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.mi.android.globalFileexplorer.systemAd.splashAd" android:exported="true" android:name="com.android.fileexplorer.provider.SystemAdContentProvider"/>
+        <service android:enabled="true" android:name="com.android.fileexplorer.smb.StreamService"/>
+        <service android:enabled="true" android:exported="true" android:name="com.android.fileexplorer.service.DirParseService" android:permission="com.android.fileexplorer.permission.DIRPARSE">
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.DirParseService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.android.fileexplorer.service.RecentManagerService" android:permission="com.android.fileexplorer.permission.ACCESS_FILE_CONTENT">
+            <intent-filter>
+                <action android:name="com.android.fileexplorer.RecentManagerService"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.android.fileexplorer.myprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.android.fileexplorer.provider.FileExplorerFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.android.fileexplorer.documents" android:exported="true" android:grantUriPermissions="true" android:name="com.android.fileexplorer.provider.FileExplorerDocumentsProvider" android:permission="android.permission.MANAGE_DOCUMENTS"/>
+        <receiver android:exported="true" android:name="com.android.fileexplorer.PackageReplaceReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:name="com.android.cloud.activity.LocalPPTTOPDFActivity"/>
+        <receiver android:exported="true" android:name="com.android.cloud.receiver.AccountChangedReceiver">
+            <intent-filter>
+                <action android:name="android.accounts.LOGIN_ACCOUNTS_CHANGED"/>
+                <action android:name="android.accounts.LOGIN_ACCOUNTS_POST_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.android.fileexplorer.LanguageReceiver">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="miuiWidgetVersion" android:value="2"/>
+        <receiver android:exported="true" android:label="@string/widget_name" android:name="com.android.fileexplorer.widget.SimplePinFileWidget" android:process=":widgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="miui.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="miuiWidget" android:value="true"/>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/simple_pin_file_widget_info"/>
+        </receiver>
+        <activity android:exported="false" android:name="com.android.fileexplorer.activity.RequestPermissionActivity" android:theme="@style/Translucent"/>
+        <service android:exported="true" android:name="miuix.appcompat.app.floatingactivity.multiapp.FloatingService" android:process=":remote"/>
+        <meta-data android:name="com.xiaomi.mobileads.columbus.APP_KEY" android:value="FILE_EXPLORER"/>
+        <meta-data android:name="com.xiaomi.mobileads.columbus.APP_SECRET" android:value="6a75640c500194189dabc2c6b1c1a2eb"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:theme="@android:style/Theme.Translucent"/>
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-4062377952200160~8017942393"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:configChanges="keyboard|keyboardHidden|screenSize" android:exported="false" android:label="" android:name="com.android.globalpad.ui.PrivacyActivity" android:screenOrientation="portrait" android:theme="@style/Theme.FileExplorerTab">
+            <intent-filter>
+                <action android:name="fe.intent.action.PRIVACY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/settings" android:name="com.android.globalpad.ui.GlobalPadSettingActivity" android:screenOrientation="behind" android:theme="@style/Theme.Preference">
+            <intent-filter>
+                <action android:name="global.pad.intent.action.setting"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="firebase_crashlytics_collection_enabled" android:value="false"/>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false"/>
+        <meta-data android:name="firebase_crash_collection_enabled" android:value="false"/>
+        <uses-library android:name="micloud-sdk"/>
+        <uses-library android:name="org.apache.http.legacy"/>
+        <meta-data android:name="com.miui.bugreport.LOG_DIR" android:resource="@xml/log_paths"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.micloud.midrive.session.service.DownloadSessionService"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.micloud.midrive.session.service.UploadSessionService"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.micloud.midrive.session.service.SyncSessionService"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.micloud.midrive.session.service.SyncSessionJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.micloud.midrive.push.PushReceiver">
+            <intent-filter>
+                <action android:name="com.xiaomi.micloudPush.REGISTRATION"/>
+                <action android:name="com.xiaomi.micloudPush.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.xiaomi.MicloudPush" android:resource="@xml/micloud_push"/>
+        </receiver>
+        <provider android:authorities="com.micloud.midrive.dumpfileprovider" android:exported="true" android:name="miui.cloud.common.DumpFileProvider" android:permission="com.xiaomi.permission.CLOUD_MANAGER">
+            <intent-filter>
+                <action android:name="com.miui.action.ACTION_DUMP_CLOUD_FILE"/>
+                <action android:name="com.miui.core.intent.ACTION_DUMP_APP_LOG"/>
+            </intent-filter>
+        </provider>
+        <meta-data android:name="miuixpreference" android:value="3.1"/>
+        <meta-data android:name="os_private_label" android:value="PRIVATE_OS040"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="hybrid" android:value="1.0"/>
+        <meta-data android:name="navigator" android:value="1.0"/>
+        <meta-data android:name="bottomnavigation" android:value="3.1"/>
+        <meta-data android:name="appcompat" android:value="3.1"/>
+        <meta-data android:name="bottomsheet" android:value="3.0"/>
+        <meta-data android:name="miuixbasewidget" android:value="1.0"/>
+        <meta-data android:name="flexible" android:value="1.0"/>
+        <meta-data android:name="popupwidget" android:value="1.0"/>
+        <meta-data android:name="androidbasewidget" android:value="1.0"/>
+        <meta-data android:name="miuixstretchablewidget" android:value="1.0"/>
+        <meta-data android:name="slidingwidget" android:value="1.0"/>
+        <meta-data android:name="com.miui.maml.sdk" android:value="true"/>
+        <meta-data android:name="pickerwidget" android:value="1.0"/>
+        <meta-data android:name="topnavigation" android:value="1.0"/>
+        <meta-data android:name="tablayout" android:value="1.0"/>
+        <meta-data android:name="navigation" android:value="1.0"/>
+        <meta-data android:name="viewpager2" android:value="2.0"/>
+        <meta-data android:name="transition" android:value="1.0"/>
+        <meta-data android:name="viewpager" android:value="2.0"/>
+        <provider android:authorities="com.mi.android.globalFileexplorer.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.ads.AdService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.gms.ads.OutOfContextTestingActivity"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="nestedheader" android:value="3.1"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:exported="false" android:hardwareAccelerated="true" android:name="com.zeus.gmc.sdk.mobileads.columbus.ad.videoads.player.GMCAdActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:exported="false" android:hardwareAccelerated="true" android:name="com.zeus.gmc.sdk.mobileads.columbus.ad.interstitialad.ColumbusActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <provider android:authorities="com.mi.android.globalFileexplorer.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <meta-data android:name="recyclerview_card" android:value="1.0"/>
+        <meta-data android:name="cardview" android:value="1.0"/>
+        <meta-data android:name="graphics" android:value="2.0"/>
+        <meta-data android:name="pinyin" android:value="1.0"/>
+        <meta-data android:name="recyclerview" android:value="2.0"/>
+        <meta-data android:name="springback" android:value="3.1"/>
+        <meta-data android:name="nest" android:value="2.0"/>
+        <meta-data android:name="haptic" android:value="1.0"/>
+        <meta-data android:name="smooth" android:value="1.0"/>
+        <meta-data android:name="core" android:value="2.0"/>
+        <meta-data android:name="theme" android:value="1.0"/>
+        <meta-data android:name="recyclerview_animator" android:value="2.0"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="spring" android:value="1.0"/>
+        <meta-data android:name="log" android:value="1.0"/>
+        <meta-data android:name="com.miui.bugreport.DEFAULT_LOG_DIR" android:resource="@xml/default_log_paths"/>
+        <provider android:authorities="com.mi.android.globalFileexplorer.provider.bugreport" android:exported="true" android:name="com.miui.bugreport.logprovider.DumpLogProvider" android:permission="com.miui.bugreport.permission.DUMP_CACHED_LOG">
+            <intent-filter>
+                <action android:name="com.miui.bugreport.intent.ACTION_DUMP_CACHED_LOG"/>
+            </intent-filter>
+        </provider>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <meta-data android:name="dynamicoverscroller" android:value="2.0"/>
+        <meta-data android:name="folme" android:value="2.0"/>
+        <meta-data android:name="animation" android:value="1.0"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <provider android:authorities="com.mi.android.globalFileexplorer.miglobaladsdk.SdkInitProvider" android:enabled="true" android:exported="false" android:name="com.xiaomi.miglobaladsdk.SdkInitProvider"/>
+        <activity android:exported="false" android:hardwareAccelerated="true" android:name="com.xiaomi.miglobaladsdk.appopenad.OpenNativeAdActivity" android:screenOrientation="portrait"/>
+        <service android:enabled="true" android:exported="false" android:name="com.miui.zeus.monitor.crash.CrashMonitorService" android:process=":crash"/>
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING" android:value="true"/>
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION" android:value="true"/>
+        <activity android:hardwareAccelerated="true" android:name="com.zeus.gmc.sdk.mobileads.msa.adjump.AdJumperLoadingActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <meta-data android:name="devicebaseinfo" android:value="1.0"/>
+        <meta-data android:name="fileicon" android:value="1.0"/>
+    </application>
+</manifest>

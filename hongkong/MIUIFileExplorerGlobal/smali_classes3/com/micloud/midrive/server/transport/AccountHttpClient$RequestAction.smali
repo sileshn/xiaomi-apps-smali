@@ -1,0 +1,39 @@
+.class interface abstract Lcom/micloud/midrive/server/transport/AccountHttpClient$RequestAction;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/micloud/midrive/server/transport/AccountHttpClient;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "RequestAction"
+.end annotation
+
+
+# virtual methods
+.method public abstract doAction(Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljavax/crypto/IllegalBlockSizeException;,
+            Ljavax/crypto/BadPaddingException;,
+            Ljava/io/IOException;,
+            Lcom/xiaomi/micloudsdk/exception/CloudServerException;
+        }
+    .end annotation
+.end method

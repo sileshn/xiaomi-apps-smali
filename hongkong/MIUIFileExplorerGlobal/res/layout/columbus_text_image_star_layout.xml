@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zeus.gmc.sdk.mobileads.columbus.ad.videoads.player.view.TextImageView android:id="@id/tv_appinfo" android:drawableRight="@drawable/columbus_ic_star" android:drawableEnd="@drawable/columbus_ic_star" app:drawableRightHeight="15.0dp" app:drawableRightWidth="15.0dp" style="@style/textStyle_getappsinfo"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

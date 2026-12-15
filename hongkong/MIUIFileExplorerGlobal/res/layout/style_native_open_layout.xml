@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/open_ad_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/slogan_bg" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:id="@id/slogan_bg" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="109.0dp" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/imageView_slogan_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_marginStart="16.0dp" />
+        <TextView android:textSize="18.0sp" android:textColor="#000000" android:ellipsize="end" android:id="@id/textView_slogan_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerVertical="true" android:textAlignment="viewStart" android:layout_marginStart="21.0dp" android:layout_marginEnd="21.0dp" android:layout_toStartOf="@id/open_ad_skip" android:layout_toEndOf="@id/imageView_slogan_icon" />
+        <TextView android:textSize="16.0sp" android:textColor="#cc000000" android:gravity="center" android:id="@id/open_ad_skip" android:background="@drawable/open_ad_bg_skip" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/skip_ad" android:maxLines="1" android:layout_centerVertical="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="category_music_item_margin_middle">30.599976dp</dimen>
+    <dimen name="category_music_item_margin_side">72.0dp</dimen>
+    <dimen name="category_pic_item_margin_middle">12.169983dp</dimen>
+    <dimen name="category_pic_item_margin_middle_fold">6.25dp</dimen>
+    <dimen name="category_pic_item_margin_top">12.169983dp</dimen>
+    <dimen name="doc_content_padding_pad">72.0dp</dimen>
+    <dimen name="group_item_common_margin_middle">30.599976dp</dimen>
+    <dimen name="group_item_common_margin_slide">72.0dp</dimen>
+    <dimen name="miuix_appcompat_btn_to_nav_spacing">16.0dp</dimen>
+    <dimen name="more_category_fragment_padding_horizontal">61.0dp</dimen>
+    <dimen name="pad_navigation_width">0.3166</dimen>
+    <dimen name="pad_navigation_width_fold">0.387</dimen>
+</resources>

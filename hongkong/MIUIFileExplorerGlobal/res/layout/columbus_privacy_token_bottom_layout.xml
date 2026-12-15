@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="end" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/columbus_privacy_text_size" android:textColor="@color/columbus_ad_os_text_color" android:gravity="center" android:layout_gravity="end|center" android:id="@id/columbus_privacy_ad_os" android:background="@drawable/columbus_ad_os_bg" android:paddingTop="@dimen/columbus_ad_os_padding_top" android:paddingBottom="@dimen/columbus_ad_os_padding_top" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/columbus_privacy_text_height" android:text="@string/columbus_ad_flag_text" android:paddingStart="@dimen/columbus_ad_os_padding_left" android:paddingEnd="@dimen/columbus_ad_os_padding_left" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/columbus_privacy_info" android:visibility="gone" android:layout_width="@dimen/columbus_privacy_info_size" android:layout_height="@dimen/columbus_privacy_info_size" android:layout_margin="@dimen/columbus_privacy_info_margin" android:src="@drawable/columbus_token_icon" />
+        </LinearLayout>
+        <com.zeus.gmc.sdk.mobileads.columbus.ad.PrivacyContentView android:layout_gravity="end" android:id="@id/columbus_privacy_token" android:background="@drawable/columbus_token_bubble_bottom" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/columbus_privacy_info_margin" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d timma sedan</item>
+        <item quantity="other">%d timmar sedan</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">En halvtimme sedan</item>
+        <item quantity="other">En halvtimme sedan</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Om %d timma</item>
+        <item quantity="other">Om %d timmar</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Om en halvtimma</item>
+        <item quantity="other">Om en halvtimma</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Omedelbart</item>
+        <item quantity="other">Omedelbart</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Om %d minut</item>
+        <item quantity="other">Om %d minuter</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Nyss</item>
+        <item quantity="other">Nyss</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d minut sedan</item>
+        <item quantity="other">%d minuter sedan</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Du kan lägga till upp till %d mapp</item>
+        <item quantity="other">Du kan lägga till upp till %d mappar</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Incheckad %1$s dag i rad, fortsätt så!</item>
+        <item quantity="other">Incheckad %1$s dagar i rad, fortsätt så!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Incheckad %1$s dag i rad</item>
+        <item quantity="other">Incheckad %1$s dagar i rad</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Du fick &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> poäng</item>
+        <item quantity="other">Du fick &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> poäng</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d dagar sedan</item>
+        <item quantity="other">%1$d dagar sedan</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Radera %1$d valda objekt från alla enheter, molnet och Xiaomi SmartStorage? Du kommer att kunna återställa nyligen raderade objekt i Xiaomi Cloud och i appen Xiaomi SmartStorage.</item>
+        <item quantity="other">Radera %1$d valda objekt från alla enheter, molnet och Xiaomi SmartStorage? Du kommer att kunna återställa nyligen raderade objekt i Xiaomi Cloud och i appen Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Radera %1$s fil från alla dina enheter och molnet? Mi Drive-filer kan återställas från dina nyligen raderade objekt</item>
+        <item quantity="other">Radera %1$s filer från alla dina enheter och molnet? Mi Drive-filer kan återställas från dina nyligen raderade objekt</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Ta bort %1$d fil?</item>
+        <item quantity="other">Ta bort %1$d filer?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Ta bort %1$d filer</item>
+        <item quantity="other">Ta bort %1$d filer</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Ta bort %1$d mapp?</item>
+        <item quantity="other">Ta bort %1$d mappar?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" och %1$d mappar?"</item>
+        <item quantity="other">" och %1$d mappar?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Raderade objekt kommer att behållas i \"Nyligen borttagna objekt\" i %1$d dag</item>
+        <item quantity="other">Raderade objekt kommer att behållas i \"Nyligen borttagna objekt\" i %1$d dagar</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Raderade filer kommer att behållas i \"Nyligen borttagna objekt\" i %1$d dag</item>
+        <item quantity="other">Raderade filer kommer att behållas i \"Nyligen borttagna objekt\" i %1$d dagar</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Raderade mappar kommer att behållas i \"Nyligen borttagna objekt\" i %1$d dag</item>
+        <item quantity="other">Raderade mappar kommer att behållas i \"Nyligen borttagna objekt\" i %1$d dagar</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">De valda objekten innehåller systemfiler. De kommer att flyttas till Nyligen borttagna objekt och kan återställas i %1$d dag.</item>
+        <item quantity="other">De valda objekten innehåller systemfiler. De kommer att flyttas till Nyligen borttagna objekt och kan återställas i %1$d dagar.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Radera %1$d valt objekt från alla enheter och Xiaomi SmartStorage? Du kommer att kunna återställa nyligen raderade objekt i appen Xiaomi SmartStorage.</item>
+        <item quantity="other">Radera %1$d valt objekt från alla enheter och Xiaomi SmartStorage? Du kommer att kunna återställa nyligen raderade objekt i appen Xiaomi SmartStorage.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Radera %2$d fil permanent från %1$s nu?</item>
+        <item quantity="other">Radera %2$d filer permanent från %1$s nu?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Radera %1$d objekt?</item>
+        <item quantity="other">Radera %1$d objekt?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Radera %1$d fil?</item>
+        <item quantity="other">Radera %1$d filer?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Radera %1$d mapp?</item>
+        <item quantity="other">Radera %1$d mappar?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d objekt</item>
+        <item quantity="other">%d objekt</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$d objekt</item>
+        <item quantity="other">%1$d objekt</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Kunde inte överföra %s objekt</item>
+        <item quantity="other">Kunde inte överföra %s objekt</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d fil, inklusive %1$s</item>
+        <item quantity="other">%2$d filer, inklusive %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">Överförde %s objekt</item>
+        <item quantity="other">Överförde %s objekt</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Hittade %1$d ny fil</item>
+        <item quantity="other">Hittade %1$d nya filer</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s ädelsten</item>
+        <item quantity="other">%1$s ädelstenar</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Om 1 timme</item>
+        <item quantity="other">Om 1 timme</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Om en halvtimma</item>
+        <item quantity="other">Om en halvtimma</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Omedelbart</item>
+        <item quantity="other">Omedelbart</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">om 1 minut</item>
+        <item quantity="other">om %d minuter</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d objekt)</item>
+        <item quantity="other"> (%1$d objekt)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Nyss</item>
+        <item quantity="other">Nyss</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d minuter sedan</item>
+        <item quantity="other">%1$d minuter sedan</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d objekt valt</item>
+        <item quantity="other">%d objekt valda</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Samla&lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> sten till för att delta i lottodragningen.</item>
+        <item quantity="other">Samla&lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> stenar till för att delta i lottodragningen.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Kunde inte synkronisera %1$s fil</item>
+        <item quantity="other">Kunde inte sykronisera %1$s filer</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Synkroniserade %1$s fil | "</item>
+        <item quantity="other">"Synkroniserade %1$s filer | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Väntar på nätverksanslutning. %1$s fil återstår.</item>
+        <item quantity="other">Väntar på nätverksanslutning. %1$s filer återstår.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d objekt vald</item>
+        <item quantity="other">%1$d objekt valda</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minut sedan</item>
+        <item quantity="other">%d minuter sedan</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s kommentar</item>
+        <item quantity="other">%1$s kommentarer</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d fil</item>
+        <item quantity="other">%1$d filer</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d mapp</item>
+        <item quantity="other">%1$d mappar</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> dag"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> dagar"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Du fick &lt;font color=#fc7050>%1$s&lt;/font> följare!"</item>
+        <item quantity="other">" • Du fick &lt;font color=#fc7050>%1$s&lt;/font> följare!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Du laddade upp &lt;font color=#fc7050>%1$s&lt;/font> video. "</item>
+        <item quantity="other">" • Du laddade upp &lt;font color=#fc7050>%1$s&lt;/font> videor. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Du gjorde &lt;font color=#fc7050>%1$s&lt;/font> person glad!</item>
+        <item quantity="other">Du gjorde &lt;font color=#fc7050>%1$s&lt;/font> människor glada!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Kan inte välja fler än %1$s objekt</item>
+        <item quantity="other">Kan inte välja fler än %1$s objekt</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Förhandsvisa (%1$s/%2$s)</item>
+        <item quantity="other">Förhandsvisa (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Återkalla (%d)</item>
+        <item quantity="other">Återkalla (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Hittade %1$s ny video</item>
+        <item quantity="other">Hittade %1$s nya videor</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Resultat (%1$d sida)</item>
+        <item quantity="other">Resultat (%1$d sida)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Relaterade filer till app \"%1$s\" (%2$d objekt)</item>
+        <item quantity="other">Relaterade filer till app \"%1$s\" (%2$d objekt)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Filer innehåller \"%1$s\" (\"%2$d objekt)</item>
+        <item quantity="other">Filer innehåller \"%1$s\" (\"%2$d objekt)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Tagga \"%1$s\" relaterade filer (%2$d objekt)</item>
+        <item quantity="other">Tagga \"%1$s\" relaterade filer (%2$d objekt)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Kunde inte skicka. Valde över %d objekt.</item>
+        <item quantity="other">Kunde inte skicka. Valde över %d objekt.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d objekt</item>
+        <item quantity="other">%d objekt</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s ämne</item>
+        <item quantity="other">%1$s ämnen</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s person</item>
+        <item quantity="other">%1$s människor</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s fil kommer att raderas permanent. Radera nu?</item>
+        <item quantity="other">%1$s filer kommer att raderas permanent. Radera nu?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagar</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Filerna kommer att behållas i %1$d dag och sedan raderas permanent</item>
+        <item quantity="other">Filerna kommer att behållas i %1$d dagar och sedan raderas permanent</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Om du raderar mappen %1$s, kommer alla systemfiler att flyttas till Nyligen borttagna objekt och kan återställas i %2$d dag. Radera nu?</item>
+        <item quantity="other">Om du raderar mappen %1$s, kommer alla systemfiler att flyttas till Nyligen borttagna objekt och kan återställas i %2$d dagar. Radera nu?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Om du raderar mappen %1$s kommer alla objekt i Galleri att flyttas till Nyligen borttagna objekt, och kan återställas i %2$d dag. Radera nu?</item>
+        <item quantity="other">Om du raderar mappen %1$s kommer alla objekt i Galleri att flyttas till Nyligen borttagna objekt, och kan återställas i %2$d dagar. Radera nu?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Om du raderar %1$s mappen kommer alla systemappfiler att flyttas till Nyligen borttagna objekt och kan återställas i %2$d dag. Radera nu?</item>
+        <item quantity="other">Om du raderar %1$s mappen kommer alla systemappfiler att flyttas till Nyligen borttagna objekt och kan återställas i %2$d dagar. Radera nu?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Om du raderar mappen %1$s, kommer dess filer att flyttas till Nyligen borttagna objekt och kan återställas i %2$d dag. Radera nu?</item>
+        <item quantity="other">Om du raderar mappen %1$s, kommer dess filer att flyttas till Nyligen borttagna objekt och kan återställas i %2$d dagar. Radera nu?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Den här mappen är inte tillgänglig. Kunde inte återställa %1$d fil.</item>
+        <item quantity="other">Den här mappen är inte tillgänglig. Kunde inte återställa %1$d filer.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Du kan ange %d tecken</item>
+        <item quantity="other">Du kan ange %d tecken</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> nedladdning</item>
+        <item quantity="other"> nedladdningar</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> video</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> videor</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d objekt</item>
+        <item quantity="other"> %1$d objekt</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s visning</item>
+        <item quantity="other">%1$s visningar</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Få %1$d följare till för att uppgradera din status</item>
+        <item quantity="other">Få %1$d följare till för att uppgradera din status</item>
+    </plurals>
+</resources>

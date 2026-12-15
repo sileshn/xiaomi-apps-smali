@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="0.0dp" />
+    <stroke android:width="@dimen/native_ad_image_bg_padding" android:color="#1a000000" />
+</shape>

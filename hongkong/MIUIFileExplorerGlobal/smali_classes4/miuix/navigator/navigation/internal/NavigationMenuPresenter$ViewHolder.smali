@@ -1,0 +1,24 @@
+.class abstract Lmiuix/navigator/navigation/internal/NavigationMenuPresenter$ViewHolder;
+.super Landroidx/recyclerview/widget/z1;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmiuix/navigator/navigation/internal/NavigationMenuPresenter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "ViewHolder"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Landroidx/recyclerview/widget/z1;-><init>(Landroid/view/View;)V
+
+    return-void
+.end method

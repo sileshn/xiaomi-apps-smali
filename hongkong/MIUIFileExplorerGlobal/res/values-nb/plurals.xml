@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d-time siden</item>
+        <item quantity="other">%d-timer siden</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">En halvtime siden</item>
+        <item quantity="other">En halvtime siden</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">Om %d time</item>
+        <item quantity="other">Om %d timer</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">Om en halvtime</item>
+        <item quantity="other">Om en halvtime</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Umiddelbart</item>
+        <item quantity="other">Umiddelbart</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">Om %d min</item>
+        <item quantity="other">Om %d min</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Akkurat nå</item>
+        <item quantity="other">Akkurat nå</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d min siden</item>
+        <item quantity="other">%d min siden</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Du kan legge til opptil %d mappe</item>
+        <item quantity="other">Du kan legge til opptil %d mapper</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Sjekket inn %1$s dag på rad, fortsett!</item>
+        <item quantity="other">Sjekket inn %1$s dager på rad, fortsett!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Sjekket inn %1$s dag på rad</item>
+        <item quantity="other">Sjekket inn %1$s dager på rad</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Du fikk &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> poeng</item>
+        <item quantity="other">Du fikk &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> poeng</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d dag siden</item>
+        <item quantity="other">%1$d dager siden</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Slette %1$d valgt element fra alle enheter, nettskyen og Xiaomi SmartStorage? Du kan gjenopprette nylig slettede elementer i Xiaomi Cloud og Xiaomi SmartStorage-appen.</item>
+        <item quantity="other">Slette %1$d valgte elementer fra alle enheter, nettskyen og Xiaomi SmartStorage? Du kan gjenopprette nylig slettede elementer i Xiaomi Cloud og Xiaomi SmartStorage-appen.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">Slette %1$d fil fra elle enhetene og nettskyen? Mi Drive-filer kan gjenopprettes fra nylig slettede elementer.</item>
+        <item quantity="other">Slette %1$d filer fra elle enhetene og nettskyen? Mi Drive-filer kan gjenopprettes fra nylig slettede elementer.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Slette %1$d fil?</item>
+        <item quantity="other">Slette %1$d filer?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Slett %1$d filer</item>
+        <item quantity="other">Slett %1$d filer</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Slette %1$d mappe?</item>
+        <item quantity="other">Slette %1$d mapper?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" og %1$d mapper?"</item>
+        <item quantity="other">" og %1$d mapper?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">Slettede elementer bevares i \"Nylig slettede elementer\" i %1$d dag</item>
+        <item quantity="other">Slettede elementer bevares i \"Nylig slettede elementer\" i %1$d dager</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">Slettede filer bevares i \"Nylig slettede elementer\" i %1$d dag</item>
+        <item quantity="other">Slettede filer bevares i \"Nylig slettede elementer\" i %1$d dager</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">Slettede mapper bevares i \"Nylig slettede elementer\" i %1$d dag</item>
+        <item quantity="other">Slettede mapper bevares i \"Nylig slettede elementer\" i %1$d dager</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">De slettede elementene inneholder systemfiler. De vil bli flyttet til Nylig slettede elementer og kan gjenopprettes i %1$d dag.</item>
+        <item quantity="other">De slettede elementene inneholder systemfiler. De vil bli flyttet til Nylig slettede elementer og kan gjenopprettes i %1$d dager.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Slette %1$d valgt element fra alle enheter og Xiaomi SmartStorage? Du kan gjenopprette nylig slettede elementer i Xiaomi SmartStorage-appen.</item>
+        <item quantity="other">Slette %1$d valgte elementer fra alle enheter og Xiaomi SmartStorage? Du kan gjenopprette nylig slettede elementer i Xiaomi SmartStorage-appen.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Slette %2$d fil permanent fra %1$s nå?</item>
+        <item quantity="other">Slette %2$d filer permanent fra %1$s nå?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Slette %1$d element?</item>
+        <item quantity="other">Slette %1$d elementer?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Slette %1$d fil?</item>
+        <item quantity="other">Slette %1$d fil?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Slette %1$d mappe?</item>
+        <item quantity="other">Slette %1$d mapper?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d element</item>
+        <item quantity="other">%d element</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$d element</item>
+        <item quantity="other">%1$d elementer</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">Kunne ikke overføre %s element</item>
+        <item quantity="other">Kunne ikke overføre %s elementer</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d fil, inkludert %1$s</item>
+        <item quantity="other">%2$d filer, inkludert %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">Overførte %s element</item>
+        <item quantity="other">Overførte %s elementer</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">Fant %1$d ny file</item>
+        <item quantity="other">Fant %1$d nye filer</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s edelsten</item>
+        <item quantity="other">%1$s edelstener</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Om 1 time</item>
+        <item quantity="other">Om 1 time</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Om en halvtime</item>
+        <item quantity="other">Om en halvtime</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Umiddelbart</item>
+        <item quantity="other">Umiddelbart</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">om 1 minutt</item>
+        <item quantity="other">om %d minutter</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d element)</item>
+        <item quantity="other"> (%1$d elementer)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Akkurat nå</item>
+        <item quantity="other">Akkurat nå</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d minutt siden</item>
+        <item quantity="other">%1$d minutter siden</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d element valgt</item>
+        <item quantity="other">%d elementer valgt</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Samle &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> flere edenstener for å delta i trekningen.</item>
+        <item quantity="other">Samle &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> flere edelstener for å delta i trekningen.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Kunne ikke synkronisere %1$s fil</item>
+        <item quantity="other">Kunne ikke synkronisere %1$s filer</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"Synkroniserte %1$s fil | "</item>
+        <item quantity="other">"Synkroniserte %1$s filer | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Venter på nettverkstilkobling. %1$s filer gjenstår.</item>
+        <item quantity="other">Venter på nettverkstilkobling. %1$s fil gjenstår.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">Valgte %1$d element</item>
+        <item quantity="other">Valgte %1$d elementer</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 minutt siden</item>
+        <item quantity="other">%d minutter siden</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s kommentar</item>
+        <item quantity="other">%1$s kommentarer</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d fil</item>
+        <item quantity="other">%1$d filer</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d mappe</item>
+        <item quantity="other">%1$d mapper</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> dag"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> dager"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Du fikk &lt;font color=#fc7050>%1$s&lt;/font> følger!"</item>
+        <item quantity="other">" • Du fikk &lt;font color=#fc7050>%1$s&lt;/font> følgere!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Du lastet opp &lt;font color=#fc7050>%1$s&lt;/font> video. "</item>
+        <item quantity="other">" • Du lastet opp &lt;font color=#fc7050>%1$s&lt;/font> videoer. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">Du gjorde &lt;font color=#fc7050>%1$s&lt;/font> person glad!</item>
+        <item quantity="other">Du gjorde &lt;font color=#fc7050>%1$s&lt;/font> personer glade!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Kan ikke velge mer enn %1$s element</item>
+        <item quantity="other">Kan ikke velge mer enn %1$s elementer</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Forhåndsvisning (%1$s/%2$s)</item>
+        <item quantity="other">Forhåndsvisning (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Ta ut (%d)</item>
+        <item quantity="other">Ta ut (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">Fant %1$s ny video</item>
+        <item quantity="other">Fant %1$s nye videoer</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Resultater (%1$d side)</item>
+        <item quantity="other">Resultater (%1$d sider)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">Filer tilknyttet appen \"%1$s\" (%2$d element)</item>
+        <item quantity="other">Filer tilknyttet appen \"%1$s\" (%2$d elementer)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">Filer som inneholder \"%1$s\" (%2$d element)</item>
+        <item quantity="other">Filer som inneholder \"%1$s\" (%2$d elementer)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">Merk \"%1$s\" tilknyttede filer (%2$d element)</item>
+        <item quantity="other">Merk \"%1$s\" tilknyttede filer (%2$d elementer)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Kunne ikke sende. Valgte mer enn %d element.</item>
+        <item quantity="other">Kunne ikke sende. Valgte mer enn %d elementer.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d element</item>
+        <item quantity="other">%d elementer</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s emne</item>
+        <item quantity="other">%1$s emner</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s person</item>
+        <item quantity="other">%1$s personer</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s fil vil bli slettet permanent. Slette nå?</item>
+        <item quantity="other">%1$s filer vil bli slettet permanent. Slette nå?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dager</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">Filer beholdes i %1$d dag og slettes deretter permanent</item>
+        <item quantity="other">Filer beholdes i %1$d dager og slettes deretter permanent</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Hvis du sletter mappen %1$s, vil alle systemappfilene flyttes til Nylig slettede elementer. De kan gjenopprettes i %2$d dag. Slette nå?</item>
+        <item quantity="other">Hvis du sletter mappen %1$s, vil alle systemappfilene flyttes til Nylig slettede elementer. De kan gjenopprettes i %2$d dager. Slette nå?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Hvis du sletter mappen %1$s, vil alle Galleri-elementer flyttes til Nylig slettede elementer. De kan gjenopprettes innen %2$d dag. Slette nå?</item>
+        <item quantity="other">Hvis du sletter mappen %1$s, vil alle Galleri-filer flyttes til Nylig slettede elementer. De kan gjenopprettes innen %2$d dag. Slette nå?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Hvis du sletter mappen %1$s, vil alle systemappfilene flyttes til Nylig slettede elementer. De kan gjenopprettes i %2$d dag. Slette nå?</item>
+        <item quantity="other">Hvis du sletter mappen %1$s, vil alle systemappfilene flyttes til Nylig slettede elementer. De kan gjenopprettes i %2$d dager. Slette nå?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Hvis du sletter mappen %1$s, vil filene flyttes til Nylig slettede elementer. De kan gjenopprettes i %2$d dag. Slette nå?</item>
+        <item quantity="other">Hvis du sletter mappen %1$s, vil filene flyttes til Nylig slettede elementer. De kan gjenopprettes i %2$d dager. Slette nå?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">Mappen er utilgjengelig. Kunne ikke gjenopprette %1$d fil.</item>
+        <item quantity="other">Mappen er utilgjengelig. Kunne ikke gjenopprette %1$d filer.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">Du kan skrive inn %d tegn</item>
+        <item quantity="other">Du kan skrive inn %d tegn</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Nedlasting</item>
+        <item quantity="other"> Nedlastinger</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> video</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> videoer</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d element</item>
+        <item quantity="other"> %1$d elementer</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s visning</item>
+        <item quantity="other">%1$s visninger</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Få %1$d følger til for å oppgradere statusen din</item>
+        <item quantity="other">Få %1$d følgere til for å oppgradere statusen din</item>
+    </plurals>
+</resources>

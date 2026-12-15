@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/recent_page_frame" android:background="@color/setting_bg" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:headerAutoClose="false" app:headerView="@id/header" app:maskBackground="@color/transparent" app:scrollType="offset" app:scrollableView="@id/springbacklayout" app:selfScrollFirst="false">
+        <LinearLayout android:orientation="vertical" android:id="@id/header" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/pick_security_tip" android:visibility="gone" layout="@layout/security_ui_tip" />
+            <include layout="@layout/pick_third_app_bar" />
+        </LinearLayout>
+        <miuix.springback.view.SpringBackLayout android:id="@id/springbacklayout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:scrollOrientation="vertical|angle" app:scrollableView="@android:id/list">
+            <androidx.core.widget.NestedScrollView android:id="@id/scrollview" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include android:id="@id/empty_view_maml" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.4" layout="@layout/layout_empty_view_maml" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.core.widget.NestedScrollView>
+            <com.android.fileexplorer.view.indicator.RecentRecyclerView android:id="@android:id/list" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="ifContentScrolls" style="@style/RecyclerView_Padding" />
+            <androidx.core.widget.NestedScrollView android:id="@id/scrollview2" android:paddingBottom="@dimen/no_permission_padding_bottom" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include android:id="@id/no_permission_res" layout="@layout/no_permission_background" />
+                </FrameLayout>
+            </androidx.core.widget.NestedScrollView>
+        </miuix.springback.view.SpringBackLayout>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/loading_container" android:background="@color/setting_bg" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <miuix.androidbasewidget.widget.ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" />
+        <TextView android:textSize="@dimen/empty_message_text_size" android:textColor="@color/empty_message_text_color" android:gravity="center" android:id="@id/loading_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/mirror_open_mode_loading" android:importantForAccessibility="no" android:fontFamily="sans-serif" />
+    </LinearLayout>
+</FrameLayout>

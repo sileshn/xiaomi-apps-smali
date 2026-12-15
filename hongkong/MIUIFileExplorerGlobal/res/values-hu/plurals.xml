@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="one">%d órával ezelőtt</item>
+        <item quantity="other">%d órával ezelőtt</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="one">Half an hour ago</item>
+        <item quantity="other">Half an hour ago</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="one">%d órán belül</item>
+        <item quantity="other">%d órán belül</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="one">In half an hour</item>
+        <item quantity="other">In half an hour</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="one">Azonnal</item>
+        <item quantity="other">Azonnal</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="one">%d percen belül</item>
+        <item quantity="other">%d percen belül</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="one">Immediately</item>
+        <item quantity="other">Immediately</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="one">%d perccel ezelőtt</item>
+        <item quantity="other">%d perccel ezelőtt</item>
+    </plurals>
+    <plurals name="add_max_shortcut_count">
+        <item quantity="one">Legfeljebb %d mappát adhat hozzá</item>
+        <item quantity="other">Legfeljebb %d mappát adhat hozzá</item>
+    </plurals>
+    <plurals name="clockin_day_count">
+        <item quantity="one">Egymás után %1$s napon bejelentkezett, csak így tovább!</item>
+        <item quantity="other">%1$s napon bejelentkezett egymás után, csak így tovább!</item>
+    </plurals>
+    <plurals name="clockin_days">
+        <item quantity="one">Egymás után %1$s napon bejelentkezett</item>
+        <item quantity="other">Egymás után %1$s napon bejelentkezett</item>
+    </plurals>
+    <plurals name="clockin_new_chip">
+        <item quantity="one">Önnek &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> pontja van</item>
+        <item quantity="other">Önnek &lt;font color=#faea47>&lt;b>%d&lt;/b>&lt;/font> pontja van</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$d napja</item>
+        <item quantity="other">%1$d napja</item>
+    </plurals>
+    <plurals name="delete_cload_nas_files">
+        <item quantity="one">Töröl %1$d kiválasztott elemet az összes készülékről és a Xiaomi SmartStorage alkalmazásból? A Xiaomi Cloudban és a Xiaomi SmartStorage alkalmazásban visszaállíthatja a nemrég törölt elemeket.</item>
+        <item quantity="other">Töröl %1$d kiválasztott elemet az összes készülékről és a Xiaomi SmartStorage alkalmazásból? A Xiaomi Cloudban és a Xiaomi SmartStorage alkalmazásban visszaállíthatja a nemrég törölt elemeket.</item>
+    </plurals>
+    <plurals name="delete_cloud_files">
+        <item quantity="one">%1$d fájl törlése az összes készülékről és a felhőből? A Mi Drive-fájlok visszaállíthatók a nemrég törölt elemekből.</item>
+        <item quantity="other">%1$d fájl törlése az összes készülékről és a felhőből? A Mi Drive-fájlok visszaállíthatók a nemrég törölt elemekből.</item>
+    </plurals>
+    <plurals name="delete_files">
+        <item quantity="one">Töröl %1$d fájlt?</item>
+        <item quantity="other">Töröl %1$d fájlt?</item>
+    </plurals>
+    <plurals name="delete_files_confirm">
+        <item quantity="one">Töröl %1$d fájlt</item>
+        <item quantity="other">Töröl %1$d fájlt</item>
+    </plurals>
+    <plurals name="delete_folders">
+        <item quantity="one">Töröl %1$d mappát?</item>
+        <item quantity="other">Töröl %1$d mappát?</item>
+    </plurals>
+    <plurals name="delete_folders_confirm">
+        <item quantity="one">" és %1$d mappát?"</item>
+        <item quantity="other">" és %1$d mappát?"</item>
+    </plurals>
+    <plurals name="delete_message_content">
+        <item quantity="one">A törölt elemek %1$d napig maradnak a „Nemrég törölt elemek” között</item>
+        <item quantity="other">A törölt elemek %1$d napig maradnak a „Nemrég törölt elemek” között</item>
+    </plurals>
+    <plurals name="delete_message_file">
+        <item quantity="one">A törölt fájlok %1$d napig maradnak a „Nemrég törölt elemek” között</item>
+        <item quantity="other">A törölt fájlok %1$d napig maradnak a „Nemrég törölt elemek” között</item>
+    </plurals>
+    <plurals name="delete_message_folder">
+        <item quantity="one">A törölt mappák %1$d napig maradnak a „Nemrég törölt elemek” között</item>
+        <item quantity="other">A törölt mappák %1$d napig maradnak a „Nemrég törölt elemek” között</item>
+    </plurals>
+    <plurals name="delete_message_system">
+        <item quantity="one">A kiválasztott elemek rendszerfájlokat tartalmaznak. Ezek átkerülnek a Nemrég törölt elemek közé, és %1$d napig visszaállíthatók.</item>
+        <item quantity="other">A kiválasztott elemek rendszerfájlokat tartalmaznak. Ezek átkerülnek a Nemrég törölt elemek közé, és %1$d napig visszaállíthatók.</item>
+    </plurals>
+    <plurals name="delete_nas_files">
+        <item quantity="one">Töröl %1$d kiválasztott elemet az összes készülékről és a Xiaomi SmartStorage alkalmazásból? A Xiaomi SmartStorage alkalmazásban visszaállíthatja a nemrég törölt elemeket.</item>
+        <item quantity="other">Töröl %1$d kiválasztott elemet az összes készülékről és a Xiaomi SmartStorage alkalmazásból? A Xiaomi SmartStorage alkalmazásban visszaállíthatja a nemrég törölt elemeket.</item>
+    </plurals>
+    <plurals name="delete_pc_files">
+        <item quantity="one">Véglegesen töröl %2$d fájlt innen: %1$s most?</item>
+        <item quantity="other">Véglegesen töröl %2$d fájlt innen: %1$s most?</item>
+    </plurals>
+    <plurals name="delete_title_cloud_files">
+        <item quantity="one">Töröl %1$d elemet?</item>
+        <item quantity="other">Töröl %1$d elemet?</item>
+    </plurals>
+    <plurals name="delete_title_file">
+        <item quantity="one">Töröl %1$d fájlt?</item>
+        <item quantity="other">Töröl %1$d fájlt?</item>
+    </plurals>
+    <plurals name="delete_title_folder">
+        <item quantity="one">Töröl %1$d mappát?</item>
+        <item quantity="other">Töröl %1$d mappát?</item>
+    </plurals>
+    <plurals name="directory_item_count">
+        <item quantity="one">%d elem</item>
+        <item quantity="other">%d elem</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%1$d elem</item>
+        <item quantity="other">%1$d elem</item>
+    </plurals>
+    <plurals name="file_fail_count">
+        <item quantity="one">%s elem átvitele nem sikerült</item>
+        <item quantity="other">%s elem átvitele nem sikerült</item>
+    </plurals>
+    <plurals name="file_num_content">
+        <item quantity="one">%2$d fájl, beleértve %1$s</item>
+        <item quantity="other">%2$d fájl, beleértve %1$s</item>
+    </plurals>
+    <plurals name="file_success_count">
+        <item quantity="one">%s elem áthelyezve</item>
+        <item quantity="other">%s elem áthelyezve</item>
+    </plurals>
+    <plurals name="found_new_files">
+        <item quantity="one">%1$d új fájl található</item>
+        <item quantity="other">%1$d új fájl található</item>
+    </plurals>
+    <plurals name="gems">
+        <item quantity="one">%1$s drágakő</item>
+        <item quantity="other">%1$s drágakő</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Egy óra múlva</item>
+        <item quantity="other">Egy óra múlva</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Fél óra múlva</item>
+        <item quantity="other">Fél óra múlva</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Azonnal</item>
+        <item quantity="other">Azonnal</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">1 perc múlva</item>
+        <item quantity="other">%d perc múlva</item>
+    </plurals>
+    <plurals name="items_picture">
+        <item quantity="one"> (%1$d elem)</item>
+        <item quantity="other"> (%1$d elem)</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="one">Épp most</item>
+        <item quantity="other">Épp most</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="one">%1$d perccel ezelőtt</item>
+        <item quantity="other">%1$d perccel ezelőtt</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d elem kiválasztva</item>
+        <item quantity="other">%d elemek kiválasztva</item>
+    </plurals>
+    <plurals name="more_gems">
+        <item quantity="one">Gyűjtsön még &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> drágakövet, hogy részt vehessen a szerencsesorsoláson.</item>
+        <item quantity="other">Gyűjtsön még &lt;font color=#fc7050>&lt;b>%d&lt;/b>&lt;/font> drágakövet, hogy részt vehessen a szerencsesorsoláson.</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_fail">
+        <item quantity="one">Nem sikerült szinkronizálni %1$s fájlt</item>
+        <item quantity="other">Nem sikerült szinkronizálni %1$s fájlt</item>
+    </plurals>
+    <plurals name="notification_message_sync_result_success">
+        <item quantity="one">"%1$s fájl szinkronizálva | "</item>
+        <item quantity="other">"%1$s fájl szinkronizálva | "</item>
+    </plurals>
+    <plurals name="notification_title_syncing_with_count_no_network">
+        <item quantity="one">Várakozás a hálózati kapcsolatra. %1$s fájl maradt.</item>
+        <item quantity="other">Várakozás a hálózati kapcsolatra. %1$s fájl maradt.</item>
+    </plurals>
+    <plurals name="numSelectedFile">
+        <item quantity="one">%1$d elem kiválasztva</item>
+        <item quantity="other">%1$d elem kiválasztva</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">1 perce</item>
+        <item quantity="other">%d perccel ezelőtt</item>
+    </plurals>
+    <plurals name="number_of_comment_flow">
+        <item quantity="one">%1$s hozzászólás</item>
+        <item quantity="other">%1$s hozzászólás</item>
+    </plurals>
+    <plurals name="number_of_files">
+        <item quantity="one">%1$d fájl</item>
+        <item quantity="other">%1$d fájl</item>
+    </plurals>
+    <plurals name="number_of_folders">
+        <item quantity="one">%1$d mappa</item>
+        <item quantity="other">%1$d mappa</item>
+    </plurals>
+    <plurals name="original_user_days">
+        <item quantity="one">" • &lt;font color=#fc7050>%1$d&lt;/font> nap"</item>
+        <item quantity="other">" • &lt;font color=#fc7050>%1$d&lt;/font> nap"</item>
+    </plurals>
+    <plurals name="original_user_fans">
+        <item quantity="one">" • Önnek &lt;font color=#fc7050>%1$s&lt;/font> követője van!"</item>
+        <item quantity="other">" • Önnek &lt;font color=#fc7050>%1$s&lt;/font> követője van!"</item>
+    </plurals>
+    <plurals name="original_user_play_1">
+        <item quantity="one">" • Ön &lt;font color=#fc7050>%1$s&lt;/font> videót töltött fel. "</item>
+        <item quantity="other">" • Ön &lt;font color=#fc7050>%1$s&lt;/font> videót töltött fel. "</item>
+    </plurals>
+    <plurals name="original_user_play_2">
+        <item quantity="one">&lt;font color=#fc7050>%1$s&lt;/font> embert tett boldoggá!</item>
+        <item quantity="other">&lt;font color=#fc7050>%1$s&lt;/font> embert tett boldoggá!</item>
+    </plurals>
+    <plurals name="pick_max_count">
+        <item quantity="one">Nem választható ki több mint %1$s elem</item>
+        <item quantity="other">Nem választható ki több mint %1$s elem</item>
+    </plurals>
+    <plurals name="preview_pick_count">
+        <item quantity="one">Előnézet (%1$s/%2$s)</item>
+        <item quantity="other">Előnézet (%1$s/%2$s)</item>
+    </plurals>
+    <plurals name="privacy_revoke_numbers_talkback">
+        <item quantity="one">Visszavonás (%d)</item>
+        <item quantity="other">Visszavonás (%d)</item>
+    </plurals>
+    <plurals name="remote_video_update">
+        <item quantity="one">%1$s új videó található</item>
+        <item quantity="other">%1$s új videó található</item>
+    </plurals>
+    <plurals name="search_head_hint_all">
+        <item quantity="one">Eredmények (%1$d oldal)</item>
+        <item quantity="other">Eredmények (%1$d oldal)</item>
+    </plurals>
+    <plurals name="search_head_hint_app">
+        <item quantity="one">\"%1$s\" alkalmazáshoz kapcsolódó fájlok (%2$d elem)</item>
+        <item quantity="other">\"%1$s\" alkalmazáshoz kapcsolódó fájlok (%2$d elem)</item>
+    </plurals>
+    <plurals name="search_head_hint_file">
+        <item quantity="one">\"%1$s\"-t tartalmazó fájlok (%2$d elem)</item>
+        <item quantity="other">\"%1$s\"-t tartalmazó fájlok (%2$d elem)</item>
+    </plurals>
+    <plurals name="search_head_hint_tag">
+        <item quantity="one">\"%1$s\" címkéhez kapcsolódó fájlok (%2$d elem)</item>
+        <item quantity="other">\"%1$s\" címkéhez kapcsolódó fájlok (%2$d elem)</item>
+    </plurals>
+    <plurals name="tap_share_send_fail_with_too_many">
+        <item quantity="one">Sikertelen elküldés. Több mint %d elem kiválasztva.</item>
+        <item quantity="other">Sikertelen elküldés. Több mint %d elem kiválasztva.</item>
+    </plurals>
+    <plurals name="text_group_count">
+        <item quantity="one">%d elem</item>
+        <item quantity="other">%d elem</item>
+    </plurals>
+    <plurals name="total_topic_num">
+        <item quantity="one">%1$s téma</item>
+        <item quantity="other">%1$s téma</item>
+    </plurals>
+    <plurals name="total_user_num">
+        <item quantity="one">%1$s személy</item>
+        <item quantity="other">%1$s személy</item>
+    </plurals>
+    <plurals name="trash_file_delete_message">
+        <item quantity="one">%1$s fájl véglegesen törlődik. Törli most?</item>
+        <item quantity="other">%1$s fájl véglegesen törlődik. Törli most?</item>
+    </plurals>
+    <plurals name="trash_file_delete_surplus_day">
+        <item quantity="one">%1$d nap</item>
+        <item quantity="other">%1$d nap</item>
+    </plurals>
+    <plurals name="trash_message">
+        <item quantity="one">A fájlok %1$d napig maradnak meg, majd véglegesen törlődnek</item>
+        <item quantity="other">A fájlok %1$d napig maradnak meg, majd véglegesen törlődnek</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_android">
+        <item quantity="one">Ha törli a(z) %1$s mappát, az összes rendszerfájl a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+        <item quantity="other">Ha törli a(z) %1$s mappát, az összes rendszerfájl a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_dcim">
+        <item quantity="one">Ha törli a(z) %1$s mappát, a Galéria összes eleme a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+        <item quantity="other">Ha törli a(z) %1$s mappát, a Galéria összes eleme a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_miui">
+        <item quantity="one">Ha törli a(z) %1$s mappát, az összes rendszeralkalmazás fájlja a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+        <item quantity="other">Ha törli a(z) %1$s mappát, az összes rendszeralkalmazás fájlja a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+    </plurals>
+    <plurals name="trash_operation_delete_confirm_other">
+        <item quantity="one">Ha törli a(z) %1$s mappát, az összes fájlja a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+        <item quantity="other">Ha törli a(z) %1$s mappát, az összes fájlja a Nemrég törölt elemek közé kerül, és %2$d napig visszaállítható. Törli most?</item>
+    </plurals>
+    <plurals name="trash_restore_error_dilog_message">
+        <item quantity="one">A mappa nem érhető el. Nem sikerült visszaállítani %1$d fájlt.</item>
+        <item quantity="other">A mappa nem érhető el. Nem sikerült visszaállítani %1$d fájlt.</item>
+    </plurals>
+    <plurals name="user_sign_limt">
+        <item quantity="one">%d karaktert írhat be</item>
+        <item quantity="other">%d karaktert írhat be</item>
+    </plurals>
+    <plurals name="video_ad_download_tip">
+        <item quantity="one"> Letöltés</item>
+        <item quantity="other"> Letöltés</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="one">&lt;font color=#fc7050>%d&lt;/font> videó</item>
+        <item quantity="other">&lt;font color=#fc7050>%d&lt;/font> videó</item>
+    </plurals>
+    <plurals name="video_items">
+        <item quantity="one"> %1$d elem</item>
+        <item quantity="other"> %1$d elem</item>
+    </plurals>
+    <plurals name="video_play_num">
+        <item quantity="one">%1$s megtekintés</item>
+        <item quantity="other">%1$s megtekintés</item>
+    </plurals>
+    <plurals name="video_publish_watchable_hint">
+        <item quantity="one">Szerezzen további %1$d követőt az állapotának frissítéséhez</item>
+        <item quantity="other">Szerezzen további %1$d követőt az állapotának frissítéséhez</item>
+    </plurals>
+</resources>

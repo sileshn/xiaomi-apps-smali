@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.fileexplorer.view.fileitem.NewFileListItem android:background="@null" android:layout_height="wrap_content" android:minHeight="@dimen/list_item_height" style="@style/GroupListItemStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/file_image_container" android:layout_width="@dimen/category_common_file_icon_size" android:layout_height="@dimen/category_common_file_icon_size" android:layout_centerVertical="true" android:layout_alignParentStart="true">
+        <com.android.fileexplorer.view.RoundedImageView android:id="@id/file_image" style="@style/FileIconStylePhone" />
+        <ViewStub android:layout_gravity="start|bottom" android:id="@id/video_tag" android:layout="@layout/stub_video_tag_item" android:layout_width="@dimen/recent_video_tag_size" android:layout_height="@dimen/recent_video_tag_size" android:layout_marginBottom="@dimen/list_icon_normal_padding" android:scaleType="fitXY" android:layout_marginStart="@dimen/list_icon_normal_padding" />
+    </FrameLayout>
+    <CheckBox android:theme="@style/Widget.Button.Checkbox.Temporary" android:id="@android:id/checkbox" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <ImageView android:id="@id/ico_go_list" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_file_list_arrow" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/text_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/group_list_file_name_margin_top" android:layout_marginBottom="@dimen/group_list_file_name_margin_top" android:layout_centerVertical="true" android:layout_marginStart="@dimen/group_list_file_name_margin_start" android:layout_marginEnd="@dimen/common_file_size_margin_end" android:layout_toStartOf="@android:id/checkbox" android:layout_toEndOf="@id/file_image_container">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.android.fileexplorer.view.EllipsizeMiddleTextView android:id="@id/file_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:paddingEnd="4.0dp" style="@style/FileTextAppearance.FileName" />
+            <TextView android:id="@id/file_owner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/FileTextAppearance.FileOwner" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+            <ImageView android:id="@id/favorite_tag" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/ic_fav_tag" android:layout_marginEnd="4.0dp" />
+            <com.android.fileexplorer.view.RoundedImageView android:id="@id/app_icon" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:scaleType="fitXY" android:layout_marginEnd="4.0dp" app:riv_corner_radius="@dimen/app_icon_radius" />
+            <ViewStub android:id="@id/cloud_state" android:layout="@layout/stub_image_item" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginEnd="4.0dp" />
+            <TextView android:ellipsize="end" android:id="@id/file_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" style="@style/FileTextAppearance.FileInfoSize" />
+        </LinearLayout>
+    </LinearLayout>
+    <ViewStub android:id="@id/cloud_trans_progress" android:layout="@layout/stub_progress_item" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</com.android.fileexplorer.view.fileitem.NewFileListItem>
