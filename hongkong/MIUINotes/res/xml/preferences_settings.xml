@@ -28,7 +28,6 @@
     <PreferenceCategory android:title="@string/settings_category_other_settings">
         <Preference android:title="@string/settings_privacy_settings" android:key="pref_privacy_settings" />
         <Preference android:title="@string/settings_user_agreement" android:key="pref_user_agreement" />
-        <Preference android:title="@string/settings_feedback" android:key="pref_feedback" />
     </PreferenceCategory>
     <com.miui.notes.notesui.feature.note.presentation.settings.FooterBrandPreference android:persistent="false" android:layout="@layout/preference_footer_brand" android:selectable="false" android:key="pref_footer_brand" />
 </PreferenceScreen>
