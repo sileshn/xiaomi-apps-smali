@@ -62,7 +62,11 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Landroid/os/updater/MD5;->getMd5Digest(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object v4
+
+    invoke-static {v4}, Ldp/c;->a([B)Ljava/lang/String;
 
     move-result-object v4
 
@@ -214,7 +218,11 @@
 
     const-string v2, "ReservedCode1"
 
-    invoke-static {v0}, Landroid/os/updater/MD5;->getMd5Digest(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object v3
+
+    invoke-static {v3}, Ldp/c;->a([B)Ljava/lang/String;
 
     move-result-object v3
 
@@ -222,7 +230,11 @@
 
     const-string v2, "ReservedCode2"
 
-    invoke-static {v0}, Landroid/os/updater/MD5;->getMd5Digest(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object v0
+
+    invoke-static {v0}, Ldp/c;->a([B)Ljava/lang/String;
 
     move-result-object v0
 

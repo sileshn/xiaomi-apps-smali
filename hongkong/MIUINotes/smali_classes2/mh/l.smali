@@ -1149,7 +1149,11 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Landroid/os/updater/MD5;->getMd5Digest(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object p0
+
+    invoke-static {p0}, Ldp/c;->a([B)Ljava/lang/String;
 
     move-result-object p0
 

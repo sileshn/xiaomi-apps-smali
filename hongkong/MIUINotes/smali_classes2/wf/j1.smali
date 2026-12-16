@@ -163,8 +163,8 @@
 
     move-result v3
 
-    if-eqz v3, :cond_4
-
+    # PixelOS has no MIUI permission editor; the supplementary Korean-region
+    # notice is unavailable - skip it. Android runtime grants remain.
     goto/16 :goto_1
 
     :cond_4
