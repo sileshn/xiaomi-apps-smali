@@ -361,6 +361,11 @@
 .method public final e(Lfj/a;Lgv/a;Lgv/a;)V
     .locals 7
 
+    # No Xiaomi consent or account gate: run the feature straight away.
+    invoke-interface {p2}, Lgv/a;->invoke()Ljava/lang/Object;
+
+    return-void
+
     invoke-virtual {p0}, Lwi/i;->c()Lwi/l;
 
     move-result-object v0

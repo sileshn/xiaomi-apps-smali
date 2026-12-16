@@ -95,8 +95,17 @@
 .method public final a()Z
     .locals 0
 
-    # Always report a lite device so the AI features stay hidden
-    const/4 p0, 0x1
+    iget-object p0, p0, Lih/f;->e:Lru/o;
+
+    invoke-virtual {p0}, Lru/o;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
 
     return p0
 .end method
