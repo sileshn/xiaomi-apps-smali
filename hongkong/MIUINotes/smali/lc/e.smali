@@ -1716,11 +1716,8 @@
 
     move-result v22
 
-    const-string v3, "support_stylus_gesture"
-
-    invoke-static {v3, v4}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v23
+    # renoir has no stylus; PixelOS does not provide miui.util.FeatureParser.
+    const/16 v23, 0x0
 
     invoke-static {}, Lcom/miui/handwriting/common/data/dataset/HistorySet;->isMathRecognitionEnabled()Z
 

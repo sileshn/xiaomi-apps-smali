@@ -84,7 +84,8 @@
 .method public final isPadDevice()Z
     .locals 0
 
-    sget-boolean p0, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 p0, 0x0
 
     return p0
 .end method

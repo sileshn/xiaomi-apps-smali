@@ -3443,11 +3443,8 @@
     invoke-virtual {v1, v3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_9
-    const-string v1, "support_stylus_gesture"
-
-    invoke-static {v1, v2}, Lmiui/util/FeatureParser;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v1
+    # renoir has no stylus; PixelOS does not provide miui.util.FeatureParser.
+    const/4 v1, 0x0
 
     if-nez v1, :cond_a
 
