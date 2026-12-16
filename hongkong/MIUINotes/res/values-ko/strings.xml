@@ -2324,4 +2324,16 @@ SD 카드의 콘텐츠를 읽을 수 있도록 메모의 권한을 허용하세�
     <string name="xiaomi_overlay_agree_desc">이 기능을 사용하시려면 AI 라이팅의 이용 약관에 동의하십시오.</string>
     <string name="xiaomi_overlay_agree_title">메모는 다른 앱에서 플로팅 창을 표시할 수 없음</string>
     <string name="yesterday">어제</string>
+
+    <!-- PixelOS: Korean translations for strings whose default value is Chinese-only -->
+    <string name="ai_label_comment">평가</string>
+    <string name="ai_label_emoticons_num">이모티콘 수</string>
+    <string name="ai_label_style">스타일</string>
+    <string name="ai_label_words_num">글자 수</string>
+    <string name="error_send_private_note">비공개 노트는 공유할 수 없습니다</string>
+    <string name="menu_new_display_open">새 창에서 열기</string>
+    <string name="menu_pc_open">PC 프로그램으로 열기</string>
+    <string name="repeat_mode_set_item_month">매월 (%s)</string>
+    <string name="repeat_mode_set_item_month_detail">매월 %s</string>
+    <string name="repeat_mode_set_item_month_detail_day">d일</string>
 </resources>
