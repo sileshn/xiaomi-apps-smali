@@ -94,7 +94,7 @@
 
     if-eqz v1, :cond_5
 
-    invoke-static/range {p1 .. p1}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
+    invoke-static/range {p1 .. p1}, Lcom/miui/compat/AospCompat;->xiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
 
     move-result-object v1
 

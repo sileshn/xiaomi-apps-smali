@@ -120,7 +120,7 @@
 
     const-string v2, "ro.product.marketname"
 
-    invoke-static {v2}, Lmiui/cloud/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, Landroid/os/SystemProperties;->get(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
