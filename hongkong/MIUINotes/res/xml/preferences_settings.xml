@@ -9,10 +9,6 @@
         <Preference android:title="@string/ai_settings_wearable_device_settings_title" android:key="pref_wearable_auto_note" android:summary="@string/ai_settings_wearable_device_settings_summary" />
         <miuix.preference.DropDownPreference android:title="@string/settings_ai_engine_source_title" android:key="pref_ai_engine_source" android:summary="@string/settings_ai_engine_source_summary" android:defaultValue="miclaw" app:entries="@array/settings_ai_engine_source_entries" app:entryValues="@array/settings_ai_engine_source_values" />
     </PreferenceCategory>
-    <PreferenceCategory android:title="@string/settings_category_cloud" android:key="pref_category_cloud">
-        <miuix.preference.TextPreference android:title="@string/settings_micloud_title" android:key="pref_micloud" android:summary="@string/settings_micloud_summary" />
-        <Preference android:title="@string/settings_recently_deleted_title" android:key="pref_recently_deleted" android:summary="@string/settings_recently_deleted_summary" />
-    </PreferenceCategory>
     <PreferenceCategory android:title="@string/settings_category_note_style" android:key="pref_category_note_style">
         <miuix.preference.DropDownPreference android:title="@string/settings_note_sort_way_title" android:key="pref_key_note_sort_way" android:defaultValue="1" app:entries="@array/settings_note_sort_way_entries" app:entryValues="@array/settings_note_sort_way_values" />
         <miuix.preference.DropDownPreference android:title="@string/settings_font_size_title" android:key="pref_font_size" android:defaultValue="1" app:entries="@array/settings_font_size_entries" app:entryValues="@array/settings_font_size_values" />

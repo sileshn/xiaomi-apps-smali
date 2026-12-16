@@ -1251,7 +1251,7 @@
 
     if-eqz p0, :cond_11
 
-    invoke-static {p0}, Lmiui/cloud/stat/MiCloudStatUtil;->startMiCloudMainActivity(Landroid/content/Context;)V
+    # The MIUI Cloud app is not shipped in this port; disable the cloud jump.
 
     return v0
 

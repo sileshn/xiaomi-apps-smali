@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <PreferenceCategory android:title="@string/setting_cloud_service">
-        <com.miui.notes.preference.PreferenceMiCloud android:title="@string/setting_micloud_sync_title" android:key="pref_micloud" />
-        <Preference android:persistent="false" android:title="@string/trash_folder_name_new" android:key="pref_key_cloud_trash_bin" />
-    </PreferenceCategory>
     <PreferenceCategory android:title="@string/pref_title_note_style">
         <miuix.preference.DropDownPreference android:title="@string/pref_title_font_size" android:key="pref_key_font_size" />
         <miuix.preference.DropDownPreference android:entries="@array/note_sort_way" android:title="@string/note_sort_way" android:key="pref_key_note_sort_way" />
