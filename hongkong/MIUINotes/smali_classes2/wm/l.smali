@@ -878,7 +878,8 @@
     :cond_2
     sget-object v7, Lj9/o;->a:Lru/o;
 
-    sget-boolean v7, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v7, 0x0
 
     if-eqz v7, :cond_3
 
@@ -931,7 +932,8 @@
     move v7, v6
 
     :goto_2
-    sget-boolean v8, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v8, 0x0
 
     if-eqz v8, :cond_4
 

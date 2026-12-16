@@ -277,7 +277,8 @@
 
     move-result-object p1
 
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v0, 0x0
 
     if-nez v0, :cond_2
 
@@ -335,7 +336,8 @@
 
     invoke-static {p0}, Lt6/k8;->b(Landroid/app/Activity;)V
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     const/4 v0, 0x1
 

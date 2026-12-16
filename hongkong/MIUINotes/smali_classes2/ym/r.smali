@@ -2461,7 +2461,8 @@
     :cond_1
     sget-object p1, Lj9/o;->a:Lru/o;
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     if-eqz p1, :cond_4
 
@@ -2971,7 +2972,8 @@
 
     sget-object v5, Lj9/o;->a:Lru/o;
 
-    sget-boolean v5, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v5, 0x0
 
     if-eqz v5, :cond_4
 
@@ -3345,7 +3347,8 @@
 
     sget-object p2, Lj9/o;->a:Lru/o;
 
-    sget-boolean p2, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p2, 0x0
 
     if-eqz p2, :cond_1
 
@@ -4020,7 +4023,8 @@
 
     if-eqz p1, :cond_4
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     if-eqz p1, :cond_3
 

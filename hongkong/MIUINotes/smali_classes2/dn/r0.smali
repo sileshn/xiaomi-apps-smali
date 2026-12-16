@@ -206,7 +206,8 @@
 
     if-eqz p2, :cond_3
 
-    sget-boolean v1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v1, 0x0
 
     if-eqz v1, :cond_2
 

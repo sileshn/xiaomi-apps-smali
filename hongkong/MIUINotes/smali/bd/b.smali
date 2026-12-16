@@ -76,7 +76,8 @@
 
     invoke-virtual {v0, p1}, La50/b;->c(Landroid/content/Context;)V
 
-    sget-boolean v0, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v0, 0x0
 
     if-nez v0, :cond_0
 

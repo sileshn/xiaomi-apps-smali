@@ -291,7 +291,8 @@
 
     sget-object v2, Lj9/o;->a:Lru/o;
 
-    sget-boolean v2, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v2, 0x0
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 

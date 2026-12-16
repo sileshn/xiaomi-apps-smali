@@ -1486,7 +1486,8 @@
     :goto_11
     iput-boolean v2, p0, Lkm/d;->s:Z
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     if-eqz p1, :cond_2e
 

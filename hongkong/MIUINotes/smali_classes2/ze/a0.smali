@@ -5572,7 +5572,8 @@
     goto/16 :goto_4
 
     :cond_6
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     const/16 v2, 0xe
 
@@ -10912,7 +10913,8 @@
 
     invoke-virtual {v1, v0}, Landroid/view/Display;->getRealMetrics(Landroid/util/DisplayMetrics;)V
 
-    sget-boolean v1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v1, 0x0
 
     if-eqz v1, :cond_0
 
@@ -14472,7 +14474,8 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean v2, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v2, 0x0
 
     if-eqz v2, :cond_1
 

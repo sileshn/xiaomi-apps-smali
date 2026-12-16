@@ -187,7 +187,8 @@
 
     iput-object p1, p0, Lyg/v;->o:Landroidx/fragment/app/r0;
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     if-nez p1, :cond_0
 

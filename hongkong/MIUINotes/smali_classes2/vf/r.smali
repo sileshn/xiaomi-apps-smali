@@ -5600,7 +5600,8 @@
     :goto_1
     if-nez p3, :cond_4
 
-    sget-boolean v4, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v4, 0x0
 
     if-nez v4, :cond_4
 

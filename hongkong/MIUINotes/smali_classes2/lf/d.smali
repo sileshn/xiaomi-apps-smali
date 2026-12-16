@@ -407,7 +407,8 @@
 
     invoke-static {p1, v0}, Lds/m;->y(Landroid/graphics/RuntimeShader;[F)V
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     const/4 v0, 0x1
 

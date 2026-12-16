@@ -675,7 +675,8 @@
 
     move-result v11
 
-    sget-boolean v12, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v12, 0x0
 
     invoke-static {}, Lt6/o5;->i()Z
 

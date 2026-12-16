@@ -3193,7 +3193,8 @@
 
     sget-object v3, Lj9/o;->a:Lru/o;
 
-    sget-boolean v3, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/4 v3, 0x0
 
     if-nez v3, :cond_9
 

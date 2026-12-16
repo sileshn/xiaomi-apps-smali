@@ -135,7 +135,8 @@
 
     iput-object p1, p0, Lbd/h;->g:Lbd/e;
 
-    sget-boolean p1, Lmiui/os/Build;->IS_TABLET:Z
+    # renoir is a phone; PixelOS does not provide miui.os.Build.
+    const/16 p1, 0x0
 
     const/16 v0, 0x60
 
