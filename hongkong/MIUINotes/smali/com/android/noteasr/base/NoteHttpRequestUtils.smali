@@ -56,9 +56,8 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
-
-    move-result-object v1
+    # PixelOS has no Xiaomi account; miui.accounts.ExtraAccountManager is not provided.
+    const/4 v1, 0x0
 
     const/4 p0, 0x0
 

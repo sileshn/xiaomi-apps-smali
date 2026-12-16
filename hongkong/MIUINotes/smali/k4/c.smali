@@ -1790,9 +1790,8 @@
     if-ge v2, v6, :cond_2
 
     :try_start_0
-    invoke-static {v1}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
-
-    move-result-object v6
+    # PixelOS has no Xiaomi account; miui.accounts.ExtraAccountManager is not provided.
+    const/4 v6, 0x0
 
     if-nez v6, :cond_1
 
@@ -2271,9 +2270,8 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lmiui/accounts/ExtraAccountManager;->getXiaomiAccount(Landroid/content/Context;)Landroid/accounts/Account;
-
-    move-result-object v0
+    # PixelOS has no Xiaomi account; miui.accounts.ExtraAccountManager is not provided.
+    const/4 v0, 0x0
 
     const/4 v1, 0x0
 
