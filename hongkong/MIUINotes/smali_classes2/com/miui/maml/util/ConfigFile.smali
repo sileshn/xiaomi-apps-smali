@@ -186,7 +186,8 @@
 
     const/4 v1, 0x0
 
-    if-eqz p2, :cond_0
+    # PixelOS has no MIUI theme framework; always use the file path.
+    goto :cond_0
 
     .line 6
     :try_start_0

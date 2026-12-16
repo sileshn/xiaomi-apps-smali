@@ -2028,6 +2028,7 @@
     move-result-object p2
     :try_end_26
     .catch Ljava/lang/Exception; {:try_start_26 .. :try_end_26} :catch_0
+    .catchall {:try_start_26 .. :try_end_26} :catch_0
 
     :try_start_27
     const-string v0, "response"

@@ -972,9 +972,22 @@
 
     .line 34
     :cond_7
+    :try_start_ic3
     invoke-static {p1, p0, p3}, Lmiui/content/res/IconCustomizer;->getFancyIconRelativePath(Landroid/content/pm/PackageItemInfo;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
+
+    :try_end_ic3
+    .catchall {:try_start_ic3 .. :try_end_ic3} :catch_ic3
+
+    goto :ic3_normal
+
+    :catch_ic3
+    const/4 p0, 0x0
+
+    goto :goto_2
+
+    :ic3_normal
 
     .line 35
     :goto_2
