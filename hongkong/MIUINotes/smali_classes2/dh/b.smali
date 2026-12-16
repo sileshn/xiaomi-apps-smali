@@ -292,10 +292,49 @@
 
     invoke-virtual {p0, v0, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
+    :try_start_perm_editor
     invoke-virtual {v5, p0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_perm_editor
+    .catchall {:try_start_perm_editor .. :try_end_perm_editor} :catch_perm_editor
 
     :cond_7
     :goto_2
+    return-void
+
+    :catch_perm_editor
+    # PixelOS has no MIUI permission editor; fall back to the AOSP app details screen.
+    :try_start_perm_fallback
+    new-instance p0, Landroid/content/Intent;
+
+    const-string p1, "android.settings.APPLICATION_DETAILS_SETTINGS"
+
+    invoke-direct {p0, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "package"
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, p1, v1}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    const/high16 p1, 0x10000000
+
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    invoke-virtual {v5, p0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_perm_fallback
+    .catchall {:try_start_perm_fallback .. :try_end_perm_fallback} :catch_perm_fallback
+
+    return-void
+
+    :catch_perm_fallback
     return-void
 
     :cond_8
