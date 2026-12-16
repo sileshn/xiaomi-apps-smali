@@ -102,7 +102,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget v1, Landroid/util/MiuiDisplayMetrics;->DENSITY_DEVICE:I
+    sget v1, Landroid/util/DisplayMetrics;->DENSITY_DEVICE_STABLE:I
 
     const-string v2, "/"
 
@@ -454,7 +454,7 @@
     :cond_3
     if-nez v2, :cond_4
 
-    sget v2, Landroid/util/MiuiDisplayMetrics;->DENSITY_DEVICE:I
+    sget v2, Landroid/util/DisplayMetrics;->DENSITY_DEVICE_STABLE:I
 
     iput v2, v0, Landroid/graphics/BitmapFactory$Options;->inDensity:I
 
