@@ -442,7 +442,6 @@
         <property android:name="miui.blurRelaunch" android:value="true"/>
         <property android:name="android.view.PROPERTY_MIUI_SMOOTH_CORNER_ENABLED" android:value="true"/>
         <uses-library android:name="org.apache.http.legacy" android:required="false"/>
-        <uses-library android:name="micloud-sdk"/>
         <uses-library android:name="com.miui.system" android:required="false"/>
         <meta-data android:name="miui.screenOrientation" android:value="1.unspecified,2.portrait,3.unspecified"/>
         <meta-data android:name="miui.focusNotificationVersion" android:value="1"/>
@@ -764,7 +763,7 @@
         <provider android:authorities="com.miui.notes" android:exported="false" android:grantUriPermissions="true" android:name="com.miui.notes.tool.util.CompatFileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
         </provider>
-        <service android:exported="true" android:name="com.miui.notes.cloudservice.NotesSyncService" android:permission="com.xiaomi.permission.CLOUD_MANAGER" android:process=":sync">
+        <service android:exported="true" android:enabled="false" android:name="com.miui.notes.cloudservice.NotesSyncService" android:permission="com.xiaomi.permission.CLOUD_MANAGER" android:process=":sync">
             <intent-filter>
                 <action android:name="android.content.SyncAdapter"/>
             </intent-filter>
@@ -775,7 +774,7 @@
                 <action android:name="miui.action.HUANJI_SERCERT"/>
             </intent-filter>
         </service>
-        <receiver android:exported="true" android:name="com.miui.todo.cloudservice.PushReceiver" android:permission="com.xiaomi.permission.CLOUD_MANAGER">
+        <receiver android:exported="true" android:enabled="false" android:name="com.miui.todo.cloudservice.PushReceiver" android:permission="com.xiaomi.permission.CLOUD_MANAGER">
             <intent-filter>
                 <action android:name="com.xiaomi.micloudPush.REGISTRATION"/>
                 <action android:name="com.xiaomi.micloudPush.RECEIVE"/>
