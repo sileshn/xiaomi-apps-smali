@@ -1558,7 +1558,8 @@
 
     if-nez v0, :cond_2
 
-    sget-boolean v0, Lmiui/os/Build;->IS_GLOBAL_BUILD:Z
+    # This build is a global one; PixelOS does not provide miui.os.Build.
+    const/4 v0, 0x1
 
     if-nez v0, :cond_2
 

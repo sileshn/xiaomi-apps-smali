@@ -390,7 +390,8 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setFocusableInTouchMode(Z)V
 
-    sget-boolean p1, Lmiui/os/Build;->IS_GLOBAL_BUILD:Z
+    # This build is a global one; PixelOS does not provide miui.os.Build.
+    const/4 p1, 0x1
 
     if-nez p1, :cond_3
 

@@ -236,7 +236,8 @@
 
     if-eq v2, v3, :cond_1
 
-    sget-boolean v1, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # This build is an international one; PixelOS does not provide miui.os.Build.
+    const/4 v1, 0x1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

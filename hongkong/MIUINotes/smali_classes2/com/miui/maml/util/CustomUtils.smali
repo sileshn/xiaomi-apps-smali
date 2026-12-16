@@ -17,7 +17,8 @@
 
     const-string/jumbo v0, "vela"
 
-    sget-object v1, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    # PixelOS does not provide miui.os.Build; use the AOSP field.
+    sget-object v1, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

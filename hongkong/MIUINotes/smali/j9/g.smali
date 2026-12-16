@@ -11,7 +11,8 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    sget-object v0, Lmiui/os/Build;->TAGS:Ljava/lang/String;
+    # PixelOS does not provide miui.os.Build; use the AOSP field.
+    sget-object v0, Landroid/os/Build;->TAGS:Ljava/lang/String;
 
     const-string v1, "test-keys"
 

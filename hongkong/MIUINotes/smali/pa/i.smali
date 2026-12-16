@@ -3078,7 +3078,8 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v0, Lmiui/os/Build;->DEVICE:Ljava/lang/String;
+    # PixelOS does not provide miui.os.Build; use the AOSP field.
+    sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
     const-string v1, "lhasa"
 
