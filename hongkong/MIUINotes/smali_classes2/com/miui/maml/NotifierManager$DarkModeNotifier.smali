@@ -254,7 +254,7 @@
     return-void
 .end method
 
-.method protected onRegister()V
+.method public onRegister()V
     .locals 2
 
     iget-object v0, p0, Lcom/miui/maml/NotifierManager$BaseNotifier;->mContext:Landroid/content/Context;
@@ -278,7 +278,7 @@
     return-void
 .end method
 
-.method protected onUnregister()V
+.method public onUnregister()V
     .locals 2
 
     iget-object v0, p0, Lcom/miui/maml/NotifierManager$BaseNotifier;->mContext:Landroid/content/Context;
