@@ -19,15 +19,21 @@
     invoke-virtual {p0}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->getOrientation()I
     move-result v2
 
-    new-instance v3, Ljava/lang/StringBuilder;
-    const-string v4, "rotation="
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-    move-result-object v3
-    const-string v4, "RedwoodYuv"
-    invoke-static {v4, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    const-string v3, "RedwoodYuv"
+    const/4 v4, 0x3
+    invoke-static {v3, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v4
+    if-eqz v4, :cond_no_log
 
+    new-instance v4, Ljava/lang/StringBuilder;
+    const-string v5, "rotation="
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v4
+    invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_no_log
     # Luma layout.
     const/4 v3, 0x0
     aget v3, p2, v3
@@ -122,7 +128,7 @@
 .end method
 
 .method public static luma([B[B[I)V
-    .locals 11
+    .locals 10
 
     const/4 v0, 0x0
     aget v0, p2, v0
@@ -138,6 +144,18 @@
     # v5 row, v6 output index
     const/4 v5, 0x0
     const/4 v6, 0x0
+
+    const/4 v7, 0x1
+    if-ne v1, v7, :rows
+
+    :fast_rows
+    if-ge v5, v4, :end
+    mul-int v7, v5, v2
+    add-int/2addr v7, v0
+    invoke-static {p0, v7, p1, v6, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    add-int/2addr v6, v3
+    add-int/lit8 v5, v5, 0x1
+    goto :fast_rows
 
     :rows
     if-ge v5, v4, :end
@@ -193,12 +211,19 @@
     :columns
     if-ge v8, v3, :next_row
 
+    if-ltz v7, :out_of_bounds
+    if-gt v7, v10, :out_of_bounds
+
     # The last Cr byte is cut off by the buffer limit; reuse the one before.
     if-ge v7, v10, :last
     add-int/lit8 v9, v7, 0x1
     goto :read
     :last
+    if-lez v7, :last_zero
     add-int/lit8 v9, v7, -0x1
+    goto :read
+    :last_zero
+    const/4 v9, 0x0
     :read
     aget-byte v9, p0, v9
     aput-byte v9, p1, v6
@@ -206,6 +231,12 @@
     aget-byte v9, p0, v7
     aput-byte v9, p1, v6
     add-int/lit8 v6, v6, 0x1
+    goto :next_col
+
+    :out_of_bounds
+    add-int/lit8 v6, v6, 0x2
+
+    :next_col
     add-int/2addr v7, v1
     add-int/lit8 v8, v8, 0x1
     goto :columns

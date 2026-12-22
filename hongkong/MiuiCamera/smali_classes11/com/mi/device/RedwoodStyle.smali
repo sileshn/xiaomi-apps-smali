@@ -1,8 +1,8 @@
 .class public final Lcom/mi/device/RedwoodStyle;
 .super Ljava/lang/Object;
 .source "RedwoodStyle.java"
-.field private static lastTrace:Ljava/lang/String;
-.field private static topHasStyle:Z
+.field private static volatile lastTrace:Ljava/lang/String;
+.field private static volatile topHasStyle:Z
 
 .method public static isRedwood()Z
     .locals 2
@@ -109,6 +109,11 @@
 
 .method private static trace()V
     .locals 6
+    const-string v0, "RedwoodStyle"
+    const/4 v1, 0x3
+    invoke-static {v0, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v0
+    if-eqz v0, :done
     invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
     move-result v0
     if-eqz v0, :done
@@ -147,35 +152,21 @@
     if-nez v1, :done
     sput-object v0, Lcom/mi/device/RedwoodStyle;->lastTrace:Ljava/lang/String;
     const-string v1, "RedwoodStyle"
-    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
     :done
     return-void
 .end method
 
 .method public static captureTrace(Ljava/lang/String;)V
-    .locals 1
+    .locals 2
     const-string v0, "RedwoodCaptureStyle"
-    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    const/4 v1, 0x3
+    invoke-static {v0, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v1
+    if-eqz v1, :done
+    invoke-static {v0, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    :done
     return-void
-.end method
-
-.method public static topItem()Lg5/g;
-    .locals 3
-    new-instance v0, Lg5/g$a;
-    const/16 v1, 0xbe
-    invoke-direct {v0, v1}, Lg5/a$a;-><init>(I)V
-    const/4 v1, 0x5
-    iput v1, v0, Lg5/a$a;->o:I
-    const v1, 0x7f080547
-    iput v1, v0, Lg5/a$a;->d:I
-    const-string v1, "Leica style"
-    iput-object v1, v0, Lg5/a$a;->h:Ljava/lang/String;
-    new-instance v1, Lea/P0;
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-    iput-object v1, v0, Lg5/a$a;->a:Landroid/view/View$OnClickListener;
-    invoke-virtual {v0}, Lg5/g$a;->f()Lg5/g;
-    move-result-object v0
-    return-object v0
 .end method
 
 .method public static ensureTop(Ljava/util/List;)Ljava/util/List;

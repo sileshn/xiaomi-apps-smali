@@ -1021,9 +1021,14 @@
     iget v1, v1, Lcom/android/camera/data/data/C;->d:I
 
     const-string v8, "RedwoodCvIntent"
+    const/4 v9, 0x3
+    invoke-static {v8, v9}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v9
+    if-eqz v9, :skip_cv_intent_log
     invoke-static {v1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
     move-result-object v9
-    invoke-static {v8, v9}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v8, v9}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    :skip_cv_intent_log
     iput-object v4, v0, Ly2/m;->b:Ls9/d;
 
     const/4 v5, 0x2
