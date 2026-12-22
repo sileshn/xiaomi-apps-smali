@@ -36,7 +36,7 @@
     const-string p0, "MD5"
 
     .line 20
-    invoke-static {v2, p0}, Lmiui/security/DigestUtils;->get(Ljava/io/InputStream;Ljava/lang/String;)[B
+    invoke-static {v2, p0}, Lmiui/module/appstore/MD5Utils;->digestStream(Ljava/io/InputStream;Ljava/lang/String;)[B
 
     move-result-object p0
 
@@ -148,6 +148,46 @@
     :cond_2
     :goto_4
     throw p0
+.end method
+
+.method private static digestStream(Ljava/io/InputStream;Ljava/lang/String;)[B
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/NoSuchAlgorithmException;,
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-static {p1}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+
+    move-result-object p1
+
+    const/16 v0, 0x1000
+
+    new-array v0, v0, [B
+
+    :goto_0
+    invoke-virtual {p0, v0}, Ljava/io/InputStream;->read([B)I
+
+    move-result v1
+
+    const/4 v2, -0x1
+
+    if-eq v1, v2, :cond_0
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v0, v2, v1}, Ljava/security/MessageDigest;->update([BII)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, Ljava/security/MessageDigest;->digest()[B
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method private static byte2Hex(B)Ljava/lang/String;
