@@ -18,7 +18,8 @@
     .locals 2
 
     :try_start_0
-    sget-boolean p1, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # Global build; AOSP/LineageOS does not provide miui.os.Build.
+    const/4 p1, 0x1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -56,7 +57,8 @@
     .locals 2
 
     :try_start_0
-    sget-boolean p1, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # Global build; AOSP/LineageOS does not provide miui.os.Build.
+    const/4 p1, 0x1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -94,7 +96,8 @@
     .locals 2
 
     :try_start_0
-    sget-boolean p1, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # Global build; AOSP/LineageOS does not provide miui.os.Build.
+    const/4 p1, 0x1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -144,7 +147,8 @@
 
     if-lt v0, v1, :cond_0
 
-    sget-boolean p1, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # Global build; AOSP/LineageOS does not provide miui.os.Build.
+    const/4 p1, 0x1
 
     xor-int/2addr p1, v1
 
@@ -156,7 +160,8 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean v0, Lmiui/os/Build;->IS_INTERNATIONAL_BUILD:Z
+    # Global build; AOSP/LineageOS does not provide miui.os.Build.
+    const/4 v0, 0x1
 
     if-nez v0, :cond_1
 
