@@ -179,7 +179,7 @@
 .end method
 
 .method public static ensureTop(Ljava/util/List;)Ljava/util/List;
-    .locals 7
+    .locals 8
     invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
     move-result v0
     if-eqz v0, :unchanged
@@ -210,6 +210,7 @@
     const/4 v2, -0x1
     const/4 v3, -0x1
     const/4 v4, 0x0
+    const/4 v7, -0x1
     :scan
     if-ge v4, v1, :scanned
     invoke-virtual {v0, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -221,11 +222,12 @@
     # Retain an existing style slot, avoiding duplicates.
     move v2, v4
     :not_style
-    const/16 p0, 0xd8
-    if-ne v6, p0, :next
     iget v5, v5, Lc5/k;->a:I
     const p0, 0x800005
     if-ne v5, p0, :next
+    move v7, v4
+    const/16 p0, 0xd8
+    if-ne v6, p0, :next
     if-gez v3, :next
     move v3, v4
     :next
@@ -249,13 +251,30 @@
     if-gez v2, :use_slot
     move v2, v3
     :use_slot
-    if-ltz v2, :return_copy
+    if-ltz v2, :fallback
     invoke-static {}, Laa/Y4;->f()Lc5/k$a;
     move-result-object v1
     new-instance v3, Lc5/k;
     invoke-direct {v3, v1}, Lc5/k;-><init>(Lc5/k$a;)V
     iput v2, v3, Lc5/k;->b:I
     invoke-virtual {v0, v2, v3}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+    return-object v0
+    :fallback
+    invoke-static {}, Laa/Y4;->f()Lc5/k$a;
+    move-result-object v1
+    new-instance v3, Lc5/k;
+    invoke-direct {v3, v1}, Lc5/k;-><init>(Lc5/k$a;)V
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    move-result v1
+    const/4 v2, 0x7
+    if-ge v1, v2, :replace_end
+    iput v1, v3, Lc5/k;->b:I
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    return-object v0
+    :replace_end
+    if-ltz v7, :return_copy
+    iput v7, v3, Lc5/k;->b:I
+    invoke-virtual {v0, v7, v3}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
     :return_copy
     return-object v0
     :unchanged
@@ -263,49 +282,7 @@
 .end method
 
 .method public static hideMenuStyle(Ljava/util/List;)Ljava/util/List;
-    .locals 4
-    invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
-    move-result v0
-    if-eqz v0, :unchanged
-    invoke-static {}, Lh2/a;->g()Lv2/T;
-    move-result-object v0
-    invoke-virtual {v0}, Lv2/T;->M()Z
-    move-result v0
-    if-eqz v0, :unchanged
-    invoke-static {}, Lh2/a;->a()Ls2/m1;
-    move-result-object v0
-    const-class v1, Ls2/m;
-    invoke-virtual {v0, v1}, Lii/b;->u(Ljava/lang/Class;)Ljava/util/Optional;
-    move-result-object v0
-    invoke-virtual {v0}, Ljava/util/Optional;->isPresent()Z
-    move-result v1
-    if-eqz v1, :unchanged
-    invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
-    move-result-object v0
-    check-cast v0, Ls2/m;
-    invoke-virtual {v0}, Lcom/android/camera/data/data/c;->getCurrentMode()I
-    move-result v0
-    const/16 v1, 0xa3
-    if-ne v0, v1, :unchanged
-    new-instance v0, Ljava/util/ArrayList;
-    invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-    move-result-object v1
-    :next
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-    move-result v2
-    if-eqz v2, :done
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-    move-result-object v2
-    check-cast v2, Lc5/k;
-    iget v2, v2, Lc5/k;->c:I
-    const/16 v3, 0xbe
-    if-ne v2, v3, :next
-    invoke-interface {v1}, Ljava/util/Iterator;->remove()V
-    goto :next
-    :done
-    return-object v0
-    :unchanged
+    .locals 0
     return-object p0
 .end method
 
