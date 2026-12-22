@@ -362,8 +362,11 @@
     .locals 7
 
     # No Xiaomi consent or account gate: run the feature straight away.
+    if-eqz p2, :cond_skip
+
     invoke-interface {p2}, Lgv/a;->invoke()Ljava/lang/Object;
 
+    :cond_skip
     return-void
 
     invoke-virtual {p0}, Lwi/i;->c()Lwi/l;
