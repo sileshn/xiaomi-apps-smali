@@ -25,6 +25,11 @@
 # JPEG. Here RAW means the original JPEG, not a sensor DNG.
 .method public static tracePortraitPayloads(Lcom/xiaomi/camera/core/DepthData;)V
     .locals 7
+    const-string v0, "RedwoodSpecialPhoto"
+    const/4 v1, 0x3
+    invoke-static {v0, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v0
+    if-eqz v0, :done
     invoke-static {}, Lcom/mi/device/RedwoodStyle;->isRedwood()Z
     move-result v0
     if-eqz v0, :done
@@ -69,7 +74,7 @@
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v0
     const-string v5, "RedwoodSpecialPhoto"
-    invoke-static {v5, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v5, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
     :done
     return-void
 .end method

@@ -14,6 +14,9 @@
     move-result-object v0
     new-instance v1, LKi/b;
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    if-nez v0, :have_exif
+    return-object v1
+    :have_exif
     const-string v2, "ExposureTime"
     invoke-virtual {v0, v2}, LBf/b;->g(Ljava/lang/String;)D
     move-result-wide v2
@@ -55,7 +58,12 @@
     :done
     iput v2, v1, LKi/b;->e:I
     const-string v0, "RedwoodCameraPort"
+    const/4 v2, 0x3
+    invoke-static {v0, v2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v2
+    if-eqz v2, :skip_log
     const-string v2, "Watermark metadata read from JPEG EXIF (legacy postproc)"
-    invoke-static {v0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    :skip_log
     return-object v1
 .end method

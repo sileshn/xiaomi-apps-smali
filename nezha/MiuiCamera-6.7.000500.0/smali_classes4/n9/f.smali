@@ -8463,7 +8463,7 @@
 
     move-result-object v7
 
-    const-string v8, "OutputTargetModeListByFormat2"
+    const-string v8, "OutputTargetModeListByFormat"
 
     filled-new-array {v8, v4, v5, v6, v7}, [Ljava/lang/Object;
 

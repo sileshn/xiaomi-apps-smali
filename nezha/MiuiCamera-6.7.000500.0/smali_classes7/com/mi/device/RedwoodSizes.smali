@@ -19,9 +19,9 @@
 
     if-eqz v1, :cond_done
 
-    new-instance v2, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/LinkedHashSet;
 
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/LinkedHashSet;-><init>()V
 
     array-length v3, v1
 
@@ -31,6 +31,8 @@
     if-ge v4, v3, :cond_end
 
     aget-object v5, v1, v4
+
+    if-eqz v5, :cond_next
 
     invoke-virtual {v5}, Landroid/util/Size;->getWidth()I
 
@@ -47,7 +49,7 @@
 
     if-gt v6, v7, :cond_next
 
-    invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v5}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
 
     :cond_next
     add-int/lit8 v4, v4, 0x1
@@ -59,13 +61,13 @@
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v2, v3}, Ljava/util/LinkedHashSet;->addAll(Ljava/util/Collection;)Z
 
     const/4 v3, 0x0
 
     new-array v3, v3, [Landroid/util/Size;
 
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v2, v3}, Ljava/util/LinkedHashSet;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object v0
 

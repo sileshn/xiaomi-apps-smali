@@ -3,7 +3,35 @@
 .source "RedwoodFilters.java"
 
 
+# static fields
+.field private static volatile sCustomJson:Ljava/lang/String;
+
+.field private static volatile sFromJson:Ljava/lang/reflect/Method;
+
+.field private static volatile sGson:Ljava/lang/Object;
+
+.field private static final sNameIds:Ljava/util/concurrent/ConcurrentHashMap;
+
+.field private static volatile sNotCustomJson:Ljava/lang/String;
+
+.field private static volatile sStringClass:Ljava/lang/Class;
+
+.field private static volatile sToJson:Ljava/lang/reflect/Method;
+
+
 # direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+
+    sput-object v0, Lcom/mi/device/RedwoodFilters;->sNameIds:Ljava/util/concurrent/ConcurrentHashMap;
+
+    return-void
+.end method
+
 .method public constructor <init>()V
     .registers 1
 
@@ -272,6 +300,16 @@
 .end method
 
 .method private static app()Landroid/content/Context;
+    .registers 1
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private static asset(Ljava/lang/String;)Lorg/json/JSONObject;
     .registers 4
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -279,152 +317,168 @@
         }
     .end annotation
 
-    .line 17
-    const-string v0, "com.xiaomi.camera.basic.Global"
+    const-string v0, "cloud_filter_custom.json"
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result-object v0
+    move-result v0
+
+    if-eqz v0, :cond_check_not_custom
+
+    sget-object v0, Lcom/mi/device/RedwoodFilters;->sCustomJson:Ljava/lang/String;
+
+    const/4 v1, 0x1
+
+    goto :cond_have_slot
+
+    :cond_check_not_custom
+    const-string v0, "cloud_filter_not_custom.json"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_no_slot
+
+    sget-object v0, Lcom/mi/device/RedwoodFilters;->sNotCustomJson:Ljava/lang/String;
+
+    const/4 v1, 0x2
+
+    goto :cond_have_slot
+
+    :cond_no_slot
+    const/4 v0, 0x0
 
     const/4 v1, 0x0
 
-    new-array v2, v1, [Ljava/lang/Class;
+    :cond_have_slot
+    if-nez v0, :cond_parse
 
-    .line 18
-    const-string v3, "getApplication"
-
-    invoke-virtual {v0, v3, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-static {p0}, Lcom/mi/device/RedwoodFilters;->readAsset(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    new-array v1, v1, [Ljava/lang/Object;
+    if-ne v1, v2, :cond_cache_not_custom
 
-    invoke-virtual {v0, v2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    sput-object v0, Lcom/mi/device/RedwoodFilters;->sCustomJson:Ljava/lang/String;
 
-    move-result-object v0
+    goto :cond_parse
 
-    check-cast v0, Landroid/content/Context;
+    :cond_cache_not_custom
+    const/4 v2, 0x2
 
-    .line 17
-    return-object v0
+    if-ne v1, v2, :cond_parse
+
+    sput-object v0, Lcom/mi/device/RedwoodFilters;->sNotCustomJson:Ljava/lang/String;
+
+    :cond_parse
+    new-instance v1, Lorg/json/JSONObject;
+
+    invoke-direct {v1, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    return-object v1
 .end method
 
-.method private static asset(Ljava/lang/String;)Lorg/json/JSONObject;
-    .registers 5
+.method private static initGson()V
+    .registers 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/Exception;
         }
     .end annotation
 
-    .line 21
-    invoke-static {}, Lcom/mi/device/RedwoodFilters;->app()Landroid/content/Context;
+    const-class v0, Lcom/mi/device/RedwoodFilters;
 
-    move-result-object v0
+    monitor-enter v0
 
-    invoke-virtual {v0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+    :try_start_0
+    sget-object v1, Lcom/mi/device/RedwoodFilters;->sGson:Ljava/lang/Object;
 
-    move-result-object v0
+    if-eqz v1, :cond_init
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    monitor-exit v0
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    return-void
 
-    const-string v2, "cloudfilter/"
+    :cond_init
+    const-string v1, "com.google.gson.Gson"
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
     move-result-object v1
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 v2, 0x0
 
-    move-result-object p0
+    new-array v3, v2, [Ljava/lang/Class;
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    move-result-object p0
+    move-result-object v3
 
-    invoke-virtual {v0, p0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+    new-array v4, v2, [Ljava/lang/Object;
 
-    move-result-object p0
+    invoke-virtual {v3, v4}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 22
-    :try_start_1f
-    new-instance v0, Ljava/io/ByteArrayOutputStream;
+    move-result-object v3
 
-    invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
+    const/4 v4, 0x1
 
-    .line 23
-    const/16 v1, 0x2000
+    new-array v5, v4, [Ljava/lang/Class;
 
-    new-array v1, v1, [B
+    const-class v6, Ljava/lang/Object;
 
-    .line 24
-    :goto_28
-    invoke-virtual {p0, v1}, Ljava/io/InputStream;->read([B)I
+    aput-object v6, v5, v2
 
-    move-result v2
+    const-string v6, "toJson"
 
-    const/4 v3, -0x1
+    invoke-virtual {v1, v6, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    if-eq v2, v3, :cond_34
+    move-result-object v5
 
-    const/4 v3, 0x0
+    const/4 v6, 0x2
 
-    invoke-virtual {v0, v1, v3, v2}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+    new-array v6, v6, [Ljava/lang/Class;
 
-    goto :goto_28
+    const-class v4, Ljava/lang/String;
 
-    .line 25
-    :cond_34
-    new-instance v1, Lorg/json/JSONObject;
+    aput-object v4, v6, v2
 
-    const-string v2, "UTF-8"
+    const-class v2, Ljava/lang/Class;
 
-    invoke-virtual {v0, v2}, Ljava/io/ByteArrayOutputStream;->toString(Ljava/lang/String;)Ljava/lang/String;
+    const/4 v4, 0x1
 
-    move-result-object v0
+    aput-object v2, v6, v4
 
-    invoke-direct {v1, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-    :try_end_3f
-    .catchall {:try_start_1f .. :try_end_3f} :catchall_45
+    const-string v2, "fromJson"
 
-    .line 26
-    if-eqz p0, :cond_44
+    invoke-virtual {v1, v2, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+    move-result-object v1
 
-    .line 25
-    :cond_44
-    return-object v1
+    sput-object v5, Lcom/mi/device/RedwoodFilters;->sToJson:Ljava/lang/reflect/Method;
 
-    .line 21
-    :catchall_45
-    move-exception v0
+    sput-object v1, Lcom/mi/device/RedwoodFilters;->sFromJson:Ljava/lang/reflect/Method;
 
-    if-eqz p0, :cond_50
+    sput-object v3, Lcom/mi/device/RedwoodFilters;->sGson:Ljava/lang/Object;
 
-    :try_start_48
-    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
-    :try_end_4b
-    .catchall {:try_start_48 .. :try_end_4b} :catchall_4c
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_50
+    return-void
 
-    :catchall_4c
-    move-exception p0
+    :catchall_0
+    move-exception v1
 
-    invoke-virtual {v0, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    monitor-exit v0
 
-    :cond_50
-    :goto_50
-    throw v0
+    throw v1
 .end method
 
 .method public static merge(Ljava/lang/Object;)Ljava/lang/Object;
-    .registers 9
+    .registers 5
 
     .line 74
     if-eqz p0, :cond_62
@@ -444,73 +498,30 @@
     .line 76
     :cond_d
     :try_start_d
-    const-string v0, "com.google.gson.Gson"
+    sget-object v0, Lcom/mi/device/RedwoodFilters;->sGson:Ljava/lang/Object;
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    if-nez v0, :cond_gson_ready
 
-    move-result-object v0
+    invoke-static {}, Lcom/mi/device/RedwoodFilters;->initGson()V
 
-    .line 77
-    const/4 v1, 0x0
+    sget-object v0, Lcom/mi/device/RedwoodFilters;->sGson:Ljava/lang/Object;
 
-    new-array v2, v1, [Ljava/lang/Class;
+    :cond_gson_ready
+    sget-object v1, Lcom/mi/device/RedwoodFilters;->sToJson:Ljava/lang/reflect/Method;
 
-    invoke-virtual {v0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v2
-
-    new-array v3, v1, [Ljava/lang/Object;
-
-    invoke-virtual {v2, v3}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    .line 78
-    const-string v3, "toJson"
-
-    const/4 v4, 0x1
-
-    new-array v5, v4, [Ljava/lang/Class;
-
-    const-class v6, Ljava/lang/Object;
-
-    aput-object v6, v5, v1
-
-    invoke-virtual {v0, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v3
+    sget-object v2, Lcom/mi/device/RedwoodFilters;->sFromJson:Ljava/lang/reflect/Method;
 
     filled-new-array {p0}, [Ljava/lang/Object;
 
-    move-result-object v5
-
-    invoke-virtual {v3, v2, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object v3
 
-    check-cast v3, Ljava/lang/String;
+    invoke-virtual {v1, v0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 79
-    const-string v5, "fromJson"
+    move-result-object v1
 
-    const/4 v6, 0x2
+    check-cast v1, Ljava/lang/String;
 
-    new-array v6, v6, [Ljava/lang/Class;
-
-    const-class v7, Ljava/lang/String;
-
-    aput-object v7, v6, v1
-
-    const-class v1, Ljava/lang/Class;
-
-    aput-object v1, v6, v4
-
-    invoke-virtual {v0, v5, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v0
-
-    .line 80
-    invoke-static {v3}, Lcom/mi/device/RedwoodFilters;->mergeLocal(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/mi/device/RedwoodFilters;->mergeLocal(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -522,13 +533,12 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
-    :try_end_58
-    .catch Ljava/lang/Exception; {:try_start_d .. :try_end_58} :catch_59
+    :try_end_d
+    .catch Ljava/lang/Exception; {:try_start_d .. :try_end_d} :catch_59
 
-    .line 79
     return-object p0
 
     .line 81
@@ -613,9 +623,11 @@
 .end method
 
 .method public static name(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .registers 4
+    .registers 6
 
     .line 84
+    if-eqz p0, :cond_2d
+
     const-string v0, "redwood"
 
     sget-object v1, Landroid/os/Build;->DEVICE:Ljava/lang/String;
@@ -639,33 +651,73 @@
     .line 87
     :cond_13
     :try_start_13
-    const-string v0, "com.xiaomi.camera.cloudfilter.R$string"
+    sget-object v0, Lcom/mi/device/RedwoodFilters;->sNameIds:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    .line 88
-    invoke-virtual {v0, p0}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    check-cast v1, Ljava/lang/Integer;
 
-    move-result-object p0
+    if-nez v1, :cond_have_id
 
-    const/4 v0, 0x0
+    sget-object v1, Lcom/mi/device/RedwoodFilters;->sStringClass:Ljava/lang/Class;
 
-    invoke-virtual {p0, v0}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
+    if-nez v1, :cond_have_cls
 
-    move-result p0
+    const-string v1, "com.xiaomi.camera.cloudfilter.R$string"
 
-    .line 89
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v1
+
+    sput-object v1, Lcom/mi/device/RedwoodFilters;->sStringClass:Ljava/lang/Class;
+
+    :cond_have_cls
+    :try_start_field
+    invoke-virtual {v1, p0}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
+
+    move-result v1
+    :try_end_field
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_field .. :try_end_field} :catch_missing
+
+    goto :cond_put_id
+
+    :catch_missing
+    const/4 v1, 0x0
+
+    :cond_put_id
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-virtual {v0, p0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_have_id
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    if-nez v0, :cond_get_str
+
+    return-object p1
+
+    :cond_get_str
     invoke-static {}, Lcom/mi/device/RedwoodFilters;->app()Landroid/content/Context;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0, p0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p0
-    :try_end_2a
-    .catch Ljava/lang/Exception; {:try_start_13 .. :try_end_2a} :catch_2b
+    :try_end_13
+    .catch Ljava/lang/Exception; {:try_start_13 .. :try_end_13} :catch_2b
 
     return-object p0
 
@@ -679,6 +731,114 @@
     :cond_2d
     :goto_2d
     return-object p1
+.end method
+
+.method private static readAsset(Ljava/lang/String;)Ljava/lang/String;
+    .registers 5
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 21
+    invoke-static {}, Lcom/mi/device/RedwoodFilters;->app()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "cloudfilter/"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+
+    move-result-object p0
+
+    .line 22
+    :try_start_1f
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
+
+    invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
+
+    .line 23
+    const/16 v1, 0x2000
+
+    new-array v1, v1, [B
+
+    .line 24
+    :goto_28
+    invoke-virtual {p0, v1}, Ljava/io/InputStream;->read([B)I
+
+    move-result v2
+
+    const/4 v3, -0x1
+
+    if-eq v2, v3, :cond_34
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v1, v3, v2}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    goto :goto_28
+
+    .line 25
+    :cond_34
+    const-string v1, "UTF-8"
+
+    invoke-virtual {v0, v1}, Ljava/io/ByteArrayOutputStream;->toString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+    :try_end_3f
+    .catchall {:try_start_1f .. :try_end_3f} :catchall_45
+
+    .line 26
+    if-eqz p0, :cond_44
+
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+
+    .line 25
+    :cond_44
+    return-object v0
+
+    .line 21
+    :catchall_45
+    move-exception v0
+
+    if-eqz p0, :cond_50
+
+    :try_start_48
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+    :try_end_4b
+    .catchall {:try_start_48 .. :try_end_4b} :catchall_4c
+
+    goto :goto_50
+
+    :catchall_4c
+    move-exception p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_50
+    :goto_50
+    throw v0
 .end method
 
 .method private static union(Lorg/json/JSONArray;Lorg/json/JSONArray;)Lorg/json/JSONArray;
