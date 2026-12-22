@@ -123,6 +123,10 @@
 
     move-result-wide v1
 
+    const-wide/32 v3, 0x80000
+
+    add-long/2addr v1, v3
+
     const-wide/32 v3, 0x100000
 
     div-long/2addr v1, v3
