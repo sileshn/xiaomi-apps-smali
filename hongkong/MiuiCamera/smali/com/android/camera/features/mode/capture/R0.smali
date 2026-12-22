@@ -9443,7 +9443,7 @@
     :pswitch_5
     iget-object p0, p0, Ly2/m;->b:Ls9/d;
 
-    invoke-static {p0}, Ls9/e;->E2(Ls9/d;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Ls9/d;)Z
 
     move-result p0
 

@@ -1999,7 +1999,7 @@
 
     iget-object v3, p0, Lcom/android/camera/data/data/c;->mCapabilities:Ls9/d;
 
-    invoke-static {v3}, Ls9/e;->E2(Ls9/d;)Z
+    invoke-static {v3}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Ls9/d;)Z
 
     move-result v3
 

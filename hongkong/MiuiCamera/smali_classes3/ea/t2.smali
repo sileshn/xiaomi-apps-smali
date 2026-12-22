@@ -86,7 +86,7 @@
 
     iget-object v0, p1, Ly2/m;->b:Ls9/d;
 
-    invoke-static {v0}, Ls9/e;->E2(Ls9/d;)Z
+    invoke-static {v0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Ls9/d;)Z
 
     move-result v0
 
@@ -159,7 +159,7 @@
 
     iget-object p0, p1, Ly2/m;->b:Ls9/d;
 
-    invoke-static {p0}, Ls9/e;->E2(Ls9/d;)Z
+    invoke-static {p0}, Lcom/mi/device/RedwoodStyle;->supportsOriginal(Ls9/d;)Z
 
     move-result p0
 
