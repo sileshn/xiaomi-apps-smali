@@ -1299,6 +1299,7 @@
     check-cast v1, Ljava/lang/String;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catch_0
 
     return-object v1
 
