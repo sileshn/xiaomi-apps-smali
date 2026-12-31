@@ -200,3 +200,11 @@
     sget-object v0, L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣$a;->c:L럮럢럠랣럠럤랣럩럨럻럤럮럨랣럮럢럠럠럢럣랣럎럢럠럠럢럣$a;
     return-object v0
 .end method
+
+.method public X()I
+    .locals 1
+    # Document mode; same value as the stock redwood profile (2 = bundled
+    # libDocumentProcess).  The base profile returns 0, which hides the mode.
+    const/4 v0, 0x2
+    return v0
+.end method
