@@ -188,3 +188,11 @@
     sget-object v0, L珜珐珒玑珒珖玑珛珚珉珖珜珚玑珜珐珒珒珐珑玑珼珐珒珒珐珑$a;->c:L珜珐珒玑珒珖玑珛珚珉珖珜珚玑珜珐珒珒珐珑玑珼珐珒珒珐珑$a;
     return-object v0
 .end method
+
+.method public L()I
+    .locals 1
+    # Document mode; same value as the stock redwood profile (2 = bundled
+    # libDocumentProcess).  The base profile returns 0, which hides the mode.
+    const/4 v0, 0x2
+    return v0
+.end method
